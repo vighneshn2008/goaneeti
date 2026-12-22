@@ -3152,6 +3152,22 @@ window.GN_DATA = {
    "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a name match is not proof of identity, and the official MCA portal was not used.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-SAWANT": {
+   "title": "ZaubaCorp director search and company page: Pramod Pandurang Sawant",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/directorsearchresults/PRAMOD-PANDURANG-SAWANT",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T09:15:23Z",
+   "published": null,
+   "content_hash": "6ff7a4e158ec50db1996ca96d5acdfafbe2d995e22a41d97ff1595af23d29bf7",
+   "archive": "archive/corp/zauba_sawant_fullname.txt",
+   "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
+   "locator": "Director search results; LLP page",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data. The director's own page returned a server error, so roles and dates were not read, except for the LLP page. Identification as the MLA rests on the shared director number and the Goa state corporations, not on a document.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -5566,7 +5582,94 @@ window.GN_DATA = {
      "page": 10
     },
     "relatives": [],
-    "registry_note": "ZaubaCorp name searches (opened in the browser pane, 22 Dec 2026): Gomanchal Dairy Farming Co-op. Society: no matching record (the only near name is an unrelated 2024 company in Karnataka). Bicholim Urban Co-op. Bank: 0 records. Co-operative societies and banks are registered with the state registrar, not the Ministry of Corporate Affairs, so no match is expected. HDFC Securities Limited exists as a company, but the affidavit lists it as a securities account, not as a holding in the company, so no directors were pulled. The spouse's mutual funds are not companies. No privately held company or firm is declared, so there is no network to draw. These are name searches only. A director search under his full name returned six listings under one director number (four are Goa state-owned corporations, plus one LLP and one private company). They are not shown here: their roles and dates could not be read (the director page errored and the site then showed a bot check), and a name match alone does not show they are the MLA. This will be completed when the pages can be read."
+    "registry_note": "ZaubaCorp name searches (opened in the browser pane, 22 Dec 2026): Gomanchal Dairy Farming Co-op. Society: no matching record (the only near name is an unrelated 2024 company in Karnataka). Bicholim Urban Co-op. Bank: 0 records. Co-operative societies and banks register with the state registrar, not the Ministry of Corporate Affairs, so no match is expected. HDFC Securities Limited exists as a company, but the affidavit lists it as a securities account, so no directors were pulled. The spouse's mutual funds are not companies. A director search under his full name found six listings under one director number, shown in the graph above.",
+    "graph": {
+     "source": "SRC-ZAUBA-SAWANT",
+     "claim_id": "CLM-17-corp-registry-fullname",
+     "root": [
+      {
+       "t": "EDC Limited",
+       "s": "Goa state corporation (by name)",
+       "k": "co",
+       "info": [
+        "Listed under the same director number. Role and dates not read."
+       ],
+       "kids": [],
+       "cap": 4
+      },
+      {
+       "t": "Goa Electronics Limited",
+       "s": "Goa state corporation (by name)",
+       "k": "co",
+       "info": [
+        "Listed under the same director number. Role and dates not read."
+       ],
+       "kids": [],
+       "cap": 4
+      },
+      {
+       "t": "Goa State Infrastructure Development Corporation Ltd.",
+       "s": "Goa state corporation (by name)",
+       "k": "co",
+       "info": [
+        "Listed under the same director number. Role and dates not read."
+       ],
+       "kids": [],
+       "cap": 4
+      },
+      {
+       "t": "Sewerage & Infrastructural Development Corporation of Goa Ltd.",
+       "s": "Goa state corporation (by name)",
+       "k": "co",
+       "info": [
+        "Listed under the same director number. Role and dates not read."
+       ],
+       "kids": [],
+       "cap": 4
+      },
+      {
+       "t": "Laffadar Space Infra LLP",
+       "s": "Active · Mumbai · incorporated Nov 2022",
+       "k": "co",
+       "info": [
+        "Limited liability partnership, registrar Mumbai I, incorporated 10 Nov 2022, status Active.",
+        "Designated partners listed: Pramod Pandurang Sawant (the MLA, identified by the project's editor) and Chandan Narsinha Chari."
+       ],
+       "kids": [
+        {
+         "t": "Chandan Narsinha Chari",
+         "s": "Designated partner",
+         "k": "pe",
+         "info": [
+          "Listed as the other designated partner. Other companies not read."
+         ],
+         "kids": [],
+         "cap": 4
+        }
+       ],
+       "cap": 4
+      },
+      {
+       "t": "Farmboss Agritech Pvt. Ltd.",
+       "s": "Listed",
+       "k": "co",
+       "info": [
+        "Listed under the same director number. Page not read: role and dates unknown."
+       ],
+       "kids": [],
+       "cap": 4
+      }
+     ]
+    },
+    "hasGraph": true,
+    "registry": [
+     {
+      "entity": "Director search: Pramod Pandurang Sawant",
+      "result": "Six listings under one director number (four Goa state corporations, one Mumbai LLP, one private company)",
+      "claim_id": "CLM-17-corp-registry-fullname",
+      "source": "SRC-ZAUBA-SAWANT"
+     }
+    ]
    },
    "finance_detail": {
     "loans": [
