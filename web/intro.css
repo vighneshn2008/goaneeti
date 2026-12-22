@@ -125,7 +125,7 @@
 @keyframes sway2{to{transform:skewX(3deg)}}
 #intro .acar{position:absolute;left:-14%;bottom:.6%;width:13%;transform:translateX(-50%);z-index:3;opacity:0}
 #intro .acar svg{display:block;width:100%;overflow:visible;animation:bounce .5s ease-in-out infinite}
-#intro.s3 .acar{animation:arrive 8s cubic-bezier(.4,0,.3,1) 1.2s forwards}
+#intro.s3 .acar{animation:arrive 6.5s cubic-bezier(.4,0,.3,1) 4.5s forwards}
 #intro.s3 .acar .wheel{animation-play-state:running}
 @keyframes arrive{0%{left:-14%;bottom:.6%;transform:translateX(-50%) scale(1);opacity:1}55%{left:50%;bottom:.6%;transform:translateX(-50%) scale(1);opacity:1}88%{left:50%;bottom:11%;transform:translateX(-50%) scale(.34);opacity:1}100%{left:50%;bottom:12%;transform:translateX(-50%) scale(.3);opacity:0}}
 #intro .cloud{position:absolute;left:-30%;width:26vmin;height:7vmin;border-radius:99px;background:rgba(255,255,255,.28);filter:blur(5px);animation:cl var(--s,60s) linear infinite;z-index:1}
