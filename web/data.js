@@ -1497,6 +1497,51 @@ window.GN_DATA = {
    "reuse": "Cite and link; do not mirror full pages",
    "verified_on": "2026-12-22"
   },
+  "SRC-MN-2022-177": {
+   "title": "MyNeta: Vishwajit Pratapsingh Rane - affidavit information, Goa 2022",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=177",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:55:00Z",
+   "published": null,
+   "content_hash": "0cd1957c00077e984ed1fe8a21aaa89a786cf4b0044afeea7fdb59d5807843a5",
+   "archive": "archive/myneta/goa2022_cand177.html",
+   "method": "HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2017-170": {
+   "title": "MyNeta: Vishwajit Pratapsingh Rane - affidavit information, Goa 2017",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2017/candidate.php?candidate_id=170",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:55:00Z",
+   "published": null,
+   "content_hash": "5b6f79056ac00053dc908a5e8faae21e556a1207720bf17d7f1e8768760f9a69",
+   "archive": "archive/myneta/goa2017_cand170.html",
+   "method": "HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2012-73": {
+   "title": "MyNeta: Vishwajit Rane - affidavit information, Goa 2012",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2012/candidate.php?candidate_id=73",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:55:00Z",
+   "published": null,
+   "content_hash": "b38b0745d99b79005028594839c7757cba46c56dfe26267abad397f16979a9eb",
+   "archive": "archive/myneta/goa2012_cand73.html",
+   "method": "HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
   "SRC-MN-2022-WINNERS": {
    "title": "MyNeta: Goa 2022 winners list (party, assets, liabilities)",
    "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
@@ -2899,6 +2944,22 @@ window.GN_DATA = {
    "locator": "Infobox and 'Political career' section",
    "reliability": "Community-edited reference work. It contains an internal inconsistency (one sentence places his 2022 win in Poriem; the ECI result and the Assembly record say Valpoi). The ECI record is preferred.",
    "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-ALL": {
+   "title": "eAssembly archive search: question titles of the 8th Assembly (all sittings harvested)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T03:06:23.372305Z",
+   "published": null,
+   "content_hash": "0d2f07189c5dad3fd505be5ad3731f86851eb82e69039a3c34a59692888b21ae",
+   "archive": "archive/eassembly/laq_all_summaries.json",
+   "method": "Public search API (WS_SearchArchives), titles and the minister addressed, harvested politely",
+   "locator": "AssemblyId=3, field QuestionToMember",
+   "reliability": "Official archive. Questions are matched to this minister by the archive's QuestionToMember code 19; that code was matched to him because the titles fall in his departments (health, women and child development), not from a published key. Year is estimated from the sitting number.",
+   "reuse": "Public record",
    "verified_on": "2026-12-22"
   }
  },
@@ -15574,6 +15635,129 @@ window.GN_DATA = {
     "Sterling Resorts": 110000,
     "Goa Peoples Co-operative Bank Ltd": 5010
    },
+   "dept_questions": {
+    "total": 2224,
+    "by_year": {
+     "2022": 353,
+     "2023": 622,
+     "2024": 469,
+     "2025": 583,
+     "2026": 197
+    },
+    "topics": {
+     "Other": 1003,
+     "Health": 480,
+     "Urban development and town planning": 403,
+     "Forests and wildlife": 184,
+     "Women and child (anganwadi)": 132,
+     "Roads and water": 22
+    },
+    "recent": [
+     {
+      "sitting": 296,
+      "no": "154",
+      "title": "Mhadei Wildlife Sanctuary As Tiger Reserve"
+     },
+     {
+      "sitting": 296,
+      "no": "143",
+      "title": "Hospitals Across Goa"
+     },
+     {
+      "sitting": 296,
+      "no": "130",
+      "title": "Goa Land Development And Building Construction Regulations, 2010"
+     },
+     {
+      "sitting": 296,
+      "no": "117",
+      "title": "New Wholesale And Retail Fish Market Complex"
+     },
+     {
+      "sitting": 296,
+      "no": "101",
+      "title": "Extra Height And Far"
+     },
+     {
+      "sitting": 296,
+      "no": "071",
+      "title": "Additional Medical College In Goa"
+     },
+     {
+      "sitting": 296,
+      "no": "068",
+      "title": "Morgue Facility At Community Health Centre, Bicholim."
+     },
+     {
+      "sitting": 296,
+      "no": "058",
+      "title": "Chatrapati Shivaji Maharaj Ground In Bicholim"
+     },
+     {
+      "sitting": 296,
+      "no": "057",
+      "title": "Renovation/Reconstruction Of Old Municipal Market Complex"
+     },
+     {
+      "sitting": 296,
+      "no": "055",
+      "title": "Eligible Beneficiaries In Bicholim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "049",
+      "title": "Zone Conversions Under The Town And Country Planning Act In Goa"
+     },
+     {
+      "sitting": 296,
+      "no": "020",
+      "title": "Quepem Municipal Council Driver"
+     },
+     {
+      "sitting": 296,
+      "no": "019",
+      "title": "Quepem Municipal Council House Numbers"
+     },
+     {
+      "sitting": 296,
+      "no": "017",
+      "title": "Grants For Quepem  Municipal Council"
+     },
+     {
+      "sitting": 296,
+      "no": "016",
+      "title": "Land Use Changes Under Section 39A Of The Tcp Act"
+     }
+    ],
+    "claim_id": "CLM-19-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   },
+   "earlier": [
+    {
+     "year": 2012,
+     "party": "Indian National Congress",
+     "assets": 156920001,
+     "liabilities": 60045001,
+     "cases": 0,
+     "source": "SRC-MN-2012-73"
+    },
+    {
+     "year": 2017,
+     "party": "Indian National Congress",
+     "assets": 213105484,
+     "liabilities": 112994840,
+     "cases": 2,
+     "source": "SRC-MN-2017-170"
+    },
+    {
+     "year": 2022,
+     "party": "Bharatiya Janata Party",
+     "assets": 231810596,
+     "liabilities": 116298925,
+     "cases": 0,
+     "source": "SRC-MN-2022-177"
+    }
+   ],
    "party_history": {
     "changed": true,
     "events": [

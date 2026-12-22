@@ -114,7 +114,7 @@ AFF = json.load(open(A / "archive_myneta_parsed.json")) if False else json.load(
 MN_URL = {2022: "https://www.myneta.info/goa2022/candidate.php?candidate_id=%d",
           2017: "https://www.myneta.info/goa2017/candidate.php?candidate_id=%d",
           2012: "https://www.myneta.info/goa2012/candidate.php?candidate_id=%d"}
-AC_OF = {227: 3, 44: 16, 157: 17, 35: 17, 22: 17}
+AC_OF = {227: 3, 44: 16, 157: 17, 35: 17, 22: 17, 177: 19, 170: 19, 73: 19}
 for a in AFF:
     sid = f"SRC-MN-{a['year']}-{a['candidate_id']}"
     a["source"] = sid
@@ -776,6 +776,40 @@ _wr = A / "corp/wiki_rane.wikitext"
 src("SRC-WIKI-RANE", title="Vishwajit Rane (Wikipedia)", publisher="Wikipedia", url="https://en.wikipedia.org/wiki/Vishwajit_Rane", tier=3, category="Reference", retrieved=mt(_wr), published=None, content_hash=sha(_wr),
     archive="archive/corp/wiki_rane.wikitext", method="MediaWiki raw export", locator="Infobox and 'Political career' section",
     reliability="Community-edited reference work. It contains an internal inconsistency (one sentence places his 2022 win in Poriem; the ECI result and the Assembly record say Valpoi). The ECI record is preferred.", reuse="Cite with link", verified_on="2026-12-22")
+# ---- Valpoi: questions put TO the minister's departments (archive titles only; not questions he tabled) ----
+import statistics as _st, collections as _co
+_TOP = [("Health", r"hospital|health|medical|doctor|clinic|ambulance|medicine|ayush|nurse|esi|ghmc|gmc|chc|phc"), ("Women and child (anganwadi)", r"anganwadi|women|child|wcd|mahila|nutrition"),
+        ("Urban development and town planning", r"municipal|urban|town|tcp|zone|planning|panchayat|layout|colony|nda|garbage|waste"), ("Forests and wildlife", r"forest|wildlife|tree|sanctuary|tiger|reserve|elephant|monkey"),
+        ("Roads and water", r"road|bridge|water|drain|sewage")]
+def _topic19(t):
+    t = t.lower()
+    for n, r in _TOP:
+        if re.search(r, t): return n
+    return "Other"
+_ap = A / "eassembly/laq_all_summaries.json"
+if _ap.exists():
+    _sy = {}
+    for _o in (249, 242):
+        for _i in json.load(open(A / f"eassembly/laq_owner_{_o}.json", encoding="utf8"))["items"]:
+            _sy.setdefault(_i["detail"]["SittingId"], []).append(int(_i["inward"][:4]))
+    _sy = {k: round(_st.median(v)) for k, v in _sy.items()}
+    _raw = json.load(open(_ap, encoding="utf8")); _byy, _byt, _rec = _co.Counter(), _co.Counter(), []
+    for _s, _rows in _raw["sittings"].items():
+        for _r in _rows:
+            _m = _r["AppSummary"]
+            if _m.get("QuestionToMember") != 19: continue
+            _t = (_m.get("Title") or "").strip().title(); _byy[str(_sy.get(int(_s), "unknown"))] += 1; _byt[_topic19(_t)] += 1
+            if not re.search(r"taleigao|taleigaon|ponda", _t, re.I): _rec.append((int(_s), str(_m.get("QuestionNo")), _t))
+    _rec.sort(reverse=True); _tot = sum(_byy.values())
+    src("SRC-EAS-LAQ-ALL", title="eAssembly archive search: question titles of the 8th Assembly (all sittings harvested)", publisher="Goa Legislative Assembly (eAssembly public archive)",
+        url="https://eassemblygoa.gov.in/#/publicSearchArchives", tier=1, category="Primary official", retrieved=_raw["retrieved"], published=None, content_hash=sha(_ap), archive="archive/eassembly/laq_all_summaries.json",
+        method="Public search API (WS_SearchArchives), titles and the minister addressed, harvested politely", locator="AssemblyId=3, field QuestionToMember",
+        reliability="Official archive. Questions are matched to this minister by the archive's QuestionToMember code 19; that code was matched to him because the titles fall in his departments (health, women and child development), not from a published key. Year is estimated from the sitting number.", reuse="Public record", verified_on="2026-12-22")
+    claim("CLM-19-laq-addressed", 19, "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)", _tot, ["SRC-EAS-LAQ-ALL"], "Single-source reported", "2026-12-22",
+          desc="Count of archive question records whose addressed minister code is 19", note="These are questions put to his departments by members; he did not table them. The code-to-person match is inferred from department topics; treat the count as approximate.")
+    CLAIMS[-1].update(origin="researcher_pipeline")
+    AFF_ONLY[19]["dept_questions"] = dict(total=_tot, by_year=dict(sorted(_byy.items())), topics=dict(_byt.most_common()), recent=[dict(sitting=a, no=b, title=t) for a, b, t in _rec[:15]], claim_id="CLM-19-laq-addressed", source="SRC-EAS-LAQ-ALL")
+AFF_ONLY[19]["earlier"] = [dict(year=a["year"], party=a["party"], assets=a["total_assets"], liabilities=a["total_liabilities"], cases=a["declared_cases"], source=a["source"]) for a in sorted((x for x in AFF if AC_OF[x["candidate_id"]] == 19), key=lambda x: x["year"])]
 _rane = AFF_ONLY[19]
 _rane["party_history"] = dict(changed=True, events=[
     _pev(19, "inc_early", "Before 2007", "INC", "Began his political career in the Indian National Congress and was General Secretary of the Goa Pradesh Congress Committee", ["SRC-WIKI-RANE"]),

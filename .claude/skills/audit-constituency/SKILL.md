@@ -16,6 +16,25 @@ Run for everyone by looping over the directory (38 constituencies; **Taleigao (1
 5. **Permission gates.** Ask before: downloading any file (name source, files, size), making the repo public, publishing anything outward. Never use logins/CAPTCHAs (the MCA portal is NOT used; aggregators and data.gov.in only if downloadable without login). Never put the user's email in outside requests. Do not stop processes you did not start.
 6. AI-written text is always labelled as AI-written, with the source PDF named, and must say it can contain errors.
 
+## Profile completeness rules (same for every constituency, Bicholim is the reference layout)
+Every researched profile has the same eight tabs in the same order (Overview, Development, Legislative, Finances, Corporate, Issues, Opposition, Evidence). For each block below decide ONE of three states and apply it; never skip a block silently.
+- **Applicable and researched** -> show it, in the same position and form as Bicholim.
+- **Applicable but not yet researched** -> show the block's heading with one line "not yet researched" and list it under Research completeness on the Evidence tab.
+- **Not applicable** (e.g. a minister tables no questions; no party change; no relatives in politics; no government contracts declared is still shown as "None") -> do NOT show the block or its heading. Never show an empty card.
+
+| Tab | Blocks (in order) | Notes |
+|---|---|---|
+| Overview | At a glance (work, assembly, news + credit/opposition columns); tiles: 2022 election, wealth, liabilities, income, cases, party changes (only if any), relatives in politics (only if any) | No MLA/party table: the header already shows it |
+| Development | news works thread; sourced projects; questions on development; map of works | Map and projects only if at least one sourced, placed item exists |
+| Legislative | questions tabled (MLAs) or questions put to his departments (ministers/CM); by year; topics; recent; committees | Ministers: titles only unless replies are read; say the code match is approximate |
+| Finances | tiles; wealth/liabilities/cases across elections (2012, 2017, 2022 where they exist); assets table; loans and liabilities; property | Earlier years from MyNeta are labelled as ADR sums |
+| Corporate | tiles; network graph; sectors worth a closer look; other interests; relatives and co-directors; registry status | Graph from affidavit shares and loan tables; wording must say whether a registry check was done |
+| Issues | year-by-year issue threads; where each stands; works; criticism; X accounts | Statuses only from the latest headline |
+| Opposition | opposition reported (threads) + headline list | Allegations are allegations |
+| Evidence | claims table; research completeness | Completeness lists every block above |
+
+Per-constituency checklist (copy into the report): [ ] result + margin [ ] affidavit 2022 (+2017/2012 if contested) [ ] loans/lenders [ ] companies and graph [ ] party history [ ] relatives in politics (public office named) [ ] Assembly questions (tabled or addressed) [ ] news headlines merged [ ] issue threads [ ] X account [ ] completeness list [ ] browser pass of all 8 tabs. An item that is not applicable is marked N/A in the report and hidden on the page.
+
 ## Steps
 1. **Baseline** – confirm the AC in `web/data.js` directory; winner, party, margin from ECI results (`pipeline/build_data.py` source `SRC-ECI-*`). Check the MLA photo exists in `web/assets/mla/<ac>.jpg`.
 2. **Affidavit** – ECI affidavit portal listing for the winner (pattern in `pipeline/affidavits.py`). *Ask permission to download the PDF.* Read the text layer (pymupdf); if scanned, view the page images. Extract: total assets, liabilities, income series, cases, profession, loans (lender, nature, amount outstanding; EMI is not declared: say so), immovable property totals, business/company interests. Put them in `CORP`, `FIN` (see AC 3/16/17 in `pipeline/build_data.py`) with page numbers and excerpt text.
