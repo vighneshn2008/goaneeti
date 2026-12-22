@@ -3808,6 +3808,54 @@ window.GN_DATA = {
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-AMONKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Mormugao, 2022 (portal id 2207; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T14:43:40Z",
+   "published": "2022-01-28",
+   "content_hash": "87dd7adec0fc3697f5986f3520f470db2bf7db4e02daf8afd57d38254f164479",
+   "archive": "archive/eci_affidavits/amonkar_2022_a2207.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-AMONKAR": {
+   "title": "Sankalp Amonkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sankalp_Amonkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T14:44:47Z",
+   "published": null,
+   "content_hash": "8a8271d9903be3cf2b345fb45e31097aff73b690a19c2199533e027e1b8e0faa",
+   "archive": "archive/corp/wiki_amonkar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-24": {
+   "title": "eAssembly archive search: questions tabled by Sankalp Amonkar, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "adad8a0aa9e098cfa550e7c552fe4646fd5332cb1cad5b0fdbef579d8c18c1df",
+   "archive": "archive/eassembly/laq_owner_251.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=251, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=251",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -26196,6 +26244,653 @@ window.GN_DATA = {
     "claim_id": "CLM-31-laq-addressed",
     "source": "SRC-EAS-LAQ-ALL"
    }
+  },
+  "24": {
+   "ac": 24,
+   "candidate": "Sankalp Amonkar",
+   "source": "SRC-ECI-AFF-AMONKAR",
+   "uploaded": "2022-01-28",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "3 declared (accusations, not findings): see Overview",
+     "claim_id": "CLM-24-aff-cases-pending",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "2 declared: a cheque-dishonour conviction (16 Jan 2015) and a conviction for wrongfully detaining a train (30 Nov 2007): see Overview",
+     "claim_id": "CLM-24-aff-cases-convicted",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: businessman (source: business); spouse: businesswoman (source: business)",
+     "claim_id": "CLM-24-aff-profession",
+     "page": 23,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 8,41,471; 2019-20 Rs 5,51,620; 2018-19 Rs 7,56,691; 2017-18 Rs 7,18,281; 2016-17 Rs 6,45,499",
+     "claim_id": "CLM-24-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21 Rs 7,26,149; 2019-20 Rs 4,36,850; 2018-19 Rs 5,82,009; 2017-18 Rs 6,29,455; 2016-17 Rs 5,55,517",
+     "claim_id": "CLM-24-aff-income-spouse",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 2,34,96,058 in total: cash Rs 20,000; deposits in a co-operative society and banks; shares in a co-operative bank (Rs 15,000); LIC and HDFC Life surrender values; advances to business firms and others; three vehicles (Rs 3,65,000, Rs 19,05,000, Rs 13,33,496); gold 64 g (Rs 2,92,032); household items Rs 1,50,000",
+     "claim_id": "CLM-24-aff-movable-self",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 2,96,23,332 in total: deposits, insurance surrender values, advances to firms and individuals, one two-wheeler (Rs 78,000), gold 542 g (Rs 24,73,146)",
+     "claim_id": "CLM-24-aff-movable-spouse",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Self-acquired: purchase price Rs 68,00,000; approximate current market value Rs 1,23,67,000. Nothing inherited",
+     "claim_id": "CLM-24-aff-immovable-self",
+     "page": 24,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Self-acquired: purchase price Rs 88,00,000; approximate current market value Rs 93,67,000. Nothing inherited",
+     "claim_id": "CLM-24-aff-immovable-spouse",
+     "page": 24,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 1,46,43,516 in loans from banks, financial institutions and others; no government dues",
+     "claim_id": "CLM-24-aff-liab-self",
+     "page": 21,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 1,59,04,707 in loans from banks, financial institutions and others; no government dues",
+     "claim_id": "CLM-24-aff-liab-spouse",
+     "page": 21,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank and other loans declared",
+     "value": "Loans from banks and from private individuals and firms: the candidate lists a Rs 16,00,000 loan from West Coast Shipyard; the spouse lists Rs 5,00,000 from Amith Cargo Movers and Rs 10,00,000 from Cabral & Company, among other private lenders (individuals are not named here)",
+     "claim_id": "CLM-24-aff-bank-loan",
+     "page": 21,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from companies and other lenders (candidate)",
+     "value": "A firm lender is named (West Coast Shipyard, Rs 16,00,000); the other lenders are banks and individuals",
+     "claim_id": "CLM-24-aff-loans-self",
+     "page": 21,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from companies and other lenders (spouse)",
+     "value": "Firm lenders named: Amith Cargo Movers (Rs 5,00,000) and Cabral & Company (Rs 10,00,000); the others are banks and individuals",
+     "claim_id": "CLM-24-aff-loans-spouse",
+     "page": 21,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities (candidate)",
+     "value": "None in dispute and no other liability (Nil); government dues: Nil",
+     "claim_id": "CLM-24-aff-other-liab",
+     "page": 23,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Advances and capital in business firms: Amonkar Shipping (capital Rs 17,73,103 and an advance of Rs 17,00,000), West Coast Shipyard (advance Rs 25,00,000), Amith Enterprises (advance Rs 25,00,000); the spouse lists advances to Amith Enterprises (Rs 50,00,000), Amith Cargo Movers (Rs 25,00,000), West Coast Shipyard (Rs 25,00,000), Amith Transport (Rs 7,00,000) and individuals",
+     "claim_id": "CLM-24-aff-other-assets",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Advances given to firms and individuals, as listed under other declared assets (individuals are not named here)",
+     "claim_id": "CLM-24-aff-debtors",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-24-aff-contracts",
+     "page": 23,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 35863058,
+    "spouse_assets": 38990332,
+    "self_liab": 14643516,
+    "spouse_liab": 15904707,
+    "movable_self": 23496058,
+    "immovable_self": 12367000
+   },
+   "income": {
+    "self": {
+     "2016-17": 645499,
+     "2017-18": 718281,
+     "2018-19": 756691,
+     "2019-20": 551620,
+     "2020-21": 841471
+    },
+    "spouse": {
+     "2016-17": 555517,
+     "2017-18": 629455,
+     "2018-19": 582009,
+     "2019-20": 436850,
+     "2020-21": 726149
+    }
+   },
+   "notes": [
+    "Sworn January 2022 (INC candidate); values as on or near 31 Dec 2021.",
+    "Three pending cases and two convictions are declared by the candidate himself. Pending cases are accusations, not findings.",
+    "The affidavit text is a scan with imperfect character recognition; the figures were read from the page images.",
+    "The home address, telephone, e-mail, PAN, account and policy numbers, vehicle registrations and the dependants' names are omitted. A second filing (portal id 1181) exists; the later-numbered filing (2207) was used and the two were not compared. Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {
+     "West Coast Shipyard (firm)": 1600000
+    },
+    "spouse": {
+     "Amith Cargo Movers (firm)": 500000,
+     "Cabral & Company (firm)": 1000000
+    }
+   },
+   "shares": {},
+   "cases_count": 3,
+   "cases_text": "Three pending cases are declared (item 5, pages 4 and 5), all accusations and none a finding: (1) FIR 11/21 (Mormugao police station): an allegation that photos, videos or audio of a complainant were edited and circulated on social media (Indian Penal Code sections 384, 120B, 354D and Information Technology Act sections 66-D and 67-A), no charges framed; (2) FIR 40/17 (Crime Branch, Ribandar): possession of gambling articles and allowing a premises to be used as a common gaming house (Goa Public Gambling Act sections 3 and 4), charges framed on 14 Aug 2019; (3) FIR 22/16 (Mormugao police station): unlawful assembly, restraint of pedestrians and vehicles by blocking a road during a rally without permission (Indian Penal Code and the National Highways Act), no charges framed. Two convictions are declared (item 6, pages 5 and 6): a cheque-dishonour conviction under section 138 of the Negotiable Instruments Act (16 Jan 2015; three months simple imprisonment, modified on appeal in 2015 with a Rs 25,000 payment to the District Legal Services Authority, which the affidavit says was paid) and a 2007 conviction for wrongfully detaining a train at Vasco railway station (released on admonition under the Probation of Offenders Act).",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 9 (pages 19 to 22)",
+   "case_types": [
+    "Photo and video editing and circulation allegation (FIR 2021, no charges framed)",
+    "Gambling-house allegation (FIR 2017, charges framed 14 Aug 2019)",
+    "Unlawful assembly and road blocking at a rally (FIR 2016, no charges framed)",
+    "Conviction: cheque dishonour (2015)",
+    "Conviction: wrongfully detaining a train (2007, admonition)"
+   ],
+   "extra_entities": [
+    {
+     "name": "Amonkar Shipping",
+     "kind": "Business concern: capital Rs 17,73,103 and an advance of Rs 17,00,000",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 34,73,103",
+     "claim_id": "CLM-24-aff-other-assets",
+     "page": 10
+    },
+    {
+     "name": "West Coast Shipyard",
+     "kind": "Firm: advances from the candidate and spouse, and a loan to the candidate",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 25,00,000",
+     "claim_id": "CLM-24-aff-other-assets",
+     "page": 10
+    },
+    {
+     "name": "Amith Enterprises",
+     "kind": "Firm: advances by the candidate and spouse",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 25,00,000",
+     "claim_id": "CLM-24-aff-other-assets",
+     "page": 10
+    },
+    {
+     "name": "Amith Cargo Movers",
+     "kind": "Firm: advance by the spouse; a lender to the spouse",
+     "who": "Spouse",
+     "key": "other-assets",
+     "val": "Rs 25,00,000",
+     "claim_id": "CLM-24-aff-other-assets",
+     "page": 10
+    },
+    {
+     "name": "Amith Transport",
+     "kind": "Firm: advance by the spouse",
+     "who": "Spouse",
+     "key": "other-assets",
+     "val": "Rs 7,00,000",
+     "claim_id": "CLM-24-aff-other-assets",
+     "page": 10
+    }
+   ],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2022-03-10",
+      "party": "INC",
+      "event": "Won Mormugao on an Indian National Congress ticket in the 2022 election, defeating the sitting BJP MLA Milind Naik by 1,941 votes (Wikipedia)",
+      "claim_id": "CLM-24-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-AMONKAR",
+       "SRC-WIKI-AMONKAR"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-09-14",
+      "party": "BJP",
+      "event": "Moved from the Indian National Congress to the BJP in September 2022 (Wikipedia infobox: BJP 2022 to present); news headlines of 14 to 18 September 2022 report his exit and allegations against Congress leaders",
+      "claim_id": "CLM-24-party-bjp22",
+      "sources": [
+       "SRC-WIKI-AMONKAR"
+      ],
+      "note": "Wikipedia and headlines; the exact joining date was not checked against a primary record."
+     },
+     {
+      "date": "2026-11-07",
+      "party": "BJP",
+      "event": "Sworn in as a Cabinet Minister in November 2026 and given Agriculture, Civil Supplies and Consumer Affairs, and Handicrafts, Textile and Coir",
+      "claim_id": "CLM-24-party-min26",
+      "sources": [
+       "SRC-GLA-261",
+       "SRC-WIKI-AMONKAR"
+      ],
+      "note": "Council of Ministers entry and Wikipedia."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate",
+    "detail": "Bachelor of Arts, April 1997, Mormugao Education Society, Zuarinagar, Goa University",
+    "claim_id": "CLM-24-education",
+    "source": "SRC-ECI-AFF-AMONKAR",
+    "page": 23
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Sankalp Amonkar",
+      "party": "INC",
+      "votes": 9067,
+      "pct": 53.68,
+      "electors": 20418,
+      "claim_id": "CLM-24-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Milind Sagun Naik",
+      "party": "BJP",
+      "votes": 7126,
+      "pct": 42.19,
+      "electors": 20418,
+      "claim_id": "CLM-24-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Parashuram Umaji Sonurlekar",
+      "party": "AAAP",
+      "votes": 159,
+      "pct": 0.94,
+      "electors": 20418,
+      "claim_id": "CLM-24-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Paresh Sitaram Toraskar",
+      "party": "RVLTGONP",
+      "votes": 130,
+      "pct": 0.77,
+      "electors": 20418,
+      "claim_id": "CLM-24-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Jayesh Kashinath Shetgaonkar",
+      "party": "AITC",
+      "votes": 123,
+      "pct": 0.73,
+      "electors": 20418,
+      "claim_id": "CLM-24-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 107,
+      "pct": 0.63,
+      "electors": 20418,
+      "claim_id": "CLM-24-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Nilesh Mahadev Navelkar",
+      "party": "IND",
+      "votes": 94,
+      "pct": 0.56,
+      "electors": 20418,
+      "claim_id": "CLM-24-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Xeque Mahamod Acbar",
+      "party": "NCP",
+      "votes": 58,
+      "pct": 0.34,
+      "electors": 20418,
+      "claim_id": "CLM-24-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Enayatulla Khan",
+      "party": "IND",
+      "votes": 28,
+      "pct": 0.17,
+      "electors": 20418,
+      "claim_id": "CLM-24-cand-9"
+     }
+    ],
+    "margin": 1941,
+    "margin_claim": "CLM-24-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 20418
+   },
+   "own_questions": {
+    "total": 650,
+    "by_year": {
+     "2022": 109,
+     "2023": 83,
+     "2024": 150,
+     "2025": 202,
+     "2026": 106
+    },
+    "topics": {
+     "Other": 213,
+     "Jobs & welfare": 115,
+     "Education & skills": 60,
+     "Land & housing": 55,
+     "Tourism, sports & culture": 42,
+     "Water & sanitation": 40,
+     "Roads & transport": 31,
+     "Mining & environment": 28,
+     "Law, police & courts": 24,
+     "Agriculture & fisheries": 17,
+     "Power & energy": 16,
+     "Health": 9
+    },
+    "recent": [
+     {
+      "date": "2026-08-08",
+      "no": "131",
+      "title": "Dss Scheme And Senior Citizens Card Applications In Mormugao Constituency"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "121",
+      "title": "33 Kv Double-Run Cable From Verna Sub-Station To Bogda Sub-Station"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "150",
+      "title": "Expansion Of Goa Armed Police Camps In The State Including Mormugao Taluka"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "149",
+      "title": "Regularisation Of Mgnrega Staff Of Drda"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "147",
+      "title": "Status Of Setting Up Of The Office Of Assistant Registrar In Mormugao Taluka"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "146",
+      "title": "Measures Taken To Spread Awareness On Online/Cyber Frauds"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "127",
+      "title": "The Swadesh Darshan And Prashad Schemes"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "126",
+      "title": "Administrative Reforms & Digital Initiatives In Power & Electricity Departments"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "125",
+      "title": "Water Availability Certificates For Mega Housing Projects"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "124",
+      "title": "Stray Dog Menace And Measures Taken By The Government"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "123",
+      "title": "Persons With Disabilities Under The Dayanand Social Security Scheme (Dsss)"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "122",
+      "title": "Promotion Of Solar Power Generation In The State"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "016C",
+      "title": "Augmentation Of Water Supply In Mormugao"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "016B",
+      "title": "Tourism Infrastructure And Development Initiatives In Mormugao Constituency"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "016A",
+      "title": "Infrastructural Development Projects Of The Fisheries Department"
+     }
+    ],
+    "claim_id": "CLM-24-laq-tabled",
+    "source": "SRC-EAS-LAQ-24"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "The affidavit names business concerns; whether any is a registered company was not checked in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative is listed: the affidavit names the spouse and two dependants, who are not public representatives; the dependants are not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit lists business concerns (for example Amonkar Shipping and West Coast Shipyard) as places where capital or advances are held, and names several firms as lenders or borrowers; it does not say whether any is a registered company. No director search was run on his name in this pass.",
+   "dept_questions": {
+    "total": 824,
+    "by_year": {
+     "2022": 138,
+     "2023": 191,
+     "2024": 261,
+     "2025": 230,
+     "2026": 4
+    },
+    "topics": {
+     "Farmers: subsidy, compensation, support prices and Krishi cards": 414,
+     "Other": 199,
+     "Civil supplies, ration cards and consumer affairs": 139,
+     "Handicrafts, textiles and coir": 72
+    },
+    "recent": [
+     {
+      "sitting": 296,
+      "no": "092",
+      "title": "Availability Of Korgut Paddy Seeds"
+     },
+     {
+      "sitting": 296,
+      "no": "079",
+      "title": "State Agricultural Policy"
+     },
+     {
+      "sitting": 296,
+      "no": "048",
+      "title": "Goa Ujwala Yojna Scheme"
+     },
+     {
+      "sitting": 296,
+      "no": "005",
+      "title": "Agricultural Works In Curtorim Constituency"
+     },
+     {
+      "sitting": 273,
+      "no": "186",
+      "title": "Tour Scheme For Artisans"
+     },
+     {
+      "sitting": 273,
+      "no": "185",
+      "title": "Goa Youth Rojgar Yojana"
+     },
+     {
+      "sitting": 273,
+      "no": "184",
+      "title": "Courses Conducted By Ghrssidc"
+     },
+     {
+      "sitting": 273,
+      "no": "183",
+      "title": "Integrated Watershed Management For Goa"
+     },
+     {
+      "sitting": 273,
+      "no": "182",
+      "title": "Repairs And Reconstruction Of Khazan Bandhs In The State"
+     },
+     {
+      "sitting": 273,
+      "no": "177",
+      "title": "Schemes/Subsidies"
+     },
+     {
+      "sitting": 273,
+      "no": "176",
+      "title": "Farmers Income"
+     },
+     {
+      "sitting": 273,
+      "no": "169",
+      "title": "State Agriculture Policy 2025"
+     },
+     {
+      "sitting": 273,
+      "no": "167",
+      "title": "Khazan Lands"
+     },
+     {
+      "sitting": 273,
+      "no": "166",
+      "title": "Agricloud Digital Platform"
+     },
+     {
+      "sitting": 273,
+      "no": "153",
+      "title": "Agriculture Revival"
+     }
+    ],
+    "claim_id": "CLM-24-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   }
  },
  "dept_questions": {
@@ -26499,6 +27194,101 @@ window.GN_DATA = {
     }
    ],
    "claim_id": "CLM-26-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "24": {
+   "total": 824,
+   "by_year": {
+    "2022": 138,
+    "2023": 191,
+    "2024": 261,
+    "2025": 230,
+    "2026": 4
+   },
+   "topics": {
+    "Farmers: subsidy, compensation, support prices and Krishi cards": 414,
+    "Other": 199,
+    "Civil supplies, ration cards and consumer affairs": 139,
+    "Handicrafts, textiles and coir": 72
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "092",
+     "title": "Availability Of Korgut Paddy Seeds"
+    },
+    {
+     "sitting": 296,
+     "no": "079",
+     "title": "State Agricultural Policy"
+    },
+    {
+     "sitting": 296,
+     "no": "048",
+     "title": "Goa Ujwala Yojna Scheme"
+    },
+    {
+     "sitting": 296,
+     "no": "005",
+     "title": "Agricultural Works In Curtorim Constituency"
+    },
+    {
+     "sitting": 273,
+     "no": "186",
+     "title": "Tour Scheme For Artisans"
+    },
+    {
+     "sitting": 273,
+     "no": "185",
+     "title": "Goa Youth Rojgar Yojana"
+    },
+    {
+     "sitting": 273,
+     "no": "184",
+     "title": "Courses Conducted By Ghrssidc"
+    },
+    {
+     "sitting": 273,
+     "no": "183",
+     "title": "Integrated Watershed Management For Goa"
+    },
+    {
+     "sitting": 273,
+     "no": "182",
+     "title": "Repairs And Reconstruction Of Khazan Bandhs In The State"
+    },
+    {
+     "sitting": 273,
+     "no": "177",
+     "title": "Schemes/Subsidies"
+    },
+    {
+     "sitting": 273,
+     "no": "176",
+     "title": "Farmers Income"
+    },
+    {
+     "sitting": 273,
+     "no": "169",
+     "title": "State Agriculture Policy 2025"
+    },
+    {
+     "sitting": 273,
+     "no": "167",
+     "title": "Khazan Lands"
+    },
+    {
+     "sitting": 273,
+     "no": "166",
+     "title": "Agricloud Digital Platform"
+    },
+    {
+     "sitting": 273,
+     "no": "153",
+     "title": "Agriculture Revival"
+    }
+   ],
+   "claim_id": "CLM-24-laq-addressed",
    "source": "SRC-EAS-LAQ-ALL"
   },
   "23": {

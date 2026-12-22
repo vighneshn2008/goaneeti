@@ -2491,6 +2491,54 @@
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-AMONKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Mormugao, 2022 (portal id 2207; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T14:43:40Z",
+   "published": "2022-01-28",
+   "content_hash": "87dd7adec0fc3697f5986f3520f470db2bf7db4e02daf8afd57d38254f164479",
+   "archive": "archive/eci_affidavits/amonkar_2022_a2207.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-AMONKAR": {
+   "title": "Sankalp Amonkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sankalp_Amonkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T14:44:47Z",
+   "published": null,
+   "content_hash": "8a8271d9903be3cf2b345fb45e31097aff73b690a19c2199533e027e1b8e0faa",
+   "archive": "archive/corp/wiki_amonkar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-24": {
+   "title": "eAssembly archive search: questions tabled by Sankalp Amonkar, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "adad8a0aa9e098cfa550e7c552fe4646fd5332cb1cad5b0fdbef579d8c18c1df",
+   "archive": "archive/eassembly/laq_owner_251.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=251, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=251",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -8743,6 +8791,22 @@
    "alternatives": null,
    "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 26; matched because the titles fall in his departments (transport, industries, panchayats), not from a published key. Treat the count as approximate.",
    "claim_description": "Count of archive question records whose addressed minister code is 26",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-laq-addressed",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)",
+   "original_value": 824,
+   "sources": [
+    "SRC-EAS-LAQ-ALL"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 173; matched because the titles fall in his departments (agriculture, civil supplies and consumer affairs, handicrafts, textiles and coir), not from a published key. Treat the count as approximate.",
+   "claim_description": "Count of archive question records whose addressed minister code is 173",
    "origin": "researcher_pipeline"
   },
   {
@@ -18038,6 +18102,591 @@
    "alternatives": null,
    "note": "Computed from the ECI detailed results.",
    "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "3 declared (accusations, not findings): see Overview",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(ii) The following criminal cases are pending against me: FIR 11/21, 40/17 and 22/16",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "2 declared: a cheque-dishonour conviction (16 Jan 2015) and a conviction for wrongfully detaining a train (30 Nov 2007): see Overview",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6)(ii) I have been convicted for the offences mentioned below: OA/285/2012/B and 5/S/2007/B",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: businessman (source: business); spouse: businesswoman (source: business)",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: Businessman; Spouse: Businesswomen; (9A) Self: Business; Spouse: Business",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21 Rs 8,41,471; 2019-20 Rs 5,51,620; 2018-19 Rs 7,56,691; 2017-18 Rs 7,18,281; 2016-17 Rs 6,45,499",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: 2020-21 841471.00; 2019-20 551620.00; 2018-19 756691.00; 2017-18 718281.00; 2016-17 645499.00",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "FY 2020-21 Rs 7,26,149; 2019-20 Rs 4,36,850; 2018-19 Rs 5,82,009; 2017-18 Rs 6,29,455; 2016-17 Rs 5,55,517",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: 2020-21 726149.00; 2019-20 436850.00; 2018-19 582009.00; 2017-18 629455.00; 2016-17 555517.00",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 2,34,96,058 in total: cash Rs 20,000; deposits in a co-operative society and banks; shares in a co-operative bank (Rs 15,000); LIC and HDFC Life surrender values; advances to business firms and others; three vehicles (Rs 3,65,000, Rs 19,05,000, Rs 13,33,496); gold 64 g (Rs 2,92,032); household items Rs 1,50,000",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(ix) Gross total value, Self: Rs. 2,34,96,057.90",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 2,96,23,332 in total: deposits, insurance surrender values, advances to firms and individuals, one two-wheeler (Rs 78,000), gold 542 g (Rs 24,73,146)",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(ix) Gross total value, Spouse: Rs. 2,96,23,332.05",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Self-acquired: purchase price Rs 68,00,000; approximate current market value Rs 1,23,67,000. Nothing inherited",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Abstract B: purchase price Self Rs. 68,00,000.00; current market (a) self-acquired Rs. 1,23,67,000.00; (b) inherited Nil",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Self-acquired: purchase price Rs 88,00,000; approximate current market value Rs 93,67,000. Nothing inherited",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Abstract B: purchase price Spouse Rs. 88,00,000.00; current market Rs. 93,67,000.00",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 1,46,43,516 in loans from banks, financial institutions and others; no government dues",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "9. Liabilities (ii) Loans from Bank, Financial Institution and others Self Rs. 1,46,43,516.00; Grand total of liabilities Rs. 1,46,43,516.00",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Rs 1,59,04,707 in loans from banks, financial institutions and others; no government dues",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse Rs. 1,59,04,707.00",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Bank and other loans declared",
+   "original_value": "Loans from banks and from private individuals and firms: the candidate lists a Rs 16,00,000 loan from West Coast Shipyard; the spouse lists Rs 5,00,000 from Amith Cargo Movers and Rs 10,00,000 from Cabral & Company, among other private lenders (individuals are not named here)",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Liabilities table: West Coast Shipyard Rs. 1600000.00; Amith cargo Movers 500000.00; Cabral & company Rs 1000000.00",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Loans from companies and other lenders (candidate)",
+   "original_value": "A firm lender is named (West Coast Shipyard, Rs 16,00,000); the other lenders are banks and individuals",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Liabilities table, Self column",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Loans from companies and other lenders (spouse)",
+   "original_value": "Firm lenders named: Amith Cargo Movers (Rs 5,00,000) and Cabral & Company (Rs 10,00,000); the others are banks and individuals",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Liabilities table, Spouse column",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Other liabilities (candidate)",
+   "original_value": "None in dispute and no other liability (Nil); government dues: Nil",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Any other liability: Nil; (ix) liabilities in dispute: No",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Other declared assets (business concerns)",
+   "original_value": "Advances and capital in business firms: Amonkar Shipping (capital Rs 17,73,103 and an advance of Rs 17,00,000), West Coast Shipyard (advance Rs 25,00,000), Amith Enterprises (advance Rs 25,00,000); the spouse lists advances to Amith Enterprises (Rs 50,00,000), Amith Cargo Movers (Rs 25,00,000), West Coast Shipyard (Rs 25,00,000), Amith Transport (Rs 7,00,000) and individuals",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(v) Personal loans/advances given to any person or entity including Firm, Company, Trust: Capital Amonkar Shipping Rs. 1773103; Advances ...",
+   "page": "10",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "Advances given to firms and individuals, as listed under other declared assets (individuals are not named here)",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(v) advances list",
+   "page": "10",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: Nil (a) to (f)",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-AMONKAR"
+  },
+  {
+   "claim_id": "CLM-24-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Party history: Won Mormugao on an Indian National Congress ticket in the 20",
+   "original_value": "Won Mormugao on an Indian National Congress ticket in the 2022 election, defeating the sitting BJP MLA Milind Naik by 1,941 votes (Wikipedia)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-AMONKAR",
+    "SRC-WIKI-AMONKAR"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-party-bjp22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Party history: Moved from the Indian National Congress to the BJP in Septem",
+   "original_value": "Moved from the Indian National Congress to the BJP in September 2022 (Wikipedia infobox: BJP 2022 to present); news headlines of 14 to 18 September 2022 report his exit and allegations against Congress leaders",
+   "sources": [
+    "SRC-WIKI-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-09-14",
+   "alternatives": null,
+   "note": "Wikipedia and headlines; the exact joining date was not checked against a primary record.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-party-min26",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Party history: Sworn in as a Cabinet Minister in November 2026 and given Ag",
+   "original_value": "Sworn in as a Cabinet Minister in November 2026 and given Agriculture, Civil Supplies and Consumer Affairs, and Handicrafts, Textile and Coir",
+   "sources": [
+    "SRC-GLA-261",
+    "SRC-WIKI-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-11-07",
+   "alternatives": null,
+   "note": "Council of Ministers entry and Wikipedia.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate: Bachelor of Arts, April 1997, Mormugao Education Society, Zuarinagar, Goa University",
+   "sources": [
+    "SRC-ECI-AFF-AMONKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sankalp Amonkar (INC): 9067 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Milind Sagun Naik (BJP): 7126 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Parashuram Umaji Sonurlekar (AAAP): 159 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Paresh Sitaram Toraskar (RVLTGONP): 130 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Jayesh Kashinath Shetgaonkar (AITC): 123 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 107 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Nilesh Mahadev Navelkar (IND): 94 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Xeque Mahamod Acbar (NCP): 58 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-cand-9",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Enayatulla Khan (IND): 28 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "1941 votes (9067 minus 7126)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-24-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC24",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 650,
+   "sources": [
+    "SRC-EAS-LAQ-24"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 251",
    "origin": "researcher_pipeline"
   }
  ]

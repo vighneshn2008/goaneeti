@@ -817,7 +817,8 @@ def _topic26(t):
         if re.search(r, t): return n
     return "Other"
 # Further ministers: archive QuestionToMember code -> (AC, departments text, topic regexes). Added as each minister's constituency is done.
-_EXTRA = {23: (23, "power, housing, new and renewable energy", [("Housing and the Housing Board", r"housing|flat|colony|allot"), ("Museum, archives and historical records", r"museum|archive|gazetteer|historical|records of"), ("New and renewable energy, solar and EVs", r"solar|renewable|green energy|geda|bess|electric vehicle|\bev\b|energy"), ("Power: supply, cabling, meters and staff", r"electric|power|transformer|sub-?station|cabl|load|voltage|lineman|line helper|meter|street ?light|led|tariff|outage|fluctuat")]),
+_EXTRA = {173: (24, "agriculture, civil supplies and consumer affairs, handicrafts, textiles and coir", [("Civil supplies, ration cards and consumer affairs", r"ration|civil suppl|consumer|fair price|\bpds\b|ujwala|ujjwala|\blpg\b|gas"), ("Handicrafts, textiles and coir", r"handicraft|textile|coir|cocopeat|coconut|artisan|weaver|vishwakarma"), ("Farmers: subsidy, compensation, support prices and Krishi cards", r"farmer|subsid|compensation|support price|krishi|kisan|msp|paddy|crop|cashew|seed|fertili|organic|horticult|agricultur|sugar|soil|wild animal|stray|saline|farm"), ]),
+          23: (23, "power, housing, new and renewable energy", [("Housing and the Housing Board", r"housing|flat|colony|allot"), ("Museum, archives and historical records", r"museum|archive|gazetteer|historical|records of"), ("New and renewable energy, solar and EVs", r"solar|renewable|green energy|geda|bess|electric vehicle|\bev\b|energy"), ("Power: supply, cabling, meters and staff", r"electric|power|transformer|sub-?station|cabl|load|voltage|lineman|line helper|meter|street ?light|led|tariff|outage|fluctuat")]),
           31: (31, "public works, captain of ports and legal metrology", [("Legal metrology and consumer weights", r"metrology|weights|measures|weighing|petrol pump|dispens"), ("Ports, rivers, jetties and ferries", r"port|jetty|river|dredg|ferry|marina|captain|barge|navigation|canal"), ("Roads, bridges and public works (PWD)", r"pwd|public works|road|bridge|highway|bypass|flyover|footpath|drain|building|work|staff|contract|tender|junction|culvert")])}
 def _topicx(code, t):
     t = t.lower()
@@ -834,7 +835,7 @@ if _ap.exists():
     _raw = json.load(open(_ap, encoding="utf8")); _stat = {19: [_cl.Counter(), _cl.Counter(), []], 17: [_cl.Counter(), _cl.Counter(), []], 26: [_cl.Counter(), _cl.Counter(), []], **{_c: [_cl.Counter(), _cl.Counter(), []] for _c in _EXTRA}}
     for _s, _rows in _raw["sittings"].items():
         for _r in _rows:
-            _m = _r["AppSummary"]; _q = _m.get("QuestionToMember")
+            _m = _r["AppSummary"]; _q = _m.get("QuestionToMember"); _q = 173 if _q == 251 else _q
             if _q not in _stat: continue
             _t = (_m.get("Title") or "").strip().title(); _stat[_q][0][str(_sy.get(int(_s), "unknown"))] += 1; _stat[_q][1][(_topicx(_q, _t) if _q in _EXTRA else _topic26(_t) if _q == 26 else _topic19(_t))] += 1
             if not re.search(r"taleigao|taleigaon|ponda", _t, re.I): _stat[_q][2].append((int(_s), str(_m.get("QuestionNo")), _t))
