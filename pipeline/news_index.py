@@ -12,7 +12,7 @@ def add(t, src, d, link, snip, acs):
     k = re.sub(r"[^a-z0-9]", "", t.lower())[:80]
     if k in items: items[k]["acs"] = sorted(set(items[k]["acs"]) | set(hit)); return
     items[k] = dict(t=t, s=src, d=d, u=link, acs=sorted(hit))
-for f in ("bing_items.json", "news_items.json"):
+for f in ("bing_items.json", "news_items.json", "gdelt_items.json", "sites_items.json"):
     p = N / f
     if not p.exists(): continue
     for v in json.load(open(p, encoding="utf8"))["items"].values(): add(v["title"], v.get("source", ""), v["date"], v["link"], v.get("snippet", ""), v.get("acs", []))
