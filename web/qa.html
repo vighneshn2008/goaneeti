@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GoaNeeti · Provenance QA</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="site.css?v=2"></head><body>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><span class="mark">GN</span><span><b>GoaNeeti</b><small>PROVENANCE QA</small></span></a><span style="flex:1"></span><a class="btn ghost sm" href="index.html#/evidence">← Evidence explorer</a></div></header>
+<div class="pagehead"><div class="wrap"><h1>Provenance QA dashboard</h1><p>Automated checks over every published claim. <span id="meta"></span></p></div></div>
+<section class="s"><div class="wrap"><div class="card" style="padding:6px 18px;overflow:auto"><table class="t cols" id="t"></table></div>
+<p class="sub" style="margin-top:12px"><b>error</b> blocks publication · <b>warning</b> needs human attention · <b>info</b> is context. <a href="/api/qa?online=true">Run online URL check</a> · <a href="/api/audit/verify">Verify audit chain</a></p></div></section>
+<script>
+const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+fetch("/api/qa").then(r=>r.json()).then(d=>{
+ document.getElementById("meta").textContent="Generated "+d.generated;
+ const col={error:"c-conf",warning:"c-single",info:"c-none"};
+ document.getElementById("t").innerHTML="<tr><th>Check</th><th>Passed</th><th>Failed</th><th>Level</th></tr>"+d.results.map(r=>`<tr><td>${esc(r.check)}${r.detail?`<br><small style="color:#747D82">${esc(r.detail)}</small>`:""}${r.failing&&r.failing.length?`<br><small>${esc(r.failing.slice(0,12).join(", "))}${r.failing.length>12?" …":""}</small>`:""}</td><td>${r.passed}/${r.total}</td><td>${r.failed}</td><td><span class="chip ${col[r.severity]||"c-none"}">${r.severity}</span></td></tr>`).join("");
+}).catch(()=>document.getElementById("meta").textContent="API not reachable. Start: python -m uvicorn backend.app:app --port 8765");
+</script></body></html>
