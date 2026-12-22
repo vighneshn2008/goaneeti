@@ -345,6 +345,21 @@
     };
     box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
   }
+  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json").then((r) => r.json()).catch(() => ({})));
+  function issueTimeline(ac) {
+    const id = "itl" + ac; AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const T = (await issuesTL())[ac] || [];
+      if (!T.length) { box.innerHTML = ""; return; }
+      const hl = (x) => `<li><a href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">${esc(x.t)}</a><small> · ${esc(x.s)} · ${esc(fdate(x.d))}</small></li>`;
+      const card = (t) => `<div class="proj"><b>${esc(t.topic)}</b> <span class="chip">${esc(t.status)}</span><br><small>${esc(t.basis)}</small></div>`;
+      const yrs = [2026, 2025, 2024, 2023, 2022], issues = T.filter((t) => t.kind === "issue");
+      const yb = yrs.map((y, i) => { const rows = issues.map((t) => ({ t, h: t.items.filter((x) => x.d.startsWith(y)) })).filter((r) => r.h.length); if (!rows.length) return "";
+        return `<details class="more" ${i === 0 ? "open" : ""}><summary><b>${y}</b> · ${rows.length} issue${rows.length > 1 ? "s" : ""} in the headlines</summary>${rows.map((r) => `<h4 style="margin:12px 0 4px">${esc(r.t.topic)}</h4><ul class="plain">${r.h.map(hl).join("")}</ul>`).join("")}</details>`; }).join("");
+      const sec = (title, kind, sub) => { const l = T.filter((t) => t.kind === kind); return l.length ? `<h3 style="margin:22px 0 4px">${title}</h3><p class="sub" style="margin:0 0 8px">${sub}</p><div class="plist">${l.map((t) => card(t) + `<details class="more" style="margin:-4px 0 10px"><summary>Headlines (${t.items.length})</summary><ul class="plain">${t.items.map(hl).join("")}</ul></details>`).join("")}</div>` : ""; };
+      box.innerHTML = `<h3 style="margin:0 0 4px">Issues in the constituency, year by year</h3><p class="sub" style="margin:0 0 10px">Built from dated news headlines. A status says only what the <i>latest</i> headline found says and when; "no later headline found" is not the same as unresolved or solved. Headlines only; articles are not summarised.</p>${yb}
+        <h3 style="margin:22px 0 4px">Where each issue stands</h3><p class="sub" style="margin:0 0 8px">Per the latest headline found.</p><div class="plist">${issues.map(card).join("")}</div>
+        ${sec("Works and positions reported", "work", "Headlines of work, announcements or positions linked to the MLA or the constituency. Announcements are not completions.")}${sec("Criticism reported", "critic", "Headlines of opponents, residents or rivals criticising the government or the MLA. Allegations and statements, not findings.")}`; });
+    return `<div class="phist" id="${id}"><p class="sub">Loading the issue timeline…</p></div>`;
+  }
   let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json").then((r) => r.json()).catch(() => ({})));
   const dayFmt = (d) => (d ? fdate(d) : "date not stated");
   async function openItem(it) {
@@ -474,7 +489,7 @@
       ${attendanceTile(ac) ? `<div class="tiles" style="margin-bottom:20px">${attendanceTile(ac)}</div>` : ""}${questionBrowser(ac)}${repMap(ac, { title: "Where his questions point", kinds: ["laq", "answer"], on: ["laq", "answer"], tag: "q" })}<div class="two" style="margin-top:22px"><div class="card"><h3>Questions per year ${cb(lg.claims.total, "Questions tabled (archive search)", [lg.source])}</h3>${stackBars(Object.keys(lg.by_year), [{ l: "Questions by year submitted", c: "#F28C28", data: lg.by_year }])}</div><div><h3 style="margin-bottom:8px">Recent questions</h3>${lg.recent.map((r) => `<div style="padding:10px 0;border-bottom:1px solid var(--line)"><b>${r.starred ? "★ " : ""}${esc(r.title)}</b><br><small style="color:#747D82">No. ${esc(r.no)} · submitted ${esc(r.submitted)} · ${esc(r.text.slice(0, 160))}…</small></div>`).join("")}<p class="sub" style="margin-top:10px">Government answers are published as PDFs in the Assembly's archive; a sample is summarised above. ${cb(lg.claims.total, "Archive search", [lg.source])}</p></div></div>` : (p ? empty("Question harvest pending", "Legislative question records for this MLA are still being collected; nothing is shown until they are verified.") + (p.committees.length ? `<h3 style="margin:24px 0 8px">Committee memberships</h3><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)} ${cb(m.claim_id, "Committee")}</td></tr>`).join("")}</table>` : "") : nr("Legislative records"));
     else if (tab === "finances") body = p ? finances(p) + finDetail(p) : nr("Election affidavits");
     else if (tab === "corporate") body = (p && p.corporate ? corpBlock(p) : nr("Corporate (MCA) records"));
-    else if (tab === "issues") body = issueList(p && p.issues) || nr("Public issues");
+    else if (tab === "issues") body = issueTimeline(ac) + (issueList(p && p.issues) ? `<h3 style="margin:26px 0 8px">Issues recorded with sources</h3>` + issueList(p && p.issues) : "");
     else body = `<div id="evlist">Loading claims…</div>`;
     return `<div class="pagehead dark"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › <a href="#/reps">Representatives</a> › ${esc(d.ac)}</div>
       <div class="profhead">${mlaPhoto(d.ac_no, ini)}<div><h1>${esc(d.mla)}</h1><p style="margin:6px 0 10px"><a href="#/reps" title="Open the directory of all representatives">Directory</a> · ${esc(d.ac)} (AC ${d.ac_no})${p ? " · " + esc(p.taluka) + " taluka · " + esc(p.district) : ""}</p>
