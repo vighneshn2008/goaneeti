@@ -26,7 +26,7 @@ Every researched profile has the same eight tabs in the same order (Overview, De
 |---|---|---|
 | Overview | At a glance (work, assembly, news + credit/opposition columns); tiles: 2022 election, wealth, liabilities, income, cases, party changes (only if any), relatives in politics (only if any) | No MLA/party table: the header already shows it |
 | Development | news works thread; sourced projects; questions on development; map of works | Map and projects only if at least one sourced, placed item exists |
-| Legislative | questions tabled (MLAs) or questions put to his departments (ministers/CM); by year; topics; recent; committees | Ministers: titles only unless replies are read; say the code match is approximate |
+| Legislative | questions tabled (MLAs) or questions put to his departments (ministers/CM); by year; topics; recent; committees | Ministers and the CM: "questions put to" them (archive `QuestionToMember` code; titles only unless replies are read; say if the code match is approximate). Built from `laq_all_summaries.json` in `build_data.py` (`DEPTQ`) |
 | Finances | tiles; wealth/liabilities/cases across elections (2012, 2017, 2022 where they exist); assets table; loans and liabilities; property | Earlier years from MyNeta are labelled as ADR sums |
 | Corporate | tiles; network graph; sectors worth a closer look; other interests; relatives and co-directors; registry status | Graph from affidavit shares and loan tables; wording must say whether a registry check was done |
 | Issues | year-by-year issue threads; where each stands; works; criticism; X accounts | Statuses only from the latest headline |

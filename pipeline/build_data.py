@@ -778,9 +778,12 @@ src("SRC-WIKI-RANE", title="Vishwajit Rane (Wikipedia)", publisher="Wikipedia", 
     reliability="Community-edited reference work. It contains an internal inconsistency (one sentence places his 2022 win in Poriem; the ECI result and the Assembly record say Valpoi). The ECI record is preferred.", reuse="Cite with link", verified_on="2026-12-22")
 # ---- Valpoi: questions put TO the minister's departments (archive titles only; not questions he tabled) ----
 import statistics as _st, collections as _co
-_TOP = [("Health", r"hospital|health|medical|doctor|clinic|ambulance|medicine|ayush|nurse|esi|ghmc|gmc|chc|phc"), ("Women and child (anganwadi)", r"anganwadi|women|child|wcd|mahila|nutrition"),
-        ("Urban development and town planning", r"municipal|urban|town|tcp|zone|planning|panchayat|layout|colony|nda|garbage|waste"), ("Forests and wildlife", r"forest|wildlife|tree|sanctuary|tiger|reserve|elephant|monkey"),
-        ("Roads and water", r"road|bridge|water|drain|sewage")]
+_TOP = [("Roads & transport", r"road|bridge|bypass|traffic|bus|transport|highway|flyover|pothole|rail"), ("Water & sanitation", r"water|pipeline|drain|sewage|sewer|sanitation|garbage|waste|toilet|lake"),
+          ("Health", r"hospital|health|medical|doctor|clinic|ambulance|medicine|ayush|nurse|esi"), ("Education & skills", r"school|education|college|teacher|student|iti|skill|university|scholarship|anganwadi"),
+          ("Mining & environment", r"mining|mineral|ore|forest|environment|wildlife|crz|eco|pollution|river|tree"), ("Power & energy", r"electric|power|solar|energy|wind|substation|transformer"),
+          ("Land & housing", r"land|housing|house|sanad|conversion|property|plot|revenue|survey|tenant|mundkar"), ("Jobs & welfare", r"employ|job|recruit|vacanc|scheme|pension|welfare|subsid|labour|worker|dayanand|griha"),
+          ("Law, police & courts", r"police|crime|court|law|drug|accident|cyber|fir|prison|jail|fire"), ("Agriculture & fisheries", r"farm|agricultur|fish|crop|cattle|animal|horticulture|paddy|veterinary|cashew|coconut"),
+          ("Tourism, sports & culture", r"tourism|tourist|sport|culture|art|festival|heritage|fort|beach|stadium|museum|temple|church")]
 def _topic19(t):
     t = t.lower()
     for n, r in _TOP:
@@ -793,14 +796,14 @@ if _ap.exists():
         for _i in json.load(open(A / f"eassembly/laq_owner_{_o}.json", encoding="utf8"))["items"]:
             _sy.setdefault(_i["detail"]["SittingId"], []).append(int(_i["inward"][:4]))
     _sy = {k: round(_st.median(v)) for k, v in _sy.items()}
-    _raw = json.load(open(_ap, encoding="utf8")); _byy, _byt, _rec = _co.Counter(), _co.Counter(), []
+    _raw = json.load(open(_ap, encoding="utf8")); _stat = {19: [_co.Counter(), _co.Counter(), []], 17: [_co.Counter(), _co.Counter(), []]}
     for _s, _rows in _raw["sittings"].items():
         for _r in _rows:
-            _m = _r["AppSummary"]
-            if _m.get("QuestionToMember") != 19: continue
-            _t = (_m.get("Title") or "").strip().title(); _byy[str(_sy.get(int(_s), "unknown"))] += 1; _byt[_topic19(_t)] += 1
-            if not re.search(r"taleigao|taleigaon|ponda", _t, re.I): _rec.append((int(_s), str(_m.get("QuestionNo")), _t))
-    _rec.sort(reverse=True); _tot = sum(_byy.values())
+            _m = _r["AppSummary"]; _q = _m.get("QuestionToMember")
+            if _q not in _stat: continue
+            _t = (_m.get("Title") or "").strip().title(); _stat[_q][0][str(_sy.get(int(_s), "unknown"))] += 1; _stat[_q][1][_topic19(_t)] += 1
+            if not re.search(r"taleigao|taleigaon|ponda", _t, re.I): _stat[_q][2].append((int(_s), str(_m.get("QuestionNo")), _t))
+    _byy, _byt, _rec = _stat[19]; _rec.sort(reverse=True); _tot = sum(_byy.values())
     src("SRC-EAS-LAQ-ALL", title="eAssembly archive search: question titles of the 8th Assembly (all sittings harvested)", publisher="Goa Legislative Assembly (eAssembly public archive)",
         url="https://eassemblygoa.gov.in/#/publicSearchArchives", tier=1, category="Primary official", retrieved=_raw["retrieved"], published=None, content_hash=sha(_ap), archive="archive/eassembly/laq_all_summaries.json",
         method="Public search API (WS_SearchArchives), titles and the minister addressed, harvested politely", locator="AssemblyId=3, field QuestionToMember",
@@ -808,7 +811,12 @@ if _ap.exists():
     claim("CLM-19-laq-addressed", 19, "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)", _tot, ["SRC-EAS-LAQ-ALL"], "Single-source reported", "2026-12-22",
           desc="Count of archive question records whose addressed minister code is 19", note="These are questions put to his departments by members; he did not table them. The code-to-person match is inferred from department topics; treat the count as approximate.")
     CLAIMS[-1].update(origin="researcher_pipeline")
-    AFF_ONLY[19]["dept_questions"] = dict(total=_tot, by_year=dict(sorted(_byy.items())), topics=dict(_byt.most_common()), recent=[dict(sitting=a, no=b, title=t) for a, b, t in _rec[:15]], claim_id="CLM-19-laq-addressed", source="SRC-EAS-LAQ-ALL")
+    DEPTQ = {}
+    DEPTQ[19] = AFF_ONLY[19]["dept_questions"] = dict(total=_tot, by_year=dict(sorted(_byy.items())), topics=dict(_byt.most_common()), recent=[dict(sitting=a, no=b, title=t) for a, b, t in _rec[:15]], claim_id="CLM-19-laq-addressed", source="SRC-EAS-LAQ-ALL")
+    _b17, _t17, _r17 = _stat[17]; _r17.sort(reverse=True)
+    claim("CLM-17-laq-addressed", 17, "Assembly questions addressed to the Chief Minister, 8th Assembly (archive titles)", sum(_b17.values()), ["SRC-EAS-LAQ-ALL"], "Single-source reported", "2026-12-22",
+          desc="Count of archive question records whose addressed minister code is 17", note="Questions put to the Chief Minister by members; he did not table them. Code 17 matches his member id on the Assembly site.")
+    DEPTQ[17] = dict(total=sum(_b17.values()), by_year=dict(sorted(_b17.items())), topics=dict(_t17.most_common()), recent=[dict(sitting=a, no=b, title=t) for a, b, t in _r17[:15]], claim_id="CLM-17-laq-addressed", source="SRC-EAS-LAQ-ALL")
 AFF_ONLY[19]["earlier"] = [dict(year=a["year"], party=a["party"], assets=a["total_assets"], liabilities=a["total_liabilities"], cases=a["declared_cases"], source=a["source"]) for a in sorted((x for x in AFF if AC_OF[x["candidate_id"]] == 19), key=lambda x: x["year"])]
 _rane = AFF_ONLY[19]
 _rane["party_history"] = dict(changed=True, events=[
@@ -837,7 +845,7 @@ _rane["registry_note"] = "Company-registry (ZaubaCorp) searches for the companie
 
 json.dump(dict(sources=SOURCES, claims=CLAIMS), open(ROOT / "backend/claims_seed.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
 PAYLOAD = dict(prs=PRS, legislature=LEG, events=EVENTS, directory=DIRECTORY, council=COUNCIL, built="2026-12-22", sources=SOURCES, constituencies=CONSTS, geometry=feats,
-               completeness=COMPLETENESS, map_source="SRC-GEO-MARMA", affidavit_only=AFF_ONLY)
+               completeness=COMPLETENESS, map_source="SRC-GEO-MARMA", affidavit_only=AFF_ONLY, dept_questions=DEPTQ)
 (ROOT / "web/data.js").write_text("window.GN_DATA = " + json.dumps(PAYLOAD, indent=1, ensure_ascii=False) + ";", encoding="utf8")
 for c in CONSTS:
     print(c["ac_no"], c["name"], c["mla"], c["party"], c["recv"], c["margin"], [f["status"] for f in c["facts"]][5], len(c["committees"]))

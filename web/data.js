@@ -15645,12 +15645,18 @@ window.GN_DATA = {
      "2026": 197
     },
     "topics": {
-     "Other": 1003,
-     "Health": 480,
-     "Urban development and town planning": 403,
-     "Forests and wildlife": 184,
-     "Women and child (anganwadi)": 132,
-     "Roads and water": 22
+     "Other": 929,
+     "Health": 381,
+     "Jobs & welfare": 212,
+     "Mining & environment": 203,
+     "Education & skills": 154,
+     "Land & housing": 126,
+     "Tourism, sports & culture": 86,
+     "Water & sanitation": 51,
+     "Agriculture & fisheries": 38,
+     "Roads & transport": 21,
+     "Law, police & courts": 20,
+     "Power & energy": 3
     },
     "recent": [
      {
@@ -15934,6 +15940,214 @@ window.GN_DATA = {
     "electors": 31958
    },
    "registry_note": "Company-registry (ZaubaCorp) searches for the companies named in the affidavit were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Use the search links below to check by hand."
+  }
+ },
+ "dept_questions": {
+  "19": {
+   "total": 2224,
+   "by_year": {
+    "2022": 353,
+    "2023": 622,
+    "2024": 469,
+    "2025": 583,
+    "2026": 197
+   },
+   "topics": {
+    "Other": 929,
+    "Health": 381,
+    "Jobs & welfare": 212,
+    "Mining & environment": 203,
+    "Education & skills": 154,
+    "Land & housing": 126,
+    "Tourism, sports & culture": 86,
+    "Water & sanitation": 51,
+    "Agriculture & fisheries": 38,
+    "Roads & transport": 21,
+    "Law, police & courts": 20,
+    "Power & energy": 3
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "154",
+     "title": "Mhadei Wildlife Sanctuary As Tiger Reserve"
+    },
+    {
+     "sitting": 296,
+     "no": "143",
+     "title": "Hospitals Across Goa"
+    },
+    {
+     "sitting": 296,
+     "no": "130",
+     "title": "Goa Land Development And Building Construction Regulations, 2010"
+    },
+    {
+     "sitting": 296,
+     "no": "117",
+     "title": "New Wholesale And Retail Fish Market Complex"
+    },
+    {
+     "sitting": 296,
+     "no": "101",
+     "title": "Extra Height And Far"
+    },
+    {
+     "sitting": 296,
+     "no": "071",
+     "title": "Additional Medical College In Goa"
+    },
+    {
+     "sitting": 296,
+     "no": "068",
+     "title": "Morgue Facility At Community Health Centre, Bicholim."
+    },
+    {
+     "sitting": 296,
+     "no": "058",
+     "title": "Chatrapati Shivaji Maharaj Ground In Bicholim"
+    },
+    {
+     "sitting": 296,
+     "no": "057",
+     "title": "Renovation/Reconstruction Of Old Municipal Market Complex"
+    },
+    {
+     "sitting": 296,
+     "no": "055",
+     "title": "Eligible Beneficiaries In Bicholim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "049",
+     "title": "Zone Conversions Under The Town And Country Planning Act In Goa"
+    },
+    {
+     "sitting": 296,
+     "no": "020",
+     "title": "Quepem Municipal Council Driver"
+    },
+    {
+     "sitting": 296,
+     "no": "019",
+     "title": "Quepem Municipal Council House Numbers"
+    },
+    {
+     "sitting": 296,
+     "no": "017",
+     "title": "Grants For Quepem  Municipal Council"
+    },
+    {
+     "sitting": 296,
+     "no": "016",
+     "title": "Land Use Changes Under Section 39A Of The Tcp Act"
+    }
+   ],
+   "claim_id": "CLM-19-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "17": {
+   "total": 5534,
+   "by_year": {
+    "2022": 673,
+    "2023": 1210,
+    "2024": 1393,
+    "2025": 1498,
+    "2026": 760
+   },
+   "topics": {
+    "Other": 2246,
+    "Education & skills": 911,
+    "Jobs & welfare": 527,
+    "Law, police & courts": 457,
+    "Tourism, sports & culture": 334,
+    "Mining & environment": 315,
+    "Roads & transport": 299,
+    "Land & housing": 204,
+    "Water & sanitation": 160,
+    "Agriculture & fisheries": 41,
+    "Health": 32,
+    "Power & energy": 8
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "153",
+     "title": "Increasing Incidents Of Drug Trade In The State"
+    },
+    {
+     "sitting": 296,
+     "no": "152",
+     "title": "Protest/Agitations In The State"
+    },
+    {
+     "sitting": 296,
+     "no": "151",
+     "title": "Particulate Source Apportionment Study For Vasco"
+    },
+    {
+     "sitting": 296,
+     "no": "150",
+     "title": "Prison Security, Clashes Among Inmates And Overcrowding In Jails"
+    },
+    {
+     "sitting": 296,
+     "no": "149",
+     "title": "Implementation Of National Education Policy (Nep) 2020 In Goa And Revision Of Goa Education Act"
+    },
+    {
+     "sitting": 296,
+     "no": "145",
+     "title": "Government Dues Pending Recovery"
+    },
+    {
+     "sitting": 296,
+     "no": "144",
+     "title": "Recoveries, Auctions And Accountability In The Mining Sector"
+    },
+    {
+     "sitting": 296,
+     "no": "142",
+     "title": "Pollution In Cuncolim Industrial Estate"
+    },
+    {
+     "sitting": 296,
+     "no": "141",
+     "title": "Events, Advertisement And Iffi Celebration"
+    },
+    {
+     "sitting": 296,
+     "no": "140",
+     "title": "Protected Monuments As Directed By Hon'Ble High Court Of Bombay At Goa Pilwp 1025/2025"
+    },
+    {
+     "sitting": 296,
+     "no": "133",
+     "title": "Mining In Ecologically Sensitive Areas"
+    },
+    {
+     "sitting": 296,
+     "no": "132",
+     "title": "Environmental & Forest Clearance For The 17 Auctioned Mining Blocks"
+    },
+    {
+     "sitting": 296,
+     "no": "129",
+     "title": "Outstanding Dues, Pending Royalties, Fines, Amounts"
+    },
+    {
+     "sitting": 296,
+     "no": "128",
+     "title": "Mining Lease T.C. No. 63/51 At Curpem, Sanguem, Goa."
+    },
+    {
+     "sitting": 296,
+     "no": "127",
+     "title": "Approvals Granted To Various Projects By The Department Of Environment & Climate Change."
+    }
+   ],
+   "claim_id": "CLM-17-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
   }
  }
 };
