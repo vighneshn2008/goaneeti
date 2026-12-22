@@ -95,6 +95,13 @@ for c in d["constituencies"]:
     for p in c.get("issues", []): add("issue", c["ac_no"], None, p["date"], p["claim_id"], p["title"], p["title"] + " " + p["summary"], dict(cat=p["theme"], src=p["src"]))
     for p in c.get("answers", []): add("answer", c["ac_no"], None, p["answered"], p["claim_id"], p["subject"], p["subject"] + " " + " ".join(p["points"]), dict(src=p["src"]))
 
+# ---- headline threads for constituencies researched from the affidavit and news only (no project cards) ----
+_tl = json.load(open(ROOT / "web/issues_timeline.json", encoding="utf8"))
+for _ac in ("19", "8"):
+    for t in _tl.get(_ac, []):
+        if t["kind"] not in ("work", "issue") or not t["items"]: continue
+        add(t["kind"], int(_ac), None, max(x["d"] for x in t["items"])[:10], "", t["topic"], t["topic"] + " " + t["basis"], dict(cat=topic(t["topic"]), st=t["status"], b=t["basis"]))
+
 used = {n for it in items for n in it["p"]}
 places = {g["n"]: dict(lat=g["lat"], lon=g["lon"], src=g["src"]) for g in gaz.values() if g["n"] in used}
 stats = dict(all_topics=dict(all_topics.most_common()), to17={str(k): dict(v) for k, v in to17.items()}, topics={str(k): dict(v) for k, v in topics.items()}, per_year={str(k): dict(v) for k, v in per_year.items()}, total_all=total_all,
