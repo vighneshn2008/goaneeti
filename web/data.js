@@ -4112,6 +4112,38 @@ window.GN_DATA = {
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-GAUDE": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Priol, 2022 (portal id 1474; uploaded 2022-01-24)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T16:25:30Z",
+   "published": "2022-01-24",
+   "content_hash": "9ca927c4d8ab3136a4d3713280eb82e8142d4e37e1acbc20eec254392f874cbc",
+   "archive": "archive/eci_affidavits/gaude_2022_a1474.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-GAUDE": {
+   "title": "Govind Gaude (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Govind_Gaude",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T16:24:46Z",
+   "published": null,
+   "content_hash": "ce4678fbf598778a3de6b4a058c192a211b3ca4cf262fdf3f789221052caec5e",
+   "archive": "archive/corp/wiki_gaude.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -30371,6 +30403,424 @@ window.GN_DATA = {
     "claim_id": "CLM-9-laq-addressed",
     "source": "SRC-EAS-LAQ-ALL"
    }
+  },
+  "20": {
+   "ac": 20,
+   "candidate": "Govind Gaude",
+   "source": "SRC-ECI-AFF-GAUDE",
+   "uploaded": "2022-01-24",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "1 declared (an accusation, not a finding): see Overview",
+     "claim_id": "CLM-20-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-20-aff-cases-convicted",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: engineer and business; spouse: business. Source of income: business (both)",
+     "claim_id": "CLM-20-aff-profession",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 34,08,598; 2019-20 Rs 36,02,035; 2018-19 Rs 31,75,150; 2017-18 Rs 17,73,157; 2016-17 Rs 4,40,070",
+     "claim_id": "CLM-20-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21 Rs 1,33,680; 2019-20 Rs 3,54,750; 2018-19 Rs 2,09,610; 2017-18 Rs 1,26,140; 2016-17 Rs 4,40,070 (as printed)",
+     "claim_id": "CLM-20-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 78,93,654.70: cash Rs 4,25,000; bank and co-operative society deposits; LIC policies Rs 2,42,370; vehicles (a hatchback Rs 4,50,000, an SUV Rs 23,59,354 and a car Rs 13,50,394); jewellery 137 g (Rs 6,82,200)",
+     "claim_id": "CLM-20-aff-movable-self",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 21,91,967.84: cash Rs 1,15,000; deposits; LIC Rs 58,200; a scooter Rs 52,000; jewellery 386 g (Rs 19,16,490). Dependants: Rs 1,98,600, Rs 1,96,294 and Rs 79,440 (not named here)",
+     "claim_id": "CLM-20-aff-movable-spouse",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Current market value Rs 1,62,02,000, including inherited agricultural land (0.98 acre, Rs 48,75,000) and non-agricultural land and a building; purchase price of self-acquired property Rs 47,47,265",
+     "claim_id": "CLM-20-aff-immovable-self",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-20-aff-immovable-spouse",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 29,39,405: VPK Urban Co-operative Credit Society car loan Rs 8,32,573; Mahalsa Urban Co-operative Credit Society home-renovation loan Rs 14,35,188; Goa Legislature Secretariat car loan Rs 6,71,644; no dues to individuals; no government dues",
+     "claim_id": "CLM-20-aff-liab-self",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-20-aff-liab-spouse",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank and society loans declared",
+     "value": "Car loan from VPK Urban Co-operative Credit Society Rs 8,32,573; home loan (renovation) from Mahalsa Urban Co-operative Credit Society Rs 14,35,188; car loan from the Goa Legislature Secretariat Rs 6,71,644",
+     "claim_id": "CLM-20-aff-bank-loan",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals (candidate)",
+     "value": "None: loans or dues to any other individuals or entities are NIL",
+     "claim_id": "CLM-20-aff-loans-self",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals (spouse)",
+     "value": "None",
+     "claim_id": "CLM-20-aff-loans-spouse",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None; no government dues and none in dispute; no government accommodation was occupied in the last ten years",
+     "claim_id": "CLM-20-aff-other-liab",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "No shares, bonds, mutual funds or loans and advances to firms or companies are declared; the affidavit names no private company or firm",
+     "claim_id": "CLM-20-aff-other-assets",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "None",
+     "claim_id": "CLM-20-aff-debtors",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-20-aff-contracts",
+     "page": 10,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 24095655,
+    "spouse_assets": 2191968,
+    "self_liab": 2939405,
+    "spouse_liab": 0,
+    "movable_self": 7893655,
+    "immovable_self": 16202000
+   },
+   "income": {
+    "self": {
+     "2016-17": 440070,
+     "2017-18": 1773157,
+     "2018-19": 3175150,
+     "2019-20": 3602035,
+     "2020-21": 3408598
+    },
+    "spouse": {
+     "2016-17": 440070,
+     "2017-18": 126140,
+     "2018-19": 209610,
+     "2019-20": 354750,
+     "2020-21": 133680
+    }
+   },
+   "notes": [
+    "Sworn on 24 Jan 2022 (BJP candidate); the filing has a text layer. Two filings by this candidate appear on the portal (ids 748 and 1474); the later, 1474, was used.",
+    "The home address, telephone, e-mail, PAN, vehicle registrations and the names of the spouse and minor dependants are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {
+     "VPK Urban Co-operative Credit Society (car loan)": 832573,
+     "Mahalsa Urban Co-operative Credit Society (home loan)": 1435188,
+     "Goa Legislature Secretariat (car loan)": 671644
+    },
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 1,
+   "cases_text": "One pending case is declared (item 5, page 3), an accusation and not a finding: Criminal Case No. 37/2011 (FIR RC-BSI/2011/S/0008, Cuncolim Police Station) before the High Court of Bombay at Goa, with Criminal Miscellaneous Application No. 198/2016, under IPC sections 143, 147, 148, 341, 435, 188, 332 and 324 read with 149 and sections 3 and 4 of the Prevention of Damage to Public Property Act, described as arising from an agitation. Charges have not been framed, and the affidavit says an appeal or application for revision has been filed. No conviction is declared.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 9)",
+   "case_types": [
+    "Unlawful assembly, obstruction and damage to property during an agitation (FIR 2011; charges not framed; High Court application filed)"
+   ],
+   "extra_entities": [],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2007-06-01",
+      "party": "INC",
+      "event": "Formerly associated with the Indian National Congress; contested the 2007 Assembly election from the Marcaim constituency (Wikipedia)",
+      "claim_id": "CLM-20-party-inc07",
+      "sources": [
+       "SRC-WIKI-GAUDE"
+      ],
+      "note": "Wikipedia only; the month is not given and June is a placeholder for sorting."
+     },
+     {
+      "date": "2017-03-11",
+      "party": "Independent",
+      "event": "Elected to the Goa Legislative Assembly from Priol in 2017; the infobox lists him as an independent from 2012 to 2022 (Wikipedia)",
+      "claim_id": "CLM-20-party-ind17",
+      "sources": [
+       "SRC-WIKI-GAUDE"
+      ],
+      "note": "Wikipedia only; the date is a placeholder for sorting."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Priol on a Bharatiya Janata Party ticket in the 2022 election by 213 votes (Wikipedia: BJP since 2022)",
+      "claim_id": "CLM-20-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-GAUDE",
+       "SRC-WIKI-GAUDE"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-03-28",
+      "party": "BJP",
+      "event": "Sworn in as a Cabinet Minister; portfolios reported as Art and Culture, Civil Supplies and Price Control and Tribal Welfare (Wikipedia), with Sports in news headlines",
+      "claim_id": "CLM-20-party-min22",
+      "sources": [
+       "SRC-GLA-243",
+       "SRC-WIKI-GAUDE"
+      ],
+      "note": "Council of Ministers entry and Wikipedia."
+     },
+     {
+      "date": "2025-06-18",
+      "party": "BJP",
+      "event": "Dropped from the Cabinet on 18 June 2025; the Chief Minister said the decision was his, weeks after Gaude alleged corruption in a department. The reason is reported in headlines and is disputed",
+      "claim_id": "CLM-20-party-exit25",
+      "sources": [
+       "SRC-GLA-243"
+      ],
+      "note": "Council of Ministers entry gives the end date; the reason rests on headlines (18 to 19 June 2025)."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Others",
+    "detail": "Diploma in Fabrication Technology and Erection Engineering, Government Polytechnic, Panaji, 1994",
+    "claim_id": "CLM-20-education",
+    "source": "SRC-ECI-AFF-GAUDE",
+    "page": 11
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Govind Shepu Gaude",
+      "party": "BJP",
+      "votes": 11019,
+      "pct": 39.26,
+      "electors": 31017,
+      "claim_id": "CLM-20-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Pandurang Alias Deepak Dhavalikar",
+      "party": "MAG",
+      "votes": 10806,
+      "pct": 38.5,
+      "electors": 31017,
+      "claim_id": "CLM-20-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Sandeep Nigalye",
+      "party": "IND",
+      "votes": 2697,
+      "pct": 9.61,
+      "electors": 31017,
+      "claim_id": "CLM-20-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Vishvesh Naik",
+      "party": "RVLTGONP",
+      "votes": 2517,
+      "pct": 8.97,
+      "electors": 31017,
+      "claim_id": "CLM-20-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Dinesh Shiva Zalmi",
+      "party": "INC",
+      "votes": 303,
+      "pct": 1.08,
+      "electors": 31017,
+      "claim_id": "CLM-20-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Nonu Chandrakant Naik",
+      "party": "AAAP",
+      "votes": 245,
+      "pct": 0.87,
+      "electors": 31017,
+      "claim_id": "CLM-20-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 244,
+      "pct": 0.87,
+      "electors": 31017,
+      "claim_id": "CLM-20-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Digvijay Madhu Velingkar",
+      "party": "NCP",
+      "votes": 149,
+      "pct": 0.53,
+      "electors": 31017,
+      "claim_id": "CLM-20-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Dattaram Tukaram Shetkar",
+      "party": "IND",
+      "votes": 85,
+      "pct": 0.3,
+      "electors": 31017,
+      "claim_id": "CLM-20-cand-9"
+     }
+    ],
+    "margin": 213,
+    "margin_claim": "CLM-20-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 31017
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Researched",
+     "No questions are recorded under this member in the 8th Assembly archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "No private company is named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative holding public office is listed: the affidavit names the spouse and dependants, who are not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names no private company or firm in which he or his spouse holds an interest; his declared income is from business and his loans are from co-operative credit societies and the legislature secretariat. No director search was run on his name in this pass.",
+   "questions_note": "No question is recorded under him as a member in this pass: he was a Cabinet Minister from March 2022 to June 2025, and ministers answer rather than table questions; questions put to him after June 2025 were not attributed to an eAssembly owner id."
   }
  },
  "dept_questions": {

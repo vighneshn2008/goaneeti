@@ -1,0 +1,210 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 1474; uploaded 2022-01-24). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 20,
+ "ac": "Priol",
+ "candidate": "Govind Gaude",
+ "party": "Bharatiya Janata Party",
+ "uploaded": "2022-01-24",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Priol, 2022 (portal id 1474; uploaded 2022-01-24)",
+  "archive": "archive/eci_affidavits/gaude_2022_a1474.pdf",
+  "sha256": "9ca927c4d8ab3136a4d3713280eb82e8142d4e37e1acbc20eec254392f874cbc",
+  "pages": 16,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 1,
+ "cases_text": "One pending case is declared (item 5, page 3), an accusation and not a finding: Criminal Case No. 37/2011 (FIR RC-BSI/2011/S/0008, Cuncolim Police Station) before the High Court of Bombay at Goa, with Criminal Miscellaneous Application No. 198/2016, under IPC sections 143, 147, 148, 341, 435, 188, 332 and 324 read with 149 and sections 3 and 4 of the Prevention of Damage to Public Property Act, described as arising from an agitation. Charges have not been framed, and the affidavit says an appeal or application for revision has been filed. No conviction is declared.",
+ "case_types": [
+  "Unlawful assembly, obstruction and damage to property during an agitation (FIR 2011; charges not framed; High Court application filed)"
+ ],
+ "income": {
+  "self": {
+   "2016-17": 440070,
+   "2017-18": 1773157,
+   "2018-19": 3175150,
+   "2019-20": 3602035,
+   "2020-21": 3408598
+  },
+  "spouse": {
+   "2016-17": 440070,
+   "2017-18": 126140,
+   "2018-19": 209610,
+   "2019-20": 354750,
+   "2020-21": 133680
+  }
+ },
+ "totals": {
+  "self_assets": 24095655,
+  "spouse_assets": 2191968,
+  "self_liab": 2939405,
+  "spouse_liab": 0,
+  "movable_self": 7893655,
+  "immovable_self": 16202000
+ },
+ "loan_lenders": {
+  "self": {
+   "VPK Urban Co-operative Credit Society (car loan)": 832573,
+   "Mahalsa Urban Co-operative Credit Society (home loan)": 1435188,
+   "Goa Legislature Secretariat (car loan)": 671644
+  },
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [],
+ "notes": [
+  "Sworn on 24 Jan 2022 (BJP candidate); the filing has a text layer. Two filings by this candidate appear on the portal (ids 748 and 1474); the later, 1474, was used.",
+  "The home address, telephone, e-mail, PAN, vehicle registrations and the names of the spouse and minor dependants are omitted.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "1 declared (an accusation, not a finding): see Overview",
+   "excerpt": "(5)(ii) Criminal Case No. 37/2011, FIR RC-BSI/2011/S/0008, Cuncolim Police Station; Criminal Misc. Application No. 198/2016 in the High Court of Bombay at Goa; Part B item 5: One (1)",
+   "page": 3
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "(6) I declare that I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": 3
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: engineer and business; spouse: business. Source of income: business (both)",
+   "excerpt": "(9) Self: Engineer/Business; Spouse: Business; (9A) Self: Business; Spouse: Business",
+   "page": 10
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 34,08,598; 2019-20 Rs 36,02,035; 2018-19 Rs 31,75,150; 2017-18 Rs 17,73,157; 2016-17 Rs 4,40,070",
+   "excerpt": "(4) Self: 34,08,598; 36,02,035; 31,75,150; 17,73,157; 4,40,070",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "FY 2020-21 Rs 1,33,680; 2019-20 Rs 3,54,750; 2018-19 Rs 2,09,610; 2017-18 Rs 1,26,140; 2016-17 Rs 4,40,070 (as printed)",
+   "excerpt": "(4) Spouse: 1,33,680; 3,54,750; 2,09,610; 1,26,140; 4,40,070",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 78,93,654.70: cash Rs 4,25,000; bank and co-operative society deposits; LIC policies Rs 2,42,370; vehicles (a hatchback Rs 4,50,000, an SUV Rs 23,59,354 and a car Rs 13,50,394); jewellery 137 g (Rs 6,82,200)",
+   "excerpt": "(7)A(ix) Gross Total Value: Self Rs. 78,93,654.70",
+   "page": 6
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 21,91,967.84: cash Rs 1,15,000; deposits; LIC Rs 58,200; a scooter Rs 52,000; jewellery 386 g (Rs 19,16,490). Dependants: Rs 1,98,600, Rs 1,96,294 and Rs 79,440 (not named here)",
+   "excerpt": "(7)A(ix) Gross Total Value: Spouse Rs. 21,91,967.84",
+   "page": 6
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Current market value Rs 1,62,02,000, including inherited agricultural land (0.98 acre, Rs 48,75,000) and non-agricultural land and a building; purchase price of self-acquired property Rs 47,47,265",
+   "excerpt": "(7)B(vi) Total of current market value Self Rs. 1,62,02,000/-; Part B purchase price Rs. 47,47,265",
+   "page": 8
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Nil",
+   "excerpt": "(7)B Spouse: NIL",
+   "page": 8
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 29,39,405: VPK Urban Co-operative Credit Society car loan Rs 8,32,573; Mahalsa Urban Co-operative Credit Society home-renovation loan Rs 14,35,188; Goa Legislature Secretariat car loan Rs 6,71,644; no dues to individuals; no government dues",
+   "excerpt": "(8) Grand total of liabilities Self Rs. 29,39,405/-",
+   "page": 9
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Nil",
+   "excerpt": "(8) Spouse: NIL",
+   "page": 9
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank and society loans declared",
+   "value": "Car loan from VPK Urban Co-operative Credit Society Rs 8,32,573; home loan (renovation) from Mahalsa Urban Co-operative Credit Society Rs 14,35,188; car loan from the Goa Legislature Secretariat Rs 6,71,644",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s): items 1 to 3",
+   "page": 9
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from individuals (candidate)",
+   "value": "None: loans or dues to any other individuals or entities are NIL",
+   "excerpt": "(8) Loan or dues to any other individuals/entity: NIL",
+   "page": 9
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from individuals (spouse)",
+   "value": "None",
+   "excerpt": "(8) Spouse: NIL",
+   "page": 9
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "None; no government dues and none in dispute; no government accommodation was occupied in the last ten years",
+   "excerpt": "(8) Any other liability: NIL; Government Dues: NO",
+   "page": 9
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "No shares, bonds, mutual funds or loans and advances to firms or companies are declared; the affidavit names no private company or firm",
+   "excerpt": "(7)A(iii) Bonds, shares and mutual funds: NIL; (v) Personal loans/advances given: NIL",
+   "page": 5
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "None",
+   "excerpt": "(7)A(v) Personal loan/advance given to any person or entity: NIL",
+   "page": 6
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": 10
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (page 9)",
+ "education": {
+  "category": "Others",
+  "detail": "Diploma in Fabrication Technology and Erection Engineering, Government Polytechnic, Panaji, 1994",
+  "page": 11
+ }
+}

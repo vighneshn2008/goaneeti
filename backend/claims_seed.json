@@ -2795,6 +2795,38 @@
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-GAUDE": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Priol, 2022 (portal id 1474; uploaded 2022-01-24)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T16:25:30Z",
+   "published": "2022-01-24",
+   "content_hash": "9ca927c4d8ab3136a4d3713280eb82e8142d4e37e1acbc20eec254392f874cbc",
+   "archive": "archive/eci_affidavits/gaude_2022_a1474.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-GAUDE": {
+   "title": "Govind Gaude (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Govind_Gaude",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T16:24:46Z",
+   "published": null,
+   "content_hash": "ce4678fbf598778a3de6b4a058c192a211b3ca4cf262fdf3f789221052caec5e",
+   "archive": "archive/corp/wiki_gaude.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -22524,6 +22556,607 @@
    "entity_id": "AC09",
    "attribute_name": "Victory margin (2022), computed from ECI votes",
    "original_value": "7950 votes (11714 minus 3764)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "1 declared (an accusation, not a finding): see Overview",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(ii) Criminal Case No. 37/2011, FIR RC-BSI/2011/S/0008, Cuncolim Police Station; Criminal Misc. Application No. 198/2016 in the High Court of Bombay at Goa; Part B item 5: One (1)",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6) I declare that I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: engineer and business; spouse: business. Source of income: business (both)",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: Engineer/Business; Spouse: Business; (9A) Self: Business; Spouse: Business",
+   "page": "10",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21 Rs 34,08,598; 2019-20 Rs 36,02,035; 2018-19 Rs 31,75,150; 2017-18 Rs 17,73,157; 2016-17 Rs 4,40,070",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: 34,08,598; 36,02,035; 31,75,150; 17,73,157; 4,40,070",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "FY 2020-21 Rs 1,33,680; 2019-20 Rs 3,54,750; 2018-19 Rs 2,09,610; 2017-18 Rs 1,26,140; 2016-17 Rs 4,40,070 (as printed)",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: 1,33,680; 3,54,750; 2,09,610; 1,26,140; 4,40,070",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 78,93,654.70: cash Rs 4,25,000; bank and co-operative society deposits; LIC policies Rs 2,42,370; vehicles (a hatchback Rs 4,50,000, an SUV Rs 23,59,354 and a car Rs 13,50,394); jewellery 137 g (Rs 6,82,200)",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(ix) Gross Total Value: Self Rs. 78,93,654.70",
+   "page": "6",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 21,91,967.84: cash Rs 1,15,000; deposits; LIC Rs 58,200; a scooter Rs 52,000; jewellery 386 g (Rs 19,16,490). Dependants: Rs 1,98,600, Rs 1,96,294 and Rs 79,440 (not named here)",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(ix) Gross Total Value: Spouse Rs. 21,91,967.84",
+   "page": "6",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Current market value Rs 1,62,02,000, including inherited agricultural land (0.98 acre, Rs 48,75,000) and non-agricultural land and a building; purchase price of self-acquired property Rs 47,47,265",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B(vi) Total of current market value Self Rs. 1,62,02,000/-; Part B purchase price Rs. 47,47,265",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Spouse: NIL",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 29,39,405: VPK Urban Co-operative Credit Society car loan Rs 8,32,573; Mahalsa Urban Co-operative Credit Society home-renovation loan Rs 14,35,188; Goa Legislature Secretariat car loan Rs 6,71,644; no dues to individuals; no government dues",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Grand total of liabilities Self Rs. 29,39,405/-",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Spouse: NIL",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Bank and society loans declared",
+   "original_value": "Car loan from VPK Urban Co-operative Credit Society Rs 8,32,573; home loan (renovation) from Mahalsa Urban Co-operative Credit Society Rs 14,35,188; car loan from the Goa Legislature Secretariat Rs 6,71,644",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s): items 1 to 3",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Loans from individuals (candidate)",
+   "original_value": "None: loans or dues to any other individuals or entities are NIL",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Loan or dues to any other individuals/entity: NIL",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Loans from individuals (spouse)",
+   "original_value": "None",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Spouse: NIL",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Other liabilities",
+   "original_value": "None; no government dues and none in dispute; no government accommodation was occupied in the last ten years",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Any other liability: NIL; Government Dues: NO",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Other declared assets (business concerns)",
+   "original_value": "No shares, bonds, mutual funds or loans and advances to firms or companies are declared; the affidavit names no private company or firm",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(iii) Bonds, shares and mutual funds: NIL; (v) Personal loans/advances given: NIL",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "None",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(v) Personal loan/advance given to any person or entity: NIL",
+   "page": "6",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-24",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": "10",
+   "excerpt_source": "SRC-ECI-AFF-GAUDE"
+  },
+  {
+   "claim_id": "CLM-20-party-inc07",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Party history: Formerly associated with the Indian National Congress; conte",
+   "original_value": "Formerly associated with the Indian National Congress; contested the 2007 Assembly election from the Marcaim constituency (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2007-06-01",
+   "alternatives": null,
+   "note": "Wikipedia only; the month is not given and June is a placeholder for sorting.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-party-ind17",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Party history: Elected to the Goa Legislative Assembly from Priol in 2017; ",
+   "original_value": "Elected to the Goa Legislative Assembly from Priol in 2017; the infobox lists him as an independent from 2012 to 2022 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2017-03-11",
+   "alternatives": null,
+   "note": "Wikipedia only; the date is a placeholder for sorting.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Party history: Won Priol on a Bharatiya Janata Party ticket in the 2022 ele",
+   "original_value": "Won Priol on a Bharatiya Janata Party ticket in the 2022 election by 213 votes (Wikipedia: BJP since 2022)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-GAUDE",
+    "SRC-WIKI-GAUDE"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-party-min22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Party history: Sworn in as a Cabinet Minister; portfolios reported as Art a",
+   "original_value": "Sworn in as a Cabinet Minister; portfolios reported as Art and Culture, Civil Supplies and Price Control and Tribal Welfare (Wikipedia), with Sports in news headlines",
+   "sources": [
+    "SRC-GLA-243",
+    "SRC-WIKI-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-03-28",
+   "alternatives": null,
+   "note": "Council of Ministers entry and Wikipedia.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-party-exit25",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Party history: Dropped from the Cabinet on 18 June 2025; the Chief Minister",
+   "original_value": "Dropped from the Cabinet on 18 June 2025; the Chief Minister said the decision was his, weeks after Gaude alleged corruption in a department. The reason is reported in headlines and is disputed",
+   "sources": [
+    "SRC-GLA-243"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2025-06-18",
+   "alternatives": null,
+   "note": "Council of Ministers entry gives the end date; the reason rests on headlines (18 to 19 June 2025).",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Others: Diploma in Fabrication Technology and Erection Engineering, Government Polytechnic, Panaji, 1994",
+   "sources": [
+    "SRC-ECI-AFF-GAUDE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Govind Shepu Gaude (BJP): 11019 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Pandurang Alias Deepak Dhavalikar (MAG): 10806 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sandeep Nigalye (IND): 2697 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Vishvesh Naik (RVLTGONP): 2517 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Dinesh Shiva Zalmi (INC): 303 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Nonu Chandrakant Naik (AAAP): 245 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 244 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Digvijay Madhu Velingkar (NCP): 149 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-cand-9",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Dattaram Tukaram Shetkar (IND): 85 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-20-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC20",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "213 votes (11019 minus 10806)",
    "sources": [
     "SRC-ECI-DR-XLSX"
    ],
