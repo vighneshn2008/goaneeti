@@ -2628,6 +2628,54 @@ window.GN_DATA = {
    "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images and cross-checked against the ADR/MyNeta summary; a person has not yet verified them.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-GOA-DIP-GSHCL": {
+   "title": "iGOOD official directory: Goa State Horticultural Corporation Ltd. (contacts)",
+   "publisher": "Department of Information & Publicity, Government of Goa",
+   "url": "https://dip.goa.gov.in/igood/viewSubCategoryOneDetails/MTE1",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T03:19:01Z",
+   "published": null,
+   "content_hash": "270a3307422d0c86754f1b4f6affbe77f29536d43233c9e5edeb51e2d7230933",
+   "archive": "archive/corp/dip_gshc.html",
+   "method": "HTTP fetch of public page; telephone numbers are not republished",
+   "locator": "Contact list",
+   "reliability": "Official government directory; gives the post but no appointment date.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-SEARCH-SVH": {
+   "title": "ZaubaCorp public company search: SHETYE VISION HOSPITAL",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/companysearchresults/SHETYE-VISION-HOSPITAL",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T03:18:47Z",
+   "published": null,
+   "content_hash": "9f9ff3be06f299e03729918a92175475ac73d18fec6e3f6f5de4e05b4a0b4b27",
+   "archive": "archive/corp/zauba_shetye_vision.html",
+   "method": "HTTP fetch of the public search-results page (no login)",
+   "locator": "Search results",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a search by name is not proof that a company does or does not exist, and the official MCA portal was not used.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-SEARCH-VIVID": {
+   "title": "ZaubaCorp public company search: VIVID REALTY",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/companysearchresults/VIVID-REALTY",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T03:18:47Z",
+   "published": null,
+   "content_hash": "29dda8acbc6fdf28809a92184cf89e2fb30bbbb394aaf259d75173fae92555ba",
+   "archive": "archive/corp/zauba_vivid.html",
+   "method": "HTTP fetch of the public search-results page (no login)",
+   "locator": "Search results",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a search by name is not proof that a company does or does not exist, and the official MCA portal was not used.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -3209,6 +3257,7 @@ window.GN_DATA = {
       "page": 22,
       "ex": "Partnership Firms 1) Vision Healthcare Holdings Rs. 2,04,00,000/-",
       "note": "Declared under 'any other assets such as value of claims/interest'.",
+      "sector": "Healthcare services",
       "claim_id": "CLM-03-corp-1"
      },
      {
@@ -3219,6 +3268,7 @@ window.GN_DATA = {
       "page": 23,
       "ex": "4) Vision super Speciality Eye Hospital Kudal Rs. 19,21,097/-",
       "note": "Listed in the same declaration as the partnership firm above.",
+      "sector": "Healthcare services",
       "claim_id": "CLM-03-corp-2"
      },
      {
@@ -3229,6 +3279,7 @@ window.GN_DATA = {
       "page": 23,
       "ex": "5) Vision Retina Clinic Rs. 4,28,949/-",
       "note": "Listed in the same declaration as the partnership firm above.",
+      "sector": "Healthcare services",
       "claim_id": "CLM-03-corp-3"
      },
      {
@@ -3239,6 +3290,7 @@ window.GN_DATA = {
       "page": 23,
       "ex": "3) Care Imaging Cente Rs. -355,974/-",
       "note": "Shown as a negative figure in the affidavit.",
+      "sector": "Healthcare services",
       "claim_id": "CLM-03-corp-4"
      },
      {
@@ -3249,6 +3301,7 @@ window.GN_DATA = {
       "page": 23,
       "ex": "2) Care CT Scan Rs. -24,481/-",
       "note": "Shown as a negative figure in the affidavit.",
+      "sector": "Healthcare services",
       "claim_id": "CLM-03-corp-5"
      },
      {
@@ -3259,6 +3312,7 @@ window.GN_DATA = {
       "page": 23,
       "ex": "6) Vivid Realty Group Rs. 39,00,000/- Company",
       "note": "Labelled 'Company' in the affidavit.",
+      "sector": "Real estate",
       "claim_id": "CLM-03-corp-6"
      },
      {
@@ -3269,6 +3323,7 @@ window.GN_DATA = {
       "page": 23,
       "ex": "7) Shetye Vision Hospital Pvt. Ltd. Rs. 1,00,000/-",
       "note": null,
+      "sector": "Healthcare services",
       "claim_id": "CLM-03-corp-7"
      },
      {
@@ -3279,6 +3334,7 @@ window.GN_DATA = {
       "page": 30,
       "ex": "Proprietor of M/s. vision Multi specialty Hospital & Vision EYe Care",
       "note": "Declared as part of the candidate's occupation (ophthalmologist).",
+      "sector": "Healthcare services",
       "claim_id": "CLM-03-corp-8"
      },
      {
@@ -3289,13 +3345,28 @@ window.GN_DATA = {
       "page": 30,
       "ex": "Proprietor of M/s Vision Hospital & vision clinic",
       "note": "Declared as part of the spouse's occupation (anaesthetist).",
+      "sector": "Healthcare services",
       "claim_id": "CLM-03-corp-9"
      }
     ],
     "contracts": {
      "claim_id": "CLM-03-corp-contracts",
      "page": 31
-    }
+    },
+    "registry": [
+     {
+      "entity": "Shetye Vision Hospital Pvt. Ltd.",
+      "result": "No record found (0 results)",
+      "claim_id": "CLM-03-corp-registry-svh",
+      "source": "SRC-ZAUBA-SEARCH-SVH"
+     },
+     {
+      "entity": "Vivid Realty Group",
+      "result": "No matching record (4 similar names elsewhere)",
+      "claim_id": "CLM-03-corp-registry-vivid",
+      "source": "SRC-ZAUBA-SEARCH-VIVID"
+     }
+    ]
    }
   },
   {
@@ -3928,6 +3999,7 @@ window.GN_DATA = {
       "page": 11,
       "ex": "SHREE SATERI PAINTERS (Proprietor- [spouse name omitted])",
       "note": "The affidavit gives the spouse's source of income as business and names the spouse as proprietor of this firm. It also lists construction equipment (JCB earth movers, a sewage tanker) in the firm's name and commercial loans taken for the firm.",
+      "sector": "Construction & equipment",
       "claim_id": "CLM-16-corp-1"
      },
      {
@@ -3938,13 +4010,26 @@ window.GN_DATA = {
       "page": 24,
       "ex": "Mayem Gramvikas Multi Purpose Co-operative Society Limited., Mayem Loan Account",
       "note": "Appears in the loan and deposit tables; the affidavit lists a loan account with this society.",
+      "sector": "Co-operative / finance",
       "claim_id": "CLM-16-corp-2"
      }
     ],
     "contracts": {
      "claim_id": "CLM-16-corp-contracts",
      "page": 8
-    }
+    },
+    "appointments": [
+     {
+      "post": "Chairman, Goa State Horticultural Corporation Ltd.",
+      "claim_id": "CLM-16-corp-appt-gshcl",
+      "sources": [
+       "SRC-GOA-DIP-GSHCL",
+       "SRC-NEWS-GRIEV23"
+      ],
+      "note": "A state-owned corporation. Listed in the official directory; appointment date not stated.",
+      "sector": "Public-sector appointment"
+     }
+    ]
    }
   },
   {
@@ -4621,6 +4706,7 @@ window.GN_DATA = {
       "page": 16,
       "ex": "SHARES Gomanchal Dairy Farming Coop. Society Rs. 3,00,000/-",
       "note": "Declared under investments in shares.",
+      "sector": "Agriculture / dairy co-operative",
       "claim_id": "CLM-17-corp-1"
      },
      {
@@ -4631,6 +4717,7 @@ window.GN_DATA = {
       "page": 16,
       "ex": "HDFC Securities Rs. 3,47,034/-",
       "note": "Declared under investments in shares.",
+      "sector": "Investments",
       "claim_id": "CLM-17-corp-2"
      },
      {
@@ -4641,6 +4728,7 @@ window.GN_DATA = {
       "page": 16,
       "ex": "Bicholim Urban Coop. Bank Ltd. Rs. 15,100/-",
       "note": "Declared under investments in shares.",
+      "sector": "Co-operative / finance",
       "claim_id": "CLM-17-corp-3"
      },
      {
@@ -4651,6 +4739,7 @@ window.GN_DATA = {
       "page": 16,
       "ex": "Aditya Birla SL Frontline Equity Fund Rs. 2,60,000/- ICICI Pru. Multicap Fund Rs. 2,60,000/- UTI Regular Savings Fund Rs. 1,30,000/-",
       "note": "Three funds, ₹6,50,000 in total.",
+      "sector": "Investments",
       "claim_id": "CLM-17-corp-4"
      }
     ],

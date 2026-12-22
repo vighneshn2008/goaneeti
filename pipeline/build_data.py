@@ -576,6 +576,10 @@ CORP = {
       dict(kind="Co-operative bank (shares)", name="Bicholim Urban Co-op. Bank Ltd.", who="Spouse", value=15100, page=16, ex="Bicholim Urban Coop. Bank Ltd. Rs. 15,100/-", note="Declared under investments in shares."),
       dict(kind="Mutual funds", name="Aditya Birla SL Frontline Equity, ICICI Pru Multicap, UTI Regular Savings", who="Spouse", value=650000, page=16, ex="Aditya Birla SL Frontline Equity Fund Rs. 2,60,000/- ICICI Pru. Multicap Fund Rs. 2,60,000/- UTI Regular Savings Fund Rs. 1,30,000/-", note="Three funds, ₹6,50,000 in total.")],
 }
+
+SECTOR = {'Vision Healthcare Holdings': 'Healthcare services', 'Vision Super Speciality Eye Hospital, Kudal': 'Healthcare services', 'Vision Retina Clinic': 'Healthcare services', 'Care Imaging Centre': 'Healthcare services', 'Care CT Scan': 'Healthcare services', 'Vivid Realty Group': 'Real estate', 'Shetye Vision Hospital Pvt. Ltd.': 'Healthcare services', 'Vision Multispecialty Hospital & Vision Eye Care': 'Healthcare services', 'Vision Hospital & Vision Clinic': 'Healthcare services', 'Shree Sateri Painters': 'Construction & equipment', 'Mayem Gramvikas Multi-Purpose Co-operative Society Ltd.': 'Co-operative / finance', 'Gomanchal Dairy Farming Co-op. Society': 'Agriculture / dairy co-operative', 'HDFC Securities': 'Investments', 'Bicholim Urban Co-op. Bank Ltd.': 'Co-operative / finance', 'Aditya Birla SL Frontline Equity, ICICI Pru Multicap, UTI Regular Savings': 'Investments'}
+for _ac, _l in CORP.items():
+    for _e in _l: _e["sector"] = SECTOR[_e["name"]]
 CONTRACTS = {3: (31, "Contracts with appropriate Government and any public company or companies (a) Details of contracts entered by the candidate Nil"), 16: (8, "Contracts with appropriate Government and any public company or companies: NOT APPLICABLE"), 17: (10, "Contracts with appropriate Government and any public company or companies: (a) Details of contracts entered by the candidate NIL")}
 for c in CONSTS:
     ac = c["ac_no"]; sid = ECI_FILES[ac][0]; c["corporate"] = dict(source=sid, entries=[], contracts=None)
@@ -587,6 +591,27 @@ for c in CONSTS:
     pg, ex = CONTRACTS[ac]; cid = f"CLM-{ac:02d}-corp-contracts"
     claim(cid, ac, "Contracts with the Government or public companies declared in the 2022 affidavit", "None declared (Nil / Not applicable)", [sid], "Single-source reported", "2022-01-27", desc="Government contracts declared by the candidate", note="What the candidate declared; not independently checked against government contract records.")
     CLAIMS[-1].update(origin="ai", excerpt=ex, page=str(pg), excerpt_source=sid); c["corporate"]["contracts"] = dict(claim_id=cid, page=pg)
+
+# ---- Public-sector appointment and company-registry lookups ----
+_dip = A / "corp/dip_gshc.html"
+src("SRC-GOA-DIP-GSHCL", title="iGOOD official directory: Goa State Horticultural Corporation Ltd. (contacts)", publisher="Department of Information & Publicity, Government of Goa", url="https://dip.goa.gov.in/igood/viewSubCategoryOneDetails/MTE1",
+    tier=1, category="Primary official", retrieved=mt(_dip), published=None, content_hash=sha(_dip), archive="archive/corp/dip_gshc.html", method="HTTP fetch of public page; telephone numbers are not republished", locator="Contact list", reliability="Official government directory; gives the post but no appointment date.", reuse="Public record", verified_on="2026-12-22")
+for _f, _sid, _q in (("zauba_shetye_vision.html", "SRC-ZAUBA-SEARCH-SVH", "SHETYE VISION HOSPITAL"), ("zauba_vivid.html", "SRC-ZAUBA-SEARCH-VIVID", "VIVID REALTY")):
+    _fp = A / "corp" / _f
+    src(_sid, title=f"ZaubaCorp public company search: {_q}", publisher="ZaubaCorp (company-data aggregator of MCA records)", url="https://www.zaubacorp.com/companysearchresults/" + _q.replace(" ", "-"), tier=3, category="Aggregator",
+        retrieved=mt(_fp), published=None, content_hash=sha(_fp), archive=f"archive/corp/{_f}", method="HTTP fetch of the public search-results page (no login)", locator="Search results", reliability="Third-party aggregator of Ministry of Corporate Affairs data; a search by name is not proof that a company does or does not exist, and the official MCA portal was not used.", reuse="Cite with link", verified_on="2026-12-22")
+claim("CLM-16-corp-appt-gshcl", 16, "Public-sector appointment: Chairman, Goa State Horticultural Corporation Ltd.", "Shri Premendra V. Shet is listed as Chairman", ["SRC-GOA-DIP-GSHCL", "SRC-NEWS-GRIEV23"], "Multiple-source supported", None,
+      desc="Post held in a state-owned corporation", note="Listed in the official directory (no appointment date) and described as Chairperson of the Corporation in a March 2023 news report.")
+claim("CLM-03-corp-registry-svh", 3, "Company-registry search: Shetye Vision Hospital Pvt. Ltd. (declared in the affidavit)", "No record found in ZaubaCorp public search (0 records)", ["SRC-ZAUBA-SEARCH-SVH"], "Single-source reported", "2026-12-22",
+      desc="Result of a public company-data search", note="Not found by this search; it may be registered under a different spelling. The official MCA portal needs a login or CAPTCHA and was not used.")
+claim("CLM-03-corp-registry-vivid", 3, "Company-registry search: Vivid Realty Group (declared in the affidavit)", "No matching record found: 4 similarly named companies in Maharashtra and Chhattisgarh, none matched", ["SRC-ZAUBA-SEARCH-VIVID"], "Single-source reported", "2026-12-22",
+      desc="Result of a public company-data search", note="The declared 'Vivid Realty Group' may be a group name or unregistered; the search cannot say. No link to any other company is drawn.")
+CLAIMS[-3].update(origin="researcher_pipeline"); 
+CLAIMS[-2].update(origin="ai", excerpt="0 records found. No results found for “SHETYE VISION HOSPITAL”", page="1", excerpt_source="SRC-ZAUBA-SEARCH-SVH")
+CLAIMS[-1].update(origin="ai", excerpt="Companies named VIVID REALTY 4 records found.", page="1", excerpt_source="SRC-ZAUBA-SEARCH-VIVID")
+_by = {c["ac_no"]: c for c in CONSTS}
+_by[16]["corporate"]["appointments"] = [dict(post="Chairman, Goa State Horticultural Corporation Ltd.", claim_id="CLM-16-corp-appt-gshcl", sources=["SRC-GOA-DIP-GSHCL", "SRC-NEWS-GRIEV23"], note="A state-owned corporation. Listed in the official directory; appointment date not stated.", sector="Public-sector appointment")]
+_by[3]["corporate"]["registry"] = [dict(entity="Shetye Vision Hospital Pvt. Ltd.", result="No record found (0 results)", claim_id="CLM-03-corp-registry-svh", source="SRC-ZAUBA-SEARCH-SVH"), dict(entity="Vivid Realty Group", result="No matching record (4 similar names elsewhere)", claim_id="CLM-03-corp-registry-vivid", source="SRC-ZAUBA-SEARCH-VIVID")]
 claim("CLM-GOA-constituencies", 0, "Assembly constituencies shown in this edition (of 40 statutory seats)", len(DIRECTORY), ["SRC-GLA-DIR"], "Primary-source verified", desc="Count of directory entries shown; Two of the 40 seats are not shown in this edition (editorial decision); the figure is therefore 38 of 40, not 40.", note="Edition shows 38 of 40 constituencies; two seats are intentionally omitted.")
 claim("CLM-GOA-council", 0, "Members of the Council of Ministers (incl. Chief Minister)", len(COUNCIL), ["SRC-GLA-COM"], "Primary-source verified", "2026-11-08")
 for k, d in enumerate(DIRECTORY): pass

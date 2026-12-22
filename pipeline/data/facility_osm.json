@@ -1,0 +1,254 @@
+{
+ "mayem-lake": {
+  "found": true,
+  "q": "Mayem Lake, Bicholim",
+  "lat": 15.5746055,
+  "lon": 73.9415466,
+  "display": "Mayem lake, Bicholim, North Goa, Goa, 403504, India",
+  "cls": "natural/water",
+  "osm": "way/1382978444"
+ },
+ "gothneshwar-lake": {
+  "found": false,
+  "q": "Gothneshwar lake, Mayem, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "kudchirem-lake": {
+  "found": false,
+  "q": "Kudchirem lake, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "lamgao-lake": {
+  "found": false,
+  "q": "Lamgao lake, Bicholim",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "mayem-phc": {
+  "found": false,
+  "q": "Primary Health Centre Mayem, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "naroa-shc": {
+  "found": false,
+  "q": "Sub Health Centre Naroa, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "bicholim-chc": {
+  "found": false,
+  "q": "Community Health Centre Bicholim",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "bicholim-police": {
+  "found": false,
+  "q": "Bicholim Police Station, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "bicholim-market": {
+  "found": false,
+  "q": "Bicholim Municipal Market, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "bicholim-bus": {
+  "found": true,
+  "q": "Bicholim Bus Stand, Goa",
+  "lat": 15.5884099,
+  "lon": 73.9497441,
+  "display": "Bicholim Bus Stand, Bicholim Maulinguem Ladfem Dodamarg, Bicholim, North Goa, Goa, 403504, India",
+  "cls": "amenity/bus_station",
+  "osm": "way/1219847664"
+ },
+ "shivaji-ground": {
+  "found": false,
+  "q": "Shivaji Maharaj Ground Bicholim",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "bicholim-court": {
+  "found": false,
+  "q": "Court Bicholim, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "bicholim-fire": {
+  "found": false,
+  "q": "Fire Station Bicholim, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "bicholim-highschool": {
+  "found": true,
+  "q": "Government High School Bicholim",
+  "lat": 15.5885914,
+  "lon": 73.9482756,
+  "display": "Government High School, Bicholim Maulinguem Ladfem Dodamarg, Bicholim, North Goa, Goa, 403504, India",
+  "cls": "amenity/school",
+  "osm": "way/1466791324"
+ },
+ "bicholim-library": {
+  "found": false,
+  "q": "Government Library Bicholim",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "mulgao-vet": {
+  "found": false,
+  "q": "Veterinary Hospital Mulgao, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "sanquelim-fort": {
+  "found": false,
+  "q": "Sanquelim Fort, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "sanquelim-bus": {
+  "found": false,
+  "q": "Sanquelim Bus Stand, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "sanquelim-hospital": {
+  "found": true,
+  "q": "Sanquelim Hospital, Goa",
+  "lat": 15.5567707,
+  "lon": 74.0161055,
+  "display": "Primary Health Centre, Sanquelim, SH1, Vasant Nagar, Guvthal, Sankhali, Bicholim, North Goa, Goa, 403505, India",
+  "cls": "amenity/hospital",
+  "osm": "way/546557225"
+ },
+ "advalpale-sports": {
+  "found": false,
+  "q": "Advalpale sports complex, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "salvador-bridge": {
+  "found": false,
+  "q": "Chodan Salvador do Mundo bridge",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "salaulim-dam": {
+  "found": true,
+  "q": "Salaulim Dam, Goa",
+  "lat": 15.2137227,
+  "lon": 74.1796466,
+  "display": "Salaulim Dam, Uguem, Sanguem, Kushavati, Goa, India",
+  "cls": "waterway/dam",
+  "osm": "way/782347717"
+ },
+ "gmc-bambolim": {
+  "found": true,
+  "q": "Goa Medical College Bambolim",
+  "lat": 15.464964,
+  "lon": 73.8619246,
+  "display": "Goa Medical College, NH66, Bambolim Army Camp, Merces, Curca, Tiswadi, North Goa, Goa, 403005, India",
+  "cls": "amenity/college",
+  "osm": "way/1505956486"
+ },
+ "asilo-mapusa": {
+  "found": true,
+  "q": "North Goa District Hospital Mapusa",
+  "lat": 15.5968404,
+  "lon": 73.8200361,
+  "display": "District Hospital, Mapusa, JB Clement de Souza Road, Gawli Vaddo, Shetye Vaddo, Dhuler, Mapusa, Bardez, North Goa, Goa, 403507, India",
+  "cls": "amenity/hospital",
+  "osm": "way/1155613086"
+ },
+ "ferry-sarmanas": {
+  "found": false,
+  "q": "Piligao ferry, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "ferry-ribandar": {
+  "found": false,
+  "q": "Ribandar ferry point, Goa",
+  "lat": null,
+  "lon": null,
+  "display": null,
+  "cls": null,
+  "osm": null
+ },
+ "ferry-chorao": {
+  "found": true,
+  "q": "Chorao ferry, Goa",
+  "lat": 15.5131247,
+  "lon": 73.8707597,
+  "display": "Chorao (Charao) -Ribander Ferry (Jetty), Ribandar, Madel, Tiswadi, North Goa, Goa, 403006, India",
+  "cls": "amenity/ferry_terminal",
+  "osm": "node/728175910"
+ },
+ "ferry-betim": {
+  "found": true,
+  "q": "Betim ferry, Goa",
+  "lat": 15.5057114,
+  "lon": 73.8255154,
+  "display": "Betim Ferry Terminal, Betim Veren Saligao Road, Malim Betim, Penha de França, Britona, Bardez, North Goa, Goa, 403525, India",
+  "cls": "amenity/ferry_terminal",
+  "osm": "node/2537811205"
+ }
+}
