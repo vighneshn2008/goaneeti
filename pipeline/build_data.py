@@ -843,6 +843,68 @@ claim("CLM-19-margin-eci", 19, "Victory margin (2022), computed from ECI votes",
 _rane["result"] = dict(candidates=_res, margin=_res[0]["votes"] - _res[1]["votes"], margin_claim="CLM-19-margin-eci", source="SRC-ECI-DR-XLSX", electors=_res[0]["electors"])
 _rane["registry_note"] = "Company-registry (ZaubaCorp) searches for the companies named in the affidavit were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Use the search links below to check by hand."
 
+# ---- Calangut (AC 8): affidavit-only profile (generic route: rows come from the JSON) ----
+def affidavit_generic(path, sid):
+    J = json.load(open(path, encoding="utf8")); ac = J["ac_no"]; S = J["source"]; up = J["uploaded"]
+    src(sid, title=S["title"], publisher="Election Commission of India", url="https://affidavit.eci.gov.in/candidate-affidavit", tier=1, category="Primary official",
+        retrieved=mt(ROOT / S["archive"]), published=up, content_hash=S["sha256"], archive=S["archive"], method=S["method"] + "; figures read from the scanned page images",
+        locator="Form 26 (page numbers given per claim)",
+        reliability="Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+        reuse="Public record", verified_on="2026-12-22")
+    D_ = {"ac": ac, "candidate": J["candidate"], "source": sid, "uploaded": up, "rows": []}
+    for r in J["rows"]:
+        cid = f"CLM-{ac:02d}-aff-{r['key']}"
+        claim(cid, ac, r["label"], r["value"], [sid], "Single-source reported", up, desc="Declared in the 2022 ECI affidavit", note="Value as at 31 Mar 2021 as declared; not independently checked." + (" A pending case is an accusation, not a finding." if r["key"] == "cases-pending" else ""))
+        CLAIMS[-1].update(origin="ai", excerpt=r["excerpt"], page=str(r["page"]), excerpt_source=sid)
+        D_["rows"].append(dict(key=r["key"], label=r["label"], value=r["value"], claim_id=cid, page=r["page"], who=r.get("who", "Candidate")))
+    for k in ("totals", "income", "notes", "loan_lenders", "shares", "cases_count", "cases_text", "finance_keys", "loans_ref"): D_[k] = J[k]
+    D_["extra_entities"] = [dict(e, claim_id=f"CLM-{ac:02d}-aff-{e['key']}", page=next(r["page"] for r in J["rows"] if r["key"] == e["key"])) for e in J["extra_entities"]]
+    AFF_ONLY[ac] = D_
+affidavit_generic(ROOT / "pipeline/data/calangut_affidavit_2022.json", "SRC-ECI-AFF-LOBO")
+_wl = A / "corp/wiki_lobo.wikitext"
+src("SRC-WIKI-LOBO", title="Michael Lobo (politician) (Wikipedia)", publisher="Wikipedia", url="https://en.wikipedia.org/wiki/Michael_Lobo_(politician)", tier=3, category="Reference", retrieved=mt(_wl), published=None, content_hash=sha(_wl),
+    archive="archive/corp/wiki_lobo.wikitext", method="MediaWiki raw export", locator="Infobox and 'Political career' section",
+    reliability="Community-edited reference work; the page carries 'autobiography' and 'conflict of interest' notices. It dates his Leader of Opposition term 31 Mar to 10 Jul 2022, while the Assembly member page says 4 Apr to 13 Sep 2022; both are shown.", reuse="Cite with link", verified_on="2026-12-22")
+_lobo = AFF_ONLY[8]
+_lobo["party_history"] = dict(changed=True, events=[
+    _pev(8, "inc_early", "Before 2007", "INC", "Began his political career in the Indian National Congress", ["SRC-WIKI-LOBO"]),
+    _pev(8, "bjp07", "2007", "BJP", "Moved to the Bharatiya Janata Party (infobox: BJP 2007 to 2022); won Calangute on a BJP ticket in 2012 and 2017 and served as a minister in the BJP government", ["SRC-WIKI-LOBO"], note="Wikipedia only; the 2012 and 2017 results are not yet checked against ECI records here."),
+    _pev(8, "inc22", "2022-01-11", "INC", "Resigned as minister and MLA on 10 January 2022 and joined the Indian National Congress the next day; contested Calangute for Congress", ["SRC-WIKI-LOBO", "SRC-ECI-AFF-LOBO"], note="The affidavit confirms he stood as the Indian National Congress candidate."),
+    _pev(8, "win22", "2022-03-10", "INC", "Won Calangute on a Congress ticket in the 2022 election", ["SRC-ECI-DR-XLSX"], status="Primary-source verified"),
+    _pev(8, "lop22", "2022", "INC", "Leader of Opposition: Wikipedia says 31 Mar to 10 Jul 2022, the Assembly member page says 4 Apr to 13 Sep 2022", ["SRC-WIKI-LOBO", "SRC-GLA-51"], note="The two sources disagree on both dates; neither is preferred."),
+    _pev(8, "bjp22", "2022-09-14", "BJP", "Joined the Bharatiya Janata Party with seven other Congress MLAs, after meeting the Chief Minister", ["SRC-WIKI-LOBO"]),
+  ], note="Taken from Wikipedia and the Assembly member page; dates are as stated there. Wikipedia's page on him carries a conflict-of-interest notice.")
+claim("CLM-08-rel-spouse", 8, "Relative: Delilah Lobo (spouse, also an MLA)", "The ADR/MyNeta 2022 winners list and the Assembly directory show Delilah Lobo as MLA for Siolim; Wikipedia names her as his spouse", ["SRC-WIKI-LOBO", "SRC-GLA-253"], "Single-source reported", "2026-12-22", desc="A publicly stated family relationship", note="Named because she is herself an elected representative (public office). A family relationship only; no shared interest is implied.")
+_lobo["relatives"] = [dict(name="Delilah Lobo", relation="Spouse", role="MLA, Siolim (public office, elected 2022)", claim_id="CLM-08-rel-spouse", sources=["SRC-WIKI-LOBO", "SRC-GLA-253"])]
+_res8 = []
+for _r in _wsx2.iter_rows(values_only=True):
+    if _r[1] == 8:
+        _nm2 = re.sub(r"^\d+\s+", "", str(_r[3]).strip()); _res8.append(dict(rank=int(str(_r[3]).split()[0]), name=_nm2.title() if _nm2 != "NOTA" else "NOTA", party=_r[7], votes=int(_r[11]), pct=float(_r[12]), electors=int(_r[13])))
+for _k, _cd in enumerate(_res8):
+    _cd["claim_id"] = f"CLM-08-cand-{_k+1}"
+    claim(_cd["claim_id"], 8, "2022 candidate result", f"{_cd['name']} ({_cd['party']}): {_cd['votes']} votes", ["SRC-ECI-DR-XLSX"], "Primary-source verified", "2022-03-10")
+claim("CLM-08-margin-eci", 8, "Victory margin (2022), computed from ECI votes", f"{_res8[0]['votes'] - _res8[1]['votes']} votes ({_res8[0]['votes']} minus {_res8[1]['votes']})", ["SRC-ECI-DR-XLSX", "SRC-GLA-51"], "Primary-source verified", "2022-03-10", note="Compared with the margin on the Assembly member page.")
+_lobo["result"] = dict(candidates=_res8, margin=_res8[0]["votes"] - _res8[1]["votes"], margin_claim="CLM-08-margin-eci", source="SRC-ECI-DR-XLSX", electors=_res8[0]["electors"])
+_lobo["registry_note"] = "Company-registry (ZaubaCorp) searches were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Names above come only from the affidavit; nothing about them is implied."
+_lq = A / "eassembly/laq_owner_8.json"
+if _lq.exists():
+    _li = json.load(open(_lq, encoding="utf8"))["items"]; _ly, _lt, _lr = _co.Counter(), _co.Counter(), []
+    for _i in _li:
+        _t = re.sub(r"(\d)(St|Nd|Rd|Th)\b", lambda m: m.group(1) + m.group(2).lower(), re.sub(r"'S\b", "'s", (_i["summary"].get("Title") or "").strip().title())); _y = str(_i["inward"])[:4]
+        _ly[_y] += 1; _lt[_topic19(_t)] += 1
+        if not re.search(r"taleigao|taleigaon|ponda", _t, re.I): _lr.append((str(_i["inward"])[:10], str(_i["summary"].get("QuestionNo")), _t))
+    _lr.sort(reverse=True)
+    src("SRC-EAS-LAQ-8", title="eAssembly archive search: questions tabled by Michael Lobo, 8th Assembly", publisher="Goa Legislative Assembly (eAssembly public archive)", url="https://eassemblygoa.gov.in/#/publicSearchArchives", tier=1, category="Primary official",
+        retrieved=json.load(open(_lq, encoding="utf8"))["retrieved"][:10], published=None, content_hash=sha(_lq), archive="archive/eassembly/laq_owner_8.json", method="Public search API (WS_SearchArchives), OwnerId=8, details fetched politely", locator="AssemblyId=3, OwnerId=8",
+        reliability="Official archive. OwnerId 8 was matched to him because one tabling text names him and the titles concern Calangute; the year is the application's inward date, which can differ from the sitting.", reuse="Public record", verified_on="2026-12-22")
+    claim("CLM-08-laq-tabled", 8, "Assembly questions tabled, 8th Assembly (archive titles)", len(_li), ["SRC-EAS-LAQ-8"], "Single-source reported", "2026-12-22", desc="Count of archive question records under OwnerId 8", note="Archive titles only; replies have not been read.")
+    CLAIMS[-1].update(origin="researcher_pipeline")
+    _lobo["own_questions"] = dict(total=len(_li), by_year=dict(sorted(_ly.items())), topics=dict(_lt.most_common()), recent=[dict(date=a, no=b, title=t) for a, b, t in _lr[:15]], claim_id="CLM-08-laq-tabled", source="SRC-EAS-LAQ-8")
+_lobo["completeness"] = [["Election result (ECI)", "Researched", "2022 result and margin from the ECI detailed results."], ["Affidavit 2022 (assets, income, liabilities, cases)", "Researched", "AI-read from scanned pages, page-referenced, not yet checked by a person."],
+    ["Party history and relatives", "Researched", "From Wikipedia, the Assembly member page and the ADR/MyNeta winners list."], ["News headlines and issues timeline", "Researched", "Headline-level only."],
+    ["Assembly questions tabled", "Partially researched", "Titles and counts from the archive; replies not read."], ["Projects with sources and map", "Not yet researched", "No project has been documented with a source and a place."],
+    ["Company registry check", "Not yet researched", "ZaubaCorp refused automated access; the MCA portal is not used."], ["Earlier affidavits (2017, 2012)", "Not yet researched", "ADR links only the 2022 profile; earlier ones have not been found."]]
+
 json.dump(dict(sources=SOURCES, claims=CLAIMS), open(ROOT / "backend/claims_seed.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
 PAYLOAD = dict(prs=PRS, legislature=LEG, events=EVENTS, directory=DIRECTORY, council=COUNCIL, built="2026-12-22", sources=SOURCES, constituencies=CONSTS, geometry=feats,
                completeness=COMPLETENESS, map_source="SRC-GEO-MARMA", affidavit_only=AFF_ONLY, dept_questions=DEPTQ)

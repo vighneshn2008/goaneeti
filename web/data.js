@@ -2961,6 +2961,54 @@ window.GN_DATA = {
    "reliability": "Official archive. Questions are matched to this minister by the archive's QuestionToMember code 19; that code was matched to him because the titles fall in his departments (health, women and child development), not from a published key. Year is estimated from the sitting number.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-LOBO": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Calangute, 2022 (portal id 3412; uploaded 27 Jan 2022)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T07:09:26Z",
+   "published": "2022-01-27",
+   "content_hash": "0f2125ede106152f6067146681ee9c2c09271b841bbcf8278c6ee2401ae575cb",
+   "archive": "archive/eci_affidavits/lobo_2022_a3412.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-LOBO": {
+   "title": "Michael Lobo (politician) (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Michael_Lobo_(politician)",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T07:14:06Z",
+   "published": null,
+   "content_hash": "f15557d69ef5aa2b458bae8de220a0f7c275fceca43d48e1fe926b105eb898f0",
+   "archive": "archive/corp/wiki_lobo.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and 'Political career' section",
+   "reliability": "Community-edited reference work; the page carries 'autobiography' and 'conflict of interest' notices. It dates his Leader of Opposition term 31 Mar to 10 Jul 2022, while the Assembly member page says 4 Apr to 13 Sep 2022; both are shown.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-8": {
+   "title": "eAssembly archive search: questions tabled by Michael Lobo, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "c26ba8eed68173f92220063f299d97373138d2c93bf1c11a73b6a46b4864cfe0",
+   "archive": "archive/eassembly/laq_owner_8.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=8, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=8",
+   "reliability": "Official archive. OwnerId 8 was matched to him because one tabling text names him and the titles concern Calangute; the year is the application's inward date, which can differ from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -15940,6 +15988,547 @@ window.GN_DATA = {
     "electors": 31958
    },
    "registry_note": "Company-registry (ZaubaCorp) searches for the companies named in the affidavit were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Use the search links below to check by hand."
+  },
+  "8": {
+   "ac": 8,
+   "candidate": "Michael Vincent Lobo",
+   "source": "SRC-ECI-AFF-LOBO",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "3 declared (accusations, not findings): see Overview",
+     "claim_id": "CLM-08-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-08-aff-cases-convicted",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession (self; spouse)",
+     "value": "Business; Business",
+     "claim_id": "CLM-08-aff-profession",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax returns (candidate)",
+     "value": "2016-17: Rs 2,74,83,236; 2017-18: Rs 2,96,91,062; 2018-19: Rs 2,76,44,599; 2019-20: Rs 2,23,17,970; 2020-21: Rs 92,70,452",
+     "claim_id": "CLM-08-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax returns (spouse)",
+     "value": "2016-17: Rs 2,74,42,936; 2017-18: Rs 2,95,37,724; 2018-19: Rs 2,72,94,549; 2019-20: Rs 2,20,03,030; 2020-21: Rs 89,42,130",
+     "claim_id": "CLM-08-aff-income-spouse",
+     "page": 2,
+     "who": "Spouse"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets, gross total (candidate)",
+     "value": "Rs 25,14,71,589",
+     "claim_id": "CLM-08-aff-movable-self",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets, gross total (spouse)",
+     "value": "Rs 2,97,45,987",
+     "claim_id": "CLM-08-aff-movable-spouse",
+     "page": 5,
+     "who": "Spouse"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets, current market value (candidate)",
+     "value": "Rs 59,24,17,000",
+     "claim_id": "CLM-08-aff-immovable-self",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets, current market value (spouse)",
+     "value": "Rs 4,19,02,228",
+     "claim_id": "CLM-08-aff-immovable-spouse",
+     "page": 7,
+     "who": "Spouse"
+    },
+    {
+     "key": "liab-self",
+     "label": "Grand total of liabilities (candidate)",
+     "value": "Rs 22,54,29,521",
+     "claim_id": "CLM-08-aff-liab-self",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Grand total of liabilities (spouse)",
+     "value": "Rs 6,17,05,915",
+     "claim_id": "CLM-08-aff-liab-spouse",
+     "page": 7,
+     "who": "Spouse"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans (candidate; spouse)",
+     "value": "Union Bank of India: Rs 5,81,95,762 (candidate, 10 loans); Rs 1,52,79,490 (spouse, 5 loans)",
+     "claim_id": "CLM-08-aff-bank-loan",
+     "page": 32,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Unsecured loans (candidate)",
+     "value": "Oracle Builders Rs 15,69,349; two private individuals Rs 45,00,000 and Rs 50,00,000 (not named here); other Rs 1,00,000",
+     "claim_id": "CLM-08-aff-loans-self",
+     "page": 33,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Unsecured loans (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-08-aff-loans-spouse",
+     "page": 33,
+     "who": "Spouse"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liability: creditors (candidate; spouse)",
+     "value": "Creditors: Rs 15,60,64,410 (candidate); Rs 4,26,425 (spouse)",
+     "claim_id": "CLM-08-aff-other-liab",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other assets: value of claims or interest (candidate)",
+     "value": "Annexure F names Elite Builders Rs 3,21,64,159; De Baga Deck Comforts Rs 11,19,350; Dream Space Builders Rs 4,70,90,316",
+     "claim_id": "CLM-08-aff-other-assets",
+     "page": 21,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Loans or advances given to others (debtors, candidate; spouse)",
+     "value": "Receivables Rs 6,98,79,296 (candidate); Rs 69,39,652 (spouse)",
+     "claim_id": "CLM-08-aff-debtors",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Contracts with government or public companies",
+     "value": "NIL for candidate, spouse and dependents",
+     "claim_id": "CLM-08-aff-contracts",
+     "page": 8,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 843888589,
+    "spouse_assets": 71648215,
+    "self_liab": 225429521,
+    "spouse_liab": 61705915,
+    "movable_self": 251471589,
+    "immovable_self": 592417000
+   },
+   "income": {
+    "self": {
+     "2016-17": 27483236,
+     "2017-18": 29691062,
+     "2018-19": 27644599,
+     "2019-20": 22317970,
+     "2020-21": 9270452
+    },
+    "spouse": {
+     "2016-17": 27442936,
+     "2017-18": 29537724,
+     "2018-19": 27294549,
+     "2019-20": 22003030,
+     "2020-21": 8942130
+    }
+   },
+   "notes": [
+    "Declared assets are as at 31 March 2021 and are the candidate's own statement; they are not checked against any registry.",
+    "Pending cases are accusations, not findings; the affidavit says no conviction."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Oracle Builders": 1569349
+    },
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 3,
+   "cases_text": "Three pending cases are declared (item 5, page 3): FIR 29/2010 (Crime Branch, Ribandar), a forged-document allegation, no charges framed; FIR 31/2015 (Calangute police station), unlawful assembly, trespass and theft, charges framed on 23 Jul 2019; FIR 06/2022 (Saligao police station), disobeying a public servant's order and a negligent act likely to spread infection, no charges framed. No conviction is declared.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Annexure I (p. 33)",
+   "extra_entities": [
+    {
+     "name": "Elite Builders",
+     "kind": "Named in Annexure F: other assets (value of claims or interest)",
+     "who": "Candidate",
+     "key": "other-assets",
+     "val": "Rs 3.22 crore",
+     "claim_id": "CLM-08-aff-other-assets",
+     "page": 21
+    },
+    {
+     "name": "De Baga Deck Comforts",
+     "kind": "Named in Annexure F: other assets (value of claims or interest)",
+     "who": "Candidate",
+     "key": "other-assets",
+     "val": "Rs 11.19 lakh",
+     "claim_id": "CLM-08-aff-other-assets",
+     "page": 21
+    },
+    {
+     "name": "Dream Space Builders",
+     "kind": "Named in Annexure F: other assets (value of claims or interest)",
+     "who": "Candidate",
+     "key": "other-assets",
+     "val": "Rs 4.71 crore",
+     "claim_id": "CLM-08-aff-other-assets",
+     "page": 21
+    }
+   ],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "Before 2007",
+      "party": "INC",
+      "event": "Began his political career in the Indian National Congress",
+      "claim_id": "CLM-08-party-inc_early",
+      "sources": [
+       "SRC-WIKI-LOBO"
+      ],
+      "note": null
+     },
+     {
+      "date": "2007",
+      "party": "BJP",
+      "event": "Moved to the Bharatiya Janata Party (infobox: BJP 2007 to 2022); won Calangute on a BJP ticket in 2012 and 2017 and served as a minister in the BJP government",
+      "claim_id": "CLM-08-party-bjp07",
+      "sources": [
+       "SRC-WIKI-LOBO"
+      ],
+      "note": "Wikipedia only; the 2012 and 2017 results are not yet checked against ECI records here."
+     },
+     {
+      "date": "2022-01-11",
+      "party": "INC",
+      "event": "Resigned as minister and MLA on 10 January 2022 and joined the Indian National Congress the next day; contested Calangute for Congress",
+      "claim_id": "CLM-08-party-inc22",
+      "sources": [
+       "SRC-WIKI-LOBO",
+       "SRC-ECI-AFF-LOBO"
+      ],
+      "note": "The affidavit confirms he stood as the Indian National Congress candidate."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "INC",
+      "event": "Won Calangute on a Congress ticket in the 2022 election",
+      "claim_id": "CLM-08-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022",
+      "party": "INC",
+      "event": "Leader of Opposition: Wikipedia says 31 Mar to 10 Jul 2022, the Assembly member page says 4 Apr to 13 Sep 2022",
+      "claim_id": "CLM-08-party-lop22",
+      "sources": [
+       "SRC-WIKI-LOBO",
+       "SRC-GLA-51"
+      ],
+      "note": "The two sources disagree on both dates; neither is preferred."
+     },
+     {
+      "date": "2022-09-14",
+      "party": "BJP",
+      "event": "Joined the Bharatiya Janata Party with seven other Congress MLAs, after meeting the Chief Minister",
+      "claim_id": "CLM-08-party-bjp22",
+      "sources": [
+       "SRC-WIKI-LOBO"
+      ],
+      "note": null
+     }
+    ],
+    "note": "Taken from Wikipedia and the Assembly member page; dates are as stated there. Wikipedia's page on him carries a conflict-of-interest notice."
+   },
+   "relatives": [
+    {
+     "name": "Delilah Lobo",
+     "relation": "Spouse",
+     "role": "MLA, Siolim (public office, elected 2022)",
+     "claim_id": "CLM-08-rel-spouse",
+     "sources": [
+      "SRC-WIKI-LOBO",
+      "SRC-GLA-253"
+     ]
+    }
+   ],
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Michael Vincent Lobo",
+      "party": "INC",
+      "votes": 9285,
+      "pct": 45.09,
+      "electors": 25632,
+      "claim_id": "CLM-08-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Joseph Robert Sequeira",
+      "party": "BJP",
+      "votes": 4306,
+      "pct": 20.91,
+      "electors": 25632,
+      "claim_id": "CLM-08-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Marcelino Francisco Gonsalves",
+      "party": "RVLTGONP",
+      "votes": 2538,
+      "pct": 12.33,
+      "electors": 25632,
+      "claim_id": "CLM-08-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Sudesh Suresh Mayekar",
+      "party": "AAAP",
+      "votes": 1769,
+      "pct": 8.59,
+      "electors": 25632,
+      "claim_id": "CLM-08-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Anthony Menezes",
+      "party": "AITC",
+      "votes": 1690,
+      "pct": 8.21,
+      "electors": 25632,
+      "claim_id": "CLM-08-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Roshan Luke Mathias",
+      "party": "GSB",
+      "votes": 561,
+      "pct": 2.72,
+      "electors": 25632,
+      "claim_id": "CLM-08-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Ricardo D'Souza",
+      "party": "IND",
+      "votes": 268,
+      "pct": 1.3,
+      "electors": 25632,
+      "claim_id": "CLM-08-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 173,
+      "pct": 0.84,
+      "electors": 25632,
+      "claim_id": "CLM-08-cand-8"
+     }
+    ],
+    "margin": 4979,
+    "margin_claim": "CLM-08-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 25632
+   },
+   "registry_note": "Company-registry (ZaubaCorp) searches were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Names above come only from the affidavit; nothing about them is implied.",
+   "own_questions": {
+    "total": 206,
+    "by_year": {
+     "2022": 163,
+     "2023": 17,
+     "2024": 4,
+     "2025": 21,
+     "2026": 1
+    },
+    "topics": {
+     "Other": 87,
+     "Jobs & welfare": 27,
+     "Tourism, sports & culture": 21,
+     "Education & skills": 11,
+     "Agriculture & fisheries": 10,
+     "Health": 9,
+     "Mining & environment": 9,
+     "Law, police & courts": 8,
+     "Water & sanitation": 7,
+     "Land & housing": 7,
+     "Roads & transport": 6,
+     "Power & energy": 4
+    },
+    "recent": [
+     {
+      "date": "2026-02-16",
+      "no": "021A",
+      "title": "7th Pay Commission"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "003B",
+      "title": "Lifeguards Employed By Drishti Marine"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "003A",
+      "title": "Complaints Received By Tourism Department"
+     },
+     {
+      "date": "2025-07-10",
+      "no": "014B",
+      "title": "Heritage Monument"
+     },
+     {
+      "date": "2025-07-10",
+      "no": "014A",
+      "title": "Iit In Goa"
+     },
+     {
+      "date": "2025-07-07",
+      "no": "001C",
+      "title": "Drishti Marine"
+     },
+     {
+      "date": "2025-07-07",
+      "no": "001B",
+      "title": "Broken Glass Bottles And Plastic Waste"
+     },
+     {
+      "date": "2025-07-07",
+      "no": "001A",
+      "title": "Ropeway Between Reis Magos And Panaji"
+     },
+     {
+      "date": "2025-07-05",
+      "no": "001A",
+      "title": "Extensions For Continuous Operations Of Casinos In River Mandovi"
+     },
+     {
+      "date": "2025-07-03",
+      "no": "090",
+      "title": "Lineman's Death"
+     },
+     {
+      "date": "2025-07-03",
+      "no": "024A",
+      "title": "Goan Local Employees And Entrepreneurs At Mopa Airport"
+     },
+     {
+      "date": "2025-07-02",
+      "no": "087",
+      "title": "Littering On Beaches"
+     },
+     {
+      "date": "2025-07-02",
+      "no": "001C",
+      "title": "Beach Cleaning"
+     },
+     {
+      "date": "2025-07-02",
+      "no": "001B",
+      "title": "Statistics Of Tourists"
+     },
+     {
+      "date": "2025-07-02",
+      "no": "001A",
+      "title": "Fda Inspections"
+     }
+    ],
+    "claim_id": "CLM-08-laq-tabled",
+    "source": "SRC-EAS-LAQ-8"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "AI-read from scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From Wikipedia, the Assembly member page and the ADR/MyNeta winners list."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "No project has been documented with a source and a place."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "ZaubaCorp refused automated access; the MCA portal is not used."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "ADR links only the 2022 profile; earlier ones have not been found."
+    ]
+   ]
   }
  },
  "dept_questions": {

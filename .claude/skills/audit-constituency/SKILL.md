@@ -54,3 +54,6 @@ Per-constituency checklist (copy into the report): [ ] result + margin [ ] affid
 - ingest: 0 rejected; tests pass; static export regenerated.
 - No private spouse's name (public representatives are named), address, PAN, phone, email, account number, Taleigao/Ponda in the new data.
 - Every figure on the page has an "Open" source link.
+
+## Generic affidavit-only route (used for Calangute, AC 8)
+For a new constituency, write `pipeline/data/<name>_affidavit_2022.json` (rows with key, label, value, excerpt, page; totals; income; loan_lenders; shares; extra_entities for firms named only in annexures; cases_count and cases_text; finance_keys; loans_ref) and call `affidavit_generic(...)` in `pipeline/build_data.py`; then add party history, relatives (name only public representatives), the ECI result, `own_questions` (find the eAssembly OwnerId from a tabling text, then harvest it), `completeness`, and headline threads in `pipeline/issue_timeline.py`. Check every date in a thread's status text against its items before publishing.

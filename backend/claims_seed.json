@@ -180,6 +180,51 @@
    "reuse": "Cite and link; do not mirror full pages",
    "verified_on": "2026-12-22"
   },
+  "SRC-MN-2022-177": {
+   "title": "MyNeta: Vishwajit Pratapsingh Rane - affidavit information, Goa 2022",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=177",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:55:00Z",
+   "published": null,
+   "content_hash": "0cd1957c00077e984ed1fe8a21aaa89a786cf4b0044afeea7fdb59d5807843a5",
+   "archive": "archive/myneta/goa2022_cand177.html",
+   "method": "HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2017-170": {
+   "title": "MyNeta: Vishwajit Pratapsingh Rane - affidavit information, Goa 2017",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2017/candidate.php?candidate_id=170",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:55:00Z",
+   "published": null,
+   "content_hash": "5b6f79056ac00053dc908a5e8faae21e556a1207720bf17d7f1e8768760f9a69",
+   "archive": "archive/myneta/goa2017_cand170.html",
+   "method": "HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2012-73": {
+   "title": "MyNeta: Vishwajit Rane - affidavit information, Goa 2012",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2012/candidate.php?candidate_id=73",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:55:00Z",
+   "published": null,
+   "content_hash": "b38b0745d99b79005028594839c7757cba46c56dfe26267abad397f16979a9eb",
+   "archive": "archive/myneta/goa2012_cand73.html",
+   "method": "HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
   "SRC-MN-2022-WINNERS": {
    "title": "MyNeta: Goa 2022 winners list (party, assets, liabilities)",
    "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
@@ -1582,6 +1627,70 @@
    "locator": "Infobox and 'Political career' section",
    "reliability": "Community-edited reference work. It contains an internal inconsistency (one sentence places his 2022 win in Poriem; the ECI result and the Assembly record say Valpoi). The ECI record is preferred.",
    "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-ALL": {
+   "title": "eAssembly archive search: question titles of the 8th Assembly (all sittings harvested)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T03:06:23.372305Z",
+   "published": null,
+   "content_hash": "0d2f07189c5dad3fd505be5ad3731f86851eb82e69039a3c34a59692888b21ae",
+   "archive": "archive/eassembly/laq_all_summaries.json",
+   "method": "Public search API (WS_SearchArchives), titles and the minister addressed, harvested politely",
+   "locator": "AssemblyId=3, field QuestionToMember",
+   "reliability": "Official archive. Questions are matched to this minister by the archive's QuestionToMember code 19; that code was matched to him because the titles fall in his departments (health, women and child development), not from a published key. Year is estimated from the sitting number.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-LOBO": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Calangute, 2022 (portal id 3412; uploaded 27 Jan 2022)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T07:09:26Z",
+   "published": "2022-01-27",
+   "content_hash": "0f2125ede106152f6067146681ee9c2c09271b841bbcf8278c6ee2401ae575cb",
+   "archive": "archive/eci_affidavits/lobo_2022_a3412.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-LOBO": {
+   "title": "Michael Lobo (politician) (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Michael_Lobo_(politician)",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T07:14:06Z",
+   "published": null,
+   "content_hash": "f15557d69ef5aa2b458bae8de220a0f7c275fceca43d48e1fe926b105eb898f0",
+   "archive": "archive/corp/wiki_lobo.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and 'Political career' section",
+   "reliability": "Community-edited reference work; the page carries 'autobiography' and 'conflict of interest' notices. It dates his Leader of Opposition term 31 Mar to 10 Jul 2022, while the Assembly member page says 4 Apr to 13 Sep 2022; both are shown.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-8": {
+   "title": "eAssembly archive search: questions tabled by Michael Lobo, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "c26ba8eed68173f92220063f299d97373138d2c93bf1c11a73b6a46b4864cfe0",
+   "archive": "archive/eassembly/laq_owner_8.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=8, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=8",
+   "reliability": "Official archive. OwnerId 8 was matched to him because one tabling text names him and the titles concern Calangute; the year is the application's inward date, which can differ from the sitting.",
+   "reuse": "Public record",
    "verified_on": "2026-12-22"
   }
  },
@@ -7790,6 +7899,38 @@
    "excerpt_source": "SRC-ECI-AFF-RANE"
   },
   {
+   "claim_id": "CLM-19-laq-addressed",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)",
+   "original_value": 2224,
+   "sources": [
+    "SRC-EAS-LAQ-ALL"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "These are questions put to his departments by members; he did not table them. The code-to-person match is inferred from department topics; treat the count as approximate.",
+   "claim_description": "Count of archive question records whose addressed minister code is 19",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-17-laq-addressed",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Assembly questions addressed to the Chief Minister, 8th Assembly (archive titles)",
+   "original_value": 5534,
+   "sources": [
+    "SRC-EAS-LAQ-ALL"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Questions put to the Chief Minister by members; he did not table them. Code 17 matches his member id on the Assembly site.",
+   "claim_description": "Count of archive question records whose addressed minister code is 17",
+   "origin": "researcher_pipeline"
+  },
+  {
    "claim_id": "CLM-19-party-inc_early",
    "entity_type": "constituency_mla",
    "entity_id": "AC19",
@@ -8076,6 +8217,624 @@
    "alternatives": null,
    "note": "Matches the margin stated on the Assembly member page (8,085).",
    "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "3 declared (accusations, not findings): see Overview",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Pending criminal cases: FIR No. 29/2010 Crime Branch Ribandar; FIR No. 31/2015 Calangute Police Station; FIR No. 06/2022 Saligao Police Station",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Cases of conviction: NOT APPLICABLE; Total number of cases in which convicted: NIL",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Profession (self; spouse)",
+   "original_value": "Business; Business",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Details of Profession or Occupation: (a) Self (Mr. Michael V. Lobo): Business (b) Spouse: Business",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Income shown in tax returns (candidate)",
+   "original_value": "2016-17: Rs 2,74,83,236; 2017-18: Rs 2,96,91,062; 2018-19: Rs 2,76,44,599; 2019-20: Rs 2,23,17,970; 2020-21: Rs 92,70,452",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Self: 2020-21 92,70,452; 2019-20 2,23,17,970; 2018-19 2,76,44,599; 2017-18 2,96,91,062; 2016-17 2,74,83,236",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Income shown in tax returns (spouse)",
+   "original_value": "2016-17: Rs 2,74,42,936; 2017-18: Rs 2,95,37,724; 2018-19: Rs 2,72,94,549; 2019-20: Rs 2,20,03,030; 2020-21: Rs 89,42,130",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse: 2020-21 89,42,130; 2019-20 2,20,03,030; 2018-19 2,72,94,549; 2017-18 2,95,37,724; 2016-17 2,74,42,936",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Movable assets, gross total (candidate)",
+   "original_value": "Rs 25,14,71,589",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Gross Total value Rs. 25,14,71,589/-",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Movable assets, gross total (spouse)",
+   "original_value": "Rs 2,97,45,987",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Gross Total value Rs. 2,97,45,987/-",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Immovable assets, current market value (candidate)",
+   "original_value": "Rs 59,24,17,000",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total of current market value of (i) to (v) above Rs. 59,24,17,000/-",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Immovable assets, current market value (spouse)",
+   "original_value": "Rs 4,19,02,228",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total of current market value of (i) to (v) above Rs. 4,19,02,228/-",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Grand total of liabilities (candidate)",
+   "original_value": "Rs 22,54,29,521",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Grand total of liabilities Rs. 22,54,29,521/-",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Grand total of liabilities (spouse)",
+   "original_value": "Rs 6,17,05,915",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Grand total of liabilities Rs. 6,17,05,915/-",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Bank loans (candidate; spouse)",
+   "original_value": "Union Bank of India: Rs 5,81,95,762 (candidate, 10 loans); Rs 1,52,79,490 (spouse, 5 loans)",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure H: Union Bank of India term, vehicle, mortgage, home, covid and deposit-backed loans; Part B item 9: Loans from Bank, Financial Institutions Rs. 58,195,762 and Rs. 1,52,79,490",
+   "page": "32",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Unsecured loans (candidate)",
+   "original_value": "Oracle Builders Rs 15,69,349; two private individuals Rs 45,00,000 and Rs 50,00,000 (not named here); other Rs 1,00,000",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure I: Oracle Builders Unsecured Loan 1,569,349; two named individuals 4,500,000 and 5,000,000; Other 100,000",
+   "page": "33",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Unsecured loans (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure I, Spouse: NIL",
+   "page": "33",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Other liability: creditors (candidate; spouse)",
+   "original_value": "Creditors: Rs 15,60,64,410 (candidate); Rs 4,26,425 (spouse)",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Any other liability: Creditors Rs. 15,60,64,410/- (self); Rs. 4,26,425/- (spouse)",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Other assets: value of claims or interest (candidate)",
+   "original_value": "Annexure F names Elite Builders Rs 3,21,64,159; De Baga Deck Comforts Rs 11,19,350; Dream Space Builders Rs 4,70,90,316",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure F, Self: Elite Builders 32,164,159.00; De Baga Deck Comforts 1,119,350.00; Dream Space Builders 47,090,316.00",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Loans or advances given to others (debtors, candidate; spouse)",
+   "original_value": "Receivables Rs 6,98,79,296 (candidate); Rs 69,39,652 (spouse)",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Personal loans/advance given to any person or entity ... Debtors & Receivables Rs. 6,98,79,296/- ; Rs. 69,39,652/-",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Contracts with government or public companies",
+   "original_value": "NIL for candidate, spouse and dependents",
+   "sources": [
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Details of contracts entered into by the candidate, spouse, dependents: NIL",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-LOBO"
+  },
+  {
+   "claim_id": "CLM-08-party-inc_early",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Party history: Began his political career in the Indian National Congress",
+   "original_value": "Began his political career in the Indian National Congress",
+   "sources": [
+    "SRC-WIKI-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-party-bjp07",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Party history: Moved to the Bharatiya Janata Party (infobox: BJP 2007 to 20",
+   "original_value": "Moved to the Bharatiya Janata Party (infobox: BJP 2007 to 2022); won Calangute on a BJP ticket in 2012 and 2017 and served as a minister in the BJP government",
+   "sources": [
+    "SRC-WIKI-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia only; the 2012 and 2017 results are not yet checked against ECI records here.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-party-inc22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Party history: Resigned as minister and MLA on 10 January 2022 and joined t",
+   "original_value": "Resigned as minister and MLA on 10 January 2022 and joined the Indian National Congress the next day; contested Calangute for Congress",
+   "sources": [
+    "SRC-WIKI-LOBO",
+    "SRC-ECI-AFF-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-11",
+   "alternatives": null,
+   "note": "The affidavit confirms he stood as the Indian National Congress candidate.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Party history: Won Calangute on a Congress ticket in the 2022 election",
+   "original_value": "Won Calangute on a Congress ticket in the 2022 election",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-party-lop22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Party history: Leader of Opposition: Wikipedia says 31 Mar to 10 Jul 2022, ",
+   "original_value": "Leader of Opposition: Wikipedia says 31 Mar to 10 Jul 2022, the Assembly member page says 4 Apr to 13 Sep 2022",
+   "sources": [
+    "SRC-WIKI-LOBO",
+    "SRC-GLA-51"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "The two sources disagree on both dates; neither is preferred.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-party-bjp22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Party history: Joined the Bharatiya Janata Party with seven other Congress ",
+   "original_value": "Joined the Bharatiya Janata Party with seven other Congress MLAs, after meeting the Chief Minister",
+   "sources": [
+    "SRC-WIKI-LOBO"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-09-14",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-rel-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Relative: Delilah Lobo (spouse, also an MLA)",
+   "original_value": "The ADR/MyNeta 2022 winners list and the Assembly directory show Delilah Lobo as MLA for Siolim; Wikipedia names her as his spouse",
+   "sources": [
+    "SRC-WIKI-LOBO",
+    "SRC-GLA-253"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Named because she is herself an elected representative (public office). A family relationship only; no shared interest is implied.",
+   "claim_description": "A publicly stated family relationship",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Michael Vincent Lobo (INC): 9285 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Joseph Robert Sequeira (BJP): 4306 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Marcelino Francisco Gonsalves (RVLTGONP): 2538 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sudesh Suresh Mayekar (AAAP): 1769 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Anthony Menezes (AITC): 1690 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Roshan Luke Mathias (GSB): 561 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Ricardo D'Souza (IND): 268 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 173 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "4979 votes (9285 minus 4306)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-GLA-51"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Compared with the margin on the Assembly member page.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 206,
+   "sources": [
+    "SRC-EAS-LAQ-8"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 8",
    "origin": "researcher_pipeline"
   }
  ]
