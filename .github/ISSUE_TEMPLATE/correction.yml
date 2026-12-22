@@ -1,0 +1,40 @@
+name: Correction or right of reply
+description: Report an error, reply to something said about you, or ask for private information to be removed.
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is public: anything you write here can be read by anyone. Do not paste phone numbers, home addresses, ID numbers or bank details.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you reporting?
+      options:
+        - An error in a figure or statement
+        - A right of reply (I am named on the site)
+        - Private information that should be removed
+        - A source that is wrong or no longer available
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page address (the link in your browser)
+      placeholder: https://vighneshn2008.github.io/goaneeti/#/rep/3
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: The exact statement or figure concerned
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What is wrong, and a link to a better reference
+      description: A link to an official record, court order or published report helps us verify the change.
+    validations:
+      required: true

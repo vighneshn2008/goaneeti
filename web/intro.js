@@ -21,7 +21,7 @@
       '<div class="cap" id="icap"></div><button class="enter" type="button">Enter GoaNeeti →</button><div class="bar"></div>' +
       '<div class="note">Illustration: the speaker is generic, not a real person or party. The Assembly drawing is an artist impression, not a photograph.</div>';
     document.body.appendChild(el);
-    fetch("assets/assembly.svg?v=160").then(function (r) { return r.text(); }).then(function (t) { var a = el && el.querySelector("#asm"); if (a) a.insertAdjacentHTML("afterbegin", t); }).catch(function () {});
+    fetch("assets/assembly.svg?v=162").then(function (r) { return r.text(); }).then(function (t) { var a = el && el.querySelector("#asm"); if (a) a.insertAdjacentHTML("afterbegin", t); }).catch(function () {});
     el.querySelector(".skip").onclick = end; el.querySelector(".enter").onclick = end;
     document.addEventListener("keydown", function k(e) { if (el && e.key === "Escape") { end(); document.removeEventListener("keydown", k); } });
   }
