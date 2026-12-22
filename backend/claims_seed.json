@@ -1842,9 +1842,9 @@
    "url": "https://www.zaubacorp.com/directorsearchresults/PRAMOD-PANDURANG-SAWANT",
    "tier": 3,
    "category": "Aggregator",
-   "retrieved": "2026-12-22T09:22:56Z",
+   "retrieved": "2026-12-22T09:24:20Z",
    "published": null,
-   "content_hash": "d6b535cf3d8a94e556f22d64ba2c88bddc46bd2b1189fcdd56451f0cff36df6a",
+   "content_hash": "76269930e03f509f9f05e51333669f6abb4dcc6648716e70ef1d87bbd959b77a",
    "archive": "archive/corp/zauba_sawant_fullname.txt",
    "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
    "locator": "Director search results; LLP page",
@@ -10168,14 +10168,14 @@
    "entity_type": "constituency_mla",
    "entity_id": "AC17",
    "attribute_name": "Company-registry director search under the MLA's full name",
-   "original_value": "Six listings under one director number: EDC Limited, Goa Electronics Limited, Goa State Infrastructure Development Corporation Limited, Sewerage & Infrastructural Development Corporation of Goa Limited, Laffadar Space Infra LLP and Farmboss Agritech Private Limited. On the LLP's page he is one of two designated partners; the LLP is registered in Mumbai and was incorporated on 10 Nov 2022.",
+   "original_value": "Six listings under one director number. State-owned (by registry number): EDC Limited (director from 29 Feb 2024), Goa Electronics Limited (director from 26 Apr 2023; earlier directorship ceased 27 Jan 2022), Goa State Infrastructure Development Corporation Limited (nominee director from 25 Apr 2019; earlier entries ceased 2013 and 2022) and Sewerage & Infrastructural Development Corporation of Goa Limited (nominee director from 4 Jun 2024). Private: Laffadar Space Infra LLP (Mumbai, incorporated 10 Nov 2022; partner from 7 Dec 2022, ongoing) and Farmboss Agritech Private Limited (Goa, 2022; directorship ceased 28 Mar 2023).",
    "sources": [
     "SRC-ZAUBA-SAWANT"
    ],
    "verification_status": "Single-source reported",
    "valid_from": null,
    "alternatives": null,
-   "note": "Identified as the MLA by the project's editor because the same director number is attached to several Goa government companies; no document confirms it. Roles and dates were read only for the LLP. The 2022 affidavit states values as at 31 Mar 2021, before the LLP existed, so its absence from the affidavit is not an omission. Being listed is not a finding about anyone.",
+   "note": "Identified as the MLA by the project's editor because the same director number is attached to several Goa government companies; no document confirms it. The two private entries began after the affidavit's 31 Mar 2021 figures date, so their absence from the affidavit is not an omission. Being listed is not a finding about anyone.",
    "claim_description": "Result of a public company-data lookup",
    "origin": "researcher_pipeline"
   },

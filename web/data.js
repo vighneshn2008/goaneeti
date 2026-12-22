@@ -3159,9 +3159,9 @@ window.GN_DATA = {
    "url": "https://www.zaubacorp.com/directorsearchresults/PRAMOD-PANDURANG-SAWANT",
    "tier": 3,
    "category": "Aggregator",
-   "retrieved": "2026-12-22T09:22:56Z",
+   "retrieved": "2026-12-22T09:24:20Z",
    "published": null,
-   "content_hash": "d6b535cf3d8a94e556f22d64ba2c88bddc46bd2b1189fcdd56451f0cff36df6a",
+   "content_hash": "76269930e03f509f9f05e51333669f6abb4dcc6648716e70ef1d87bbd959b77a",
    "archive": "archive/corp/zauba_sawant_fullname.txt",
    "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
    "locator": "Director search results; LLP page",
@@ -5591,40 +5591,123 @@ window.GN_DATA = {
      "root": [
       {
        "t": "EDC Limited",
-       "s": "Goa state corporation (by name)",
+       "s": "State govt company · Goa",
        "k": "co",
        "info": [
-        "Listed under the same director number. Role and dates not read."
+        "State government company, registrar of companies Goa, incorporated 12 Mar 1975, status Active.",
+        "Listed as a director from 29 Feb 2024 (name and director-number match; identified by the project's editor)."
        ],
-       "kids": [],
+       "kids": [
+        {
+         "t": "Pramod Pandurang Sawant",
+         "s": "Director from 2024",
+         "k": "mla",
+         "info": [
+          "Director from 29 Feb 2024."
+         ],
+         "kids": [],
+         "cap": 4
+        },
+        {
+         "t": "Bhalchandra Shrikant Pai Angle",
+         "s": "Managing director from 2022",
+         "k": "pe",
+         "info": [
+          "Listed as managing director from 1 May 2022."
+         ],
+         "kids": [],
+         "cap": 4
+        },
+        {
+         "t": "Manish Pal",
+         "s": "Nominee director from 2022",
+         "k": "pe",
+         "info": [
+          "Listed as nominee director from 12 Apr 2022."
+         ],
+         "kids": [],
+         "cap": 4
+        },
+        {
+         "t": "Lalita Correia Afonso",
+         "s": "Director from 2019",
+         "k": "pe",
+         "info": [],
+         "kids": [],
+         "cap": 4
+        },
+        {
+         "t": "Santosh Ravindranath Kenkre",
+         "s": "Director from 2019",
+         "k": "pe",
+         "info": [],
+         "kids": [],
+         "cap": 4
+        },
+        {
+         "t": "Purushottam Raya Pednekar",
+         "s": "Director from 2015",
+         "k": "pe",
+         "info": [],
+         "kids": [],
+         "cap": 4
+        },
+        {
+         "t": "Ralph Andre De Sousa",
+         "s": "Director from 2015",
+         "k": "pe",
+         "info": [],
+         "kids": [],
+         "cap": 4
+        },
+        {
+         "t": "Shivprasad Vassudev Manerker",
+         "s": "Director from 2019",
+         "k": "pe",
+         "info": [],
+         "kids": [],
+         "cap": 4
+        },
+        {
+         "t": "Sandip Padmanabh Bhandare",
+         "s": "Director from 2015",
+         "k": "pe",
+         "info": [],
+         "kids": [],
+         "cap": 4
+        }
+       ],
        "cap": 4
       },
       {
        "t": "Goa Electronics Limited",
-       "s": "Goa state corporation (by name)",
+       "s": "State govt company · Goa",
        "k": "co",
        "info": [
-        "Listed under the same director number. Role and dates not read."
+        "State government company (by its registry number), registered in Goa.",
+        "Listed as a director from 26 Apr 2023, ongoing; an earlier directorship ceased on 27 Jan 2022."
        ],
        "kids": [],
        "cap": 4
       },
       {
        "t": "Goa State Infrastructure Development Corporation Ltd.",
-       "s": "Goa state corporation (by name)",
+       "s": "State govt company · Goa",
        "k": "co",
        "info": [
-        "Listed under the same director number. Role and dates not read."
+        "State government company (by its registry number), registered in Goa.",
+        "Listed as nominee director from 25 Apr 2019, ongoing. Earlier entries: additional director (ceased 4 Sep 2013) and director (ceased 27 Jan 2022)."
        ],
        "kids": [],
        "cap": 4
       },
       {
        "t": "Sewerage & Infrastructural Development Corporation of Goa Ltd.",
-       "s": "Goa state corporation (by name)",
+       "s": "State govt company · Goa",
        "k": "co",
        "info": [
-        "Listed under the same director number. Role and dates not read."
+        "State government company (by its registry number), registered in Goa.",
+        "Listed as nominee director from 4 Jun 2024, ongoing."
        ],
        "kids": [],
        "cap": 4
@@ -5635,7 +5718,8 @@ window.GN_DATA = {
        "k": "co",
        "info": [
         "Limited liability partnership, registrar Mumbai I, incorporated 10 Nov 2022, status Active.",
-        "Designated partners listed: Pramod Pandurang Sawant (the MLA, identified by the project's editor) and Chandan Narsinha Chari."
+        "Listed as a partner from 7 Dec 2022, ongoing (the MLA, identified by the project's editor). This is after the date of the affidavit's figures (31 Mar 2021) and after the January 2022 filing.",
+        "Other designated partner listed: Chandan Narsinha Chari."
        ],
        "kids": [
         {
@@ -5656,8 +5740,8 @@ window.GN_DATA = {
        "s": "Goa company · 2022 (from CIN)",
        "k": "co",
        "info": [
-        "Listed under the same director number.",
-        "The registry number (CIN U01100GA2022PTC015643) shows a private company registered in Goa in 2022. The company page returned a server error, so directors, role and dates were not read."
+        "Private company registered in Goa in 2022 (from its registry number CIN U01100GA2022PTC015643).",
+        "Listed as a director whose directorship ceased on 28 Mar 2023. The company's own page returned a server error, so its other directors were not read."
        ],
        "kids": [],
        "cap": 4
