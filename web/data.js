@@ -3536,6 +3536,38 @@ window.GN_DATA = {
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-GODINHO": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Dabolim, 2022 (portal id 1195; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T11:14:03Z",
+   "published": "2022-01-27",
+   "content_hash": "a546ba33e91fcee976f6a97e1b3421f3d08461b3c568f0d3cf9248f435fabea0",
+   "archive": "archive/eci_affidavits/godinho_2022_a1195.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-GODINHO": {
+   "title": "Mauvin Godinho (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mauvin_Godinho",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T11:17:02Z",
+   "published": null,
+   "content_hash": "17cd1925d4d6321064b424135c399a75d4b99b953e14b4efc1af267a8a07a83b",
+   "archive": "archive/corp/wiki_godinho.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Article text",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -22786,6 +22818,455 @@ window.GN_DATA = {
      "The affidavit declares no company or LLP; its shares are in a co-operative society and a communidade."
     ]
    ]
+  },
+  "26": {
+   "ac": 26,
+   "candidate": "Mauvin Heliodoro Godinho (Mauvin Godinho)",
+   "source": "SRC-ECI-AFF-GODINHO",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "1 pending case: SPCC 8/2001 before the District Judge-1 and Additional Sessions Judge cum Special Judge; Prevention of Corruption Act s.13(1)(d)(i) and (iii) read with s.120B IPC (criminal conspiracy); charges framed on 26/10/2007; an appeal or revision application was filed and is stated as disposed of",
+     "claim_id": "CLM-26-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-26-aff-cases-convicted",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession (self; spouse)",
+     "value": "Business (self); business (spouse)",
+     "claim_id": "CLM-26-aff-profession",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax returns (candidate)",
+     "value": "FY 2020-21 Rs 4,60,160; 2019-20 Rs 6,41,510; 2018-19 Rs 3,14,921; 2017-18 Rs 1,62,093; 2016-17 Rs 93,914",
+     "claim_id": "CLM-26-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax returns (spouse)",
+     "value": "FY 2020-21 Rs 5,00,160; 2019-20 Rs 6,41,510; 2018-19 Rs 3,14,921; 2017-18 Rs 1,62,092; 2016-17 Rs 93,914",
+     "claim_id": "CLM-26-aff-income-spouse",
+     "page": 2,
+     "who": "Spouse"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets, gross total (candidate)",
+     "value": "Rs 6,37,72,483: cash, a bank account, shares (Zuari Industries, Chambal Fertilisers, Western India Shipyard), LIC policy of Rs 6 lakh, four cars, jewellery, a 75% partnership in Goa Laminators and an insolvency claim of Rs 5.12 crore on Bharati Shipyard Ltd",
+     "claim_id": "CLM-26-aff-movable-self",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets, gross total (spouse)",
+     "value": "Rs 2,67,57,005 (the annexure total prints Rs 2,67,22,005): bank balances, shares, two LIC policies of Rs 5 lakh each, a car, jewellery, interests in a proprietary concern and a partnership, and an insolvency claim of Rs 1.23 crore on Pinky Shipyard Pvt Ltd",
+     "claim_id": "CLM-26-aff-movable-spouse",
+     "page": 5,
+     "who": "Spouse"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets, current market value (candidate)",
+     "value": "Rs 7,21,41,000, all self-acquired: agricultural land at Bicholim (half share with the spouse), non-agricultural plantation land at Chicalim in Mormugao taluka, and buildings (Annexure B)",
+     "claim_id": "CLM-26-aff-immovable-self",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets, current market value (spouse)",
+     "value": "Rs 5,95,41,000, all self-acquired",
+     "claim_id": "CLM-26-aff-immovable-spouse",
+     "page": 10,
+     "who": "Spouse"
+    },
+    {
+     "key": "liab-self",
+     "label": "Grand total of liabilities (candidate)",
+     "value": "Nil",
+     "claim_id": "CLM-26-aff-liab-self",
+     "page": 22,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Grand total of liabilities (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-26-aff-liab-spouse",
+     "page": 22,
+     "who": "Spouse"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans (candidate)",
+     "value": "Nil",
+     "claim_id": "CLM-26-aff-bank-loan",
+     "page": 22,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Other loans or dues (candidate)",
+     "value": "Nil",
+     "claim_id": "CLM-26-aff-loans-self",
+     "page": 22,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Other loans or dues (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-26-aff-loans-spouse",
+     "page": 22,
+     "who": "Spouse"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liability (candidate)",
+     "value": "Nil; no government dues",
+     "claim_id": "CLM-26-aff-other-liab",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Business interests and investments (candidate)",
+     "value": "75% partnership in Goa Laminators (capital account Rs 6,51,071 as on 31.03.2019); shares: Zuari Industries Ltd, Chambal Fertilizers and Chemicals Ltd (5,000 units, Rs 11,45,250), Western India Shipyard Ltd (60,300 units, Rs 53,064); insolvency claim on Bharati Shipyard Ltd (Bharati Defence Infrastructure Ltd): principal Rs 2,40,80,091, interest Rs 2,71,50,463, total Rs 5,12,30,554",
+     "claim_id": "CLM-26-aff-other-assets",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Loans or advances given (candidate)",
+     "value": "None declared",
+     "claim_id": "CLM-26-aff-debtors",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Contracts with government or public companies",
+     "value": "None for the candidate, spouse, dependants, HUF, partnership firms or private companies",
+     "claim_id": "CLM-26-aff-contracts",
+     "page": 10,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 135913483,
+    "spouse_assets": 86298005,
+    "self_liab": 0,
+    "spouse_liab": 0,
+    "movable_self": 63772483,
+    "immovable_self": 72141000
+   },
+   "income": {
+    "self": {
+     "2016-17": 93914,
+     "2017-18": 162093,
+     "2018-19": 314921,
+     "2019-20": 641510,
+     "2020-21": 460160
+    },
+    "spouse": {
+     "2016-17": 93914,
+     "2017-18": 162092,
+     "2018-19": 314921,
+     "2019-20": 641510,
+     "2020-21": 500160
+    }
+   },
+   "notes": [
+    "Values are mostly as at 31 March 2021; the affidavit was sworn on 27 Jan 2022.",
+    "The affidavit's own totals differ slightly (the movable total on the annexure is Rs 6,37,02,483 against Rs 6,37,72,483 on the form, and Rs 2,67,22,005 against Rs 2,67,57,005 for the spouse); both are given as printed.",
+    "The case is a long-running Prevention of Corruption Act case under which charges were framed in 2007; the affidavit says an appeal or revision was filed and disposed of. A pending case is not a finding of guilt.",
+    "The spouse is not named because they are not a public representative; jewellery is shown as a half share each. Vehicle registrations are omitted.",
+    "The insolvency claims are claims the family declares as creditors, as printed."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {
+    "Chambal Fertilizers and Chemicals Ltd": 1145250,
+    "Western India Shipyard Ltd": 53064,
+    "Zuari Industries Ltd": 181
+   },
+   "cases_count": 1,
+   "cases_text": "One pending case is declared (item 5 and abstract, pages 3 and 10): a Prevention of Corruption Act and criminal conspiracy case in which charges were framed in 2007. No conviction is declared.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 and Annexure C (pages 8, 22)",
+   "case_types": [
+    "Prevention of Corruption Act and criminal conspiracy case (SPCC 8/2001); charges framed in 2007; an appeal or revision is stated as disposed of"
+   ],
+   "extra_entities": [
+    {
+     "name": "Goa Laminators",
+     "kind": "75% partnership (capital account Rs 6,51,071 at 31.03.2019), Annexure A",
+     "who": "Candidate",
+     "key": "other-assets",
+     "val": "Rs 6,51,071",
+     "claim_id": "CLM-26-aff-other-assets",
+     "page": 14
+    },
+    {
+     "name": "Bharati Shipyard Ltd (Bharati Defence Infrastructure Ltd)",
+     "kind": "Insolvency claim, total Rs 5,12,30,554 (Annexure A)",
+     "who": "Candidate",
+     "key": "other-assets",
+     "val": "Rs 5,12,30,554",
+     "claim_id": "CLM-26-aff-other-assets",
+     "page": 14
+    },
+    {
+     "name": "Godwin Ship Repairs",
+     "kind": "Proprietary concern (capital Rs 8,22,200 at 31.03.2019), Annexure A",
+     "who": "Spouse",
+     "key": "other-assets",
+     "val": "Rs 8,22,200",
+     "claim_id": "CLM-26-aff-other-assets",
+     "page": 14
+    },
+    {
+     "name": "Vailankani Developers",
+     "kind": "75% partnership (capital Rs 4,27,500 at 31.03.2017), Annexure A",
+     "who": "Spouse",
+     "key": "other-assets",
+     "val": "Rs 4,27,500",
+     "claim_id": "CLM-26-aff-other-assets",
+     "page": 14
+    },
+    {
+     "name": "Pinky Shipyard Pvt Ltd",
+     "kind": "Insolvency claim, total Rs 1,22,63,557 (Annexure A)",
+     "who": "Spouse",
+     "key": "other-assets",
+     "val": "Rs 1,22,63,557",
+     "claim_id": "CLM-26-aff-other-assets",
+     "page": 14
+    }
+   ],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "1994",
+      "party": "INC",
+      "event": "Represented Cortalim from 1994 to 2012 (Wikipedia); a senior member of the Indian National Congress until 2016",
+      "claim_id": "CLM-26-party-inc94",
+      "sources": [
+       "SRC-WIKI-GODINHO"
+      ],
+      "note": "Wikipedia only; it does not give the party for each earlier term."
+     },
+     {
+      "date": "2012",
+      "party": "INC",
+      "event": "Has represented Dabolim since 2012",
+      "claim_id": "CLM-26-party-dab12",
+      "sources": [
+       "SRC-WIKI-GODINHO"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2016-12",
+      "party": "BJP",
+      "event": "Left the Indian National Congress and joined the Bharatiya Janata Party in December 2016",
+      "claim_id": "CLM-26-party-bjp16",
+      "sources": [
+       "SRC-WIKI-GODINHO"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2017-04-12",
+      "party": "BJP",
+      "event": "Won Dabolim in 2017 (7,234 votes per Wikipedia) and was inducted as Cabinet Minister on 12 Apr 2017; later held the Panchayat portfolio",
+      "claim_id": "CLM-26-party-min17",
+      "sources": [
+       "SRC-WIKI-GODINHO"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Dabolim on a BJP ticket in the 2022 election",
+      "claim_id": "CLM-26-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-GODINHO"
+      ],
+      "note": null
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate",
+    "detail": "B.Com, M.E.S. College, University of Bombay, 1979-1980",
+    "claim_id": "CLM-26-education",
+    "source": "SRC-ECI-AFF-GODINHO",
+    "page": 10
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Mauvin Heliodoro Godinho",
+      "party": "BJP",
+      "votes": 7594,
+      "pct": 40.51,
+      "electors": 24661,
+      "claim_id": "CLM-26-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Captain Viriato Hipolito Mendonca Fernandes",
+      "party": "INC",
+      "votes": 6024,
+      "pct": 32.14,
+      "electors": 24661,
+      "claim_id": "CLM-26-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Premanand Nanoskar",
+      "party": "AAAP",
+      "votes": 2533,
+      "pct": 13.51,
+      "electors": 24661,
+      "claim_id": "CLM-26-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Gajanan Borkar",
+      "party": "RVLTGONP",
+      "votes": 1129,
+      "pct": 6.02,
+      "electors": 24661,
+      "claim_id": "CLM-26-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Jose Filipe De Sousa",
+      "party": "NCP",
+      "votes": 1037,
+      "pct": 5.53,
+      "electors": 24661,
+      "claim_id": "CLM-26-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 198,
+      "pct": 1.06,
+      "electors": 24661,
+      "claim_id": "CLM-26-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Mahesh Bhandari",
+      "party": "AITC",
+      "votes": 159,
+      "pct": 0.85,
+      "electors": 24661,
+      "claim_id": "CLM-26-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Tara Kerkar",
+      "party": "IND",
+      "votes": 71,
+      "pct": 0.38,
+      "electors": 24661,
+      "claim_id": "CLM-26-cand-8"
+     }
+    ],
+    "margin": 1570,
+    "margin_claim": "CLM-26-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 24661
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Researched",
+     "No questions are recorded under this member in the 8th Assembly archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not applicable",
+     "The affidavit declares partnerships and proprietary concerns and listed shares, not private companies; no registry check was needed in this pass."
+    ]
+   ],
+   "questions_note": "No question is recorded under him as a member: he has been a Cabinet Minister since April 2017 (Wikipedia), and ministers answer rather than table questions. Questions put to his departments have not been collected in this pass."
   }
  },
  "dept_questions": {

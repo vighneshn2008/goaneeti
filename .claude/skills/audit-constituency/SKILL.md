@@ -144,3 +144,8 @@ For a new constituency, write `pipeline/data/<name>_affidavit_2022.json` (rows w
 1. Update every other page that mentions counts or lists of researched constituencies: Home (blurb, tiles, glance), Explore, Representatives, Legislature, Development, Issues, Corporate, News, Evidence (completeness), Representatives table, and any "N constituencies" wording. Prefer computed counts (`PROFILED`, `AFFO()`) over typed numbers.
 2. Rebuild, re-ingest, re-export, run pytest, bump `?v=`, then check Home, Explore, Reps, Legislature, Development, Issues, Corporate, News and Evidence in the browser for stale text, `undefined`, overflow and Taleigao/Ponda.
 3. Never show photo placeholders. If no verified photo exists, show nothing in that spot.
+
+## News year balance (added after a user correction)
+Plain Bing News queries return mostly the latest months, so the harvest skews to the current year. For every constituency (light and full tier):
+1. After `bing_ac.py`, also run `python pipeline/gnews_ac.py <ac>` (public Google News RSS, quarter-by-quarter windows from Mar 2022; 5 s pacing; it stops on repeated HTTP 429, never bypass that) and `harvest_wpyears.py <ac>`, then `news_index.py`.
+2. List the headlines by year (`web/newsfeed.json`, `items[].d`) and write the threads so that 2022, 2023, 2024, 2025 and 2026 are each represented: a thread should cite headlines from several years where the issue lasted, and no year should supply more than about a third of the cited headlines. Check the year counts of the cited fragments before finishing; if a year is thin, search that year specifically (`after:`/`before:` windows) rather than leaving it thin.

@@ -153,3 +153,16 @@ _t = light_profile(29, "pipeline/data/curtorim_affidavit_2022.json", "SRC-ECI-AF
      ("gidc22", "2022", "IND", "Chairman of the Goa Industrial Development Corporation from 2022 (Wikipedia)", ["SRC-WIKI-LOURENCO"], "Wikipedia only.", None)],
     relatives=[], edu=("Secondary School Certificate (S.S.C.), Goa Board, Loyola High School, Margao, 1985", "10th Pass", 11), owner=29, who="Aleixo Reginaldo Lourenco",
     completeness_extra=[["Company registry check", "Not applicable", "The affidavit declares no company or LLP; its shares are in a co-operative society and a communidade."]])
+
+
+# ---- Dabolim (AC 26): Mauvin Godinho (BJP; Cabinet Minister) ----
+_t = light_profile(26, "pipeline/data/dabolim_affidavit_2022.json", "SRC-ECI-AFF-GODINHO",
+    dict(id="SRC-WIKI-GODINHO", title="Mauvin Godinho (Wikipedia)", url="https://en.wikipedia.org/wiki/Mauvin_Godinho", file="corp/wiki_godinho.wikitext", locator="Article text"),
+    [("inc94", "1994", "INC", "Represented Cortalim from 1994 to 2012 (Wikipedia); a senior member of the Indian National Congress until 2016", ["SRC-WIKI-GODINHO"], "Wikipedia only; it does not give the party for each earlier term.", None),
+     ("dab12", "2012", "INC", "Has represented Dabolim since 2012", ["SRC-WIKI-GODINHO"], "Wikipedia only.", None),
+     ("bjp16", "2016-12", "BJP", "Left the Indian National Congress and joined the Bharatiya Janata Party in December 2016", ["SRC-WIKI-GODINHO"], "Wikipedia only.", None),
+     ("min17", "2017-04-12", "BJP", "Won Dabolim in 2017 (7,234 votes per Wikipedia) and was inducted as Cabinet Minister on 12 Apr 2017; later held the Panchayat portfolio", ["SRC-WIKI-GODINHO"], "Wikipedia only.", None),
+     ("win22", "2022-03-10", "BJP", "Won Dabolim on a BJP ticket in the 2022 election", ["SRC-ECI-DR-XLSX", "SRC-ECI-AFF-GODINHO"], None, "Primary-source verified")],
+    relatives=[], edu=("B.Com, M.E.S. College, University of Bombay, 1979-1980", "Graduate", 10), owner=None, who="Mauvin Godinho",
+    completeness_extra=[["Company registry check", "Not applicable", "The affidavit declares partnerships and proprietary concerns and listed shares, not private companies; no registry check was needed in this pass."]])
+_t["questions_note"] = "No question is recorded under him as a member: he has been a Cabinet Minister since April 2017 (Wikipedia), and ministers answer rather than table questions. Questions put to his departments have not been collected in this pass."
