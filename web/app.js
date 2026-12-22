@@ -277,7 +277,7 @@
     const m = (n) => crore(n), by = (w) => f.loans.filter((e) => e.who === w);
     const sum = (l) => l.reduce((s, e) => s + e.amount, 0);
     const rows = (l) => l.map((e) => `<tr><td>${esc(e.lender)}<br><small>${esc(e.nature)}</small></td><td class="num">${m(e.amount)}</td><td>${cb(e.claim_id, e.nature + ", " + e.lender, [f.source])}</td></tr>`).join("");
-    const grp = (w, title) => by(w).length ? `<h4 style="margin:14px 0 6px">${title} · ${m(sum(by(w)))} outstanding</h4><table class="t cols">${rows(by(w))}</table>` : "";
+    const grp = (w, title) => by(w).length ? `<h4 style="margin:14px 0 6px">${title} · ${m(sum(by(w)))} outstanding</h4><table class="t loans">${rows(by(w))}</table>` : "";
     return `<div class="phist"><h3 style="margin:0 0 4px">Loans and liabilities declared</h3><p class="sub" style="margin:0 0 6px">As declared in the 2022 affidavit. Amounts are the balance outstanding. ${esc(f.bank)}</p>${grp("Candidate", "Candidate")}${grp("Spouse", "Spouse (name not republished)")}
       <h3 style="margin:22px 0 6px">Immovable property declared</h3><div class="plist">${f.props.map((e) => `<div class="proj"><b>${m(e.amount)}</b> · ${esc(e.who)}${cb(e.claim_id, "Immovable property", [f.source])}<br><small>${esc(e.what)} · affidavit p. ${e.page}</small></div>`).join("")}</div></div>`;
   }
@@ -509,7 +509,7 @@
     document.querySelectorAll(".tabs button").forEach((b) => (b.onclick = () => (location.hash = `#/rep/${ac}/${b.dataset.tab}`)));
     const el = $("#evlist"); if (!el) return;
     try { const cl = (await allClaims()).filter((c) => c.entity_id === "AC" + pad(ac));
-      el.innerHTML = `<p class="sub">${cl.length} claims on record for this constituency · <a href="api/export/${ac}.csv">Download evidence CSV</a> · <a href="api/export/${ac}.json" target="_blank">JSON</a></p><table class="t cols"><tr><th>Claim</th><th>Value</th><th>Status</th><th></th></tr>${cl.map((c) => `<tr><td>${esc(c.attribute_name)}</td><td>${esc(String(c.original_value).slice(0, 70))}</td><td>${chipFull(c.verification_status)}</td><td>${openBtn(c.claim_id, c.attribute_name)}</td></tr>`).join("")}</table>
+      el.innerHTML = `<p class="sub">${cl.length} claims on record for this constituency · <a href="api/export/${ac}.csv">Download evidence CSV</a> · <a href="api/export/${ac}.json" target="_blank">JSON</a></p><table class="t loans"><tr><th>Claim</th><th>Value</th><th>Status</th><th></th></tr>${cl.map((c) => `<tr><td>${esc(c.attribute_name)}</td><td>${esc(String(c.original_value).slice(0, 70))}</td><td>${chipFull(c.verification_status)}</td><td>${openBtn(c.claim_id, c.attribute_name)}</td></tr>`).join("")}</table>
       ${PROFILED[ac] ? `<h3 style="margin:26px 0 8px">Research completeness</h3><div class="bars">${D.completeness.map(([s, st, n]) => `<div class="b" style="grid-template-columns:230px 1fr"><span>${esc(s)}</span><span><span class="chip ${st === "Researched" ? "c-prim" : st.startsWith("Partially") ? "c-single" : "c-none"}">${esc(st)}</span> <small style="color:#747D82">${esc(n)}</small></span></div>`).join("")}</div>` : ""}`;
     } catch (e) { el.innerHTML = empty("API not reachable", "Start the server: <code>python -m uvicorn backend.app:app --port 8765</code>"); }
   }
