@@ -255,7 +255,7 @@
     if (a) T.push(tile("white", "shield", "Declared criminal cases", `<p class="mult dk">${a.declared_cases === 0 ? "0" : a.declared_cases}</p>`, a.declared_cases === 0 ? "None declared in the 2022 affidavit." : "Declared accusations only, not findings.", cb(a.claims.assets, "Affidavit", [a.source])));
     const roles = [...myEv.map((e) => `${esc(e.text)} (${fdate(e.date)})`), `${p.committees.length} committee membership${p.committees.length === 1 ? "" : "s"} ${cb("", "Committee memberships (Assembly member page)", [p.committees_source])}`];
     const facts = p.facts.map((f) => `<tr><th>${esc(f.field)}</th><td>${esc(fmt(f.value))} ${cb(f.claim_id, f.field, f.sources)}${f.alternatives ? `<span class="neq" title="Sources differ">≠</span>` : ""}</td></tr>`).join("");
-    return `<div class="tiles">${T.join("")}</div>
+    return `${TC ? (TC.push(...T), "") : `<div class="tiles">${T.join("")}</div>`}
       <div class="rolebar"><b>Roles</b>${roles.map((x) => `<span><i>${ICON.flag}</i>${x}</span>`).join("")}${p.prior ? `<span><i>${ICON.vote}</i>Earlier: ${p.prior.map((x) => `${esc(x.year)} ${esc(x.party)}`).join(" · ")}</span>` : ""}</div>
       <details class="more"><summary>Show all election details</summary><table class="t">${facts}</table></details>
       <details class="more"><summary>Show committee list</summary><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)}</td></tr>`).join("")}</table></details>`;
@@ -295,14 +295,14 @@
   }
   // ---------- real map (Leaflet + OpenStreetMap) and "what he does" overview ----------
   const GM = window.GN_MAP || { places: {}, items: [], stats: {} };
-  let AFTER = [];
+  let AFTER = []; let TC = null;
   const KINDS = { work: ["Works & projects (news)", "#F28C28"], issue: ["Public issues (news)", "#c2410c"], answer: ["Government answers", "#7a3d8a"], laq: ["Questions by the MLAs", "#164B3B"], assembly: ["Question titles, all MLAs", "#5b7488"] };
   const OWN = { 249: "Premendra Shet", 242: "Chandrakant Shetye" };
   function mapPanel(id, o) {
     o = o || {}; AFTER.push(() => initMap(id, o));
     const kinds = o.kinds || ["work", "issue", "answer", "laq", "assembly"], on = new Set(o.on || ["work", "issue", "answer", "laq"]);
     return `<div class="lmapbox"><div class="lfilters">${kinds.map((k) => `<label><input type="checkbox" data-k="${k}" ${on.has(k) ? "checked" : ""}><i style="background:${KINDS[k][1]}"></i>${KINDS[k][0]}</label>`).join("")}
-      <select data-topic><option value="">All topics</option>${Object.keys((GM.stats && GM.stats.all_topics) || {}).map((t) => `<option>${esc(t)}</option>`).join("")}</select></div>
+      <label><input type="checkbox" data-layer="pins" checked><b>Pins</b> (exact facilities)</label><label><input type="checkbox" data-layer="zones" checked><b>Boundaries</b> (no exact site)</label><select data-topic><option value="">All topics</option>${Object.keys((GM.stats && GM.stats.all_topics) || {}).map((t) => `<option>${esc(t)}</option>`).join("")}</select></div>
       <div id="${id}" class="lmap"></div><p class="sub" data-note></p></div>`;
   }
   function initMap(id, o) {
@@ -310,21 +310,25 @@
     if (!window.L) { el.innerHTML = `<p class="sub" style="padding:20px">The map needs an internet connection to load OpenStreetMap.</p>`; return; }
     const map = L.map(el, { scrollWheelZoom: false }).setView(o.center || [15.38, 74.05], o.zoom || 9);
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "© OpenStreetMap contributors" }).addTo(map);
-    const layer = L.layerGroup().addTo(map);
+    const layer = L.layerGroup().addTo(map), zones = L.layerGroup().addTo(map);
+    const ICO = { ferry: "⛴️", health: "🏥", bus: "🚌", market: "🛒", lake: "💧", school: "🏫", dam: "🌊", hospital: "🏥", medical: "🏥" };
+    const geo = {}; D.geometry.forEach((g) => (geo[g.ac_no] = g));
     const draw = () => {
-      layer.clearLayers(); const ks = new Set([...box.querySelectorAll("input[data-k]:checked")].map((x) => x.dataset.k)), tp = box.querySelector("[data-topic]").value, by = {}; let nUnp = 0, nPin = 0;
-      GM.items.forEach((it) => {
+      layer.clearLayers(); zones.clearLayers(); const ks = new Set([...box.querySelectorAll("input[data-k]:checked")].map((x) => x.dataset.k)), tp = box.querySelector("[data-topic]").value, showPins = box.querySelector("[data-layer=pins]").checked, showZones = box.querySelector("[data-layer=zones]").checked, fb = {}, zb = {}; let nPin = 0, nZone = 0;
+      GM.items.forEach((it, idx) => {
         if (!ks.has(it.k)) return; if (o.ac && it.ac && it.ac !== o.ac) return; if (o.ac && it.k === "laq" && it.ac !== o.ac) return; if (o.owner && it.k === "laq" && it.o !== o.owner) return; if (tp && it.tp !== tp) return;
-        if (!it.p.length) { nUnp++; return; } nPin++; it.p.forEach((n) => (by[n] = by[n] || []).push(it));
+        it._i = idx; if (it.f && it.f.length) { nPin++; it.f.forEach((f) => (fb[f] = fb[f] || []).push(it)); } else if (it.ac && it.k !== "assembly") { nZone++; (zb[it.ac] = zb[it.ac] || []).push(it); }
       });
-      Object.entries(by).forEach(([n, its]) => {
-        const pl = GM.places[n]; if (!pl) return; const cnt = {}; its.forEach((x) => (cnt[x.k] = (cnt[x.k] || 0) + 1));
-        const dom = Object.keys(cnt).sort((a, b) => (a === "assembly") - (b === "assembly") || cnt[b] - cnt[a])[0], r = Math.min(24, 4 + Math.sqrt(its.length) * 1.3);
-        const sorted = its.slice().sort((a, b) => (a.k === "assembly") - (b.k === "assembly") || String(b.d).localeCompare(String(a.d)));
-        const pop = `<b>${esc(n)}</b><br><small>${Object.entries(cnt).map(([k, v]) => v + " " + KINDS[k][0].toLowerCase()).join(" · ")}</small><ul class="pp">${sorted.slice(0, 8).map((x) => `<li><span style="color:${KINDS[x.k][1]}">●</span> ${esc(x.t.slice(0, 90))}<small>${x.d ? " · " + esc(fdate(x.d)) : ""}${x.o && OWN[x.o] ? " · " + esc(OWN[x.o]) : ""}</small></li>`).join("")}</ul>${its.length > 8 ? `<small>+ ${its.length - 8} more</small>` : ""}`;
-        L.circleMarker([pl.lat, pl.lon], { radius: r, color: "#fff", weight: 1.5, fillColor: KINDS[dom][1], fillOpacity: dom === "assembly" ? 0.5 : 0.8 }).bindPopup(pop, { maxWidth: 320 }).addTo(layer);
+      const list = (its) => `<ul class="pp">${its.slice().sort((x, y) => String(y.d).localeCompare(String(x.d))).slice(0, 8).map((x) => `<li><button data-it="${x._i}"><span style="color:${KINDS[x.k][1]}">●</span> ${esc(x.t.slice(0, 90))}</button><small>${x.d ? " · " + esc(fdate(x.d)) : ""}</small></li>`).join("")}</ul>${its.length > 8 ? `<small>+ ${its.length - 8} more</small>` : ""}`;
+      if (showZones) Object.entries(zb).forEach(([ac, its]) => {
+        const g = geo[ac]; if (!g) return; const nm = (dirBy[ac] || {}).ac || "AC " + ac;
+        (g.rings || [g.ring]).forEach((r) => L.polygon(r.map((q) => [q[1], q[0]]), { color: "#F28C28", weight: 2, dashArray: "6 4", fillColor: "#F28C28", fillOpacity: Math.min(0.32, 0.08 + its.length / 600) }).bindPopup(`<b>${esc(nm)} constituency</b><br><small>${its.length} items name no exact site, so they are shown for the whole constituency</small>${list(its)}`, { maxWidth: 330 }).addTo(zones));
       });
-      note.textContent = `${nPin} items are pinned at the place they name; ${nUnp} selected items name no recognised place and are not pinned. A pin marks the named village or town, not the exact site of the work.`;
+      if (showPins) Object.entries(fb).forEach(([f, its]) => {
+        const fc = GM.facilities[f]; if (!fc) return;
+        L.marker([fc.lat, fc.lon], { icon: L.divIcon({ className: "", html: `<div class="pin">${ICO[fc.kind] || "📍"}</div>`, iconSize: [34, 34], iconAnchor: [17, 17] }) }).bindPopup(`<b>${esc(fc.n)}</b><br><small>${its.length} item${its.length > 1 ? "s" : ""} · location from OpenStreetMap</small>${list(its)}`, { maxWidth: 330 }).addTo(layer);
+      });
+      note.textContent = `${nPin} items are pinned at a named facility (OpenStreetMap). ${nZone} more name no exact site and are shown only as the shaded constituency boundary; nothing is placed at a village centre.`;
     };
     box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
   }
@@ -377,6 +381,7 @@
       T.push(tile("white", "chart", "What he asks about", hbars(topRows(st, 6), "#164B3B"), "Grouped by keywords in each question's title; many fit none of the groups."));
       const pl = topRows(plc, 5); if (pl.length) T.push(tile("white", "flag", "Places in his questions", hbars(pl, "#F28C28"), "Villages and towns named in the text of his questions. Many questions name no place."));
     }
+    if (TC) { TC.push(...T); return ""; }
     return `<div class="tiles" style="margin-bottom:20px">${T.join("")}</div>`;
   }
   const repMap = (ac, o) => `<h3 style="margin:26px 0 10px">${o.title}</h3>` + mapPanel("m" + ac + (o.tag || ""), Object.assign({ ac, owner: ac === 16 ? 249 : ac === 3 ? 242 : 0, center: [15.58, 73.98], zoom: 11 }, o));
@@ -445,7 +450,7 @@
     const nr = (t) => empty("Not yet researched", `${esc(t)} for ${esc(d.ac)} has not been researched. Absence of records here is not evidence that nothing exists.`);
     let body = "";
     if (tab === "overview") {
-      body = p ? partyHistory(p) + relativesBlock(p) + overview(p, d, myEv) + `<h3 style="margin:26px 0 10px">Work in the Assembly</h3>` + doesPanel(ac, p, d).replace(/<\/div>$/, attendanceTile(ac) + "</div>")
+      body = p ? (() => { TC = []; const rest = overview(p, d, myEv); doesPanel(ac, p, d); TC.push(attendanceTile(ac)); const ORD = ["2022 election", "Declared wealth", "Income in tax", "Declared criminal", "Attendance", "What he does", "Who he asks", "Questions in the", "In the Assembly", "What he asks about", "Places in his", "Projects in the news"], rk = (h) => { const m = (h.match(/<h4[^>]*>([^<]*)/) || [])[1] || ""; const i = ORD.findIndex((o) => m.includes(o)); return i < 0 ? 50 : i; }; const tiles = TC.filter(Boolean).sort((x, y) => rk(x) - rk(y)); TC = null; return `<div class="tiles">${tiles.join("")}</div>` + partyHistory(p) + relativesBlock(p) + rest; })()
       : `<div class="two"><div><table class="t"><tr><th>MLA</th><td>${esc(d.mla)} ${cb(d.mla_claim, "MLA")}</td></tr><tr><th>Constituency</th><td>${d.ac_no} · ${esc(d.ac)}</td></tr><tr><th>Party</th><td>${par ? esc(par) + cb(councilClaim(d), "Council entry") : "<i>not yet researched</i>"}</td></tr>
         <tr><th>2022 victory margin</th><td>${fmt(d.won)} votes ${cb(d.mla_claim.replace("-mla", "-margin"), "Victory margin")} ${chip("Single-source reported")}<div class="alt-box" style="border-color:#c9bfa8;background:#faf6ec;color:#4c5a63">Stated on the Assembly member page; ECI results not yet cross-checked for this constituency.</div></td></tr>
         ${d.office ? `<tr><th>Office (Assembly page)</th><td>${esc(d.office)} ${cb("", "Assembly page", [d.source])}</td></tr>` : ""}${myEv.length ? myEv.map((e) => `<tr><th>${fdate(e.date)}</th><td>${esc(e.text)}</td></tr>`).join("") : ""}${d.council ? `<tr><th>Portfolios</th><td>${esc(d.council.portfolios_text)} ${cb(councilClaim(d), "Council of Ministers")}</td></tr>` : ""}</table></div>
@@ -459,7 +464,7 @@
     else if (tab === "issues") body = issueList(p && p.issues) || nr("Public issues");
     else body = `<div id="evlist">Loading claims…</div>`;
     return `<div class="pagehead dark"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › <a href="#/reps">Representatives</a> › ${esc(d.ac)}</div>
-      <div class="profhead">${mlaPhoto(d.ac_no, ini)}<div><h1>${esc(d.mla)}</h1><p style="margin:6px 0 10px">${esc(d.ac)} (AC ${d.ac_no})${p ? " · " + esc(p.taluka) + " taluka · " + esc(p.district) : ""}</p>
+      <div class="profhead">${mlaPhoto(d.ac_no, ini)}<div><h1>${esc(d.mla)}</h1><p style="margin:6px 0 10px"><a href="#/reps" title="Open the directory of all representatives">Directory</a> · ${esc(d.ac)} (AC ${d.ac_no})${p ? " · " + esc(p.taluka) + " taluka · " + esc(p.district) : ""}</p>
         ${par ? `<span class="pill">${partySym(par, 18)}${esc(Object.keys(ABB).find((k) => ABB[k] === par) || par)}</span> ` : `<span class="pill" style="background:rgba(255,255,255,.12);color:#c9d5db">Party not yet researched</span> `}${roleOf(d) ? `<span class="pill" style="background:rgba(255,255,255,.14);color:#fff">${roleOf(d)}</span>` : ""}
         <p style="margin:14px 0 0;font-size:14px;color:#c9d5db">2022 victory margin <b style="color:#fff;font:600 26px var(--serif);margin:0 6px">${fmt(marginOf(d))}</b> votes</p></div></div></div></div>
       <section class="s"><div class="wrap"><div class="tabs">${tabs.map(([k, l]) => `<button class="${k === tab ? "on" : ""}" data-tab="${k}">${l}</button>`).join("")}</div>${body}</div></section>`;
