@@ -368,6 +368,16 @@
       box.innerHTML = `<h3 style="margin:0 0 4px">Follow on X</h3><p class="sub" style="margin:0 0 10px">${esc(X.note)} Checked ${esc(fdate(X.checked))}.</p><h4 style="margin:10px 0 6px">People</h4><div class="plist">${ppl.map((p) => row(p.name, p.role, p.handle, p.src, p.url)).join("")}</div>${filterAc ? "" : `<h4 style="margin:14px 0 6px">News outlets</h4><div class="plist">${X.outlets.map((o) => row(o.name, "", o.handle, o.src, o.url)).join("")}</div>`}`; });
     return `<div class="phist" id="${id}"></div>`;
   }
+  function devNews() {
+    AFTER.push(async () => { const box = document.getElementById("devnews"); if (!box) return; const T = await issuesTL(); const names = { 3: "Bicholim", 16: "Maem", 17: "Sanquelim" };
+      const dev = (t) => t.kind === "work" || (t.kind === "issue" && /complete|progress|Partly|Clearance|No later/i.test(t.status));
+      const cls = (t) => (/Reported complete|Reported open$/i.test(t.status) ? "done" : "");
+      const hl = (x) => `<li><a href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">${esc(x.t)}</a><small> · ${esc(x.s)} · ${esc(fdate(x.d))}</small></li>`;
+      box.innerHTML = `<h3 style="margin:0 0 4px">Works and progress reported in the news</h3><p class="sub" style="margin:0 0 10px">From dated headlines (${Object.values(T).reduce((n, l) => n + l.filter(dev).reduce((m, t) => m + t.items.length, 0), 0)} headlines). The status is what the latest headline found says and when; an announcement is not a completion, and a project's credit is not assumed to belong to the MLA.</p>` +
+        Object.entries(names).map(([ac, nm]) => { const l = (T[ac] || []).filter(dev); if (!l.length) return ""; const order = (t) => (/complete/i.test(t.status) ? 0 : /progress|Partly|Clearance/i.test(t.status) ? 1 : 2);
+          return `<h4 style="margin:16px 0 6px">${nm}</h4><div class="plist">${l.sort((x, y) => order(x) - order(y)).map((t) => `<div class="proj"><b>${esc(t.topic)}</b> <span class="chip">${esc(t.status)}</span><br><small>${esc(t.basis)}</small><details class="more" style="margin-top:4px"><summary>Headlines (${t.items.length})</summary><ul class="plain">${t.items.map(hl).join("")}</ul></details></div>`).join("")}</div>`; }).join(""); });
+    return `<div class="phist" id="devnews"><p class="sub">Loading…</p></div>`;
+  }
   let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json").then((r) => r.json()).catch(() => ({})));
   const dayFmt = (d) => (d ? fdate(d) : "date not stated");
   async function openItem(it) {
@@ -551,8 +561,8 @@
   const stub = (title, intro, body) => `<div class="pagehead"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › ${esc(title)}</div><h1>${esc(title)}</h1><p>${intro}</p></div></div><section class="s"><div class="wrap">${body}</div></section>`;
   pages.development = () => stub("Development tracker", "Projects appear only with a source, and a photograph only if it genuinely shows that project.", `
     <div class="ins">${insCard(String(allProjects().length), "projects documented in 3 constituencies, each from a single news report.", "")}${insCard("0", "verified project photographs. A neutral placeholder is shown instead; no stock or AI images are used.", "")}${insCard(String(allProjects().filter((x) => /inaugurated|Completed/i.test(x.status)).length), "reported as inaugurated or completed (as of the report's date).", "")}</div>
-    <h3 style="margin:6px 0 10px">Map of works, issues and questions</h3>${mapPanel("mapdev", { kinds: ["work", "issue", "answer", "laq", "assembly"], on: ["work", "issue", "answer", "laq"], zoom: 10 })}<p class="sub" style="margin-top:8px">Place names and coordinates come from OpenStreetMap contributors. Question titles of all MLAs are available as a layer; the three researched constituencies also have full question text and answers.</p>
-    ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)}</h3>${projList(c.projects)}`).join("")}
+    ${devNews()}<h3 style="margin:22px 0 10px">Map of works, issues and questions</h3>${mapPanel("mapdev", { kinds: ["work", "issue", "answer", "laq", "assembly"], on: ["work", "issue", "answer", "laq"], zoom: 10 })}<p class="sub" style="margin-top:8px">Place names and coordinates come from OpenStreetMap contributors. Question titles of all MLAs are available as a layer; the three researched constituencies also have full question text and answers.</p>
+    ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)}: projects with sources</h3>${projList(c.projects)}`).join("")}
     
     <details class="more"><summary>How a project gets published</summary><table class="t"><tr><th style="width:36px">1</th><td>Source collected (work order, tender, department release or credible report)</td></tr><tr><th>2</th><td>MLA's role classified: initiated, proposed, facilitated, supported, or government-implemented</td></tr><tr><th>3</th><td>Status backed by a dated document</td></tr><tr><th>4</th><td>Photograph checked: original publication, name, location, date, reverse-image check</td></tr></table><p>Being present at an inauguration is not ownership: each project records the MLA's <i>documented</i> involvement separately.</p></details>`);
   pages.map = () => { location.replace("#/development"); return ""; };
