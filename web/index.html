@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=162">
+<link rel="stylesheet" href="site.css?v=160">
 </head>
 <body>
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-h" hidden>
@@ -16,22 +16,23 @@
 #gate[hidden]{display:none}
 #gate .gbox{background:#fff;color:#1b2a33;max-width:680px;width:100%;border-radius:14px;padding:26px 28px;box-shadow:0 20px 60px rgba(0,0,0,.5);font:15px/1.55 system-ui,sans-serif;max-height:94vh;overflow:auto}
 #gate h2{margin:0 0 6px;font-size:22px;color:#0b2b3a}
-#gate .geye{margin:0 0 4px;font:600 11px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#164B3B}#gate ol.gn{margin:12px 0;padding:0;list-style:none;counter-reset:g;display:grid;gap:10px}#gate ol.gn li{counter-increment:g;position:relative;padding:0 0 0 38px;font-size:14.5px}#gate ol.gn li:before{content:counter(g);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:#e7efe9;color:#164B3B;font:700 13px system-ui;display:flex;align-items:center;justify-content:center}
+#gate ul{margin:10px 0 14px;padding-left:20px}#gate li{margin:5px 0}
 #gate .gb{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 #gate button,#gate a.l{font:600 15px system-ui,sans-serif;padding:11px 18px;border-radius:9px;border:1px solid #0b2b3a;cursor:pointer;text-decoration:none}
 #gate button.ok{background:#164B3B;color:#fff;border-color:#164B3B}#gate a.l{background:#fff;color:#0b2b3a}
 #gate small{color:#5b6b73}
 </style>
-<div class="gbox"><p class="geye">Before you continue</p><h2 id="gate-h">A short, plain-language notice</h2>
-<ol class="gn">
-<li><b>What GoaNeeti is.</b> An independent, volunteer-run public-interest project that compiles publicly available records about Goa's elected representatives. It is not an official, government or party website.</li>
-<li><b>What it is not.</b> Not a campaign site, a news service, a ranking or legal, financial or electoral advice. Everything is provided "as is", and to the fullest extent permitted by law the maintainers accept no liability for reliance on it.</li>
-<li><b>Limits of public information.</b> Records may be incomplete, out of date or wrong. Many constituencies are not yet researched, and "not found" never means "does not exist".</li>
-<li><b>Allegations and presumption of innocence.</b> A pending case, an FIR, a headline, a directorship or a name match is not proof of wrongdoing. A person is presumed innocent unless a court says otherwise.</li>
-<li><b>AI-assisted extraction.</b> Figures from scanned affidavits were read by an AI model and may contain errors. News items are headlines as reported, not verified findings.</li>
-<li><b>Verify and correct.</b> Check the original reference beside each figure before you rely on it. To report an error, reply, or ask for private information to be removed, use the <a href="https://github.com/vighneshn2008/goaneeti/issues/new?template=correction.yml" target="_blank" rel="noopener">public correction form</a> (needs a free GitHub account).</li>
-</ol>
-<p><small>By choosing "I understand and agree" you confirm you have read this notice and the full <a href="#/terms" id="gate-terms">terms and disclaimer</a>.</small></p>
+<div class="gbox"><h2 id="gate-h">Before you continue: please read</h2>
+<p>GoaNeeti is an <b>independent, volunteer-run public-interest project</b> that compiles publicly available records about Goa's elected representatives. It is <b>not</b> an official, government or party website.</p>
+<ul>
+<li><b>The information may be incomplete, out of date or wrong.</b> Coverage is partial: many constituencies are not yet researched, and "not found" never means "does not exist".</li>
+<li><b>No guarantee and no responsibility.</b> Everything is provided "as is", for general information only, without any warranty. To the fullest extent permitted by law, the maintainers accept no liability for any loss, damage or consequence arising from relying on it. It is not legal, financial, electoral or professional advice.</li>
+<li><b>Allegations are not findings.</b> A pending case, an FIR, a news headline, a company directorship or a name match is <b>not</b> proof that anyone did anything wrong. A person is presumed innocent unless a court says otherwise.</li>
+<li><b>Figures read from scanned affidavits were read by an AI model</b> and may contain errors. News items are headlines as reported, not verified findings.</li>
+<li><b>Always check the original reference</b> linked beside each figure before you rely on it, quote it or act on it.</li>
+<li><b>Corrections and right of reply:</b> if something is wrong or you are named and wish to respond, use the <a href="https://github.com/vighneshn2008/goaneeti/issues/new" target="_blank" rel="noopener">correction form</a>. We aim to fix verified errors promptly and keep a public history of changes.</li>
+</ul>
+<p><small>By choosing "I understand and agree" you confirm that you have read this notice and the full <a href="#/terms" id="gate-terms">terms and disclaimer</a>.</small></p>
 <div class="gb"><button class="ok" id="gate-ok" type="button">I understand and agree: continue</button><a class="l" href="https://www.google.com/">Leave this site</a></div></div>
 <script>
 (function(){var g=document.getElementById("gate"),V="2026-12-22",k="gn_ack";var done=false;try{done=localStorage.getItem(k)===V}catch(e){}
@@ -53,18 +54,18 @@ document.getElementById("gate-terms").onclick=function(){g.hidden=true;document.
 </div></header>
 <main id="view"></main>
 <footer class="ft"><div class="wrap ftg">
-  <div><b>GoaNeeti</b><p>A public record of Goa's elected representatives, organised so citizens can examine it. Every claim has a source; every source can be examined.</p></div>
+  <div><b>GoaNeeti</b><p>An evidence-first public record of Goa's elected representatives. Every figure links to its reference.</p></div>
   <div><b>Explore</b><p><a href="#/explore">Map</a> · <a href="#/reps">Representatives</a><br><a href="#/legislature">Legislature</a> · <a href="#/development">Development</a> · <a href="#/problems">Problems</a><br><a href="#/corporate">Corporate intelligence</a> · <a href="#/news">News</a></p></div>
-  <div><b>Audit</b><p><a href="#/evidence">Evidence explorer</a> · <a href="qa.html">Provenance QA</a> · <a href="source_check.json">Reference check</a><br><a href="api/claims.json">Open data (JSON)</a><br><a href="#/terms">Terms and disclaimer</a> · <a href="https://github.com/vighneshn2008/goaneeti/issues/new?template=correction.yml" target="_blank" rel="noopener">Corrections and right of reply</a> · <a href="https://github.com/vighneshn2008/goaneeti" target="_blank" rel="noopener">Source code</a> · v0.2.0</p></div>
+  <div><b>Audit</b><p><a href="#/evidence">Evidence explorer</a> · <a href="qa.html">Provenance QA</a> · <a href="source_check.json">Reference check</a><br><a href="api/claims.json">Open data (JSON)</a><br><a href="#/terms">Terms and disclaimer</a> · <a href="https://github.com/vighneshn2008/goaneeti/issues/new" target="_blank" rel="noopener">Corrections and right of reply</a> · <a href="https://github.com/vighneshn2008/goaneeti" target="_blank" rel="noopener">Source code</a> · v0.2.0</p></div>
 </div>
 <div class="wrap disc"><b>About this data</b>
 <p id="outlets"><b>References:</b> Goa Assembly and Election Commission records, plus news headlines.</p>
-<p>Compiled from public records: the Goa Legislative Assembly, Election Commission of India, ADR/MyNeta, PRS Legislative Research and news reports. Each page ends with a numbered list of the references behind its figures. Status labels such as "Single-source reported" describe how well a figure is documented, not whether a person did anything right or wrong. Figures from scanned affidavits were read by an AI model and may contain errors. News-based items are what was reported, not verified findings. Declared assets and income are what candidates declared; changes over time and links between people or companies are not evidence of wrongdoing. "Not yet researched" means no research has been done, not that nothing exists. Private addresses, phone numbers and bank details are never published. A project photograph appears only if it shows that real project; otherwise nothing is shown. Corrections and right of reply are handled through a public correction form on GitHub (a free GitHub account is needed; what you write there is public). There is no email or helpline.</p></div></footer>
+<p>Compiled from public records: the Goa Legislative Assembly, Election Commission of India, ADR/MyNeta, PRS Legislative Research and news reports. Each page ends with a numbered list of the references behind its figures. Status labels such as "Single-source reported" describe how well a figure is documented, not whether a person did anything right or wrong. Figures from scanned affidavits were read by an AI model and may contain errors. News-based items are what was reported, not verified findings. Declared assets and income are what candidates declared; changes over time and links between people or companies are not evidence of wrongdoing. "Not yet researched" means no research has been done, not that nothing exists. Private addresses, phone numbers and bank details are never published. A project photograph appears only if it shows that real project; otherwise nothing is shown. A corrections process has not been built yet.</p></div></footer>
 <div id="layer"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="data.js?v=162"></script>
-<script src="assets/mla/photos.js?v=162"></script><script src="map.js?v=162"></script>
-<link rel="stylesheet" href="intro.css?v=162"><script src="intro.js?v=162"></script>
-<script src="app.js?v=162"></script>
+<script src="data.js?v=160"></script>
+<script src="assets/mla/photos.js?v=160"></script><script src="map.js?v=160"></script>
+<link rel="stylesheet" href="intro.css?v=160"><script src="intro.js?v=160"></script>
+<script src="app.js?v=160"></script>
 </body>
 </html>

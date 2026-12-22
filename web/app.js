@@ -94,10 +94,9 @@
     const sample = PROFILED[3].facts.find((f) => f.field.startsWith("Victory margin")) || PROFILED[3].facts[0];
     return `
     <section class="hero dark" id="hero"><div class="wrap">
-      <div><div class="kick">Public accountability · Goa</div><h1>Know your representative. Understand your constituency. Follow the evidence.</h1>
-        <p class="lead">GoaNeeti brings together publicly available information about Goa's elected representatives, their legislative participation, constituency development, public projects, declared assets and reported local issues, organised into an accessible, evidence-linked public record.</p>
-        <div class="ctas"><a class="btn lt" href="#/explore">Explore Constituencies</a><a class="btn ol" href="#/reps">Explore Representatives</a><a class="btn ol" href="#/evidence">Explore the Evidence</a></div>
-        <p class="indep">Independent and non-partisan. Not a campaign site, a news aggregator or a ranking. Coverage is partial and growing: ${Object.keys(PROFILED).length + Object.keys(AFFO()).length} of ${DIR.length} listed constituencies have research profiles so far.</p></div>
+      <div><div class="kick">Goa · Public accountability</div><h1>Know your constituency. Follow the evidence.</h1>
+        <p class="lead">All the information about your public servant: what they own, what they are qualified for, any conflicts of interest, and what is happening in their area. Every figure links to its reference.</p>
+        <a class="btn saf" href="#/explore">Find your constituency →</a></div>
       <div class="mapwrap"><div class="mapcol"><div class="mapcard" id="hmap">${mapSVG({ fill: partyFill, labels: false })}</div>
         <div class="note-bar">Boundaries loaded for ${D.geometry.length} of ${DIR.length} constituencies so far. ${cb("", "Map boundaries", [D.map_source])}</div></div>
         <div class="glance"><h4>Goa at a glance</h4>
@@ -107,7 +106,6 @@
           <div class="g"><b>${lt ? fmt(lt) : "—"}</b><span>${lt ? "Questions tabled by the " + nLeg() + " MLAs researched" : "Legislative questions: collection in progress"}</span></div></div></div>
       <div class="credit" id="credit"></div>
     </div></section>
-    ${introSections()}
     <section class="s"><div class="wrap"><div class="tiles">
       <a class="tile navy lnk" href="#/reps"><div class="th2"><span class="ico">${ICON.vote}</span><h4>Party map</h4></div><div class="flexrow">${ring((100 * known) / DIR.length, "#F28C28", known, "of " + DIR.length + " seats")}<div class="slegend v">${slices.filter((s) => s.l.length < 5).map((s) => `<span><i style="background:${s.c}"></i>${esc(s.l)} <b>${s.v}</b></span>`).join("")}</div></div><p class="tn">Party known so far; the rest is not yet researched.</p></a>
       <a class="tile cream lnk" href="#/legislature"><div class="th2"><span class="ico">${ICON.talk}</span><h4>Questions in the Assembly</h4>${cb("", "Assembly question archive", Object.values(legAll()).map((l) => l.source))}</div><p class="mult dk">${lt ? fmt(lt) : "—"}</p>${legYears().length ? colChart(legYears().map((y) => [y, Object.values(legAll()).reduce((s, l) => s + ((l.by_year || {})[y] || 0), 0)]), fmt, "#164B3B") : ""}<p class="tn">Tabled by the ${nLeg()} MLAs researched so far.</p></a>
@@ -124,64 +122,6 @@
       <div class="mgrid">${DIR.filter((d) => d.council).sort((x, y) => (y.ac_no === 17) - (x.ac_no === 17)).map((d) => { const pr = partyOf(d.ac_no); return `<a class="mcard" href="#/rep/${d.ac_no}"><div class="mtop">${thumb(d.ac_no, 56)}<b>${esc(strip(d.mla))}</b>${pr ? `<span class="chip c-none">${esc(pr)}</span>` : ""}</div><small>${esc(d.ac)} (AC ${d.ac_no})${d.ac_no === 17 ? " · Chief Minister" : ""}</small><p>${esc(d.council.portfolios_text || "Portfolios not listed")}</p>${PROFILED[d.ac_no] || AFFO()[d.ac_no] ? `<span class="chip c-prim">researched profile</span>` : ""}</a>`; }).join("")}</div></div></section>
 `;
   };
-
-
-  // ---------- introduction sections ----------
-  function introSections() {
-    const nProf = Object.keys(PROFILED).length + Object.keys(AFFO()).length, nQ = nLeg();
-    const disc = [
-      ["01", "Representatives", "Public profiles of elected MLAs: the 2022 result, party history, and what each declared in the election affidavit.", "#/reps", "Browse representatives"],
-      ["02", "Constituency development", "Publicly documented projects, infrastructure and government initiatives, each with a reference. An announcement is not a completion.", "#/development", "See development"],
-      ["03", "Legislative performance", "Assembly questions, debates, attendance and participation, wherever the records are available.", "#/legislature", "See the Assembly record"],
-      ["04", "Public issues", "Issues and concerns reported in each constituency, with links to the original reporting. Reports, not findings.", "#/problems", "See reported issues"],
-      ["05", "Financial disclosures", "Declared assets, liabilities, income and company interests, with context. Declared is not the same as verified.", "#/corporate", "See disclosures"],
-      ["06", "Evidence explorer", "Open the original documents and references behind every published figure, and download the audit trail.", "#/evidence", "Inspect the evidence"]];
-    const dims = [
-      ["Legislative participation", "Questions tabled in the Assembly, by year and subject, where the Assembly's records have been gathered.", "#/legislature"],
-      ["Constituency-level development", "Projects and initiatives in the area, from official and press records.", "#/development"],
-      ["Documented public works", "Specific works with a named place, shown on the map. Only items tied to a real project are pinned.", "#/development"],
-      ["Publicly reported local issues", "Problems reported in the press, dated and linked. A later silence does not mean a problem was solved.", "#/problems"],
-      ["Election and financial disclosures", "The sworn 2022 affidavit: assets, liabilities, income, declared cases and education.", "#/reps"],
-      ["Availability and quality of evidence", "How many references stand behind a figure, and how reliable each is.", "#/evidence"]];
-    let trail = "";
-    const pc = PROFILED[3] || Object.values(PROFILED)[0];
-    const f = pc && pc.facts.find((x) => x.field.startsWith("Victory margin"));
-    const src = f && S[f.sources[0]];
-    if (f && src) trail = `<div class="trail" aria-label="Example: from a claim to its source">
-        <div class="tstep"><span class="tn">1 · The claim</span><b>${esc(pc.ac_name || (dirBy[pc.ac_no] || {}).ac || "Constituency " + pc.ac_no)}: ${esc(f.field)}</b><p class="big">${fmt(f.value)} votes</p><span class="chip ${CHIP[f.status] || "c-none"}">${esc(f.status)}</span></div>
-        <div class="tarr" aria-hidden="true">→</div>
-        <div class="tstep"><span class="tn">2 · The evidence</span><p>${esc(f.note || "")}</p><p class="mut">Every claim carries a note on how it was checked, and the page or sheet it came from.</p></div>
-        <div class="tarr" aria-hidden="true">→</div>
-        <div class="tstep"><span class="tn">3 · The original source</span><b>${esc(src.publisher)}</b><p>${esc(src.title)}</p><p class="mut">${esc(src.category)} · published ${esc(src.published || "date not stated")} · retrieved ${esc((src.retrieved || "").slice(0, 10))}<br>Archived copy fingerprint (SHA-256): ${esc((src.content_hash || "").slice(0, 12))}…</p><p>${src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">Open the original</a> · ` : ""}${openBtn(f.claim_id, f.field, f.sources)}</p></div>
-      </div><p class="sub trailnote">This is a real record from the site's data (not a mock-up): the Bicholim 2022 result, traced to the Election Commission's published report. Press the <b>Open</b> button to see the full trail.</p>`;
-    return `
-    <section class="s intro-s" id="discover"><div class="wrap">
-      <div class="sh"><div><span class="eyebrow">What you can discover</span><h2>Six ways into one public record</h2><p>Each part links to the live section. Coverage differs between representatives: where a record has not been gathered, the page says so rather than guessing.</p></div></div>
-      <div class="dgrid">${disc.map((d) => `<a class="dcard" href="${d[3]}"><span class="dn">${d[0]}</span><h3>${d[1]}</h3><p>${d[2]}</p><span class="go">${d[4]} →</span></a>`).join("")}</div></div></section>
-    <section class="s intro-s alt" id="reportcard"><div class="wrap">
-      <div class="sh"><div><span class="eyebrow">The five-year record</span><h2>A representative's term, laid out dimension by dimension</h2><p>Over a five-year term an MLA leaves a public trail: questions asked, works reported, issues raised, declarations filed. GoaNeeti sets these side by side so you can read them yourself.</p></div></div>
-      <div class="dims">${dims.map((d, i) => `<a class="dim" href="${d[2]}"><span class="dn">${i + 1}</span><b>${d[0]}</b><p>${d[1]}</p></a>`).join("")}</div>
-      <div class="twocol">
-        <div class="note-card"><h4>No scores, grades or rankings</h4><p>GoaNeeti does not rate MLAs. Counts such as questions tabled are counts of records, not measures of quality or effort, and there is no documented method that could turn these dimensions into a fair single number.</p></div>
-        <div class="note-card"><h4>Performance is not the same as information</h4><p>A blank here means no record has been gathered yet. It does not mean the representative did nothing. So far ${nProf} of ${DIR.length} listed constituencies have research profiles, and Assembly question records are gathered for ${nQ} MLAs.</p></div></div></div></section>
-    <section class="s intro-s" id="evidence-first"><div class="wrap">
-      <div class="sh"><div><span class="eyebrow">Evidence first</span><h2>Every claim has a source. Every source can be examined.</h2><p>This is what separates a public record from an opinion.</p></div></div>
-      <div class="ev2"><ul class="evl">
-        <li><b>Figures link to original documents.</b> Each number opens its reference, with the page or excerpt where possible.</li>
-        <li><b>News links to the original report.</b> Headlines are shown as published, not summarised or verified.</li>
-        <li><b>Allegations are not facts.</b> A case, an FIR or a headline is not a finding. Everyone is presumed innocent unless a court decides otherwise.</li>
-        <li><b>Declared is not verified.</b> Assets are what a candidate declared in a sworn affidavit, not a measure of wealth.</li>
-        <li><b>Missing is not inactive.</b> Absence of a record is never read as inactivity.</li>
-        <li><b>AI-read figures are flagged.</b> Figures read from scanned affidavits by an AI model are labelled and need checking against the original.</li>
-        <li><b>Sources are classified.</b> Each reference shows its type (for example official record or press report) and a status label: <span class="chip c-prim">Primary-source verified</span> <span class="chip c-multi">Multiple-source supported</span> <span class="chip c-single">Single-source reported</span></li></ul>
-      <div>${trail || ""}</div></div></div></section>
-    <section class="s intro-s alt" id="howto"><div class="wrap">
-      <div class="sh"><div><span class="eyebrow">Start here</span><h2>Find your MLA in three steps</h2></div></div>
-      <ol class="steps"><li><b>Pick your constituency</b><p>Use the map or the list below. If you are not sure which one you live in, the Election Commission's voter portal shows it.</p></li>
-        <li><b>Read the tabs</b><p>Each profile has Overview, Development, Legislative, Finances, Corporate, Issues, Opposition and Evidence tabs.</p></li>
-        <li><b>Check the original</b><p>Press the numbered note or the Open button beside any figure to see the reference. Decide for yourself.</p></li></ol>
-      <p class="mid"><a class="btn pri" href="#/explore">Explore Constituencies</a></p></div></section>`;
-  }
 
   const thumb = (ac, s) => { const ph = ((window.GN_PHOTOS || {}).photos || {})[ac]; return ph ? `<img class="thumb" src="${esc(ph.file)}" alt="" loading="lazy" style="width:${s}px;height:${Math.round(s * 1.2)}px">` : ""; };
   const rowBtn = (d, on) => `<button data-ac="${d.ac_no}" class="${on ? "on" : ""}"><i class="dot" style="background:${PCOL[partyOf(d.ac_no) || "?"]}"></i>${thumb(d.ac_no, 30)}<span><b style="font-family:var(--serif);color:var(--navy)">${esc(d.ac)}</b><small>${esc(d.mla)}${roleOf(d) ? " · " + roleOf(d) : ""}</small></span>${PROFILED[d.ac_no] ? `<span class="chip c-prim" style="margin-left:auto">full profile</span>` : `<span class="no">AC ${d.ac_no}</span>`}</button>`;
@@ -434,7 +374,7 @@
     };
     box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
   }
-  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=162").then((r) => r.json()).catch(() => ({})));
+  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=160").then((r) => r.json()).catch(() => ({})));
   function corpIssueCard(ac) {
     const p = PROFILED[ac], o = AFFO()[ac]; let names = [], flagged = [];
     if (p && p.corporate) { names = [...new Set(p.corporate.entries.map((e) => e.name))]; flagged = [...new Set(p.corporate.entries.filter((e) => SECT_RANK[e.sector]).map((e) => e.name + " (" + e.sector.toLowerCase() + ")"))]; }
@@ -456,7 +396,7 @@
         ${sec("Works and positions reported", "work", "Headlines of work, announcements or positions linked to the MLA or the constituency. Announcements are not completions.")}${sec("Criticism reported", "critic", "Headlines of opponents, residents or rivals criticising the government or the MLA. Allegations and statements, not findings.")}`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading the issue timeline…</p></div>`;
   }
-  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=162").then((r) => r.json()).catch(() => null));
+  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=160").then((r) => r.json()).catch(() => null));
   function xPanel(filterAc) {
     const id = "xp" + (filterAc || "all"); AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const X = await xAcc(); if (!X) { box.innerHTML = ""; return; }
       const row = (n, sub, h, src, url) => `<div class="proj"><b>${esc(n)}</b>${sub ? " · " + esc(sub) : ""}<br>${h ? `<a href="https://x.com/${esc(h)}" target="_blank" rel="noopener noreferrer">@${esc(h)} on X ↗</a>` : `<span class="chip">Handle not confirmed</span>`} <small>· ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(src)}</a>` : esc(src)}</small></div>`;
@@ -493,7 +433,7 @@
       box.innerHTML = (crit.length || open.length) ? `<h3 style="margin:0 0 4px">Opposition reported</h3><p class="sub" style="margin:0 0 10px">What opponents, residents and rival parties have said, and problems still reported open, from news headlines (newest first). Statements are allegations or opinions, not findings; the MLA's replies are not collected here unless a headline carries them. Headlines only.</p>${crit.length ? `<h4 style="margin:14px 0 6px">Opposition statements and criticism</h4><div class="plist">${crit.map(blk).join("")}</div>` : `<p class="sub">No opposition statements about this MLA found in the headlines collected so far.</p>`}${open.length ? `<h4 style="margin:18px 0 6px">Problems still reported open</h4><div class="plist">${open.map(blk).join("")}</div>` : ""}` : `<div class="empty">No opposition statements found in the headlines collected so far. This is not evidence that there is none; this constituency's news has not been fully researched.</div>`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading…</p></div>`;
   }
-  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=162").then((r) => r.json()).catch(() => ({})));
+  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=160").then((r) => r.json()).catch(() => ({})));
   const dayFmt = (d) => (d ? fdate(d) : "date not stated");
   const DEVTP = ["Roads & transport", "Water & sanitation", "Health", "Power & energy", "Land & housing", "Agriculture & fisheries", "Education & skills", "Mining & environment"];
   function devQuestions(only) {
@@ -883,7 +823,7 @@
   pages.corporate = () => stub("Corporate interests", "Firms, companies and shareholdings that the researched MLAs declared in their 2022 election affidavits. Company-registry (MCA) data is not included.", `
     <div class="ins">${insCard(String(D.constituencies.reduce((s, c) => s + ((c.corporate || { entries: [] }).entries.length), 0) + Object.values(AFFO()).reduce((s, o) => s + new Set([...Object.keys(o.shares), ...Object.keys(o.loan_lenders.self), ...Object.keys(o.loan_lenders.spouse), ...(o.extra_entities || []).map((e) => e.name)]).size, 0)), "declared business interests across the researched MLAs.", "")}${insCard("0", "government contracts declared by any of them.", "")}</div>
     ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)} · ${esc(strip(c.mla))}</h3>${corpBlock(c)}`).join("")}${Object.keys(AFFO()).map((ac) => `<h3 style="margin:22px 0 10px">${esc(dirBy[ac].ac)} · ${esc(strip(dirBy[ac].mla))}</h3>${affCorporate(+ac)}`).join("")}`);
-  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=162").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
+  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=160").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
   function newsIndex() {
     AFTER.push(async () => { const box = document.getElementById("nfx"); if (!box) return; const F = await newsFeed(), it = F.items, inp = box.querySelector("input"), ac = box.querySelector("[data-ac]"), yr = box.querySelector("[data-yr]"), list = box.querySelector(".nlist"), cnt = box.querySelector(".ncount"), more = box.querySelector("button.more"); let shown = 50; const cnts = {}; it.forEach((x) => x.acs.forEach((c) => (cnts[c] = (cnts[c] || 0) + 1))); ac.innerHTML = `<option value="">All constituencies</option>` + Object.keys(cnts).map(Number).sort((p, q) => cnts[q] - cnts[p]).map((c) => `<option value="${c}">${esc((dirBy[c] || {}).ac || c)} (${cnts[c]})</option>`).join("");
       const draw = () => { const t = inp.value.toLowerCase(), m = it.filter((x) => (!ac.value || x.acs.includes(+ac.value)) && (!yr.value || x.d.startsWith(yr.value)) && (!t || (x.t + " " + x.s).toLowerCase().includes(t))); cnt.textContent = m.length + " of " + it.length + " headlines";
@@ -910,7 +850,7 @@
     <h3>4. Allegations are not findings</h3><p>A pending case or FIR declared in an affidavit, a news headline, an opponent's statement, a company directorship, or a matching name is <b>not</b> evidence that anyone did anything wrong, and is not a finding of guilt. Every person is presumed innocent unless and until a court of law decides otherwise. Where a case is shown, the site shows only what the sworn affidavit itself states (court, sections, stage), and a later outcome may not be shown. A "name match" in a company registry does not establish that two people are the same or related.</p>
     <h3>5. Figures read by AI, and news</h3><p>Figures taken from scanned affidavits were read from page images by an AI model. They are labelled as such, have not been checked by a person unless stated, and may contain errors. News items are headlines as published by the outlet, grouped by topic; the articles are not summarised or verified, and an announcement is not a completion. Whether a project is the credit or responsibility of any individual is not established by a headline.</p>
     <h3>6. Privacy</h3><p>The site does not republish home addresses, phone numbers, e-mail addresses, bank or account numbers, tax or identity numbers, or vehicle registrations, and it does not name minors. Private spouses, relatives and individual lenders are not named; relatives are named only where they themselves hold public office. If you believe something private has been published, tell us (section 7) and we will remove it.</p>
-    <h3>7. Corrections, right of reply and removal</h3><p>If you find an error, if you are named and wish to respond, or if you ask for removal of private information, please <a href="https://github.com/vighneshn2008/goaneeti/issues/new?template=correction.yml" target="_blank" rel="noopener">open a correction request</a> (a public form on GitHub; a free GitHub account is needed, and what you write there is public) giving the page, the statement, and a link to a better reference. We aim to review requests promptly, to correct or remove verified errors, and, where a person replies, to publish the reply beside the statement. Corrections create a new version of a claim and the history is kept (<a href="#/evidence">Evidence explorer</a>). For a legal notice, include it in the request or in the repository's issue tracker, naming the specific statement complained of.</p>
+    <h3>7. Corrections, right of reply and removal</h3><p>If you find an error, if you are named and wish to respond, or if you ask for removal of private information, please <a href="https://github.com/vighneshn2008/goaneeti/issues/new" target="_blank" rel="noopener">open a correction request</a> giving the page, the statement, and a link to a better reference. We aim to review requests promptly, to correct or remove verified errors, and, where a person replies, to publish the reply beside the statement. Corrections create a new version of a claim and the history is kept (<a href="#/evidence">Evidence explorer</a>). For a legal notice, include it in the request or in the repository's issue tracker, naming the specific statement complained of.</p>
     <h3>8. Third-party content and links</h3><p>Documents, headlines, photographs and maps belong to their publishers (including the Goa Legislative Assembly, the Election Commission of India, news outlets, Wikipedia contributors and OpenStreetMap contributors) and are linked or briefly quoted for identification and public-interest reference only. We do not control and are not responsible for external sites. The compiled dataset is offered under CC BY 4.0 and the code under the MIT licence (see the repository), subject to the rights of those publishers.</p>
     <h3>9. Using the site</h3><p>You use this site at your own risk. By continuing past the notice shown on first visit you confirm that you have read and accept these terms. We may change them and the content at any time; the date above shows the latest update. These terms are governed by the laws of India.</p>
     <p class="sub">This notice is a good-faith plain-language statement. It is not a substitute for advice from a qualified lawyer.</p>
@@ -972,6 +912,6 @@
   async function heroPhoto() { try { const j = await fetch("assets/hero.json").then((r) => { if (!r.ok) throw 0; return r.json(); }); const h = $("#hero"); h.classList.add("photo"); h.style.backgroundImage = `url(${j.file})`; $("#credit").innerHTML = `Photo: ${esc(j.title)} · ${esc(j.credit)} · <a style="color:#fff" href="${esc(j.license_url)}">${esc(j.license)}</a> · <a style="color:#fff" href="${esc(j.url)}">Wikimedia Commons</a>`; } catch (e) { $("#credit").textContent = "Hero photograph: a licensed, attributed Goa photograph can be added at assets/hero.json."; } }
   $("#sform").onsubmit = (e) => { e.preventDefault(); const v = $("#gq").value.trim(); if (v) location.hash = "#/search?q=" + encodeURIComponent(v); };
   $("#burger").onclick = () => $("#links").classList.toggle("open");
-  (async () => { try { const j = await fetch("news_outlets.json?v=162").then((r) => r.json()); const el = $("#outlets"); if (!el || !j.outlets) return; const o = j.outlets.filter((x) => !/^(MSN|Indiatimes|India)$/.test(x.name)).slice(0, 9); el.innerHTML = "<b>References:</b> Goa Assembly and Election Commission records, plus headlines from " + o.map((x) => esc(x.name) + (x.youtube ? " (YouTube channel)" : "")).join(", ") + " and others."; } catch (e) {} })();
+  (async () => { try { const j = await fetch("news_outlets.json?v=160").then((r) => r.json()); const el = $("#outlets"); if (!el || !j.outlets) return; const o = j.outlets.filter((x) => !/^(MSN|Indiatimes|India)$/.test(x.name)).slice(0, 9); el.innerHTML = "<b>References:</b> Goa Assembly and Election Commission records, plus headlines from " + o.map((x) => esc(x.name) + (x.youtube ? " (YouTube channel)" : "")).join(", ") + " and others."; } catch (e) {} })();
   window.addEventListener("hashchange", route); route();
 })();
