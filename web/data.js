@@ -3065,7 +3065,7 @@ window.GN_DATA = {
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "a884dfb45aa3453f2e9bc2446457eb212802ded97433c2b69058985bce2e4667",
+   "content_hash": "33c9a73afc6c126d6e1e14e0a0a5d1415de9d046f470e23b5ce3c4f71f219907",
    "archive": "archive/eassembly/laq_owner_245.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=245, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=245",
@@ -3166,6 +3166,54 @@ window.GN_DATA = {
    "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
    "locator": "Director search results; LLP page",
    "reliability": "Third-party aggregator of Ministry of Corporate Affairs data. The director's own page returned a server error, so roles and dates were not read, except for the LLP page. Identification as the MLA rests on the shared director number and the Goa state corporations, not on a document.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-TAWADKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Canacona, 2022 (portal id 3154; uploaded 27 Jan 2022)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T09:43:44Z",
+   "published": "2022-01-27",
+   "content_hash": "aec13f688e7571e09f1cc8bbcf5f95745b2d8a5e2ce2f83a5be86537b05db5f7",
+   "archive": "archive/eci_affidavits/tawadkar_2022_a3154.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-TAWADKAR": {
+   "title": "Ramesh Tawadkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ramesh_Tawadkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T09:44:17Z",
+   "published": null,
+   "content_hash": "fae1576d251bac2711b59d658b393655f58dbbd71982dbd632df2934f0ea1563",
+   "archive": "archive/corp/wiki_tawadkar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and article text",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-TAWADKAR": {
+   "title": "ZaubaCorp company page: Radiance Agro Private Limited",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/RADIANCE-AGRO-PRIVATE-LIMITED-U01407GA2015PTC007778",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T09:46:18Z",
+   "published": null,
+   "content_hash": "5ac91371628971137e66d788c203680e0d935a84c99662fc593722a0c36e6d17",
+   "archive": "archive/corp/zauba_canacona.txt",
+   "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved, email and address omitted",
+   "locator": "Company information; directors table; other directorships",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a name match is not proof of identity and the official MCA portal was not used.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
   }
@@ -18211,103 +18259,103 @@ window.GN_DATA = {
     "electors": 28994
    },
    "own_questions": {
-    "total": 1087,
+    "total": 1222,
     "by_year": {
      "2022": 121,
      "2023": 283,
      "2024": 305,
      "2025": 351,
-     "2026": 27
+     "2026": 162
     },
     "topics": {
-     "Other": 470,
-     "Jobs & welfare": 97,
-     "Education & skills": 94,
-     "Tourism, sports & culture": 88,
-     "Mining & environment": 74,
-     "Land & housing": 59,
-     "Law, police & courts": 48,
-     "Water & sanitation": 47,
-     "Roads & transport": 46,
-     "Health": 25,
-     "Power & energy": 21,
-     "Agriculture & fisheries": 18
+     "Other": 515,
+     "Tourism, sports & culture": 112,
+     "Jobs & welfare": 108,
+     "Education & skills": 106,
+     "Mining & environment": 81,
+     "Land & housing": 65,
+     "Law, police & courts": 56,
+     "Roads & transport": 54,
+     "Water & sanitation": 52,
+     "Health": 29,
+     "Power & energy": 23,
+     "Agriculture & fisheries": 21
     },
     "recent": [
      {
-      "date": "2026-02-11",
-      "no": "038",
-      "title": "Construction Of Cricket Stadium In Loutolim"
+      "date": "2026-11-25",
+      "no": "054",
+      "title": "Financial Position Of Funds Available For Development"
      },
      {
-      "date": "2026-02-11",
-      "no": "037",
-      "title": "Waste Management By Panchayats"
+      "date": "2026-11-25",
+      "no": "053",
+      "title": "Fees Paid For Lawyers And Legal Expenses For Mhadei Case"
      },
      {
-      "date": "2026-02-11",
-      "no": "036",
-      "title": "Gst Collections In The State"
+      "date": "2026-11-25",
+      "no": "052",
+      "title": "Transportation Or Sale Or Import/Export Of Liquor/Alcohol"
      },
      {
-      "date": "2026-02-11",
-      "no": "035",
-      "title": "Vat And Excise Collection"
+      "date": "2026-11-25",
+      "no": "051",
+      "title": "Pr Agencies Appointed By The Tourism Department"
      },
      {
-      "date": "2026-02-11",
-      "no": "034",
-      "title": "Idc Revenue Collection"
+      "date": "2026-11-25",
+      "no": "050",
+      "title": "Event Promotion, Roadshows And Tourism Fairs"
      },
      {
-      "date": "2026-02-11",
-      "no": "033",
-      "title": "Compensation On Account Of Gst To Goa"
+      "date": "2026-11-25",
+      "no": "049",
+      "title": "Zone Conversions Under The Town And Country Planning Act In Goa"
      },
      {
-      "date": "2026-02-11",
-      "no": "032",
-      "title": "Mining Dumps Auctioned In The State"
+      "date": "2026-11-25",
+      "no": "048",
+      "title": "Goa Ujwala Yojna Scheme"
      },
      {
-      "date": "2026-02-11",
-      "no": "031",
-      "title": "Rule Mandating Scrapping Of Commercial Vehicles"
+      "date": "2026-11-25",
+      "no": "047",
+      "title": "Deposit Refund Scheme"
      },
      {
-      "date": "2026-02-11",
-      "no": "030",
-      "title": "Department-Wise Budget Performance And Administrative Status"
+      "date": "2026-11-25",
+      "no": "046",
+      "title": "Goa Staff Selection Commission"
      },
      {
-      "date": "2026-02-11",
-      "no": "029",
-      "title": "Budget Allocation Made To The Department"
+      "date": "2026-11-25",
+      "no": "045",
+      "title": "Waste Management Machines And Equipments"
      },
      {
-      "date": "2026-02-11",
-      "no": "028",
-      "title": "Budget Allocation For Public Works Department"
+      "date": "2026-11-25",
+      "no": "044",
+      "title": "Panchayat-Wise Details Of The Cases/Files Approved By The Bdo"
      },
      {
-      "date": "2026-02-11",
-      "no": "027",
-      "title": "Events Hoisted By The Government Of Goa Or Government Corporations/Government Entities"
+      "date": "2026-11-25",
+      "no": "043",
+      "title": "Transfer Of Police Personnel"
      },
      {
-      "date": "2026-02-11",
-      "no": "026",
-      "title": "Cases Of Religious Conversions"
-     },
-     {
-      "date": "2026-02-11",
-      "no": "025",
-      "title": "Proposals Received For Works In Aldona Constituency"
-     },
-     {
-      "date": "2026-02-10",
+      "date": "2026-11-25",
       "no": "042",
-      "title": "The Number Of Events Organized And Sponsored By The Government Of Goa"
+      "title": "Home Guards"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "041",
+      "title": "Government Servant To Participating In Donation Coupon Draw/Lotteries"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "040",
+      "title": "Recruitment To Various  Group 'C' Posts"
      }
     ],
     "claim_id": "CLM-10-laq-tabled",
@@ -19090,6 +19138,515 @@ window.GN_DATA = {
         "info": [
          "Listed as a director from 1 Jun 2015 (additional director 1 Jun 2015 to 30 Dec 2016).",
          "No other company listed."
+        ],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 4
+     }
+    ]
+   }
+  },
+  "40": {
+   "ac": 40,
+   "candidate": "Ramesh Tawadkar",
+   "source": "SRC-ECI-AFF-TAWADKAR",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "One declared (Annexure X): an agitation-related case with charges framed",
+     "claim_id": "CLM-40-aff-cases-pending",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-40-aff-cases-convicted",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession (self; spouse)",
+     "value": "Agriculturist; salaried employee",
+     "claim_id": "CLM-40-aff-profession",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax returns (candidate)",
+     "value": "FY 2016-17 Rs 1,81,650; 2017-18 Rs 4,97,260; 2018-19 Rs 6,76,450; 2019-20 Rs 7,64,800; 2020-21 Rs 8,13,800",
+     "claim_id": "CLM-40-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax returns (spouse)",
+     "value": "FY 2016-17 Rs 5,70,810; 2017-18 Rs 7,43,560; 2018-19 Rs 7,48,030; 2019-20 Rs 8,56,320; 2020-21 Rs 9,29,984",
+     "claim_id": "CLM-40-aff-income-spouse",
+     "page": 2,
+     "who": "Spouse"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets, gross total (candidate)",
+     "value": "Rs 23,73,667",
+     "claim_id": "CLM-40-aff-movable-self",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets, gross total (spouse)",
+     "value": "Rs 33,34,658",
+     "claim_id": "CLM-40-aff-movable-spouse",
+     "page": 5,
+     "who": "Spouse"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets, current market value (candidate)",
+     "value": "Rs 53,85,150 (agricultural land, a residential flat and a house, held part ancestral and part jointly with the spouse); the abstract on page 11 prints Rs 48,10,250 for immovable assets",
+     "claim_id": "CLM-40-aff-immovable-self",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets, current market value (spouse)",
+     "value": "Rs 53,85,150 (the same properties, shared 50:50 as declared)",
+     "claim_id": "CLM-40-aff-immovable-spouse",
+     "page": 8,
+     "who": "Spouse"
+    },
+    {
+     "key": "liab-self",
+     "label": "Grand total of liabilities (candidate)",
+     "value": "Rs 32,01,496",
+     "claim_id": "CLM-40-aff-liab-self",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Grand total of liabilities (spouse)",
+     "value": "Rs 8,72,700",
+     "claim_id": "CLM-40-aff-liab-spouse",
+     "page": 8,
+     "who": "Spouse"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank and institutional loans (candidate; spouse)",
+     "value": "Candidate Rs 25,19,496: two urban co-operative credit societies (personal loans Rs 15,80,840 and Rs 7,78,656) and a State Bank crop loan (Rs 1,60,000). Spouse Rs 8,72,700: a school-complex co-operative credit society",
+     "claim_id": "CLM-40-aff-bank-loan",
+     "page": 18,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Unsecured loans (candidate)",
+     "value": "Nil",
+     "claim_id": "CLM-40-aff-loans-self",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Unsecured loans (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-40-aff-loans-spouse",
+     "page": 8,
+     "who": "Spouse"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liability (candidate)",
+     "value": "Rs 6,82,000: a housing loan, Secretariat Porvorim",
+     "claim_id": "CLM-40-aff-other-liab",
+     "page": 18,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Investments in shares and funds (candidate)",
+     "value": "Annexure II: shares Rs 1,50,100 (Radiance Agro Pvt Ltd Rs 50,000; three co-operative credit societies Rs 1,00,100); spouse's shares Rs 80,000 in two co-operative societies. Insurance policies (premium paid) Rs 1,94,810 (candidate) and Rs 25,30,466 (spouse)",
+     "claim_id": "CLM-40-aff-other-assets",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Loans or advances given to others (debtors)",
+     "value": "Rs 13,00,000 to Adyagelo Radiance Agro Private Limited (Annexure V)",
+     "claim_id": "CLM-40-aff-debtors",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Contracts with government or public companies",
+     "value": "None for the candidate, spouse or dependents",
+     "claim_id": "CLM-40-aff-contracts",
+     "page": 10,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 7758817,
+    "spouse_assets": 8719808,
+    "self_liab": 3201496,
+    "spouse_liab": 872700,
+    "movable_self": 2373667,
+    "immovable_self": 5385150
+   },
+   "income": {
+    "self": {
+     "2016-17": 181650,
+     "2017-18": 497260,
+     "2018-19": 676450,
+     "2019-20": 764800,
+     "2020-21": 813800
+    },
+    "spouse": {
+     "2016-17": 570810,
+     "2017-18": 743560,
+     "2018-19": 748030,
+     "2019-20": 856320,
+     "2020-21": 929984
+    }
+   },
+   "notes": [
+    "Declared assets are as at 31 March 2021 and are the candidate's own statement; they are not checked against any registry.",
+    "The immovable total is printed as Rs 53,85,150 on page 8 and as Rs 48,10,250 in the abstract on page 11; the page 8 figure is used here.",
+    "Bank balances are as at 15 Jan 2022, shares as at 31 Dec 2021 and loans as at 31 Dec 2021, as stated in the annexures.",
+    "The two dependants' movable assets (Rs 1,62,330 and Rs 1,60,452) are not shown by name."
+   ],
+   "loan_lenders": {
+    "self": {
+     "VPK Urban Co-op Credit Society": 1580840,
+     "Samruddhi Urban Co-op Credit Society": 778656,
+     "State Bank of India (crop loan)": 160000
+    },
+    "spouse": {
+     "Madgao School Complex Co-op Credit Society": 872700
+    }
+   },
+   "shares": {
+    "Radiance Agro Pvt Ltd": 50000
+   },
+   "cases_count": 1,
+   "cases_text": "One pending case is declared (item 5, pages 3 and 19): Criminal Misc. Application 198/2016, sections of the IPC (435, 188, 332, 324, 143, 147, 148, 341 read with 149) and sections 3 and 4 of the Prevention of Damage to Public Property Act, described as an agitation demanding reservation for the Scheduled Tribes; charges were framed (25 May 2011 as printed). No conviction is declared. A declared case is an allegation, not a finding.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Annexure IX (p. 18)",
+   "case_types": [
+    "Unlawful assembly, hurt and damage to public property during an agitation (charges framed 2011)"
+   ],
+   "extra_entities": [
+    {
+     "name": "Radiance Agro Pvt. Ltd.",
+     "kind": "Shares of Rs 50,000 (Annexure II)",
+     "who": "Candidate",
+     "key": "other-assets",
+     "val": "Rs 50,000",
+     "claim_id": "CLM-40-aff-other-assets",
+     "page": 13
+    },
+    {
+     "name": "Adyagelo Radiance Agro Pvt. Ltd.",
+     "kind": "Advance of Rs 13 lakh given (Annexure V)",
+     "who": "Candidate",
+     "key": "debtors",
+     "val": "Rs 13 lakh",
+     "claim_id": "CLM-40-aff-debtors",
+     "page": 15
+    }
+   ],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2005",
+      "party": "BJP",
+      "event": "First elected to the Goa Assembly at a 2005 by-poll from Poinguinim; Wikipedia lists him as a Bharatiya Janata Party member (its categories also place him among Maharashtrawadi Gomantak Party politicians, without dates)",
+      "claim_id": "CLM-40-party-early",
+      "sources": [
+       "SRC-WIKI-TAWADKAR"
+      ],
+      "note": "Wikipedia only; the page gives no date or reason for any MGP link."
+     },
+     {
+      "date": "2012",
+      "party": "BJP",
+      "event": "Won Canacona in 2012 and served as Cabinet Minister for Agriculture and Animal Husbandry in the BJP government (2012 to 2017)",
+      "claim_id": "CLM-40-party-min12",
+      "sources": [
+       "SRC-WIKI-TAWADKAR"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Canacona on a BJP ticket in the 2022 election",
+      "claim_id": "CLM-40-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-TAWADKAR"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-03-29",
+      "party": "BJP",
+      "event": "Elected Speaker of the Goa Legislative Assembly (29 Mar 2022); term ended 21 Aug 2025",
+      "claim_id": "CLM-40-party-spk",
+      "sources": [
+       "SRC-WIKI-TAWADKAR"
+      ],
+      "note": null
+     },
+     {
+      "date": "2025-08-22",
+      "party": "BJP",
+      "event": "Sworn in as Cabinet Minister for Art and Culture, Tribal Welfare, and Sports and Youth Affairs (22 Aug 2025)",
+      "claim_id": "CLM-40-party-min25",
+      "sources": [
+       "SRC-WIKI-TAWADKAR"
+      ],
+      "note": null
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate",
+    "detail": "B.A., CES College, Cuncolim, 1991; B.P.Ed., Shivaji University, Kolhapur, 1992",
+    "claim_id": "CLM-40-education",
+    "source": "SRC-ECI-AFF-TAWADKAR",
+    "page": 10
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Ramesh Tawadkar",
+      "party": "BJP",
+      "votes": 9063,
+      "pct": 31.11,
+      "electors": 34246,
+      "claim_id": "CLM-40-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Isidore Aleixinho Fernandes",
+      "party": "IND",
+      "votes": 6012,
+      "pct": 20.64,
+      "electors": 34246,
+      "claim_id": "CLM-40-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Janardhan Bhandari",
+      "party": "INC",
+      "votes": 5351,
+      "pct": 18.37,
+      "electors": 34246,
+      "claim_id": "CLM-40-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Vijay Pai Khot",
+      "party": "IND",
+      "votes": 4791,
+      "pct": 16.45,
+      "electors": 34246,
+      "claim_id": "CLM-40-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Prashant Suresh Pagi",
+      "party": "RVLTGONP",
+      "votes": 1599,
+      "pct": 5.49,
+      "electors": 34246,
+      "claim_id": "CLM-40-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Mahadev Dessai",
+      "party": "AITC",
+      "votes": 1066,
+      "pct": 3.66,
+      "electors": 34246,
+      "claim_id": "CLM-40-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Anoop Balkrishna Kudtarkar",
+      "party": "AAAP",
+      "votes": 835,
+      "pct": 2.87,
+      "electors": 34246,
+      "claim_id": "CLM-40-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 296,
+      "pct": 1.02,
+      "electors": 34246,
+      "claim_id": "CLM-40-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Kanay Pagi",
+      "party": "IND",
+      "votes": 119,
+      "pct": 0.41,
+      "electors": 34246,
+      "claim_id": "CLM-40-cand-9"
+     }
+    ],
+    "margin": 3051,
+    "margin_claim": "CLM-40-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 34246
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Researched",
+     "No questions are recorded under this member in the 8th Assembly archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Researched",
+     "ZaubaCorp pages read for the declared private company and its directors; co-operative societies are not MCA companies. MCA portal not used."
+    ]
+   ],
+   "questions_note": "No question is recorded under him as a member in the 8th Assembly archive: he was Speaker from 29 Mar 2022 to 21 Aug 2025 and has been a minister since. Questions put to his departments since Aug 2025 have not been collected.",
+   "registry": [
+    {
+     "entity": "Radiance Agro Pvt. Ltd. (and Adyagelo Radiance Agro Pvt. Ltd., the advance's recipient)",
+     "result": "Listed: active private company, ROC Goa, incorporated 2015; he is named among its directors (name and father's-name match)",
+     "claim_id": "CLM-40-corp-registry",
+     "source": "SRC-ZAUBA-TAWADKAR"
+    }
+   ],
+   "registry_note": "Company-registry check (ZaubaCorp pages opened in the browser pane; MCA portal not used): the declared shareholding and the Rs 13 lakh advance relate to a Goa company, Radiance Agro Pvt Ltd, of which he is listed as a director. The co-operative credit societies named in the affidavit are not MCA companies and were not searched. Name match only.",
+   "registry_graph": {
+    "source": "SRC-ZAUBA-TAWADKAR",
+    "claim_id": "CLM-40-corp-registry",
+    "root": [
+     {
+      "t": "Radiance Agro Pvt. Ltd.",
+      "s": "Active · Goa registrar",
+      "k": "co",
+      "info": [
+       "Private company, registrar of companies Goa, incorporated 16 Dec 2015, status Active.",
+       "Declared in the 2022 affidavit: shares of Rs 50,000 and an advance of Rs 13 lakh to 'Adyagelo Radiance Agro Pvt. Ltd.'."
+      ],
+      "kids": [
+       {
+        "t": "Ramesh Bombo Tawadkar",
+        "s": "Director since 2015",
+        "k": "mla",
+        "info": [
+         "Listed as a director since 16 Dec 2015.",
+         "Shown as the MLA by name and father's-name match only."
+        ],
+        "kids": [
+         {
+          "t": "Mallikarjun Multifruits Processing",
+          "s": "Director from 2021",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Shree Balaram Charitable Foundation",
+          "s": "Director from 2023",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 4
+       },
+       {
+        "t": "Janu Tawadkar",
+        "s": "Director since 2021",
+        "k": "pe",
+        "info": [
+         "Listed as a director from 15 Jan 2021. Name match only; being listed together is not evidence of any wrongdoing or relationship."
+        ],
+        "kids": [],
+        "cap": 4
+       },
+       {
+        "t": "Bhanudas Laximan Khutkar",
+        "s": "Past director, to 2021",
+        "k": "pe",
+        "info": [
+         "Ceased on 16 Jan 2021."
         ],
         "kids": [],
         "cap": 4

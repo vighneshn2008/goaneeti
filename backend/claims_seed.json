@@ -1748,7 +1748,7 @@
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "a884dfb45aa3453f2e9bc2446457eb212802ded97433c2b69058985bce2e4667",
+   "content_hash": "33c9a73afc6c126d6e1e14e0a0a5d1415de9d046f470e23b5ce3c4f71f219907",
    "archive": "archive/eassembly/laq_owner_245.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=245, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=245",
@@ -1849,6 +1849,54 @@
    "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
    "locator": "Director search results; LLP page",
    "reliability": "Third-party aggregator of Ministry of Corporate Affairs data. The director's own page returned a server error, so roles and dates were not read, except for the LLP page. Identification as the MLA rests on the shared director number and the Goa state corporations, not on a document.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-TAWADKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Canacona, 2022 (portal id 3154; uploaded 27 Jan 2022)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T09:43:44Z",
+   "published": "2022-01-27",
+   "content_hash": "aec13f688e7571e09f1cc8bbcf5f95745b2d8a5e2ce2f83a5be86537b05db5f7",
+   "archive": "archive/eci_affidavits/tawadkar_2022_a3154.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-TAWADKAR": {
+   "title": "Ramesh Tawadkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ramesh_Tawadkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T09:44:17Z",
+   "published": null,
+   "content_hash": "fae1576d251bac2711b59d658b393655f58dbbd71982dbd632df2934f0ea1563",
+   "archive": "archive/corp/wiki_tawadkar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and article text",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-TAWADKAR": {
+   "title": "ZaubaCorp company page: Radiance Agro Private Limited",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/RADIANCE-AGRO-PRIVATE-LIMITED-U01407GA2015PTC007778",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T09:46:18Z",
+   "published": null,
+   "content_hash": "5ac91371628971137e66d788c203680e0d935a84c99662fc593722a0c36e6d17",
+   "archive": "archive/corp/zauba_canacona.txt",
+   "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved, email and address omitted",
+   "locator": "Company information; directors table; other directorships",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a name match is not proof of identity and the official MCA portal was not used.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
   }
@@ -9552,7 +9600,7 @@
    "entity_type": "constituency_mla",
    "entity_id": "AC10",
    "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
-   "original_value": 1087,
+   "original_value": 1222,
    "sources": [
     "SRC-EAS-LAQ-10"
    ],
@@ -10192,6 +10240,621 @@
    "valid_from": null,
    "alternatives": null,
    "note": "Name match on the full name; company pages for these three were not read. Being listed as a director is not a finding about anyone.",
+   "claim_description": "Result of a public company-data lookup",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "One declared (Annexure X): an agitation-related case with charges framed",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Pending criminal case declared: Criminal Misc. Application 198/2016; sections 435, 188, 332, 324, 143, 147, 148, 341 r/w 149 IPC and sections 3 and 4 PDPP Act; brief description: agitation demanding reservation for the ST (Scheduled Tribe); charges framed: yes, 25.05.2011",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Cases of conviction: NIL (item 6)",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Profession (self; spouse)",
+   "original_value": "Agriculturist; salaried employee",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Details of profession: (a) Self - AGRICULTURIST; (b) Spouse - SALARIED EMPLOYEE; income of self from pension",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Income shown in tax returns (candidate)",
+   "original_value": "FY 2016-17 Rs 1,81,650; 2017-18 Rs 4,97,260; 2018-19 Rs 6,76,450; 2019-20 Rs 7,64,800; 2020-21 Rs 8,13,800",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Self - Ramesh Tawadkar: FY 2020-21 813,800; FY 2019-20 764,800; FY 2018-19 676,450; FY 2017-18 497,260; FY 2016-17 181,650",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Income shown in tax returns (spouse)",
+   "original_value": "FY 2016-17 Rs 5,70,810; 2017-18 Rs 7,43,560; 2018-19 Rs 7,48,030; 2019-20 Rs 8,56,320; 2020-21 Rs 9,29,984",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse: FY 2020-21 929,984; FY 2019-20 856,320; FY 2018-19 748,030; FY 2017-18 743,560; FY 2016-17 570,810",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Movable assets, gross total (candidate)",
+   "original_value": "Rs 23,73,667",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Gross Total Value, Self: INR 2,373,667",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Movable assets, gross total (spouse)",
+   "original_value": "Rs 33,34,658",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Gross Total Value, Spouse: INR 3,334,658",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Immovable assets, current market value (candidate)",
+   "original_value": "Rs 53,85,150 (agricultural land, a residential flat and a house, held part ancestral and part jointly with the spouse); the abstract on page 11 prints Rs 48,10,250 for immovable assets",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total current market value of (i) to (v): INR 5,385,150 (Self)",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Immovable assets, current market value (spouse)",
+   "original_value": "Rs 53,85,150 (the same properties, shared 50:50 as declared)",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total current market value: INR 5,385,150 (Spouse)",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Grand total of liabilities (candidate)",
+   "original_value": "Rs 32,01,496",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Grand total of liabilities, Self: INR 3,201,496",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Grand total of liabilities (spouse)",
+   "original_value": "Rs 8,72,700",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Grand total of liabilities, Spouse: INR 872,700",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Bank and institutional loans (candidate; spouse)",
+   "original_value": "Candidate Rs 25,19,496: two urban co-operative credit societies (personal loans Rs 15,80,840 and Rs 7,78,656) and a State Bank crop loan (Rs 1,60,000). Spouse Rs 8,72,700: a school-complex co-operative credit society",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure IX: VPK Urban Co-op Credit Society personal loan 1,580,840; The Samruddhi Urban Co-op Society personal loan 778,656; State Bank of India Krishi loan 160,000; total 2,519,496. Spouse: Madgao School Complex Co-op Credit Society personal loan 872,700",
+   "page": "18",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Unsecured loans (candidate)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan or dues to any individuals/entity other than banks: NIL",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Unsecured loans (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan or dues to any individuals/entity other than banks: NIL (spouse)",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Other liability (candidate)",
+   "original_value": "Rs 6,82,000: a housing loan, Secretariat Porvorim",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Any other liability: INR 682,000; Annexure IX: Secretariat Porvorim, Housing Loan 682,000",
+   "page": "18",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Investments in shares and funds (candidate)",
+   "original_value": "Annexure II: shares Rs 1,50,100 (Radiance Agro Pvt Ltd Rs 50,000; three co-operative credit societies Rs 1,00,100); spouse's shares Rs 80,000 in two co-operative societies. Insurance policies (premium paid) Rs 1,94,810 (candidate) and Rs 25,30,466 (spouse)",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure II: Shares in Radiance Agro Private Limited 50,000; VPK Urban Co-op Credit Society 75,000; Samruddhi Urban Co-op Credit Society 25,100; total 150,100; spouse: Madgao School Complex 50,000, Sanjeevani Mahila 30,000; total 80,000",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Loans or advances given to others (debtors)",
+   "original_value": "Rs 13,00,000 to Adyagelo Radiance Agro Private Limited (Annexure V)",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure V: personal loans/advance given: Adyagelo Radiance Agro Private Limited 1,300,000",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Contracts with government or public companies",
+   "original_value": "None for the candidate, spouse or dependents",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) Contracts with appropriate Government and any public company: No (candidate, spouse, dependents, HUF, firms, private companies)",
+   "page": "10",
+   "excerpt_source": "SRC-ECI-AFF-TAWADKAR"
+  },
+  {
+   "claim_id": "CLM-40-party-early",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Party history: First elected to the Goa Assembly at a 2005 by-poll from Poi",
+   "original_value": "First elected to the Goa Assembly at a 2005 by-poll from Poinguinim; Wikipedia lists him as a Bharatiya Janata Party member (its categories also place him among Maharashtrawadi Gomantak Party politicians, without dates)",
+   "sources": [
+    "SRC-WIKI-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia only; the page gives no date or reason for any MGP link.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-party-min12",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Party history: Won Canacona in 2012 and served as Cabinet Minister for Agri",
+   "original_value": "Won Canacona in 2012 and served as Cabinet Minister for Agriculture and Animal Husbandry in the BJP government (2012 to 2017)",
+   "sources": [
+    "SRC-WIKI-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Party history: Won Canacona on a BJP ticket in the 2022 election",
+   "original_value": "Won Canacona on a BJP ticket in the 2022 election",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-party-spk",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Party history: Elected Speaker of the Goa Legislative Assembly (29 Mar 2022",
+   "original_value": "Elected Speaker of the Goa Legislative Assembly (29 Mar 2022); term ended 21 Aug 2025",
+   "sources": [
+    "SRC-WIKI-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-03-29",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-party-min25",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Party history: Sworn in as Cabinet Minister for Art and Culture, Tribal Wel",
+   "original_value": "Sworn in as Cabinet Minister for Art and Culture, Tribal Welfare, and Sports and Youth Affairs (22 Aug 2025)",
+   "sources": [
+    "SRC-WIKI-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2025-08-22",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate: B.A., CES College, Cuncolim, 1991; B.P.Ed., Shivaji University, Kolhapur, 1992",
+   "sources": [
+    "SRC-ECI-AFF-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Ramesh Tawadkar (BJP): 9063 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Isidore Aleixinho Fernandes (IND): 6012 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Janardhan Bhandari (INC): 5351 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Vijay Pai Khot (IND): 4791 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Prashant Suresh Pagi (RVLTGONP): 1599 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Mahadev Dessai (AITC): 1066 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Anoop Balkrishna Kudtarkar (AAAP): 835 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 296 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-cand-9",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Kanay Pagi (IND): 119 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "3051 votes (9063 minus 6012)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-corp-registry",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Company-registry check: Radiance Agro Pvt. Ltd. (declared in the affidavit)",
+   "original_value": "A company of this name is listed (CIN U01407GA2015PTC007778, private, ROC Goa, incorporated 16 Dec 2015, active). Its directors include Ramesh Bombo Tawadkar (from 2015; the affidavit gives the candidate's father's name as Bombo) and Janu Tawadkar (from 2021). The same director is also listed on Mallikarjun Multifruits Processing (from 2021) and Shree Balaram Charitable Foundation (from 2023).",
+   "sources": [
+    "SRC-ZAUBA-TAWADKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Matched on company name, state, and the candidate's name with his father's name; no document confirms it. Being listed as a director is not a finding about anyone, and a shared surname is not a stated relationship.",
    "claim_description": "Result of a public company-data lookup",
    "origin": "researcher_pipeline"
   }

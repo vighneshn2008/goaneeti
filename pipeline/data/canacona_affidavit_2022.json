@@ -1,0 +1,235 @@
+{
+ "_about": "Figures read from the text layer and scanned pages of the candidate's 2022 Form 26 affidavit (portal id 3154; uploaded 27 Jan 2022). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 40,
+ "ac": "Canacona",
+ "candidate": "Ramesh Tawadkar",
+ "party": "Bharatiya Janata Party",
+ "uploaded": "2022-01-27",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Canacona, 2022 (portal id 3154; uploaded 27 Jan 2022)",
+  "archive": "archive/eci_affidavits/tawadkar_2022_a3154.pdf",
+  "sha256": "aec13f688e7571e09f1cc8bbcf5f95745b2d8a5e2ce2f83a5be86537b05db5f7",
+  "pages": 19,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 1,
+ "cases_text": "One pending case is declared (item 5, pages 3 and 19): Criminal Misc. Application 198/2016, sections of the IPC (435, 188, 332, 324, 143, 147, 148, 341 read with 149) and sections 3 and 4 of the Prevention of Damage to Public Property Act, described as an agitation demanding reservation for the Scheduled Tribes; charges were framed (25 May 2011 as printed). No conviction is declared. A declared case is an allegation, not a finding.",
+ "case_types": [
+  "Unlawful assembly, hurt and damage to public property during an agitation (charges framed 2011)"
+ ],
+ "income": {
+  "self": {
+   "2016-17": 181650,
+   "2017-18": 497260,
+   "2018-19": 676450,
+   "2019-20": 764800,
+   "2020-21": 813800
+  },
+  "spouse": {
+   "2016-17": 570810,
+   "2017-18": 743560,
+   "2018-19": 748030,
+   "2019-20": 856320,
+   "2020-21": 929984
+  }
+ },
+ "totals": {
+  "self_assets": 7758817,
+  "spouse_assets": 8719808,
+  "self_liab": 3201496,
+  "spouse_liab": 872700,
+  "movable_self": 2373667,
+  "immovable_self": 5385150
+ },
+ "loan_lenders": {
+  "self": {
+   "VPK Urban Co-op Credit Society": 1580840,
+   "Samruddhi Urban Co-op Credit Society": 778656,
+   "State Bank of India (crop loan)": 160000
+  },
+  "spouse": {
+   "Madgao School Complex Co-op Credit Society": 872700
+  }
+ },
+ "shares": {
+  "Radiance Agro Pvt Ltd": 50000
+ },
+ "extra_entities": [
+  {
+   "name": "Radiance Agro Pvt. Ltd.",
+   "kind": "Shares of Rs 50,000 (Annexure II)",
+   "who": "Candidate",
+   "key": "other-assets",
+   "val": "Rs 50,000"
+  },
+  {
+   "name": "Adyagelo Radiance Agro Pvt. Ltd.",
+   "kind": "Advance of Rs 13 lakh given (Annexure V)",
+   "who": "Candidate",
+   "key": "debtors",
+   "val": "Rs 13 lakh"
+  }
+ ],
+ "notes": [
+  "Declared assets are as at 31 March 2021 and are the candidate's own statement; they are not checked against any registry.",
+  "The immovable total is printed as Rs 53,85,150 on page 8 and as Rs 48,10,250 in the abstract on page 11; the page 8 figure is used here.",
+  "Bank balances are as at 15 Jan 2022, shares as at 31 Dec 2021 and loans as at 31 Dec 2021, as stated in the annexures.",
+  "The two dependants' movable assets (Rs 1,62,330 and Rs 1,60,452) are not shown by name."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "One declared (Annexure X): an agitation-related case with charges framed",
+   "excerpt": "Pending criminal case declared: Criminal Misc. Application 198/2016; sections 435, 188, 332, 324, 143, 147, 148, 341 r/w 149 IPC and sections 3 and 4 PDPP Act; brief description: agitation demanding reservation for the ST (Scheduled Tribe); charges framed: yes, 25.05.2011",
+   "page": 19
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "Cases of conviction: NIL (item 6)",
+   "page": 4
+  },
+  {
+   "key": "profession",
+   "label": "Profession (self; spouse)",
+   "value": "Agriculturist; salaried employee",
+   "excerpt": "(9) Details of profession: (a) Self - AGRICULTURIST; (b) Spouse - SALARIED EMPLOYEE; income of self from pension",
+   "page": 9
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax returns (candidate)",
+   "value": "FY 2016-17 Rs 1,81,650; 2017-18 Rs 4,97,260; 2018-19 Rs 6,76,450; 2019-20 Rs 7,64,800; 2020-21 Rs 8,13,800",
+   "excerpt": "Self - Ramesh Tawadkar: FY 2020-21 813,800; FY 2019-20 764,800; FY 2018-19 676,450; FY 2017-18 497,260; FY 2016-17 181,650",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax returns (spouse)",
+   "value": "FY 2016-17 Rs 5,70,810; 2017-18 Rs 7,43,560; 2018-19 Rs 7,48,030; 2019-20 Rs 8,56,320; 2020-21 Rs 9,29,984",
+   "excerpt": "Spouse: FY 2020-21 929,984; FY 2019-20 856,320; FY 2018-19 748,030; FY 2017-18 743,560; FY 2016-17 570,810",
+   "page": 2,
+   "who": "Spouse"
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets, gross total (candidate)",
+   "value": "Rs 23,73,667",
+   "excerpt": "Gross Total Value, Self: INR 2,373,667",
+   "page": 5
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets, gross total (spouse)",
+   "value": "Rs 33,34,658",
+   "excerpt": "Gross Total Value, Spouse: INR 3,334,658",
+   "page": 5,
+   "who": "Spouse"
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets, current market value (candidate)",
+   "value": "Rs 53,85,150 (agricultural land, a residential flat and a house, held part ancestral and part jointly with the spouse); the abstract on page 11 prints Rs 48,10,250 for immovable assets",
+   "excerpt": "Total current market value of (i) to (v): INR 5,385,150 (Self)",
+   "page": 8
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets, current market value (spouse)",
+   "value": "Rs 53,85,150 (the same properties, shared 50:50 as declared)",
+   "excerpt": "Total current market value: INR 5,385,150 (Spouse)",
+   "page": 8,
+   "who": "Spouse"
+  },
+  {
+   "key": "liab-self",
+   "label": "Grand total of liabilities (candidate)",
+   "value": "Rs 32,01,496",
+   "excerpt": "Grand total of liabilities, Self: INR 3,201,496",
+   "page": 8
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Grand total of liabilities (spouse)",
+   "value": "Rs 8,72,700",
+   "excerpt": "Grand total of liabilities, Spouse: INR 872,700",
+   "page": 8,
+   "who": "Spouse"
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank and institutional loans (candidate; spouse)",
+   "value": "Candidate Rs 25,19,496: two urban co-operative credit societies (personal loans Rs 15,80,840 and Rs 7,78,656) and a State Bank crop loan (Rs 1,60,000). Spouse Rs 8,72,700: a school-complex co-operative credit society",
+   "excerpt": "Annexure IX: VPK Urban Co-op Credit Society personal loan 1,580,840; The Samruddhi Urban Co-op Society personal loan 778,656; State Bank of India Krishi loan 160,000; total 2,519,496. Spouse: Madgao School Complex Co-op Credit Society personal loan 872,700",
+   "page": 18
+  },
+  {
+   "key": "loans-self",
+   "label": "Unsecured loans (candidate)",
+   "value": "Nil",
+   "excerpt": "Loan or dues to any individuals/entity other than banks: NIL",
+   "page": 8
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Unsecured loans (spouse)",
+   "value": "Nil",
+   "excerpt": "Loan or dues to any individuals/entity other than banks: NIL (spouse)",
+   "page": 8,
+   "who": "Spouse"
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liability (candidate)",
+   "value": "Rs 6,82,000: a housing loan, Secretariat Porvorim",
+   "excerpt": "Any other liability: INR 682,000; Annexure IX: Secretariat Porvorim, Housing Loan 682,000",
+   "page": 18
+  },
+  {
+   "key": "other-assets",
+   "label": "Investments in shares and funds (candidate)",
+   "value": "Annexure II: shares Rs 1,50,100 (Radiance Agro Pvt Ltd Rs 50,000; three co-operative credit societies Rs 1,00,100); spouse's shares Rs 80,000 in two co-operative societies. Insurance policies (premium paid) Rs 1,94,810 (candidate) and Rs 25,30,466 (spouse)",
+   "excerpt": "Annexure II: Shares in Radiance Agro Private Limited 50,000; VPK Urban Co-op Credit Society 75,000; Samruddhi Urban Co-op Credit Society 25,100; total 150,100; spouse: Madgao School Complex 50,000, Sanjeevani Mahila 30,000; total 80,000",
+   "page": 13
+  },
+  {
+   "key": "debtors",
+   "label": "Loans or advances given to others (debtors)",
+   "value": "Rs 13,00,000 to Adyagelo Radiance Agro Private Limited (Annexure V)",
+   "excerpt": "Annexure V: personal loans/advance given: Adyagelo Radiance Agro Private Limited 1,300,000",
+   "page": 15
+  },
+  {
+   "key": "contracts",
+   "label": "Contracts with government or public companies",
+   "value": "None for the candidate, spouse or dependents",
+   "excerpt": "(9B) Contracts with appropriate Government and any public company: No (candidate, spouse, dependents, HUF, firms, private companies)",
+   "page": 10
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Annexure IX (p. 18)",
+ "education": {
+  "category": "Graduate",
+  "detail": "B.A., CES College, Cuncolim, 1991; B.P.Ed., Shivaji University, Kolhapur, 1992",
+  "page": 10
+ }
+}

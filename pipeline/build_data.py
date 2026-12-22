@@ -1109,6 +1109,7 @@ AFF_ONLY[10]["completeness"] = [r for r in AFF_ONLY[10].get("completeness", []) 
 _by[3]["corporate"]["registry_note"] = "A director search under the name Chandrakant Shetye (ZaubaCorp, 22 Dec 2026) returned 25 near-name records and none with exactly that name, so nothing is attributed to him."
 _by[16]["corporate"]["registry_note"] = "A director search under the full name Premendra Vishnu Shet (ZaubaCorp, 22 Dec 2026) returned 0 records; searches under a shorter spelling were not run."
 
+exec(compile(open(ROOT / "pipeline/light_profiles.py", encoding="utf8").read(), "light_profiles.py", "exec"))
 json.dump(dict(sources=SOURCES, claims=CLAIMS), open(ROOT / "backend/claims_seed.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
 PAYLOAD = dict(prs=PRS, legislature=LEG, events=EVENTS, directory=DIRECTORY, council=COUNCIL, built="2026-12-22", sources=SOURCES, constituencies=CONSTS, geometry=feats,
                completeness=COMPLETENESS, map_source="SRC-GEO-MARMA", affidavit_only=AFF_ONLY, dept_questions=DEPTQ)
