@@ -2,7 +2,11 @@
 Items are kept only if the headline or the feed's own snippet names the MLA or constituency. Headlines are not claims: nothing is summarised or read in full."""
 import json, re, pathlib
 R = pathlib.Path(__file__).resolve().parents[1]; N = R / "archive/newsfeed"
-KEY = {3: r"bicholim|chandrakant shetye|dr\.? shetye", 16: r"ma[yi]em|premendra shet", 17: r"sanquelim|pramod sawant"}
+D = json.loads((R / "web/data.js").read_text(encoding="utf8").split("=", 1)[1].strip().rstrip(";"))["directory"]
+BANNED = {"taleigao", "ponda"}
+def _nm(n): n = n.split("alias")[-1] if "alias" in n else n; return re.sub(r"^(shri|smt|dr|adv)\.?\s+", "", n.strip(), flags=re.I)
+KEY = {d["ac_no"]: re.escape(d["ac"].lower()) + "|" + re.escape(_nm(d["mla"]).lower()) for d in D if d["ac"].lower() not in BANNED}
+KEY[3] = r"bicholim|chandrakant shetye"; KEY[16] = r"ma[yi]em|premendra shet"; KEY[17] = r"sanquelim|pramod sawant"
 OWN = {3: r"bicholim|chandrakant shetye", 16: r"ma[yi]em|premendra shet", 17: r"sanquelim|pramod sawant"}
 items = {}
 def add(t, src, d, link, snip, acs):
@@ -12,7 +16,7 @@ def add(t, src, d, link, snip, acs):
     k = re.sub(r"[^a-z0-9]", "", t.lower())[:80]
     if k in items: items[k]["acs"] = sorted(set(items[k]["acs"]) | set(hit)); return
     items[k] = dict(t=t, s=src, d=d, u=link, acs=sorted(hit))
-for f in ("bing_items.json", "news_items.json", "gdelt_items.json", "sites_items.json"):
+for f in ("bing_items.json", "news_items.json", "gdelt_items.json", "sites_items.json", "bing_all.json"):
     p = N / f
     if not p.exists(): continue
     for v in json.load(open(p, encoding="utf8"))["items"].values(): add(v["title"], v.get("source", ""), v["date"], v["link"], v.get("snippet", ""), v.get("acs", []))

@@ -74,5 +74,13 @@ for o, ac in ((249, 16), (242, 3)):
                 e["f"] = fn
                 if fn in curated: e["s"] = curated[fn]
         out[f"{o}-{i['application_id']}"] = e
+# AI-written summaries (sub-agent output), merged in when present
+AI = {}
+for f in sorted((ROOT / "scratch/sumout").glob("batch_*.json")):
+    try: AI.update(json.load(open(f, encoding="utf8")))
+    except Exception as ex: print("bad", f.name, ex)
+for k, v in AI.items():
+    if k in out and isinstance(v, str) and v.strip(): out[k]["ai"] = v.strip()
+print(len(AI), "AI summaries merged")
 (ROOT / "web/laq_detail.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
 print(len(out), "questions;", sum(1 for e in out.values() if "a" in e), "with reply text;", sum(1 for e in out.values() if e.get("sc")), "scanned;", sum(1 for e in out.values() if "s" in e), "hand-summarised")

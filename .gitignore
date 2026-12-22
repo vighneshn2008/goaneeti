@@ -5,4 +5,5 @@ scratch_pages/
 __pycache__/
 *.pyc
 backend/goaneeti.db
-.claude/
+.claude/*
+!.claude/skills/
