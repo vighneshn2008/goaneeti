@@ -2379,6 +2379,54 @@
    "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; may lag the registry.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-DESOUZA": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Mapusa, 2022 (portal id 2448; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T14:07:06Z",
+   "published": "2022-01-27",
+   "content_hash": "cb1ba93dea771028faf89dc23f64e1ee55b9fd6fc7145052a02aa43971895049",
+   "archive": "archive/eci_affidavits/desouza_2022_a2448.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-DESOUZA": {
+   "title": "Joshua De Souza (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joshua_De_Souza",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T14:09:09Z",
+   "published": null,
+   "content_hash": "447ed0e21229a725c36ad85375ffc08abf865b8c7d5a37fc8ca64068766fa0c1",
+   "archive": "archive/corp/wiki_desouza.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox, personal life and posts held",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-5": {
+   "title": "eAssembly archive search: questions tabled by Joshua De Souza, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "b94bca1bfd99d83b667b7b5c8bbfaad36fe16a27ca532f6fb1517505ee87a941",
+   "archive": "archive/eassembly/laq_owner_192.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=192, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=192",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -16111,6 +16159,589 @@
    "alternatives": null,
    "note": "Name match only; no inference is drawn.",
    "claim_description": "Result of a public company-data lookup",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "None declared: \"NOT APPLICABLE\" in the pending-cases table",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me; table: NOT APPLICABLE",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None: the candidate declares he has not been convicted of any criminal offence",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offense",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: businessman (source of income: business); spouse: not applicable",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: Businessman; Source: Business, as per Annexure 10 (income details)",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Income shown in tax returns (candidate)",
+   "original_value": "FY 2020-21 Rs 69,49,187; 2019-20 Rs 98,88,806; 2018-19 Rs 15,12,366; 2017-18 Rs 17,18,219; 2016-17 Rs 5,62,222. Annexure 10 lists business income, MLA salary (Rs 23,88,000), rent (Rs 16,94,500), profit share in four business concerns, partners remuneration, interest on capital, dividend and interest",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Self: 2020-21 6949187; 2019-20 9888806; 2018-19 1512366; 2017-18 1718219; 2016-17 562222; Annexure 10 total Rs.69,49,187.00",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Income shown in tax returns (spouse)",
+   "original_value": "Spouse and dependants: NIL",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse NIL; Dependents 1-3 NIL",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 3,50,64,787 in total (gross total value): cash Rs 91,200; bank deposits Rs 20,78,408; investments in shares, units and mutual funds Rs 71,01,489; life-insurance policies with Rs 24,60,000 sum assured (a sum assured, not a value); Rs 1,25,32,060 invested in or advanced to four business concerns (two LLPs, a partnership and a food business); six vehicles Rs 1,03,24,130; 100 g inherited jewellery Rs 3,27,500; trade advance Rs 1,50,000",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(ix) Gross Total Value Self Rs.35064787.00",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "NIL (no spouse or dependants declared)",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse NIL",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Rs 65,32,876 in total, all inherited, mostly undivided 1/4 shares: agricultural land Rs 27,201; commercial buildings Rs 13,60,675; residential buildings Rs 51,45,000. No self-acquired immovable property",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B(iii) Inherited assets (Total Value) Rs:6532876.00",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "NIL",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse NIL",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 32,92,761 in loans from banks and others; no government dues",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9)(ii) Loans from Bank, Financial Institutions and others (Total) Rs.3292761.00",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "NIL",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse NIL",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Bank and other loans declared",
+   "original_value": "Three vehicle loans taken in 2020: HDFC Bank bike loan Rs 6,06,000; HDFC Bank car loan Rs 15,06,761; a car loan listed as \"Govt\" Rs 11,80,000 (outstanding as on 20 Jan 2022)",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure 9: bank loans as on 20th Jan 2022: HDFC Bank bike loan 6,06,000; HDFC Bank car loan 15,06,761; Govt car loan 11,80,000; total 32,92,761",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse or dependants",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: NIL",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Other declared assets (business concerns)",
+   "original_value": "Rs 1,25,32,060 invested in or advanced to Automotives De Cristel LLP (Rs 68,72,420), Crystal Tradelinks (Rs 49,88,209), Gao Properties LLP (minus Rs 73,139) and Food Way (Rs 7,44,570); Royal Aqua Global Pvt Ltd Rs 3,12,000 is listed as a sundry receivable",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure 4: Investment in business concerns: total Rs.125,32,060.00",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Loans from companies and other lenders (candidate)",
+   "original_value": "No unsecured loans from companies or others are declared; the loans declared are the three vehicle loans listed above",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Pointer, not a quotation: see the page and annexure cited for the declared figures",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Loans from companies and other lenders (spouse)",
+   "original_value": "Not applicable: no spouse or dependants are declared",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Pointer, not a quotation: see the page and annexure cited for the declared figures",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Other liabilities (candidate)",
+   "original_value": "None declared beyond the loans: no government dues and no disputed liabilities",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Pointer, not a quotation: see the page and annexure cited for the declared figures",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "Royal Aqua Global Pvt Ltd Rs 3,12,000 and a trade advance of Rs 1,50,000 are shown as sundry receivable and advance; they appear in the annexures",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Pointer, not a quotation: see the page and annexure cited for the declared figures",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-DESOUZA"
+  },
+  {
+   "claim_id": "CLM-05-party-bypoll19",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Party history: Won the Mapusa by-election on a BJP ticket after the death o",
+   "original_value": "Won the Mapusa by-election on a BJP ticket after the death of his father, the sitting MLA, and became the MLA on 28 May 2019 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2019-05-28",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Party history: Won Mapusa on a BJP ticket in the 2022 election, defeating S",
+   "original_value": "Won Mapusa on a BJP ticket in the 2022 election, defeating Sudhir Kandolkar (INC)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate: B.Com., 2009, St. Xavier's College, Mapusa, Goa University",
+   "sources": [
+    "SRC-ECI-AFF-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Joshua Peter De Souza (BJP): 10195 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sudhir Rama Kandolkar (INC): 8548 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Rahul Mhambre (AAAP): 1511 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Tarak Arolkar (AITC): 1366 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Rohan Salgaonkar (RVLTGONP): 996 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 296 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Jitesh Jivaji Kamat (SHS): 126 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Neeta Paresh Khanvilkar (IND): 60 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-cand-9",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sudesh Digamber Hasotikar (IND): 40 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "1647 votes (10195 minus 8548)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-05-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 12,
+   "sources": [
+    "SRC-EAS-LAQ-5"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 192",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-5-rel-father",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC05",
+   "attribute_name": "Relative: Francis D'Souza (father, former Deputy Chief Minister)",
+   "original_value": "Wikipedia states that Joshua De Souza is the son of Francis D'Souza, a former Deputy Chief Minister of Goa, who died on 14 February 2019, after which Joshua contested and won the 2019 Mapusa by-election.",
+   "sources": [
+    "SRC-WIKI-DESOUZA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Wikipedia only. Named because the relative held public office; he is no longer living.",
+   "claim_description": "A publicly stated family relationship",
    "origin": "researcher_pipeline"
   }
  ]
