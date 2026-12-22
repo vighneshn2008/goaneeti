@@ -3065,10 +3065,58 @@ window.GN_DATA = {
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "6dc49285bc92e3f3040c7d010d663dcab1e1f78ddb2cd36224f724acaf38c424",
+   "content_hash": "ba49b94c4e697a88f976b7ad6be1368b034d1d67a0d5920bc7e8f39939f35e68",
    "archive": "archive/eassembly/laq_owner_245.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=245, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=245",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-VIEGAS": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Benaulim, 2022 (portal id 2368; uploaded 27 Jan 2022)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T08:48:28Z",
+   "published": "2022-01-27",
+   "content_hash": "c22ced9868feaf29e9b2e78ec5f94a6e89594d2d61dc7a63ac0de2edd607c2de",
+   "archive": "archive/eci_affidavits/viegas_2022_a2368.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-VIEGAS": {
+   "title": "Venzy Viegas (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Venzy_Viegas",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T08:49:01Z",
+   "published": null,
+   "content_hash": "9fbd2302d9629516be6a82e694c8154154baf4753e848a43cf86513f6136f386",
+   "archive": "archive/corp/wiki_viegas.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and 'Career' section",
+   "reliability": "Community-edited reference work; some lines carry citation-needed tags.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-32": {
+   "title": "eAssembly archive search: questions tabled by Venzy Viegas, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "7d552116c7ba976f31d2922535a1fdeaa5ac7500c62e113ef494bce5192c1ed8",
+   "archive": "archive/eassembly/laq_owner_255.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=255, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=255",
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
@@ -16962,103 +17010,120 @@ window.GN_DATA = {
     "electors": 28994
    },
    "own_questions": {
-    "total": 1151,
+    "total": 1000,
     "by_year": {
      "2022": 121,
-     "2023": 280,
-     "2024": 266,
-     "2025": 340,
-     "2026": 144
+     "2023": 283,
+     "2024": 305,
+     "2025": 32,
+     "256": 9,
+     "257": 11,
+     "258": 13,
+     "259": 18,
+     "260": 17,
+     "261": 16,
+     "262": 14,
+     "263": 16,
+     "264": 13,
+     "265": 12,
+     "266": 13,
+     "267": 16,
+     "268": 14,
+     "269": 16,
+     "270": 15,
+     "271": 18,
+     "272": 18,
+     "273": 10
     },
     "topics": {
-     "Other": 480,
-     "Jobs & welfare": 107,
-     "Tourism, sports & culture": 104,
-     "Education & skills": 104,
-     "Mining & environment": 72,
-     "Land & housing": 63,
-     "Roads & transport": 51,
-     "Law, police & courts": 51,
-     "Water & sanitation": 49,
-     "Health": 28,
-     "Power & energy": 23,
-     "Agriculture & fisheries": 19
+     "Other": 436,
+     "Jobs & welfare": 90,
+     "Education & skills": 86,
+     "Tourism, sports & culture": 78,
+     "Mining & environment": 66,
+     "Land & housing": 52,
+     "Water & sanitation": 45,
+     "Roads & transport": 43,
+     "Law, police & courts": 43,
+     "Health": 25,
+     "Power & energy": 20,
+     "Agriculture & fisheries": 16
     },
     "recent": [
      {
-      "date": "2026",
-      "no": "060",
-      "title": "Sanctioned Strength In Government Departments/Government Corporations/Autonomous Bodies"
+      "date": "273",
+      "no": "043",
+      "title": "Home Stays And B & B In Crz Areas"
      },
      {
-      "date": "2026",
-      "no": "059",
-      "title": "Scheme For Temporary Status"
+      "date": "273",
+      "no": "041",
+      "title": "Property Leased For Projects"
      },
      {
-      "date": "2026",
-      "no": "058",
-      "title": "Goa Industrial Development Corporation"
+      "date": "273",
+      "no": "040",
+      "title": "Original Entry In Survey Numbers 147/12 & 147/7 Of Village Moira In Bardez"
      },
      {
-      "date": "2026",
-      "no": "057",
-      "title": "Deposit Refund Scheme"
+      "date": "273",
+      "no": "040",
+      "title": "List Of Various Lawyers/ Law Firms Appointed To Defend The Interests Of Departments / State Of Goa"
      },
      {
-      "date": "2026",
-      "no": "056",
-      "title": "Sponsorship Granted By Information And Publicity Department"
+      "date": "273",
+      "no": "039",
+      "title": "Land Survey Allocation Ordered Within One Month"
      },
      {
-      "date": "2026",
-      "no": "055",
-      "title": "Funds Allocated For The Department Of Information And Publicity Department"
+      "date": "273",
+      "no": "038",
+      "title": "Permission/Noc Under Crz Regulations"
      },
      {
-      "date": "2026",
-      "no": "054",
-      "title": "Waste Management Machines And Equipment Procured For The Various Village Panchayats"
+      "date": "273",
+      "no": "037",
+      "title": "Sanad Issued For All Properties"
      },
      {
-      "date": "2026",
-      "no": "054",
-      "title": "Financial Position Of Funds Available For Development"
+      "date": "273",
+      "no": "036",
+      "title": "Meeting Of The Delegates Of All Communidades Held"
      },
      {
-      "date": "2026",
-      "no": "053",
-      "title": "Formula 4 Event At Mopa, Pernem"
+      "date": "273",
+      "no": "035",
+      "title": "Code Of Communidades"
      },
      {
-      "date": "2026",
-      "no": "053",
-      "title": "Fees Paid For Lawyers And Legal Expenses For Mhadei Case"
+      "date": "273",
+      "no": "004A",
+      "title": "Construction Of Hard Wall In Survey No.99/2 Of Bambolm Village"
      },
      {
-      "date": "2026",
-      "no": "052",
-      "title": "Transportation Or Sale Or Import/Export Of Liquor/Alcohol"
+      "date": "272",
+      "no": "046",
+      "title": "Mamta Scheme"
      },
      {
-      "date": "2026",
-      "no": "052",
-      "title": "Post Facto Approvals By Finance Department"
+      "date": "272",
+      "no": "045",
+      "title": "Smart City Panaji"
      },
      {
-      "date": "2026",
-      "no": "052",
-      "title": "1919 Sportz Cricket Stadium"
+      "date": "272",
+      "no": "044",
+      "title": "Mapusa Municipal Council."
      },
      {
-      "date": "2026",
-      "no": "051",
-      "title": "Pr Agencies Appointed By The Tourism Department"
+      "date": "272",
+      "no": "043",
+      "title": "25 Liters Of Free Fuel To The Taxis On The Goa Taxi Driver App"
      },
      {
-      "date": "2026",
-      "no": "051",
-      "title": "Number Of Vacancies Reserved For The Scheduled Tribe (St) Community"
+      "date": "272",
+      "no": "042",
+      "title": "Goa Taxi App."
      }
     ],
     "claim_id": "CLM-10-laq-tabled",
@@ -17099,6 +17164,507 @@ window.GN_DATA = {
      "Company registry check",
      "Not yet researched",
      "ZaubaCorp refused automated access; the MCA portal is not used."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "ADR links only the 2022 profile; earlier ones were not found."
+    ]
+   ]
+  },
+  "32": {
+   "ac": 32,
+   "candidate": "Venzy Viegas",
+   "source": "SRC-ECI-AFF-VIEGAS",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-32-aff-cases-pending",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-32-aff-cases-convicted",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession (self; spouse)",
+     "value": "Business; Housewife",
+     "claim_id": "CLM-32-aff-profession",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax returns (candidate)",
+     "value": "Five years as printed (i) to (v): Rs 8,44,889; Rs 8,40,449; Rs 9,58,249; Rs 8,86,070; Rs 8,97,012. The abstract gives Rs 8,97,012 for 2020-21",
+     "claim_id": "CLM-32-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax returns (spouse)",
+     "value": "Printed with the same five figures as the candidate's; the abstract shows Rs 8,97,012 for 2020-21",
+     "claim_id": "CLM-32-aff-income-spouse",
+     "page": 2,
+     "who": "Spouse"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets, gross total (candidate)",
+     "value": "Rs 3,14,43,880",
+     "claim_id": "CLM-32-aff-movable-self",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets, gross total (spouse)",
+     "value": "Rs 22,43,161",
+     "claim_id": "CLM-32-aff-movable-spouse",
+     "page": 7,
+     "who": "Spouse"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets, current market value (candidate)",
+     "value": "Rs 1,45,00,000 (three properties; purchase cost Rs 61 lakh and Rs 17 lakh declared on two of them)",
+     "claim_id": "CLM-32-aff-immovable-self",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets, current market value (spouse)",
+     "value": "Rs 20,00,000",
+     "claim_id": "CLM-32-aff-immovable-spouse",
+     "page": 10,
+     "who": "Spouse"
+    },
+    {
+     "key": "liab-self",
+     "label": "Grand total of liabilities (candidate)",
+     "value": "Rs 5,84,248 (Axis Bank overdraft)",
+     "claim_id": "CLM-32-aff-liab-self",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Grand total of liabilities (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-32-aff-liab-spouse",
+     "page": 11,
+     "who": "Spouse"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans (candidate; spouse)",
+     "value": "Axis Bank overdraft Rs 5,84,248 (candidate); nil (spouse)",
+     "claim_id": "CLM-32-aff-bank-loan",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Unsecured loans (candidate)",
+     "value": "Nil",
+     "claim_id": "CLM-32-aff-loans-self",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Unsecured loans (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-32-aff-loans-spouse",
+     "page": 11,
+     "who": "Spouse"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liability (candidate)",
+     "value": "Nil",
+     "claim_id": "CLM-32-aff-other-liab",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Investments in shares and funds (candidate)",
+     "value": "Annexure 02 total Rs 46,21,497: shares in Mac Hotels (Rs 1,49,100), M/s Marine Integrated Services Pvt Ltd (Rs 3,75,000), MIS Trading Ltd (Rs 1,00,000) and Marine Equipment Co (Rs 5,00,000), plus 13 mutual funds",
+     "claim_id": "CLM-32-aff-other-assets",
+     "page": 16,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Loans or advances given to others (debtors)",
+     "value": "Nil",
+     "claim_id": "CLM-32-aff-debtors",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Contracts with government or public companies",
+     "value": "NIL / not applicable for candidate, spouse and dependents",
+     "claim_id": "CLM-32-aff-contracts",
+     "page": 13,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 176443880,
+    "spouse_assets": 4243161,
+    "self_liab": 584248,
+    "spouse_liab": 0,
+    "movable_self": 31443880,
+    "immovable_self": 145000000
+   },
+   "income": {
+    "self": {
+     "2016-17": 844889,
+     "2017-18": 840449,
+     "2018-19": 958249,
+     "2019-20": 886070,
+     "2020-21": 897012
+    },
+    "spouse": {
+     "2016-17": 844889,
+     "2017-18": 840449,
+     "2018-19": 958249,
+     "2019-20": 886070,
+     "2020-21": 897012
+    }
+   },
+   "notes": [
+    "Declared assets are as at 31 March 2021 and are the candidate's own statement; they are not checked against any registry.",
+    "The five income figures are printed as (i) to (v) without year labels; the abstract gives the last one as 2020-21, so they are shown in that order. The spouse's figures are printed identical to the candidate's.",
+    "Movable assets include Rs 46.2 lakh of shares and funds; movable total Rs 3.14 crore and immovable Rs 1.45 crore."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {
+    "Mac Hotels": 149100,
+    "M/s Marine Integrated Services Pvt Ltd": 375000,
+    "MIS Trading Ltd": 100000,
+    "Marine Equipment Co": 500000
+   },
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared (items 5 and 6, page 13). A second portal record for the same candidate was not used.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Part A item 8 (p. 10-11)",
+   "case_types": [],
+   "extra_entities": [],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2022-03-10",
+      "party": "AAP",
+      "event": "Won Benaulim on an Aam Aadmi Party ticket in the 2022 election, defeating the former Chief Minister Churchill Alemao (All India Trinamool Congress)",
+      "claim_id": "CLM-32-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-VIEGAS"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-03",
+      "party": "AAP",
+      "event": "Appointed legislative party leader of AAP in the Goa Assembly (March 2022)",
+      "claim_id": "CLM-32-party-leader",
+      "sources": [
+       "SRC-WIKI-VIEGAS"
+      ],
+      "note": "Wikipedia only (it cites a Times of India report)."
+     },
+     {
+      "date": "2022-05-24",
+      "party": "AAP",
+      "event": "Became AAP Working President (the infobox gives 24 May 2022; the page also lists him as AAP Goa vice president from January 2022)",
+      "claim_id": "CLM-32-party-wp",
+      "sources": [
+       "SRC-WIKI-VIEGAS"
+      ],
+      "note": "Wikipedia only; the two descriptions of his party post are not reconciled."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate Professional",
+    "detail": "Highest Nautical Diploma in Nautical Science, South Tyneside College, South Shields, United Kingdom, 2011",
+    "claim_id": "CLM-32-education",
+    "source": "SRC-ECI-AFF-VIEGAS",
+    "page": 13
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Venzy Viegas",
+      "party": "AAAP",
+      "votes": 6411,
+      "pct": 30.36,
+      "electors": 28959,
+      "claim_id": "CLM-32-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Churchill Alemao",
+      "party": "AITC",
+      "votes": 5140,
+      "pct": 24.34,
+      "electors": 28959,
+      "claim_id": "CLM-32-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Antonio Feliciano Dias (Tony)",
+      "party": "INC",
+      "votes": 4697,
+      "pct": 22.25,
+      "electors": 28959,
+      "claim_id": "CLM-32-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Desmond Fernandes",
+      "party": "RVLTGONP",
+      "votes": 3854,
+      "pct": 18.25,
+      "electors": 28959,
+      "claim_id": "CLM-32-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Damodar (Samir) Bandodkar",
+      "party": "BJP",
+      "votes": 851,
+      "pct": 4.03,
+      "electors": 28959,
+      "claim_id": "CLM-32-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 161,
+      "pct": 0.76,
+      "electors": 28959,
+      "claim_id": "CLM-32-cand-6"
+     }
+    ],
+    "margin": 1271,
+    "margin_claim": "CLM-32-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 28959
+   },
+   "own_questions": {
+    "total": 1000,
+    "by_year": {
+     "2022": 229,
+     "2023": 152,
+     "213": 1,
+     "216": 11,
+     "217": 13,
+     "218": 17,
+     "219": 18,
+     "220": 16,
+     "221": 15,
+     "222": 15,
+     "223": 16,
+     "224": 18,
+     "225": 16,
+     "226": 17,
+     "227": 17,
+     "228": 20,
+     "229": 20,
+     "231": 15,
+     "232": 16,
+     "233": 18,
+     "234": 16,
+     "235": 16,
+     "236": 16,
+     "237": 16,
+     "238": 18,
+     "239": 16,
+     "240": 17,
+     "241": 13,
+     "242": 18,
+     "243": 16,
+     "244": 14,
+     "245": 16,
+     "246": 16,
+     "247": 12,
+     "248": 17,
+     "249": 15,
+     "250": 14,
+     "251": 15,
+     "252": 17,
+     "253": 16,
+     "255": 15,
+     "256": 11
+    },
+    "topics": {
+     "Other": 466,
+     "Tourism, sports & culture": 123,
+     "Jobs & welfare": 68,
+     "Mining & environment": 63,
+     "Land & housing": 58,
+     "Education & skills": 50,
+     "Agriculture & fisheries": 39,
+     "Law, police & courts": 34,
+     "Health": 31,
+     "Water & sanitation": 24,
+     "Roads & transport": 23,
+     "Power & energy": 21
+    },
+    "recent": [
+     {
+      "date": "256",
+      "no": "172",
+      "title": "Sub-Division Scheme And 17A Noc"
+     },
+     {
+      "date": "256",
+      "no": "171",
+      "title": "Waste Management In Village Panchayats"
+     },
+     {
+      "date": "256",
+      "no": "170",
+      "title": "Seniority Of Staff"
+     },
+     {
+      "date": "256",
+      "no": "169",
+      "title": "Tcp Board And Far Committee Under The Tcp Act"
+     },
+     {
+      "date": "256",
+      "no": "168",
+      "title": "Hill Cutting Details"
+     },
+     {
+      "date": "256",
+      "no": "167",
+      "title": "Land Use Change In Regional Plan 2021"
+     },
+     {
+      "date": "256",
+      "no": "166",
+      "title": "Issue Of Zoning Certificate By Tcp Offices"
+     },
+     {
+      "date": "256",
+      "no": "165",
+      "title": "Appointment Of Staff"
+     },
+     {
+      "date": "256",
+      "no": "164",
+      "title": "Review Of Private Forest"
+     },
+     {
+      "date": "256",
+      "no": "163",
+      "title": "Completion Certificate"
+     },
+     {
+      "date": "256",
+      "no": "010B",
+      "title": "Repair Licenses By Panchayats"
+     },
+     {
+      "date": "255",
+      "no": "147",
+      "title": "Sections 17 A And B And 17(2) Of The Tcp Act"
+     },
+     {
+      "date": "255",
+      "no": "145",
+      "title": "Homestay And Bed And Breakfast Policy Implementation"
+     },
+     {
+      "date": "255",
+      "no": "144",
+      "title": "Application Under Section(S) 17 (2) And 39A Of The Tcp Act"
+     },
+     {
+      "date": "255",
+      "no": "143",
+      "title": "Construction Licenses And Illegal Constructions"
+     }
+    ],
+    "claim_id": "CLM-32-laq-tabled",
+    "source": "SRC-EAS-LAQ-32"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "AI-read from scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history",
+     "Researched",
+     "From the affidavit, ECI result and Wikipedia; no change of party found."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "The registry lookup needs a CAPTCHA, which is not solved automatically."
     ],
     [
      "Earlier affidavits (2017, 2012)",

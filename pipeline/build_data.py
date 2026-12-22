@@ -999,7 +999,7 @@ _vv["relatives"] = []
 _vv["education"] = aff_education(32, text=_vv_edu if False else "Highest Nautical Diploma in Nautical Science, South Tyneside College, South Shields, United Kingdom, 2011", cat="Graduate Professional", sid="SRC-ECI-AFF-VIEGAS", page=13)
 aff_result(32); aff_questions(32, 255, "Venzy Viegas")
 _vv["completeness"] = [["Election result (ECI)", "Researched", "2022 result and margin from the ECI detailed results."], ["Affidavit 2022 (assets, income, liabilities, cases)", "Researched", "AI-read from scanned pages, page-referenced, not yet checked by a person."],
-    ["Party history", "Researched", "From the affidavit, ECI result and Wikipedia; no change of party found."], ["News headlines and issues timeline", "Not yet researched", "Not collected yet."],
+    ["Party history", "Researched", "From the affidavit, ECI result and Wikipedia; no change of party found."], ["News headlines and issues timeline", "Researched", "Headline-level only."],
     ["Assembly questions tabled", "Partially researched", "Titles and counts from the archive."], ["Projects with sources and map", "Not yet researched", "None documented yet."],
     ["Company registry check", "Not yet researched", "The registry lookup needs a CAPTCHA, which is not solved automatically."], ["Earlier affidavits (2017, 2012)", "Not yet researched", "ADR links only the 2022 profile; earlier ones were not found."]]
 
