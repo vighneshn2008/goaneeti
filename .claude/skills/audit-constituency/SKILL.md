@@ -5,7 +5,7 @@ description: Run the full GoaNeeti evidence audit on one Goa constituency (or al
 
 # audit-constituency
 
-Run this for one constituency number `AC` (from `web/data.js` directory). Do the steps in order. Every step ends with something that is written to a file and checked; nothing is "noted mentally".
+Run this for one constituency number `AC` (from `web/data.js` directory). Do ALL the steps below for ONE constituency, in one pass, before touching the next. Never stop to ask "shall I continue": the user has said to do everything, constituency after constituency, in alphabetical order. A constituency is finished only when `python pipeline/check_constituency.py <ac>` prints PASS and the browser check is done. Every step ends with something that is written to a file and checked; nothing is "noted mentally".
 Run for everyone by looping over the directory (38 constituencies; **Taleigao (12) and Ponda (21) never appear anywhere**; AC 3, 16, 17 are already fully profiled: re-run only to refresh).
 
 ## Hard rules (never break)
@@ -36,7 +36,31 @@ Every researched profile has the same eight tabs in the same order (Overview, De
 
 Per-constituency checklist (copy into the report): [ ] result + margin [ ] affidavit 2022 (+2017/2012 if contested) [ ] loans/lenders [ ] companies and graph [ ] party history [ ] relatives in politics (public office named) [ ] Assembly questions (tabled or addressed) [ ] news headlines merged [ ] issue threads [ ] X account [ ] completeness list [ ] browser pass of all 8 tabs. An item that is not applicable is marked N/A in the report and hidden on the page.
 
-## Steps
+## Definition of done (a constituency is NOT complete until every line is true)
+Run `python pipeline/check_constituency.py <ac>` — it must print PASS. Then do the browser check (step 13). Items the gate cannot see are listed here and must be done by hand:
+1. **Result**: 2022 candidates, votes, margin from the ECI detailed results (claims per candidate + margin).
+2. **Affidavit** (2022, ECI portal PDF; read every page, not only the abstract): all rows with page references: cases and convictions (with **case types under the count**, e.g. forged document / unlawful assembly; use `case_types` for AI-read affidavits, `case_detail.types` for MyNeta), profession, income by year (self, spouse), movable and immovable totals (check against MyNeta totals), liabilities, bank loans, unsecured loans, shares/firms named anywhere in the annexures (`shares`, `extra_entities`), debtors, contracts, and **education** (card on the Overview tab). Mind number formats (₹ 3,14,43,880 is 3.14 crore). Private data stays out.
+3. **Earlier affidavits** (2017, 2012): look them up (MyNeta `candidate.php` pages for earlier years, ADR links) and show wealth / liabilities / cases across elections; list what could not be found.
+4. **Party history** (dated events with sources, also the party posts held) and **relatives in politics** (public representatives only, named; private spouse stays "Spouse").
+5. **Assembly questions**: find the OwnerId from question titles, then `python pipeline/laq_queue.py <owner> <shortname>` (resumable; run in the background and monitor with `tail`, never block on it; it survives network drops) to get question text AND the reply PDFs; then `python pipeline/laq_detail.py` (reads the replies; add the owner to its loop) and `python pipeline/map_data.py` (add the owner). The Legislative tab must show the question browser with replies, not only titles. The owner search is capped at 1000 rows; fetch the rest from `laq_all_summaries.json` by ApplicationId.
+6. **News**: `python pipeline/bing_ac.py <ac> "<constituency>" "<MLA name>"` and `python pipeline/harvest_wpyears.py <ac>`, then `python pipeline/news_index.py`. Read ALL headlines since the 2022 result.
+7. **Issue threads** in `pipeline/issue_timeline.py`: at least 8 real threads: problems (kind issue), works (kind work) and criticism both ways (kind critic). **Credit and opposition must be balanced**: split works into one thread per project/scheme using the `SPLIT` table (the credit side needs >= 4 threads and must be within 4 of the problems side); never invent a thread to balance. Status text must match the LATEST headline's date; check by printing the last two items of each thread.
+8. **Map**: threads become map zones automatically (`map_data.py` loop for the AC); add exact pins only with an OpenStreetMap id. The Development page and the Problems page pick the AC up through `issues_timeline.json`; add the name to the `names` map in `devNews` of `web/app.js`.
+9. **Corporate**: shares / firms / lenders / annexure entities in the Corporate tab and the network graph; registry check stays "not done" (the MCA lookup needs a CAPTCHA, which is never solved; ZaubaCorp blocks automated access). Offer the user the option to solve the CAPTCHA in the browser pane.
+10. **Cards**: criminal cases card (count AND types underneath, also for earlier elections), education card, wealth, liabilities, income, party changes, relatives.
+11. **Completeness list** (Evidence tab) says Researched for everything done; only registry, earlier-affidavit gaps and projects may stay open, each with a reason.
+12. **Site-wide update**: counts and lists on Home, Explore, Reps, Legislature, Development, Problems, Issues, Corporate, News, Evidence; `?v=` bump; no placeholders; no Taleigao/Ponda.
+13. **Browser check** at desktop and 375 px: all eight tabs, Home, Reps, Development tabs, Problems filter: no console errors, no `undefined`/`NaN`, no overflow.
+14. **Commit and push** (`feat: <Name> (AC n) full profile ...` with the Co-Authored-By line), then report counts and the honest list of gaps. Then go straight to the next constituency.
+
+## Working rules that stop the recurring misses
+- Start slow downloads FIRST (laq_queue, news harvests) and do the affidavit reading while they run. Never `sleep`-wait on a crashed job: check the log first.
+- A harvest that only saves at the end is a risk: use the resumable scripts.
+- If a PDF is scanned (no text layer): render with `python pipeline/aff_sheets.py <pdf> <name>`, read the contact sheets, then read the key pages one by one (income p.2, movable, immovable, liabilities, abstract, annexures).
+- Always compare the abstract with the detailed pages and with MyNeta totals; record the reconciliation in `notes`.
+- The user's standing instructions override the old habit of asking: do not end a turn with "shall I continue?" while constituencies remain.
+
+## Steps (reference)
 1. **Baseline** – confirm the AC in `web/data.js` directory; winner, party, margin from ECI results (`pipeline/build_data.py` source `SRC-ECI-*`). Check the MLA photo exists in `web/assets/mla/<ac>.jpg`.
 2. **Affidavit** – ECI affidavit portal listing for the winner (pattern in `pipeline/affidavits.py`). *Ask permission to download the PDF.* Read the text layer (pymupdf); if scanned, view the page images. Extract: total assets, liabilities, income series, cases, profession, loans (lender, nature, amount outstanding; EMI is not declared: say so), immovable property totals, business/company interests. Put them in `CORP`, `FIN` (see AC 3/16/17 in `pipeline/build_data.py`) with page numbers and excerpt text.
 3. **Companies** – for each declared company/firm: name search on public registry aggregators (ZaubaCorp search pages) and record "no matching record" or the CIN found. Directors only if a cited record lists them. Add a row to `corporate["registry"]`. (MCA bulk file at data.gov.in needs a login: not used.)

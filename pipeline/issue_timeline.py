@@ -98,6 +98,34 @@ T = {
  ("critic", "Opposition activity in Valpoi ahead of 2027", ("Statements reported", "Latest headlines (Sep to Nov 2026): the Congress said it is sharpening its focus on Valpoi, and Congress workers protested the vandalism of a candidate's banners. A former Congress block president joined the AAP (Nov 2025). These describe party activity, not outcomes."),
    ["Arjun Gurav, Former Congress Block President", "Congress Makes Organisational Push in Sattari", "Congress Focuses On Grassroots Strengthening", "PK effect: Will MLA rulers of Valpoi", "Congress Draws Line on Defectors", "Congress workers protest vandalism of Milind Prabhu"]),
 ],
+32: [
+ ("issue", "Western Bypass: land filling, flooding and farmland", ("Reported open", "Latest headline (Jan 2026): GOACAN flagged traffic risks along the Benaulim bypass. Earlier: locals and the MLA protested land filling for the bypass (Mar 2022), farmers marched to the panchayat over stilts (Feb 2023), farmers feared for their fields (Nov 2023, May 2024), accidents on service roads were reported (Dec 2024) and a hydrology report was said to show lapses in the WRD study (Sep 2025)."),
+   ["Benaulim locals, MLA protest land filling for Western Bypass", "Benaulim Farmers March To P\u2019yat Over Western Bypass", "Failure to implement stilts will flood Benaulim", "Bypass work expedited in Benaulim", "Benaulim farmers face bleak future as Bypass", "Unfinished work on Western bypass gives nightmares", "Why are Benaulim villagers angry about the Western Bypass", "Jump in number of accidents on service roads", "Hydrology report highlights lapses in WRD study", "GOACAN flags traffic risks along Benaulim bypass"]),
+ ("issue", "Sal river sewage, the Colva STP and creek pollution", ("Reported open", "Latest headline (Dec 2026): residents demanded immediate action on a Colva creek said to be neglected for years. Earlier: sewage released into the Sal river led the MLA to demand an official\u2019s sacking and file a complaint (Nov 2022), and he warned against starting the Colva STP before it was fully functional (Jul 2025). Allegations and demands, not findings."),
+   ["Benaulim up in arms over sewage pipeline", "demands Cabral\u2019s sacking over release of sewage in Sal", "files complaint against Cabral over sewage in Sal", "Viegas demands action on neglected Colva creek", "Don\u2019t Start Colva STP Until Fully Functional", "Colva Creek Pollution Sparks Outrage", "No Garbage Dumping at Kharenband Sal River", "Colva Creek Neglected for Years"]),
+ ("issue", "Flooding, pumps and paddy fields", ("Reported open", "Latest headline (Dec 2025): a social worker sought urgent pump installation at the Seraulim underpass. Earlier: farmers pumped out excess water from Tolleaband fields (Jan 2024), the MLA blamed the government for flooding (Jul 2024) and farmers said climate change flooded newly planted paddy (Aug 2025)."),
+   ["Benaulim Farmers Use Pumps To Drain Out Excess Water", "Flooding in Benaulim due to Sawant govt", "Climate change caused flooding, destroyed our newly-planted paddy", "Pump Installation at Seraulim Underpass"]),
+ ("issue", "Water supply and power", ("Reported open", "Latest headline (Jul 2026): a \u20b911.4-crore power upgrade was reported not to end outages. Earlier: three overhead water reservoirs lay unused for five years (Jan 2024) and the MLA started a water-pipeline upgrade (Apr 2026)."),
+   ["3 overhead water reservoirs lying unused", "Venzy Initiates Water Pipeline Upgrade", "11.4-crore power upgrade fails to end outages"]),
+ ("issue", "Policing, crime and security", ("Reported open", "Latest headlines (Dec 2026): a burglary at three flats raised security concerns and two history-sheeters were arrested with weapons. Earlier: the MLA demanded suspension of a Colva PSI (Jul 2024), called policing \u2018dead\u2019 over a beach-belt gang menace (Aug 2025) and joined a protest at the Colva police station (Feb 2026). Statements are his opinions, not findings."),
+   ["demands suspension of Colva PSI", "CCTV cameras can avoid murders", "Venzy slams \u2018dead policing\u2019", "Protest at Police Station, Demand Transfer", "Venzy Viegas Joins Colva Protest", "Benaulim burglary sparks security concerns", "Two with criminal antecedents held with weapons in Benaulim"]),
+ ("issue", "Beach parking, fisherfolk and Colva beach", ("Reported open", "Latest headline (Apr 2026): fisherfolk protested the loss of parking space at Benaulim beach and a minister assured them of swift action. Earlier: a fish-drying platform fee renewal was sought (Jun 2023) and the MLA inspected Colva beach ahead of redevelopment under Swadesh Darshan 2.0 (Nov 2025)."),
+   ["fish drying platform at Fisheries complex at Colva", "Inspects Colva Beach ahead of redevelopment", "Benaulim protests move to hand beach parking", "Assures Fishermen Of Swift Action On Parking", "Fisherfolk Protest Loss of Parking Space"]),
+ ("issue", "Section 39A land-use law", ("Reported open", "Latest headline (Jul 2026): a former MLA backed no-development zones and questioned the MLA\u2019s opposition. Earlier: the MLA asked for the 2021 plan to be renotified (Jan 2026), FIRs were reported against opposition MLAs and others for marching to the minister\u2019s house (Feb 2026), and Benaulim locals opposed land conversion and rallied against Section 39A (Jun to Jul 2026)."),
+   ["Renotify RP 2021", "FIRs against oppn MLAs, 1,500 others for marching to Rane", "Scrap Sec 39A, say Benaulim locals", "Benaulim opposes land conversion under Sec 39A", "Benaulim rallies against Sec 39A", "Benaulim Gram Sabha Flags Encroachments", "Backs No Development Zones, Questions Benaulim MLA"]),
+ ("issue", "Overseas job scam complaints", ("Reported open", "Latest headline (Oct 2026): the MLA met the South Goa SP over an alleged Rs 50 lakh overseas job scam. Earlier (Apr 2026): nine Benaulim youths alleged a Belgium job scam and a fake overseas agency, with complaints filed. Allegations, not findings."),
+   ["Nine Benaulim Youths Allege", "Goa Job Scam: Benaulim Youth Allege", "meets South Goa SP over alleged Rs 50 lakh overseas job scam"]),
+ ("issue", "Garbage, dumping and sand dunes", ("Reported open", "Latest headlines (Aug to Oct 2026): a delegation urged the South Goa Collector to curb illegal garbage dumping and a missing-bins complaint was reported along the Benaulim to Colva stretch. Earlier: sand-dune destruction was inspected by the coastal authority (Nov 2023), a truck was caught disposing of waste (Nov 2023) and a garbage-dumping scuffle (Mar 2026). Reports, not findings."),
+   ["GCZMA Official Inspects Sand Dune Destruction", "MMC Truck Caught In The Act While Disposing Of Waste", "Garbage Dumping Sparks Scuffle in Benaulim", "Catch Man Allegedly Dumping Garbage Roadside", "Alleged Illegal Pond Filling at Benaulim", "Urges South Goa Collector to Curb Illegal Garbage Dumping", "No garbage bins from Benaulim to Colva beach stretch"]),
+ ("issue", "Illegal bullfights", ("Reported open", "Latest headlines (Aug 2026): police booked two men over an alleged illegal dhirio bullfight in Benaulim. Earlier: bullfights were said to resurface despite a crackdown (Jan 2026) and a case was registered (Mar 2026)."),
+   ["Illegal bullfights resurface at Benaulim", "Case Registered Over Bullfight In Benaulim", "Alleged Illegal Dhirio Bullfight in Benaulim"]),
+ ("work", "Works, clinics and announcements reported", ("Announced or started", "Latest headline (Aug 2026): the MLA inaugurated a \u20b960 lakh futsal ground in Colva. Earlier: a public clinic in Benaulim (Jul 2023), a free cataract scheme (Aug 2023), a healthcare scheme for centenarians (Mar 2024), a healthcare unit at Fatrade, Varca (Feb 2026) and an e-library inaugurated by Arvind Kejriwal (Feb 2026). The Navelim-Benaulim bridge was said to be nearing completion (May 2023). Announcements are not completions."),
+   ["AAP MLA unveils public clinic at Benaulim", "Free Cataract Operation scheme", "launches special healthcare scheme for Centenarians", "Navelim-Benaulim bridge nearing completion", "Inaugurates New Healthcare Unit at Fatrade", "Arvind Kejriwal inaugurates e-library", "Inaugurates \u20b960 Lakh Futsal Ground in Colva"]),
+ ("critic", "Rivals' criticism of the MLA", ("Allegations, not findings", "Latest headline (Nov 2026): Churchill Alemao, the former MLA he defeated in 2022, said he \u2018did nothing for Benaulim in five years\u2019. Earlier: the BJP condemned his outbursts against an official and demanded an apology (Nov 2022), the Chief Minister taunted him over an AAP model (Jul 2024) and a Cavelossim sarpanch traded allegations with him (Oct 2024, Jun 2026). These are statements by rivals; his replies are not always in the headlines collected."),
+   ["Don\u2019t generalise, says Vijai after Venzy", "BJP condemns Viegas for outbursts against Cabral", "draws criticism from Seamen Association", "taunts Viegas", "Nehra property: Venzy and Cavelossim sarpanch spar", "Trespass Allegation Against Venzy Viegas", "Sarpanch Dixon Vaz and MLA Venzy Viegas Trade Allegations", "Venzy Did Nothing for Benaulim in Five Years"]),
+ ("critic", "The MLA's allegations against others", ("Allegations, not findings", "Latest headline (Nov 2026): he called a Congress leader a \u2018serial liar\u2019. Earlier: he accused the Alemao family of \u2018goondaraj\u2019 (Nov 2025), alleged a BJP plot to divert flights from Dabolim airport (Feb 2026), called the BJP government a \u2018conversion government\u2019 (Mar 2026) and challenged it to hand over the Sal river and 23 creeks (Apr 2026). These are his allegations, not findings."),
+   ["Do you want a govt that takes money for Jobs", "accuses Alemao family of goondaraj", "Alleges BJP Plot to Divert Flights", "BJP Government a \u2018Conversion Government\u2019", "Hand Over River Sal & 23 Creeks", "Calls Girish Chodankar \u2018Serial Liar\u2019"]),
+],
 10: [
  ("issue", "Aldona market redevelopment", ("Reported open", "Latest headlines: market woes were raised at the Aldona gram sabha (Nov 2025) and a fire scare was reported at the market (Aug 2026). Earlier: a plan to rebuild at the existing site (Oct 2022), church land offered for the market (Mar 2023) and a dispute with the previous MLA over who deserves credit (Mar 2024). No headline confirming completion was found."),
    ["Aldona mkt to be rebuilt", "Church fabrica to give more land for Aldona market", "REDEVELOPMENT OF ALDONA MARKET", "Aldona Mla\u2019s Clash over Market Complex", "Playgrounds, traffic and market woes", "Fire Scare at Aldona Market"]),
@@ -216,6 +244,39 @@ PTF = {"Health: hospitals, cancer care and ambulances": "Health (including food 
        "Section 39A land-use law: protests and the minister's replies": "Town and country planning and urban development",
        "Health-department jobs and loss allegations (2025)": "Health (including food and drug safety)",
        "Opposition attacks on the Chief Minister": "Chief Minister"}
+
+# Works are split into one thread per project or scheme so the "credit" side is counted like the "problems" side (basis generated from each thread's own latest headline).
+SPLIT = {
+ (32, "Works, clinics and announcements reported"): [
+  ("Public clinic, cataract scheme and health units", ["AAP MLA unveils public clinic at Benaulim", "Free Cataract Operation scheme", "launches special healthcare scheme for Centenarians", "Inaugurates New Healthcare Unit at Fatrade"]),
+  ("Navelim-Benaulim bridge", ["Navelim-Benaulim bridge nearing completion"]),
+  ("E-library inaugurated at Benaulim", ["Arvind Kejriwal inaugurates e-library"]),
+  ("Futsal ground at Colva", ["Inaugurates \u20b960 Lakh Futsal Ground in Colva"]),
+  ("Schools: career guidance and an education panel", ["Career guidance seminar for Class X pupils", "forms education panel to boost Benaulim", "held PTA meetings in Benaulim schools"]),
+  ("Free harvesting machines for farmers", ["provides free harvesting machines"]),
+  ("Water-pipeline upgrade", ["Venzy Initiates Water Pipeline Upgrade"])],
+ (10, "Works and announcements reported"): [
+  ("Drainage upgrade under the MLA-LAD scheme", ["Aldona Drainage Upgrade Begins"]),
+  ("Moira ground lit up", ["Aldona MLA Lights Up Moira Ground"]),
+  ("Road repair works resumed", ["Road repair works resume in Aldona constituency"]),
+  ("CCTV cameras against waste dumping", ["Aldona to get CCTVs to curb waste dumping"]),
+  ("Pomburpa spring renovation", ["Renovation works to be taken up of Pompurpa Spring"]),
+  ("Foundation stones by the Tourism Minister", ["Rohan Khaunte Lays Foundation Stones for Development Projects in Aldona"])],
+ (8, "Utility and infrastructure works"): [
+  ("Utility works and inspections", ["Michael Lobo, Kedar Naik Inspect", "Lobo defends Calangute utility works"]),
+  ("Road inaugurated in Calangute", ["Road Inaugurated in Calangute"]),
+  ("Poriat stadium", ["Poriat stadium set for"]),
+  ("New street lights on the main road", ["New Street lights Illuminate Calangute Main Road"])],
+}
+import datetime as _d
+def _mon(d): return _d.date.fromisoformat(d).strftime("%b %Y")
+for (_ac, _tp), _groups in SPLIT.items():
+    _L = T[_ac]; _i = next(k for k, t in enumerate(_L) if t[1] == _tp); _kind = _L[_i][0]; _new = []
+    for _name, _fr in _groups:
+        _it = sorted([x for x in (find(f) for f in _fr) if x], key=lambda x: x["d"])
+        if not _it: continue
+        _new.append((_kind, _name, ("Reported", f"Latest headline ({_mon(_it[-1]['d'])}): {_it[-1]['t']}. Announcements and inaugurations are not proof of completion or of who did the work."), _fr))
+    T[_ac] = _L[:_i] + _new + _L[_i + 1:]
 
 out = {}
 for ac, th in T.items():

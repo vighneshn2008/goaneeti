@@ -1,0 +1,213 @@
+{
+ "_about": "Figures transcribed by an AI model from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2368; uploaded 27 Jan 2022). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, minors' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 (as stated).",
+ "ac_no": 32,
+ "ac": "Benaulim",
+ "candidate": "Venzy Viegas",
+ "party": "Aam Aadmi Party (at the 2022 election)",
+ "uploaded": "2022-01-27",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Benaulim, 2022 (portal id 2368; uploaded 27 Jan 2022)",
+  "archive": "archive/eci_affidavits/viegas_2022_a2368.pdf",
+  "sha256": "c22ced9868feaf29e9b2e78ec5f94a6e89594d2d61dc7a63ac0de2edd607c2de",
+  "pages": 17,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case and no conviction is declared (items 5 and 6, page 13). A second portal record for the same candidate was not used.",
+ "income": {
+  "self": {
+   "2016-17": 844889,
+   "2017-18": 840449,
+   "2018-19": 958249,
+   "2019-20": 886070,
+   "2020-21": 897012
+  },
+  "spouse": {
+   "2016-17": 844889,
+   "2017-18": 840449,
+   "2018-19": 958249,
+   "2019-20": 886070,
+   "2020-21": 897012
+  }
+ },
+ "totals": {
+  "self_assets": 176443880,
+  "spouse_assets": 4243161,
+  "self_liab": 584248,
+  "spouse_liab": 0,
+  "movable_self": 31443880,
+  "immovable_self": 145000000
+ },
+ "loan_lenders": {
+  "self": {},
+  "spouse": {}
+ },
+ "shares": {
+  "Mac Hotels": 149100,
+  "M/s Marine Integrated Services Pvt Ltd": 375000,
+  "MIS Trading Ltd": 100000,
+  "Marine Equipment Co": 500000
+ },
+ "extra_entities": [],
+ "notes": [
+  "Declared assets are as at 31 March 2021 and are the candidate's own statement; they are not checked against any registry.",
+  "The five income figures are printed as (i) to (v) without year labels; the abstract gives the last one as 2020-21, so they are shown in that order. The spouse's figures are printed identical to the candidate's.",
+  "Movable assets include Rs 46.2 lakh of shares and funds; movable total Rs 3.14 crore and immovable Rs 1.45 crore."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared",
+   "excerpt": "Total number of pending criminal cases: NIL",
+   "page": 13
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "Total Number of cases in which convicted: NIL",
+   "page": 13
+  },
+  {
+   "key": "profession",
+   "label": "Profession (self; spouse)",
+   "value": "Business; Housewife",
+   "excerpt": "(9) Details of profession: (a) Self: BUSINESS; (b) Spouse: HOUSEWIFE",
+   "page": 12
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax returns (candidate)",
+   "value": "Five years as printed (i) to (v): Rs 8,44,889; Rs 8,40,449; Rs 9,58,249; Rs 8,86,070; Rs 8,97,012. The abstract gives Rs 8,97,012 for 2020-21",
+   "excerpt": "Self - Venzy Viegas: Rs.844,889; Rs.840,449; Rs.958,249; Rs.886,070; Rs.897,012; last filed 2020-2021",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax returns (spouse)",
+   "value": "Printed with the same five figures as the candidate's; the abstract shows Rs 8,97,012 for 2020-21",
+   "excerpt": "Spouse: same five figures as the candidate",
+   "page": 2,
+   "who": "Spouse"
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets, gross total (candidate)",
+   "value": "Rs 3,14,43,880",
+   "excerpt": "Gross Total value, Self: Rs.314,43,880/-",
+   "page": 7
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets, gross total (spouse)",
+   "value": "Rs 22,43,161",
+   "excerpt": "Gross Total value, Spouse: Rs.22,43,161/-",
+   "page": 7,
+   "who": "Spouse"
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets, current market value (candidate)",
+   "value": "Rs 1,45,00,000 (three properties; purchase cost Rs 61 lakh and Rs 17 lakh declared on two of them)",
+   "excerpt": "Total of current market value of (i) to (v): Rs.145,00,000/-",
+   "page": 10
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets, current market value (spouse)",
+   "value": "Rs 20,00,000",
+   "excerpt": "Total of current market value (spouse): Rs.20,00,000/-",
+   "page": 10,
+   "who": "Spouse"
+  },
+  {
+   "key": "liab-self",
+   "label": "Grand total of liabilities (candidate)",
+   "value": "Rs 5,84,248 (Axis Bank overdraft)",
+   "excerpt": "Loan or dues to Bank: Rs.584,248/- AXIS BANK OVERDRAFT; Grand total of liabilities Rs.584,248/-",
+   "page": 11
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Grand total of liabilities (spouse)",
+   "value": "Nil",
+   "excerpt": "Liabilities: spouse NIL",
+   "page": 11,
+   "who": "Spouse"
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans (candidate; spouse)",
+   "value": "Axis Bank overdraft Rs 5,84,248 (candidate); nil (spouse)",
+   "excerpt": "Loan or dues to Bank/Financial Institutions: Rs.584,248/- Axis Bank Overdraft",
+   "page": 10
+  },
+  {
+   "key": "loans-self",
+   "label": "Unsecured loans (candidate)",
+   "value": "Nil",
+   "excerpt": "Loan or dues to any other individuals/entity: NIL",
+   "page": 11
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Unsecured loans (spouse)",
+   "value": "Nil",
+   "excerpt": "Loan or dues to any other individuals/entity: NIL",
+   "page": 11,
+   "who": "Spouse"
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liability (candidate)",
+   "value": "Nil",
+   "excerpt": "Any other liability: NIL",
+   "page": 11
+  },
+  {
+   "key": "other-assets",
+   "label": "Investments in shares and funds (candidate)",
+   "value": "Annexure 02 total Rs 46,21,497: shares in Mac Hotels (Rs 1,49,100), M/s Marine Integrated Services Pvt Ltd (Rs 3,75,000), MIS Trading Ltd (Rs 1,00,000) and Marine Equipment Co (Rs 5,00,000), plus 13 mutual funds",
+   "excerpt": "Annexure 02: MAC HOTELS shares 6000 Rs.149100; M/s Marine Integrated Services Pvt. Ltd shares 3750 Rs.375000; MIS Trading Ltd shares 1000 Rs.100000; Marine Equipment Co shares 1000 Rs.500000; TOTAL Rs.46,21,497",
+   "page": 16
+  },
+  {
+   "key": "debtors",
+   "label": "Loans or advances given to others (debtors)",
+   "value": "Nil",
+   "excerpt": "Personal loans/advance given to any person or entity: NIL",
+   "page": 7
+  },
+  {
+   "key": "contracts",
+   "label": "Contracts with government or public companies",
+   "value": "NIL / not applicable for candidate, spouse and dependents",
+   "excerpt": "(9B) Contracts with appropriate Government and any public company: NOT APPLICABLE",
+   "page": 13
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Part A item 8 (p. 10-11)",
+ "education": {
+  "category": "Graduate Professional",
+  "detail": "Highest Nautical Diploma in Nautical Science, South Tyneside College, South Shields, United Kingdom, 2011",
+  "page": 13
+ }
+}

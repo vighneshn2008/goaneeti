@@ -984,6 +984,25 @@ _fer["completeness"] = [["Election result (ECI)", "Researched", "2022 result and
     ["Assembly questions tabled", "Partially researched", "Titles and counts from the archive; replies not read."], ["Projects with sources and map", "Not yet researched", "None documented yet."],
     ["Company registry check", "Not yet researched", "ZaubaCorp refused automated access; the MCA portal is not used."], ["Earlier affidavits (2017, 2012)", "Not yet researched", "ADR links only the 2022 profile; earlier ones were not found."]]
 
+# ---- Benaulim (AC 32): Venzy Viegas ----
+affidavit_generic(ROOT / "pipeline/data/benaulim_affidavit_2022.json", "SRC-ECI-AFF-VIEGAS")
+_wv = A / "corp/wiki_viegas.wikitext"
+src("SRC-WIKI-VIEGAS", title="Venzy Viegas (Wikipedia)", publisher="Wikipedia", url="https://en.wikipedia.org/wiki/Venzy_Viegas", tier=3, category="Reference", retrieved=mt(_wv), published=None, content_hash=sha(_wv),
+    archive="archive/corp/wiki_viegas.wikitext", method="MediaWiki raw export", locator="Infobox and 'Career' section", reliability="Community-edited reference work; some lines carry citation-needed tags.", reuse="Cite with link", verified_on="2026-12-22")
+_vv = AFF_ONLY[32]
+_vv["party_history"] = dict(changed=False, events=[
+    _pev(32, "win22", "2022-03-10", "AAP", "Won Benaulim on an Aam Aadmi Party ticket in the 2022 election, defeating the former Chief Minister Churchill Alemao (All India Trinamool Congress)", ["SRC-ECI-DR-XLSX", "SRC-ECI-AFF-VIEGAS"], status="Primary-source verified"),
+    _pev(32, "leader", "2022-03", "AAP", "Appointed legislative party leader of AAP in the Goa Assembly (March 2022)", ["SRC-WIKI-VIEGAS"], note="Wikipedia only (it cites a Times of India report)."),
+    _pev(32, "wp", "2022-05-24", "AAP", "Became AAP Working President (the infobox gives 24 May 2022; the page also lists him as AAP Goa vice president from January 2022)", ["SRC-WIKI-VIEGAS"], note="Wikipedia only; the two descriptions of his party post are not reconciled."),
+  ], note="No change of party was found in the sources checked. That is not proof that none happened.")
+_vv["relatives"] = []
+_vv["education"] = aff_education(32, text=_vv_edu if False else "Highest Nautical Diploma in Nautical Science, South Tyneside College, South Shields, United Kingdom, 2011", cat="Graduate Professional", sid="SRC-ECI-AFF-VIEGAS", page=13)
+aff_result(32); aff_questions(32, 255, "Venzy Viegas")
+_vv["completeness"] = [["Election result (ECI)", "Researched", "2022 result and margin from the ECI detailed results."], ["Affidavit 2022 (assets, income, liabilities, cases)", "Researched", "AI-read from scanned pages, page-referenced, not yet checked by a person."],
+    ["Party history", "Researched", "From the affidavit, ECI result and Wikipedia; no change of party found."], ["News headlines and issues timeline", "Not yet researched", "Not collected yet."],
+    ["Assembly questions tabled", "Partially researched", "Titles and counts from the archive."], ["Projects with sources and map", "Not yet researched", "None documented yet."],
+    ["Company registry check", "Not yet researched", "The registry lookup needs a CAPTCHA, which is not solved automatically."], ["Earlier affidavits (2017, 2012)", "Not yet researched", "ADR links only the 2022 profile; earlier ones were not found."]]
+
 json.dump(dict(sources=SOURCES, claims=CLAIMS), open(ROOT / "backend/claims_seed.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
 PAYLOAD = dict(prs=PRS, legislature=LEG, events=EVENTS, directory=DIRECTORY, council=COUNCIL, built="2026-12-22", sources=SOURCES, constituencies=CONSTS, geometry=feats,
                completeness=COMPLETENESS, map_source="SRC-GEO-MARMA", affidavit_only=AFF_ONLY, dept_questions=DEPTQ)

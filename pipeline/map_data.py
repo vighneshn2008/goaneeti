@@ -66,8 +66,9 @@ def add(kind, ac, owner, date, ref, title, text, extra=None):
 
 # ---- LAQs by the two researched MLAs (full text) ----
 own_items = {}
-for o, ac in ((249, 16), (242, 3)):
+for o, ac in ((249, 16), (242, 3), (245, 10)):
     for i in json.load(open(A / f"eassembly/laq_owner_{o}.json", encoding="utf8"))["items"]:
+        if not i.get("detail"): continue
         d = i["detail"]; own_items[(o, i["application_id"])] = i
         add("laq", ac, o, i["inward"][:10], ("Starred " if d.get("QuestionType") == 1 else "Unstarred ") + str(d["QuestionNo"]), d["Title"].strip(), d.get("QuestionText") or "", dict(i=f"{o}-{i['application_id']}"))
         topics.setdefault(ac, collections.Counter())[topic(d["Title"])] += 1
@@ -83,7 +84,7 @@ if allp.exists():
     for s, rows in json.load(open(allp, encoding="utf8"))["sittings"].items():
         for r in rows:
             m = r["AppSummary"]; total_all += 1; all_topics[topic(m.get("Title") or "")] += 1; by_owner[m["OwnerId"]] += 1
-            if m["OwnerId"] not in (249, 242): add("assembly", None, m["OwnerId"], None, f"{m.get('QuestionNo')}", (m.get("Title") or "").strip(), "")
+            if m["OwnerId"] not in (249, 242, 245): add("assembly", None, m["OwnerId"], None, f"{m.get('QuestionNo')}", (m.get("Title") or "").strip(), "")
             if m.get("QuestionToMember") == 17:
                 y = sit_year.get(int(s)); to_cm[y] += 1; to_cm_topics[topic(m.get("Title") or "")] += 1; to_cm_recent.append((int(s), m.get("QuestionNo"), (m.get("Title") or "").strip(), m["OwnerId"]))
     to_cm_recent.sort(reverse=True)
