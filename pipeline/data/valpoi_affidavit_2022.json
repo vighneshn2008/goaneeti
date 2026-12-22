@@ -1,0 +1,21 @@
+{
+ "_about": "Figures transcribed by an AI model from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2866, uploaded 28 Jan 2022). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, bank account numbers, the spouse's name, minors' names, lenders who are private individuals) are deliberately left out. Values as at 31 Mar 2021.",
+ "ac_no": 19, "ac": "Valpoi", "candidate": "Vishwajit Pratapsingh Rane", "party": "Bharatiya Janata Party",
+ "source": {"title": "ECI Candidate Affidavit portal: Form 26 affidavit, Valpoi, 2022 (portal id 2866; uploaded 28 Jan 2022)", "archive": "archive/eci_affidavits/rane_2022_a2866.pdf", "sha256": "0502816574cf07566b8d6ccc4f2a3f54c07bb279dd5764b0864e60ea9422d474", "pages": 17, "downloaded": "2026-12-22", "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"},
+ "profession": {"self": "Business", "spouse": "Doctor", "page": 9},
+ "criminal_cases": {"pending": "Declared: no pending criminal case (Part A item 5, page 3)", "convicted": "Declared: not convicted of any offence (item 6, page 4)", "page": [3, 4, 11]},
+ "income_tax_returns_rs": {"page": 2, "self": {"2016-17": 6642560, "2017-18": 6704840, "2018-19": 6286100, "2019-20": 7041757, "2020-21": 5478717}, "spouse": {"2016-17": 4203303, "2017-18": 3320186, "2018-19": 3088580, "2019-20": 4374696, "2020-21": 1113349}},
+ "movable_assets_rs": {"page": 5, "self": 21811887, "spouse": 40355221},
+ "immovable_assets_current_market_value_rs": {"page": 7, "self": 141850200, "spouse": 27376288, "self_note": "A flat in Mumbai (bought 2006 for Rs 4,38,95,819)", "spouse_note": "A residential flat in Goa (bought 2003) and a commercial unit in Panaji (gifted)"},
+ "declared_total_assets_rs": {"self": 163662087, "spouse": 67731509, "note": "Movable plus immovable current market value, added up by GoaNeeti; the affidavit does not give a single total."},
+ "liabilities_rs": {"page": 8, "self_total": 35944735, "spouse_total": 80354190, "self": {"bank_vehicle_loan_SBI": 187413, "loans_from_individuals_or_entities": 24997322, "other_liability": 10760000}, "spouse": {"loans_from_individuals_or_entities": 79837843, "other_liability": 516347}},
+ "unsecured_loans_self_rs": {"page": 16, "from_companies": {"Palmyra Realtors Pvt Ltd": 10812826, "Meridian Estates Pvt Ltd": 9256867, "Vedas Realtors Pvt Ltd": 2507529, "Devyang Realty Holdings Pvt Ltd": 1120100}, "from_one_individual": 1300000},
+ "unsecured_loans_spouse_rs": {"page": 16, "from_companies": {"Palmyra Realtors Pvt Ltd": 70166343, "Meridian Estate Pvt Ltd": 7859639, "Vedas Realtors Pvt Ltd": 37946}, "from_the_candidate": 1773915},
+ "other_liability_self": {"page": 17, "text": "Advance received towards a flat in Mumbai from Devyang Realty Holdings Pvt Ltd", "amount_rs": 10760000},
+ "shares_in_companies_self_rs": {"page": 13, "Karapur Agro Pvt Ltd": 4852000, "Karapur Estates Pvt Ltd": 50000, "Meridian Estates Pvt Ltd": 570000, "Sterling Resorts": 110000, "Goa Peoples Co-operative Bank Ltd": 5010, "total": 5587010},
+ "shares_in_companies_spouse_rs": {"page": 13, "Devaa Fortune Villas Pvt Ltd": 2288771, "Bienvenue Beach Villa Hospitality Pvt Ltd": 3741414, "other": "mutual funds and bonds, total of the annexure Rs 1,24,85,305"},
+ "contracts_with_government": {"page": 9, "text": "NIL for self, spouse, dependents, HUF, partnership firms and private companies"},
+ "declared_public_accounts": {"page": 2, "text": "The affidavit lists a Twitter/X account for the candidate (@visrane)", "note": "Account declared by the candidate himself in the affidavit"},
+ "relatives_in_politics": {"spouse": "Also an elected MLA (Poriem constituency, 2022): listed by MyNeta's winners list; name withheld here per the spouse-name rule"},
+ "neutral_notes": ["The loan lenders and the flat advance are companies whose names suggest real estate. That is a sector worth a closer look; the affidavit gives no further detail and no wrongdoing is implied.", "EMI is not declared in affidavits."]
+}
