@@ -5566,7 +5566,7 @@ window.GN_DATA = {
      "page": 10
     },
     "relatives": [],
-    "registry_note": "Nothing to look up: the affidavit declares a dairy co-operative society, a co-operative bank, a securities account and mutual funds, and no privately held company or firm. A company-registry (ZaubaCorp) search was therefore not run for this profile; if a company interest is found later it will be checked."
+    "registry_note": "ZaubaCorp name searches (opened in the browser pane, 22 Dec 2026): Gomanchal Dairy Farming Co-op. Society: no matching record (the only near name is an unrelated 2024 company in Karnataka). Bicholim Urban Co-op. Bank: 0 records. Co-operative societies and banks are registered with the state registrar, not the Ministry of Corporate Affairs, so no match is expected. HDFC Securities Limited exists as a company, but the affidavit lists it as a securities account, not as a holding in the company, so no directors were pulled. The spouse's mutual funds are not companies. No privately held company or firm is declared, so there is no network to draw. These are name searches only."
    },
    "finance_detail": {
     "loans": [
