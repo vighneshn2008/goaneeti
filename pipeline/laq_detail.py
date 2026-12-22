@@ -1,5 +1,6 @@
 """Build web/laq_detail.json: for each question by the two researched MLAs, the question text and (where the reply PDF is archived) an extract of the published reply.
 The extract is the reply's own text, trimmed; it is NOT an AI summary. Hand-written summaries exist only for the sample listed in web/data.js (constituency 'answers')."""
+import sys, pathlib as _pl; sys.path.insert(0, str(_pl.Path(__file__).resolve().parent)); from scrub import scrub
 import json, re, html, pathlib, pymupdf
 ROOT = pathlib.Path(__file__).resolve().parent.parent; A = ROOT / "archive/eassembly"
 def clean(t): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", (t or "").replace("</p>", " ").replace("<br>", " ")))).strip()
@@ -67,7 +68,7 @@ for o, ac in OWNER_PAIRS:
                 if len(t) < 80: e["sc"] = 1
                 else:
                     j = t.find("ANSWER"); body = t[j + 6:] if 0 <= j < 700 else t
-                    e["a"] = body.strip()[:1100]
+                    e["a"] = scrub(body.strip())[:1100]
                     e["x"] = gist(t)
                     md = re.search(r"Ministers?\s+(?:for|of|in-charge of)\s+([A-Z][A-Za-z&,\- ]{3,60}?)(?=\s*(?::|\(|\bbe\b|\bAnswer|\bQuestion|$))", t[:700]) or re.search(r"Minister\s+for\s+([A-Z][A-Za-z&\- ]{3,50})", t[:700])
                     if md: e["dp"] = re.sub(r"\s+", " ", md.group(1)).strip(" ,")
@@ -86,5 +87,8 @@ for f in sorted((ROOT / "scratch/sumout").glob("batch_*.json")):
 for k, v in AI.items():
     if k in out and isinstance(v, str) and v.strip(): out[k]["ai"] = v.strip()
 print(len(AI), "AI summaries merged")
+for _e in out.values():
+    for _k, _v in list(_e.items()):
+        if isinstance(_v, str): _e[_k] = scrub(_v)
 (ROOT / "web/laq_detail.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
 print(len(out), "questions;", sum(1 for e in out.values() if "a" in e), "with reply text;", sum(1 for e in out.values() if e.get("sc")), "scanned;", sum(1 for e in out.values() if "s" in e), "hand-summarised")

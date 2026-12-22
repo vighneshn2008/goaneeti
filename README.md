@@ -15,6 +15,11 @@ Goa's 2022–27 Legislative Assembly: 38 of the 40 constituencies are in the dir
 
 Every profile has the same tabs: Overview, Development, Legislative, Finances, Corporate, Issues, Opposition and Evidence. The Development page's map pins projects at named facilities, and shows one pin per named place for questions about actual projects. News headlines are balanced across 2022 to 2026 and are headlines only; articles are not summarised, and an announcement is not treated as a completion.
 
+## Disclaimer
+This is an independent, volunteer-run public-interest project, not an official or party website. **The information may be incomplete, out of date or wrong, and is provided "as is" with no warranty; the maintainers accept no responsibility or liability for its use, to the fullest extent permitted by law.** An FIR, a pending case, a headline, a directorship or a name match is **not** a finding of guilt; everyone is presumed innocent unless a court decides otherwise. Always check the original reference. The site shows this notice before the first page opens, and the full terms are at `#/terms` on the live site (`web/app.js`, `pages.terms`). This is a good-faith statement, not legal advice; have it reviewed by a lawyer before relying on it.
+
+Every claim must link to a **reference** (the code and database call these *sources*). `pipeline/verify_sources.py` re-checks each reference (well-formed address, archived copy against its SHA-256 hash, live link) and writes `web/source_check.json`; `pipeline/scrub.py` removes phone numbers, e-mail addresses and private addresses from every published excerpt.
+
 ## Principles
 1. **No fabrication.** Nothing is invented or inferred. A fact without a traceable source is not published.
 2. **Claim → Evidence → Source.** Each fact is a *claim* with excerpts from registered *sources*, a verification status and a version history (`db/schema.sql`, `backend/`).

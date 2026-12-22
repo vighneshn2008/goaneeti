@@ -1,0 +1,202 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 1772; uploaded 2022-01-25). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 1,
+ "ac": "Mandrem",
+ "candidate": "Jit Vinayak Arolkar",
+ "party": "Maharashtrawadi Gomantak Party",
+ "uploaded": "2022-01-25",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Mandrem, 2022 (portal id 1772; uploaded 2022-01-25)",
+  "archive": "archive/eci_affidavits/arolkar_2022_a1772.pdf",
+  "sha256": "40d4f147834a38c5c7a24ce71276b868490ceb1d69d958529d0bc28669fe4c8f",
+  "pages": 19,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 2,
+ "cases_text": "Two pending cases are declared (item 5, page 3): FIR No. 22/2022 (alleged violation of COVID-19 norms) and FIR No. 177/2020 (alleged cheating in a property dispute), both at Pernem Police Station; no charges framed in either. No conviction is declared.",
+ "case_types": [
+  "Alleged violation of COVID-19 norms (IPC 188, 269); FIR, no charges framed",
+  "Alleged cheating in a property dispute (IPC 420); FIR, no charges framed"
+ ],
+ "income": {
+  "self": {
+   "2016-17": 2596900,
+   "2017-18": 7575980,
+   "2018-19": 543670,
+   "2019-20": 333490,
+   "2020-21": 6064030
+  },
+  "spouse": {
+   "2015-16": 8646040,
+   "2016-17": 2596900,
+   "2017-18": 7575980,
+   "2018-19": 612380,
+   "2019-20": 430370
+  }
+ },
+ "totals": {
+  "self_assets": 86587673,
+  "spouse_assets": 1927721,
+  "self_liab": 28867489,
+  "spouse_liab": 1875000,
+  "movable_self": 16828173,
+  "immovable_self": 69759500
+ },
+ "loan_lenders": {
+  "self": {
+   "Dereck Developers Pvt Ltd (company)": 47062,
+   "Avon Shire Developments (advance received)": 1875000
+  },
+  "spouse": {
+   "Avon Shire Developments (advance received)": 1875000
+  }
+ },
+ "shares": {
+  "Dereck Developers Pvt Ltd": 2645950
+ },
+ "extra_entities": [
+  {
+   "name": "Dereck Developers Pvt Ltd",
+   "kind": "Private company: 990 shares of Rs 100 (book value Rs 26,45,950); Rs 47,062 owed to it; three work orders by private infrastructure firms declared for it",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 26,45,950"
+  },
+  {
+   "name": "Avon Shire Developments",
+   "kind": "Advance of Rs 18,75,000 received for sale of a plot (self and spouse)",
+   "who": "Self",
+   "key": "other-liab",
+   "val": "Rs 18,75,000"
+  },
+  {
+   "name": "Proprietary concern (name not read)",
+   "kind": "Self's proprietary concern: advances for plots Rs 25,78,750, trade receivables Rs 3,68,778 and trade creditors Rs 1,91,10,190 as on 31 Mar 2021",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 29,47,528"
+  }
+ ],
+ "notes": [
+  "Sworn 25 Jan 2022 (Maharashtrawadi Gomantak Party candidate); values mostly as on 31 Dec 2021 or 31 Mar 2021.",
+  "Two pending cases are FIRs; an FIR is not a finding of guilt and no charges have been framed.",
+  "The affidavit states that all assets are held 50% jointly with the spouse under the Portuguese Civil Code; the immovable total is shown under the candidate and not separately for the spouse.",
+  "The spouse, parents and children are not named because they are not public representatives. Two individual lenders (Rs 26,06,000 together) are not named. Account, policy and vehicle numbers are omitted."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "2 pending cases: FIR No. 22/2022, Pernem Police Station (IPC 188 and 269; alleged violation of COVID-19 norms) and FIR No. 177/2020, Pernem Police Station (IPC 420; alleged cheating in a property dispute). Charges have not been framed in either",
+   "excerpt": "(5)(ii) FIR 22/2022 Pernem PS, Sections 188, 269 IPC, allegation of violation of COVID-19 norms; FIR 177/2020 Pernem PS, Section 420 IPC, allegation of cheating in respect of property dispute; charges framed NO, NO",
+   "page": 3
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence",
+   "page": 4
+  },
+  {
+   "key": "profession",
+   "label": "Profession (self; spouse)",
+   "value": "Business and social work (self); salaried and housewife (spouse)",
+   "excerpt": "(9)(a) Self - Business and Social Work (b) Spouse - Salaried and Housewife",
+   "page": 15
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax returns (candidate)",
+   "value": "FY 2020-21 Rs 60,64,030; 2019-20 Rs 3,33,490; 2018-19 Rs 5,43,670; 2017-18 Rs 75,75,980; 2016-17 Rs 25,96,900",
+   "excerpt": "Self: 2020-21 60,64,030; 2019-20 3,33,490; 2018-19 5,43,670; 2017-18 75,75,980; 2016-17 25,96,900",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax returns (spouse)",
+   "value": "FY 2019-20 Rs 4,30,370; 2018-19 Rs 6,12,380; 2017-18 Rs 75,75,980; 2016-17 Rs 25,96,900; 2015-16 Rs 86,46,040",
+   "excerpt": "Spouse: 2019-20 4,30,370; 2018-19 6,12,380; 2017-18 75,75,980; 2016-17 25,96,900; 2015-16 86,46,040",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 1,68,28,172.75 in total (gross total value): bank deposits, shares in Dereck Developers Pvt. Ltd. (book value Rs 26,45,950), insurance policies, a car, gold jewellery (80 g), claims and advances of a proprietary concern (Rs 25,78,750 advances for plots, Rs 3,68,778 trade receivables), Rs 23,00,000 advance for a plot at Dhargal",
+   "excerpt": "(7)A(ix) Gross Total Value Self Rs. 1,68,28,172.75",
+   "page": 9
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 19,27,721 in total (bank deposits, a scooter, gold jewellery)",
+   "excerpt": "(7)A(ix) Gross Total Value Spouse Rs. 19,27,721.00",
+   "page": 9
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Rs 6,97,59,500 current market value in total: agricultural and non-agricultural land and houses and flats in Dhargalim, Margao, Taleigao and Siolim; the affidavit notes all assets are held 50% jointly with the spouse under the Portuguese Civil Code",
+   "excerpt": "(7)B(vi) Total of current market value of (i) to (v) above, Self Rs. 6,97,59,500.00; note: All assets held are 50% joint ownership with spouse by virtue of Portuguese Civil Code, 1867",
+   "page": 13
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Not separately valued: shown as 'see note' because held 50% jointly with the candidate",
+   "excerpt": "(*) See Note below",
+   "page": 13
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 2,88,67,489.41 in total: Axis Bank housing loan Rs 25,26,992 and business loan Rs 19,52,493; HDFC Bank car loan Rs 7,49,752; unsecured Rs 47,062 (Dereck Developers Pvt. Ltd.) and Rs 26,06,000 from two individuals; trade creditors of the proprietary concern Rs 1,91,10,190; advance of Rs 18,75,000 received from Avon Shire Developments",
+   "excerpt": "(8) Grand total of liabilities Self Rs. 2,88,67,489.41",
+   "page": 14
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Rs 18,75,000: advance received from Avon Shire Developments for the sale of a plot",
+   "excerpt": "(8) Grand total of liabilities Spouse Rs. 18,75,000.00",
+   "page": 14
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans (candidate)",
+   "value": "Axis Bank housing loan Rs 25,26,992; Axis Bank business loan Rs 19,52,493; HDFC Bank car loan Rs 7,49,752.41",
+   "excerpt": "(8)(i) Axis Bank Ltd, Mapusa Housing Loan Rs.25,26,992.00; Business Loan Rs.19,52,493.00; HDFC Bank Term Loan (Car) Rs.7,49,752.41",
+   "page": 14
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse or dependants. Three work orders (2017-18) are declared for Dereck Developers Pvt. Ltd., a private company in which the candidate holds shares; they were placed by two private infrastructure firms, not a government body",
+   "excerpt": "(9B)(f) Contracts entered into by private companies in which candidate or spouse or dependents have share: DERECK DEVELOPERS PVT. LTD.; work orders dated 19/04/2017, 21/03/2018 and 03/03/2018 by Dilip Buildcon Limited and M. Venkata Rao Infra Projects Pvt. Ltd.",
+   "page": 16
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (page 14)",
+ "education": {
+  "category": "10th Pass",
+  "detail": "S.S.C., Goa Board, March 1999, Mangirish Vidyalaya English High School",
+  "page": 16
+ }
+}

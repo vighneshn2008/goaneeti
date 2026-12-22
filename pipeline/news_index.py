@@ -25,3 +25,18 @@ for f in ("bing_items.json", "news_items.json", "gdelt_items.json", "sites_items
 out = sorted(items.values(), key=lambda x: x["d"], reverse=True)
 json.dump(dict(n=len(out), items=out), open(R / "web/newsfeed.json", "w", encoding="utf8"), ensure_ascii=False)
 import collections; print(len(out), collections.Counter(a for x in out for a in x["acs"]), collections.Counter(x["d"][:4] for x in out))
+# outlets named on the first page, taken from the indexed headlines (nothing guessed)
+def _norm(s):
+    k = re.sub(r"[^a-z0-9]", "", s.lower().replace("(youtube)", "").replace(" on msn", ""))
+    return {"oherald": "heraldgoa", "herald": "heraldgoa", "oheraldo": "heraldgoa", "heraldgoa": "heraldgoa", "thegoan": "thegoan", "goemkarponn": "goemkarponn", "navhindtimes": "navhindtimes", "thenavhindtimes": "navhindtimes", "goanewshub": "goanewshub"}.get(k, k)
+_cnt = collections.Counter(); _name = {}; _yt = set()
+for x in out:
+    s = x.get("s") or ""
+    if not s: continue
+    k = _norm(s); _cnt[k] += 1
+    if "(YouTube)" in s: _yt.add(k)
+    if k not in _name or s.count("(YouTube)") or (s[:1].isupper() and not _name[k][:1].isupper()): _name[k] = s.replace(" (YouTube)", "")
+_NICE = {"heraldgoa": "O Heraldo (Herald)", "thegoan": "The Goan", "goemkarponn": "Goemkarponn", "navhindtimes": "The Navhind Times", "goanewshub": "Goa News Hub", "goa365tv": "Goa 365 TV", "prudentmedia": "Prudent Media"}
+_o = [dict(name=_NICE.get(k, _name[k]), n=c, youtube=k in _yt) for k, c in _cnt.most_common(14)]
+json.dump(dict(outlets=_o, total_headlines=len(out)), open(R / "web/news_outlets.json", "w", encoding="utf8"), ensure_ascii=False)
+print("outlets", [(o["name"], o["n"], o["youtube"]) for o in _o])

@@ -1,0 +1,1487 @@
+{
+ "generated": "2026-12-22T12:51:00.769124Z",
+ "total": 148,
+ "hash_mismatch": 0,
+ "live_failed": 0,
+ "results": [
+  {
+   "id": "SRC-EAS-ANS-SHET-2022-12-28-002A",
+   "url": "https://eassemblygoa.gov.in/",
+   "title": "Assembly question Starred 002A: Resumption of mining activities in Goa (answer PDF)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-ANS-SHET-2024-01-07-168",
+   "url": "https://eassemblygoa.gov.in/",
+   "title": "Assembly question Unstarred 168: Re-construction of the primary school at Ona, Mayem constituency (answer PDF)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-ANS-SHET-2025-02-28-116",
+   "url": "https://eassemblygoa.gov.in/",
+   "title": "Assembly question Unstarred 116: Aided schools governed by administrators (answer PDF)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-ANS-SHET-2025-07-11-009C",
+   "url": "https://eassemblygoa.gov.in/",
+   "title": "Assembly question Starred 009C: Stray cattle menace on public roads (answer PDF)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-ANS-SHET-2026-02-14-080",
+   "url": "https://eassemblygoa.gov.in/",
+   "title": "Assembly question Unstarred 080: Replacement of old and corroded water pipelines (answer PDF)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-ANS-SHETYE-2022-06-15-016A",
+   "url": "https://eassemblygoa.gov.in/",
+   "title": "Assembly question Starred 016A: Condition of government primary school buildings (answer PDF)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-ANS-SHETYE-2023-06-27-010C",
+   "url": "https://eassemblygoa.gov.in/",
+   "title": "Assembly question Starred 010C: Contractual labourers in the Forest Department (answer PDF)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-ANS-SHETYE-2024-01-12-065",
+   "url": "https://eassemblygoa.gov.in/",
+   "title": "Assembly question Unstarred 065: ESI hospital at Mulgao, Bicholim (answer PDF)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-ANS-SHETYE-2025-01-10-054",
+   "url": "https://eassemblygoa.gov.in/",
+   "title": "Assembly question Unstarred 054: Solar electricity generation (answer PDF)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-ANS-SHETYE-2025-12-23-008A",
+   "url": "https://eassemblygoa.gov.in/",
+   "title": "Assembly question Starred 008A: Road works in Bicholim constituency (answer PDF)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-10",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: questions tabled by Carlos Alvares Ferreira, 8th Assembly",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-15",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: questions tabled by Rajesh Faldessai, 8th Assembly",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-17",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: Legislative Assembly Questions tabled by owner 17 (8th Assembly)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-242",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: Legislative Assembly Questions tabled by owner 242 (8th Assembly)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-249",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: Legislative Assembly Questions tabled by owner 249 (8th Assembly)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-27",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: questions tabled by Antonio Vas, 8th Assembly",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-29",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: questions tabled by Aleixo Reginaldo Lourenco, 8th Assembly",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-30",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: questions tabled by Vijai Sardesai, 8th Assembly",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-32",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: questions tabled by Venzy Viegas, 8th Assembly",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-34",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: questions tabled by Yuri Alemao, 8th Assembly",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-37",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: questions tabled by Nilesh Cabral, 8th Assembly",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-8",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: questions tabled by Michael Lobo, 8th Assembly",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-EAS-LAQ-ALL",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "title": "eAssembly archive search: question titles of the 8th Assembly (all sittings harvested)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-ECI-AFF-ALEMAO",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Cuncolim, 2022 (portal id 2733; uploaded 2022-01-26)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-CABRAL",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Curchorem, 2022 (portal id 1668; uploaded 2022-01-27)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-FALDESSAI",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Cumbarjua, 2022 (portal id 2827; uploaded 2022-01-27)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-FERREIRA",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Aldona, 2022 (portal id 3669; uploaded 28 Jan 2022)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-GODINHO",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Dabolim, 2022 (portal id 1195; uploaded 2022-01-27)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-LOBO",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Calangute, 2022 (portal id 3412; uploaded 27 Jan 2022)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-LOURENCO",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Curtorim, 2022 (portal id 3721; uploaded 2022-01-25)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-RANE",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Valpoi, 2022 (portal id 2866; uploaded 28 Jan 2022)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-SARDESAI",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Fatorda, 2022 (portal id 1729; uploaded 2022-01-25)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-SAWANT",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Dr. Pramod Sawant: Form 26 affidavit, 2022 (portal id 2523; uploaded 27 Jan 2022)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-SHET",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Premendra Vishnu Shet: Form 26 affidavit, 2022 (portal id 3815, uploaded 28 Jan 2022; a second accepted upload, id 3805, is also archived and not yet compared line by line)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-SHETYE",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Dr. Chandrakant Shetye: Form 26 affidavit, 2022 (portal id 2749; uploaded 27 Jan 2022)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-TAWADKAR",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Canacona, 2022 (portal id 3154; uploaded 27 Jan 2022)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-VAS",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Cortalim, 2022 (portal id 2905; uploaded 2022-01-27)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-AFF-VIEGAS",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Benaulim, 2022 (portal id 2368; uploaded 27 Jan 2022)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ECI-DR-PDF",
+   "url": "https://old.eci.gov.in/files/file/14168-goa-general-legislative-election-2022/",
+   "title": "Goa General Legislative Election 2022 - Statistical Report: 10. Detailed Results (pdf)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-ECI-DR-XLSX",
+   "url": "https://old.eci.gov.in/files/file/14168-goa-general-legislative-election-2022/",
+   "title": "Goa General Legislative Election 2022 - Statistical Report: 10. Detailed Results (xlsx)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-ECI-SUCC",
+   "url": "https://old.eci.gov.in/files/file/14168-goa-general-legislative-election-2022/",
+   "title": "Goa General Legislative Election 2022 - Statistical Report: 2. List of Successful Candidates (xlsx)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GEO-MARMA",
+   "url": "https://github.com/Marma-Fintech-Organization/india-electoral-boundaries/tree/main/data/states/ga/ac",
+   "title": "india-electoral-boundaries: Goa assembly constituency polygons (Goa ACs shown)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "not on this machine",
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-243",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=243",
+   "title": "Member detail: Shri. Govind Gaude (Priol, mem_id 243)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-249",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=249",
+   "title": "Member detail: Shri. Joshua De Souza (Mapusa, mem_id 249)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-25",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=25",
+   "title": "Member detail: Shri. Digambar Kamat (Margao, mem_id 25)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-250",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=250",
+   "title": "Member detail: Shri. Jit Arolkar (Mandrem, mem_id 250)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-251",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=251",
+   "title": "Member detail: Shri. Pravin Arlekar (Pernem, mem_id 251)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-252",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=252",
+   "title": "Member detail: Shri. Chandrakant Shetye (Bicholim, mem_id 252)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-253",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=253",
+   "title": "Member detail: Smt. Delilah Lobo (Siolim, mem_id 253)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-254",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=254",
+   "title": "Member detail: Shri. Kedar Naik (Saligao, mem_id 254)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-255",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=255",
+   "title": "Member detail: Shri. Carlos Ferreira (Aldona, mem_id 255)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-256",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=256",
+   "title": "Member detail: Shri. Rodolfo Fernandes (St. Cruz, mem_id 256)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-257",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=257",
+   "title": "Member detail: Shri. Viresh Borkar (St. Andre, mem_id 257)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-258",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=258",
+   "title": "Member detail: Shri. Rajesh Faldessai (Cumbarjua, mem_id 258)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-259",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=259",
+   "title": "Member detail: Shri. Premendra Shet (Maem, mem_id 259)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-26",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=26",
+   "title": "Member detail: Shri. Mauvin Godinho (Dabolim, mem_id 26)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-260",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=260",
+   "title": "Member detail: Smt. Deviya Rane (Poriem, mem_id 260)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-261",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=261",
+   "title": "Member detail: Shri. Sankalp Amonkar (Mormugao, mem_id 261)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-262",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=262",
+   "title": "Member detail: Shri. Krishna Salkar (Vasco Da Gama, mem_id 262)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-263",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=263",
+   "title": "Member detail: Shri. Antonio Vas (Cortalim, mem_id 263)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-264",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=264",
+   "title": "Member detail: Shri. Venzy Viegas (Benaulim, mem_id 264)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-265",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=265",
+   "title": "Member detail: Shri. Ulhas Tuenkar (Navelim, mem_id 265)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-266",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=266",
+   "title": "Member detail: Shri. Yuri Alemao (Cuncolim, mem_id 266)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-267",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=267",
+   "title": "Member detail: Shri. Cruz Silva (Velim, mem_id 267)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-268",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=268",
+   "title": "Member detail: Shri. Altone D’Costa (Quepem, mem_id 268)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-29",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=29",
+   "title": "Member detail: Shri. Atanasio Monserrate (Panaji, mem_id 29)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-32",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=32",
+   "title": "Member detail: Shri. Vishwajit Rane (Valpoi, mem_id 32)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-33",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=33",
+   "title": "Member detail: Shri. Vijai Sardesai (Fatorda, mem_id 33)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-34",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=34",
+   "title": "Member detail: Shri. Ramesh Tawadkar (Canacona, mem_id 34)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-36",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=36",
+   "title": "Member detail: Dr. Ganesh Gaunker (Sanvordem, mem_id 36)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-38",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=38",
+   "title": "Member detail: Shri. Rohan Khaunte (Porvorim, mem_id 38)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-39",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=39",
+   "title": "Member detail: Shri. Aleixo Lourenco (Curtorim, mem_id 39)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-40",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=40",
+   "title": "Member detail: Shri. Subhash Phal Dessai (Sanguem, mem_id 40)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-43",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=43",
+   "title": "Member detail: Shri. Ramkrishna alias Sudin Dhavalikar (Marcaim, mem_id 43)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-51",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=51",
+   "title": "Member detail: Shri. Michael Lobo (Calangute, mem_id 51)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-54",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=54",
+   "title": "Member detail: Shri. Pramod Sawant (Sanquelim, mem_id 54)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-56",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=56",
+   "title": "Member detail: Shri. Nilesh Cabral (Curchorem, mem_id 56)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-68",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=68",
+   "title": "Member detail: Shri. Aleixo Sequeira (Nuvem, mem_id 68)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-70",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=70",
+   "title": "Member detail: Shri. Nilkanth Halarnkar (Tivim, mem_id 70)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-94",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=94",
+   "title": "Member detail: Shri. Subhash Shirodkar (Shiroda, mem_id 94)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-COM",
+   "url": "https://goavidhansabha.gov.in/council-of-ministers.php",
+   "title": "Goa Legislative Assembly: Council of Ministers (notification dated 08-Nov-2026 as stated on page)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GLA-DIR",
+   "url": "https://goavidhansabha.gov.in/mlas.php",
+   "title": "Goa Legislative Assembly: M.L.A's directory (mlas.php) - 40 members",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-GOA-DIP-GSHCL",
+   "url": "https://dip.goa.gov.in/igood/viewSubCategoryOneDetails/MTE1",
+   "title": "iGOOD official directory: Goa State Horticultural Corporation Ltd. (contacts)",
+   "tier": 1,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-MN-2012-22",
+   "url": "https://www.myneta.info/goa2012/candidate.php?candidate_id=22",
+   "title": "MyNeta: Pramod P Sawant - affidavit information, Goa 2012",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-MN-2012-73",
+   "url": "https://www.myneta.info/goa2012/candidate.php?candidate_id=73",
+   "title": "MyNeta: Vishwajit Rane - affidavit information, Goa 2012",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-MN-2017-170",
+   "url": "https://www.myneta.info/goa2017/candidate.php?candidate_id=170",
+   "title": "MyNeta: Vishwajit Pratapsingh Rane - affidavit information, Goa 2017",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-MN-2017-35",
+   "url": "https://www.myneta.info/goa2017/candidate.php?candidate_id=35",
+   "title": "MyNeta: Pramod Pandurang Sawant - affidavit information, Goa 2017",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-MN-2022-157",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=157",
+   "title": "MyNeta: Dr. Pramod Sawant - affidavit information, Goa 2022",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-MN-2022-177",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=177",
+   "title": "MyNeta: Vishwajit Pratapsingh Rane - affidavit information, Goa 2022",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-MN-2022-227",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=227",
+   "title": "MyNeta: Dr. Chandrakant Shetye - affidavit information, Goa 2022",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-MN-2022-44",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=44",
+   "title": "MyNeta: Premendra Vishnu Shet - affidavit information, Goa 2022",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-MN-2022-61",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=61",
+   "title": "MyNeta: 2022 candidate page (candidate_id 61)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-MN-2022-WINNERS",
+   "url": "https://www.myneta.info/goa2022/index.php?action=show_winners&sort=default",
+   "title": "MyNeta: Goa 2022 winners list (party, assets, liabilities)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-ADVALPAL",
+   "url": "https://new.thegoan.net/sports/10-crore-mega-dports-ground-to-come-up-at-latambarase-under-khelo-india-shetye/148787.html",
+   "title": "Rs 10 crore mega sports ground to come up at Latambarcem under Khelo India: Shetye",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-BICHBDAY",
+   "url": "https://www.thegoan.net/goa-news/cm-praises-bicholim-mla-as-a-leader-in-development/133625.html",
+   "title": "CM praises Bicholim MLA as a leader in development",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-DELIM",
+   "url": "https://goemkarponn.com/residents-oppose-delimitation-changes-ahead-of-bicholim-municipal-polls",
+   "title": "Residents oppose delimitation changes ahead of Bicholim municipal polls",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-GRIEV23",
+   "url": "https://www.freepressjournal.in/goa/goa-sanitation-water-power-issues-raised-in-bicholim",
+   "title": "Goa: Sanitation, water, power issues raised in Bicholim",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-HOTMIX",
+   "url": "https://www.thegoan.net/goa-news/hot-mixing-road-works-launched-in-bicholim/146163.html",
+   "title": "Hot mixing road works launched in Bicholim",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-MAYEMLAKE",
+   "url": "https://www.thegoan.net/goa-news/mayem-lake-gets-tourism-booster-new-kayaking-facility-inaugurated/149694.html",
+   "title": "Mayem Lake gets tourism booster; new kayaking facility inaugurated",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-MAYEMSKILL",
+   "url": "https://www.thegoan.net/goa-news/tailoring-computer-training-centres-open-at-mayem/138499.html",
+   "title": "Tailoring, computer training centres open at Mayem",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-ORE22",
+   "url": "https://www.prudentmedia.in/politics/mayem-bjp-mla-premendra-shet-backs-panchayat-resolution-against-ore-transportation/20968.html",
+   "title": "Mayem BJP MLA Premendra Shet backs panchayat resolution against ore transportation",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-SHET-BJP",
+   "url": "https://www.gomantaktimes.com/news/elections-2022/mayem-mla-praveen-zantye-to-quit-bjp-set-to-join-mgp",
+   "title": "Mayem MLA Praveen Zantye to quit BJP, set to join MGP",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-SHET-MGP",
+   "url": "https://www.prudentmedia.in/politics/big-blow-to-bjp-as-premendra-shet-joins-mgp/19449.html",
+   "title": "Big blow to BJP as Premendra Shet joins MGP",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-SHET-TALKS",
+   "url": "https://goanewshub.com/mgp-leader-premendra-shet-another-senior-politician-likely-to-join-bjp/",
+   "title": "MGP leader Premendra Shet, another senior politician likely to join BJP",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-SQFORT",
+   "url": "https://www.thegoan.net/goa-news/sanquelim-fort-to-emerge-as-cultural-tourism-hub-cm/149156.html",
+   "title": "Sanquelim fort to emerge as cultural, tourism hub: CM",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-SQMASTER",
+   "url": "https://thegoan.net/goa-news/fourlane-roads-in-sanquelim-master-plan-says-sawant/129001.html",
+   "title": "Four-lane roads in Sanquelim master plan, says Sawant",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-SQMINING",
+   "url": "https://www.heraldgoa.in/goa/mining-restart-need-of-the-hour-for-unemployed-sanquelim-locals/420598",
+   "title": "Mining restart, need of the hour for unemployed Sanquelim locals",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-SQROAD",
+   "url": "https://www.thegoan.net/goa-news/cm-reviews-road-widening-work-in-sanquelim/149709.html",
+   "title": "CM reviews road widening work in Sanquelim",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-VAS-ZP1",
+   "url": "https://goanewshub.com/independent-candidate-merciana-mendes-e-vaz-won-cortalim-zp-by-polls/",
+   "title": "Independent candidate Merciana Mendes E Vaz won Cortalim ZP by-polls",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-VAS-ZP2",
+   "url": "https://goemkarponn.com/merciana-vas-wins-cortalim-zp-seat-by-1858-votes/",
+   "title": "Merciana Vas wins Cortalim ZP seat by 1,858 votes",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-NEWS-VISL",
+   "url": "https://prudentmedia.in/politics/maem-mla-stops-mining-transportation-at-pilgaosarmanas-over-agricultural-damage/37874.html",
+   "title": "Maem MLA stops mining transportation at Pilgao-Sarmanas over agricultural damage",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-PRS-SAWANT",
+   "url": "https://prsindia.org/mlatrack/pramod-sawant-1",
+   "title": "PRS Legislative Research MLA Track: Pramod Sawant (data 10-03-2022 to 02-09-2026)",
+   "tier": 2,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-PRS-SHET",
+   "url": "https://prsindia.org/mlatrack/premendra-vishnu-shet",
+   "title": "PRS Legislative Research MLA Track: Premendra Vishnu Shet (data 10-03-2022 to 02-09-2026)",
+   "tier": 2,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-PRS-SHETYE",
+   "url": "https://prsindia.org/mlatrack/chandrakant-shetye",
+   "title": "PRS Legislative Research MLA Track: Chandrakant Shetye (data 10-03-2022 to 02-09-2026)",
+   "tier": 2,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-ALEMAO",
+   "url": "https://en.wikipedia.org/wiki/Yuri_Alemao",
+   "title": "Yuri Alemao (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-BICHOLIM",
+   "url": "https://en.wikipedia.org/wiki/Bicholim_Assembly_constituency",
+   "title": "Bicholim Assembly constituency (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-CABRAL",
+   "url": "https://en.wikipedia.org/wiki/Nilesh_Cabral",
+   "title": "Nilesh Cabral (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-FALDESSAI",
+   "url": "https://en.wikipedia.org/wiki/Rajesh_Faldessai",
+   "title": "Rajesh Faldessai (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-FERREIRA",
+   "url": "https://en.wikipedia.org/wiki/Carlos_%C3%81lvares_Ferreira",
+   "title": "Carlos Álvares Ferreira (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-GODINHO",
+   "url": "https://en.wikipedia.org/wiki/Mauvin_Godinho",
+   "title": "Mauvin Godinho (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-LOBO",
+   "url": "https://en.wikipedia.org/wiki/Michael_Lobo_(politician)",
+   "title": "Michael Lobo (politician) (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-LOURENCO",
+   "url": "https://en.wikipedia.org/wiki/Reginaldo_Lourenco",
+   "title": "Reginaldo Lourenco (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-MAEM",
+   "url": "https://en.wikipedia.org/wiki/Maem_Assembly_constituency",
+   "title": "Maem Assembly constituency (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-RANE",
+   "url": "https://en.wikipedia.org/wiki/Vishwajit_Rane",
+   "title": "Vishwajit Rane (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-SARDESAI",
+   "url": "https://en.wikipedia.org/wiki/Vijai_Sardesai",
+   "title": "Vijai Sardesai (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-SAWANT",
+   "url": "https://en.wikipedia.org/wiki/Pramod_Sawant",
+   "title": "Pramod Sawant (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-SHET",
+   "url": "https://en.wikipedia.org/wiki/Premendra_Shet",
+   "title": "Premendra Shet (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-SHETYE",
+   "url": "https://en.wikipedia.org/wiki/Chandrakant_Shetye",
+   "title": "Chandrakant Shetye (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-TAWADKAR",
+   "url": "https://en.wikipedia.org/wiki/Ramesh_Tawadkar",
+   "title": "Ramesh Tawadkar (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-VAS",
+   "url": "https://en.wikipedia.org/wiki/Antonio_Vas",
+   "title": "Antonio Vas (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WIKI-VIEGAS",
+   "url": "https://en.wikipedia.org/wiki/Venzy_Viegas",
+   "title": "Venzy Viegas (Wikipedia)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WP-BICHOLIM",
+   "url": "https://en.wikipedia.org/wiki/Bicholim_Assembly_constituency",
+   "title": "Bicholim Assembly constituency (wikitext)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WP-MAEM",
+   "url": "https://en.wikipedia.org/wiki/Maem_Assembly_constituency",
+   "title": "Maem Assembly constituency (wikitext)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-WP-SANQUELIM",
+   "url": "https://en.wikipedia.org/wiki/Sanquelim_Assembly_constituency",
+   "title": "Sanquelim Assembly constituency (wikitext)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": 200
+  },
+  {
+   "id": "SRC-ZAUBA-ALEMAO",
+   "url": "https://www.zaubacorp.com/PARADISE-INLAND-SHIPPING-PRIVATE-LIMITED-U61200GA2009PTC006238",
+   "title": "ZaubaCorp pages: Paradise Inland Shipping Private Limited; Paradise Retreat LLP",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-CABRAL",
+   "url": "https://www.zaubacorp.com/companysearchresults/FABRIZIO-INDIA",
+   "title": "ZaubaCorp name searches: Fabrizio India",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-FALDESSAI",
+   "url": "https://www.zaubacorp.com/FALDESSAI-MINES-AND-MINERALS-INTERNATIONAL-PRIVATE-LIMITED-U14200GA2012PTC006875",
+   "title": "ZaubaCorp company pages: Faldessai Mines and Minerals International Private Limited; Aparanta Minerals Private Limited",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-MIS",
+   "url": "https://www.zaubacorp.com/MARINE-INTEGRATED-SERVICES-PRIVATE-LIMITED-U50102GA2015PTC007639",
+   "title": "ZaubaCorp company page: Marine Integrated Services Private Limited (and name searches for the other declared firms)",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-SARDESAI",
+   "url": "https://www.zaubacorp.com/KONKAN-COAST-RECIPES-PRIVATE-LIMITED-U51909GA2018PTC013553",
+   "title": "ZaubaCorp: Konkan Coast Recipes Private Limited",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-SAWANT",
+   "url": "https://www.zaubacorp.com/directorsearchresults/PRAMOD-PANDURANG-SAWANT",
+   "title": "ZaubaCorp director search and company page: Pramod Pandurang Sawant",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-SEARCH-SVH",
+   "url": "https://www.zaubacorp.com/companysearchresults/SHETYE-VISION-HOSPITAL",
+   "title": "ZaubaCorp public company search: SHETYE VISION HOSPITAL",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-SEARCH-VIVID",
+   "url": "https://www.zaubacorp.com/companysearchresults/VIVID-REALTY",
+   "title": "ZaubaCorp public company search: VIVID REALTY",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-SVH-2",
+   "url": "https://www.zaubacorp.com/companysearchresults/SHETYE-VISION",
+   "title": "ZaubaCorp public company search: SHETYE VISION",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-SVH-3",
+   "url": "https://www.zaubacorp.com/companysearchresults/SHETYE-HOSPITAL",
+   "title": "ZaubaCorp public company search: SHETYE HOSPITAL",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-SVH-4",
+   "url": "https://www.zaubacorp.com/companysearchresults/VISION-HOSPITAL-GOA",
+   "title": "ZaubaCorp public company search: VISION HOSPITAL GOA",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-TAWADKAR",
+   "url": "https://www.zaubacorp.com/RADIANCE-AGRO-PRIVATE-LIMITED-U01407GA2015PTC007778",
+   "title": "ZaubaCorp company page: Radiance Agro Private Limited",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-VC",
+   "url": "https://www.zaubacorp.com/companysearchresults/BIENVENUE-BEACH-VILLA-HOSPITALITY",
+   "title": "ZaubaCorp public name searches for firms declared by the Valpoi and Calangute MLAs",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  },
+  {
+   "id": "SRC-ZAUBA-VIVID-2",
+   "url": "https://www.zaubacorp.com/companysearchresults/VIVID-REALTY-GROUP",
+   "title": "ZaubaCorp public company search: VIVID REALTY GROUP",
+   "tier": 3,
+   "url_ok": true,
+   "archive": "present",
+   "hash_match": true,
+   "live": "not re-fetched (protected portal)"
+  }
+ ]
+}
