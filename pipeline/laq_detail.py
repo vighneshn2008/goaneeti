@@ -67,6 +67,8 @@ for o, ac in ((249, 16), (242, 3)):
                     j = t.find("ANSWER"); body = t[j + 6:] if 0 <= j < 700 else t
                     e["a"] = body.strip()[:1100]
                     e["x"] = gist(t)
+                    md = re.search(r"Ministers?\s+(?:for|of|in-charge of)\s+([A-Z][A-Za-z&,\- ]{3,60}?)(?=\s*(?::|\(|\bbe\b|\bAnswer|\bQuestion|$))", t[:700]) or re.search(r"Minister\s+for\s+([A-Z][A-Za-z&\- ]{3,50})", t[:700])
+                    if md: e["dp"] = re.sub(r"\s+", " ", md.group(1)).strip(" ,")
                     pg1 = re.sub(r"\s+", " ", pymupdf.open(p)[0].get_text()); ps = parts_of(pg1, e["q"])
                     if ps: e["ps"] = [[l, a[:420]] for l, a in ps]
                     an = annex(pymupdf.open(p))
