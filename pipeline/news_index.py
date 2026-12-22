@@ -11,7 +11,9 @@ OWN = {3: r"bicholim|chandrakant shetye", 16: r"ma[yi]em|premendra shet", 17: r"
 items = {}
 def add(t, src, d, link, snip, acs):
     t = re.sub(r"\s+[-–|]\s+[^-–|]{3,40}$", "", t).strip()
-    txt = (t + " " + (snip or "")).lower(); hit = [a for a in KEY if re.search(KEY[a], txt)]
+    txt = (t + " " + (snip or "")).lower()
+    if re.search(r"taleigao|taleigaon|ponda|deviya", txt): return   # editorial exclusions: two constituencies not shown; spouse name not republished
+    hit = [a for a in KEY if re.search(KEY[a], txt)]
     if not hit: return
     k = re.sub(r"[^a-z0-9]", "", t.lower())[:80]
     if k in items: items[k]["acs"] = sorted(set(items[k]["acs"]) | set(hit)); return

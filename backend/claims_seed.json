@@ -1567,6 +1567,22 @@
    "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, spouse's and minors' names) are not republished.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-RANE": {
+   "title": "Vishwajit Rane (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vishwajit_Rane",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T06:03:04Z",
+   "published": null,
+   "content_hash": "9cc7eeacd13945ed73b4355dc168368b5573ecc36cda5a99e487e9accfa51c29",
+   "archive": "archive/corp/wiki_rane.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and 'Political career' section",
+   "reliability": "Community-edited reference work. It contains an internal inconsistency (one sentence places his 2022 win in Poriem; the ECI result and the Assembly record say Valpoi). The ECI record is preferred.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -7772,6 +7788,295 @@
    "excerpt": "Details of contracts entered by the candidate .. NIL. Details of contracts entered into by spouse .. NIL.",
    "page": "9",
    "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-party-inc_early",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Party history: Began his political career in the Indian National Congress a",
+   "original_value": "Began his political career in the Indian National Congress and was General Secretary of the Goa Pradesh Congress Committee",
+   "sources": [
+    "SRC-WIKI-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-party-ind07",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Party history: Resigned as General Secretary of the Goa Pradesh Congress Co",
+   "original_value": "Resigned as General Secretary of the Goa Pradesh Congress Committee and from the party, and contested the 2007 election from Valpoi as an independent",
+   "sources": [
+    "SRC-WIKI-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia's reason: the Congress would not give tickets to two members of one family. The infobox gives Congress membership as 2007 to 2017.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-party-inc10",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Party history: Resigned as independent MLA and minister, joined the Indian ",
+   "original_value": "Resigned as independent MLA and minister, joined the Indian National Congress and re-contested the Valpoi by-election",
+   "sources": [
+    "SRC-WIKI-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2010-06-24",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-party-inc17",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Party history: Resigned from the Indian National Congress and as Valpoi MLA",
+   "original_value": "Resigned from the Indian National Congress and as Valpoi MLA",
+   "sources": [
+    "SRC-WIKI-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2017-03-16",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-party-bjp17",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Party history: Joined the Bharatiya Janata Party; sworn in as a cabinet min",
+   "original_value": "Joined the Bharatiya Janata Party; sworn in as a cabinet minister on 12 April 2017",
+   "sources": [
+    "SRC-WIKI-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2017-04-07",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Party history: Won Valpoi on a BJP ticket in the 2022 election",
+   "original_value": "Won Valpoi on a BJP ticket in the 2022 election",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-rel-father",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Relative: Pratapsingh Rane (father)",
+   "original_value": "Wikipedia states he is the son of former Chief Minister of Goa Pratapsingh Rane",
+   "sources": [
+    "SRC-WIKI-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "A family relationship only; no shared interest is implied.",
+   "claim_description": "A publicly stated family relationship",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-rel-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Relative: spouse (also an MLA)",
+   "original_value": "Wikipedia states his spouse also won the Poriem constituency on a BJP ticket in 2022",
+   "sources": [
+    "SRC-WIKI-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Her name is not republished here under the project's spouse-name rule. A family relationship only; no shared interest is implied.",
+   "claim_description": "A publicly stated family relationship",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Vishwajit Pratapsingh Rane (BJP): 14462 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Tukaram Bharat Parab (RVLTGONP): 6377 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Satyavijay Naik (AAAP): 2599 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Manisha Shenvi Usgaonkar (INC): 2101 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 411 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sudesh Madhukar Parab (JMBP): 354 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Vishvesh Prabhu (MAG): 346 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Devidas Gaonkar (SHS): 183 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-cand-9",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Rohidas Sada Gaonkar (IND): 137 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "8085 votes (14462 minus 6377)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-GLA-32"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Matches the margin stated on the Assembly member page (8,085).",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
   }
  ]
 }

@@ -2884,6 +2884,22 @@ window.GN_DATA = {
    "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, spouse's and minors' names) are not republished.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-RANE": {
+   "title": "Vishwajit Rane (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vishwajit_Rane",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T06:03:04Z",
+   "published": null,
+   "content_hash": "9cc7eeacd13945ed73b4355dc168368b5573ecc36cda5a99e487e9accfa51c29",
+   "archive": "archive/corp/wiki_rane.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and 'Political career' section",
+   "reliability": "Community-edited reference work. It contains an internal inconsistency (one sentence places his 2022 win in Poriem; the ECI result and the Assembly record say Valpoi). The ECI record is preferred.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -15557,7 +15573,183 @@ window.GN_DATA = {
     "Meridian Estates Pvt Ltd": 570000,
     "Sterling Resorts": 110000,
     "Goa Peoples Co-operative Bank Ltd": 5010
-   }
+   },
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "Before 2007",
+      "party": "INC",
+      "event": "Began his political career in the Indian National Congress and was General Secretary of the Goa Pradesh Congress Committee",
+      "claim_id": "CLM-19-party-inc_early",
+      "sources": [
+       "SRC-WIKI-RANE"
+      ],
+      "note": null
+     },
+     {
+      "date": "2007",
+      "party": "Independent",
+      "event": "Resigned as General Secretary of the Goa Pradesh Congress Committee and from the party, and contested the 2007 election from Valpoi as an independent",
+      "claim_id": "CLM-19-party-ind07",
+      "sources": [
+       "SRC-WIKI-RANE"
+      ],
+      "note": "Wikipedia's reason: the Congress would not give tickets to two members of one family. The infobox gives Congress membership as 2007 to 2017."
+     },
+     {
+      "date": "2010-06-24",
+      "party": "INC",
+      "event": "Resigned as independent MLA and minister, joined the Indian National Congress and re-contested the Valpoi by-election",
+      "claim_id": "CLM-19-party-inc10",
+      "sources": [
+       "SRC-WIKI-RANE"
+      ],
+      "note": null
+     },
+     {
+      "date": "2017-03-16",
+      "party": "INC",
+      "event": "Resigned from the Indian National Congress and as Valpoi MLA",
+      "claim_id": "CLM-19-party-inc17",
+      "sources": [
+       "SRC-WIKI-RANE"
+      ],
+      "note": null
+     },
+     {
+      "date": "2017-04-07",
+      "party": "BJP",
+      "event": "Joined the Bharatiya Janata Party; sworn in as a cabinet minister on 12 April 2017",
+      "claim_id": "CLM-19-party-bjp17",
+      "sources": [
+       "SRC-WIKI-RANE"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Valpoi on a BJP ticket in the 2022 election",
+      "claim_id": "CLM-19-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX"
+      ],
+      "note": null
+     }
+    ],
+    "note": "Taken from Wikipedia only (one source); dates are as stated there. Wikipedia elsewhere says the 2022 win was in Poriem; the ECI result record shows Valpoi, so that line is treated as an error."
+   },
+   "relatives": [
+    {
+     "name": "Pratapsingh Rane",
+     "relation": "Father",
+     "role": "Former Chief Minister of Goa (public office)",
+     "claim_id": "CLM-19-rel-father",
+     "sources": [
+      "SRC-WIKI-RANE"
+     ]
+    },
+    {
+     "name": "Spouse",
+     "relation": "Spouse",
+     "role": "Also an elected MLA (Poriem, 2022)",
+     "claim_id": "CLM-19-rel-spouse",
+     "sources": [
+      "SRC-WIKI-RANE"
+     ]
+    }
+   ],
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Vishwajit Pratapsingh Rane",
+      "party": "BJP",
+      "votes": 14462,
+      "pct": 53.62,
+      "electors": 31958,
+      "claim_id": "CLM-19-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Tukaram Bharat Parab",
+      "party": "RVLTGONP",
+      "votes": 6377,
+      "pct": 23.64,
+      "electors": 31958,
+      "claim_id": "CLM-19-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Satyavijay Naik",
+      "party": "AAAP",
+      "votes": 2599,
+      "pct": 9.64,
+      "electors": 31958,
+      "claim_id": "CLM-19-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Manisha Shenvi Usgaonkar",
+      "party": "INC",
+      "votes": 2101,
+      "pct": 7.79,
+      "electors": 31958,
+      "claim_id": "CLM-19-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 411,
+      "pct": 1.52,
+      "electors": 31958,
+      "claim_id": "CLM-19-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Sudesh Madhukar Parab",
+      "party": "JMBP",
+      "votes": 354,
+      "pct": 1.31,
+      "electors": 31958,
+      "claim_id": "CLM-19-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Vishvesh Prabhu",
+      "party": "MAG",
+      "votes": 346,
+      "pct": 1.28,
+      "electors": 31958,
+      "claim_id": "CLM-19-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Devidas Gaonkar",
+      "party": "SHS",
+      "votes": 183,
+      "pct": 0.68,
+      "electors": 31958,
+      "claim_id": "CLM-19-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Rohidas Sada Gaonkar",
+      "party": "IND",
+      "votes": 137,
+      "pct": 0.51,
+      "electors": 31958,
+      "claim_id": "CLM-19-cand-9"
+     }
+    ],
+    "margin": 8085,
+    "margin_claim": "CLM-19-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 31958
+   },
+   "registry_note": "Company-registry (ZaubaCorp) searches for the companies named in the affidavit were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Use the search links below to check by hand."
   }
  }
 };

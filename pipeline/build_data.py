@@ -771,6 +771,36 @@ def affidavit_only(path, sid, fname):
     AFF_ONLY[ac] = D_
 affidavit_only(ROOT / "pipeline/data/valpoi_affidavit_2022.json", "SRC-ECI-AFF-RANE", "rane_2022_a2866.pdf")
 
+# ---- Valpoi (AC 19): election result, party history, relatives, registry status ----
+_wr = A / "corp/wiki_rane.wikitext"
+src("SRC-WIKI-RANE", title="Vishwajit Rane (Wikipedia)", publisher="Wikipedia", url="https://en.wikipedia.org/wiki/Vishwajit_Rane", tier=3, category="Reference", retrieved=mt(_wr), published=None, content_hash=sha(_wr),
+    archive="archive/corp/wiki_rane.wikitext", method="MediaWiki raw export", locator="Infobox and 'Political career' section",
+    reliability="Community-edited reference work. It contains an internal inconsistency (one sentence places his 2022 win in Poriem; the ECI result and the Assembly record say Valpoi). The ECI record is preferred.", reuse="Cite with link", verified_on="2026-12-22")
+_rane = AFF_ONLY[19]
+_rane["party_history"] = dict(changed=True, events=[
+    _pev(19, "inc_early", "Before 2007", "INC", "Began his political career in the Indian National Congress and was General Secretary of the Goa Pradesh Congress Committee", ["SRC-WIKI-RANE"]),
+    _pev(19, "ind07", "2007", "Independent", "Resigned as General Secretary of the Goa Pradesh Congress Committee and from the party, and contested the 2007 election from Valpoi as an independent", ["SRC-WIKI-RANE"], note="Wikipedia's reason: the Congress would not give tickets to two members of one family. The infobox gives Congress membership as 2007 to 2017."),
+    _pev(19, "inc10", "2010-06-24", "INC", "Resigned as independent MLA and minister, joined the Indian National Congress and re-contested the Valpoi by-election", ["SRC-WIKI-RANE"]),
+    _pev(19, "inc17", "2017-03-16", "INC", "Resigned from the Indian National Congress and as Valpoi MLA", ["SRC-WIKI-RANE"]),
+    _pev(19, "bjp17", "2017-04-07", "BJP", "Joined the Bharatiya Janata Party; sworn in as a cabinet minister on 12 April 2017", ["SRC-WIKI-RANE"]),
+    _pev(19, "win22", "2022-03-10", "BJP", "Won Valpoi on a BJP ticket in the 2022 election", ["SRC-ECI-DR-XLSX"], status="Primary-source verified"),
+  ], note="Taken from Wikipedia only (one source); dates are as stated there. Wikipedia elsewhere says the 2022 win was in Poriem; the ECI result record shows Valpoi, so that line is treated as an error.")
+claim("CLM-19-rel-father", 19, "Relative: Pratapsingh Rane (father)", "Wikipedia states he is the son of former Chief Minister of Goa Pratapsingh Rane", ["SRC-WIKI-RANE"], "Single-source reported", "2026-12-22", desc="A publicly stated family relationship", note="A family relationship only; no shared interest is implied.")
+claim("CLM-19-rel-spouse", 19, "Relative: spouse (also an MLA)", "Wikipedia states his spouse also won the Poriem constituency on a BJP ticket in 2022", ["SRC-WIKI-RANE"], "Single-source reported", "2026-12-22", desc="A publicly stated family relationship", note="Her name is not republished here under the project's spouse-name rule. A family relationship only; no shared interest is implied.")
+_rane["relatives"] = [dict(name="Pratapsingh Rane", relation="Father", role="Former Chief Minister of Goa (public office)", claim_id="CLM-19-rel-father", sources=["SRC-WIKI-RANE"]),
+                      dict(name="Spouse", relation="Spouse", role="Also an elected MLA (Poriem, 2022)", claim_id="CLM-19-rel-spouse", sources=["SRC-WIKI-RANE"])]
+_wsx2 = openpyxl.load_workbook(ECI_RAW / "10_Detailed_Results.xlsx", data_only=True).active
+_res = []
+for _r in _wsx2.iter_rows(values_only=True):
+    if _r[1] == 19:
+        _nm2 = re.sub(r"^\d+\s+", "", str(_r[3]).strip()); _res.append(dict(rank=int(str(_r[3]).split()[0]), name=_nm2.title() if _nm2 != "NOTA" else "NOTA", party=_r[7], votes=int(_r[11]), pct=float(_r[12]), electors=int(_r[13])))
+for _k, _cd in enumerate(_res):
+    _cd["claim_id"] = f"CLM-19-cand-{_k+1}"
+    claim(_cd["claim_id"], 19, "2022 candidate result", f"{_cd['name']} ({_cd['party']}): {_cd['votes']} votes", ["SRC-ECI-DR-XLSX"], "Primary-source verified", "2022-03-10")
+claim("CLM-19-margin-eci", 19, "Victory margin (2022), computed from ECI votes", f"{_res[0]['votes'] - _res[1]['votes']} votes ({_res[0]['votes']} minus {_res[1]['votes']})", ["SRC-ECI-DR-XLSX", "SRC-GLA-32"], "Primary-source verified", "2022-03-10", note="Matches the margin stated on the Assembly member page (8,085).")
+_rane["result"] = dict(candidates=_res, margin=_res[0]["votes"] - _res[1]["votes"], margin_claim="CLM-19-margin-eci", source="SRC-ECI-DR-XLSX", electors=_res[0]["electors"])
+_rane["registry_note"] = "Company-registry (ZaubaCorp) searches for the companies named in the affidavit were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Use the search links below to check by hand."
+
 json.dump(dict(sources=SOURCES, claims=CLAIMS), open(ROOT / "backend/claims_seed.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
 PAYLOAD = dict(prs=PRS, legislature=LEG, events=EVENTS, directory=DIRECTORY, council=COUNCIL, built="2026-12-22", sources=SOURCES, constituencies=CONSTS, geometry=feats,
                completeness=COMPLETENESS, map_source="SRC-GEO-MARMA", affidavit_only=AFF_ONLY)
