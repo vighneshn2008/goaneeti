@@ -89,6 +89,14 @@ Open each of these and fix every number, list, chart, map layer and sentence tha
 - Then: `?v=` bump, `pytest`, static export, browser check for stale text, `undefined`, overflow, Taleigao/Ponda, photo placeholders.
 
 
+
+## Tiers (agreed with the editor)
+- **Light tier (do first for every remaining constituency; gate: `GN_TIER=light python pipeline/check_constituency.py <ac>`)**: ECI 2022 affidavit (assets, income, liabilities, cases with types), result, party history, education, relatives only if public representatives, titles/counts of questions the MLA tabled (question text read, replies NOT), news headlines in >= 8 threads, a map item, overall pages updated, tests, commit. Registry check only if the affidavit declares a private firm (basic company search, no graph).
+- **Full tier (later, most prominent MLAs first; gate with `GN_TIER=full`, the default)**: reply PDFs (`laq_queue.py`, `laq_gap.py` for the 1000-row cap, `laq_dept.py` for ministers' departments), registry graph with co-directors, full-name director searches, earlier affidavits (2017/2012), works split one thread per project.
+- Always record which tier a constituency has reached in its completeness list ("Light tier: replies not read") so nothing is shown as more complete than it is.
+- Ministers (AC 17, 19) table no questions: the gate does not require own questions for them.
+- `laq_queue.py` retries downloads only 3 times (a bad file once stalled it for 30 minutes). Owner ids are not listed anywhere public: find the member's OwnerId by matching question titles/places; `archive/eassembly/owner_names.json` is not reliable.
+
 ## Company-registry research (do for every constituency; ZaubaCorp pages opened in the browser pane, never the MCA portal)
 1. **Declared firms**: for every company/firm in the affidavit (shares, loans, annexures, spouse) open `https://www.zaubacorp.com/companysearchresults/<NAME-WITH-HYPHENS>` in a browser-pane tab (`navigate`, then `get_page_text`; or `fetch` from inside the page, same origin). Try the full legal name AND a shorter form; a search with 0 records is not proof (searches for Karapur, Meridian, Palmyra and Vedas returned 0 although all exist; they were found through directors' tables). Co-operatives and banks are not MCA companies: say so; listed companies held as investments are not expanded.
 2. **Company page**: record status, ROC, incorporation date, directors (current and past, with dates). The page's "Other Directorships of <name>" tables list every other company of each director: use them (they save requests).

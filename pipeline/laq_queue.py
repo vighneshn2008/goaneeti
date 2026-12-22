@@ -4,8 +4,8 @@ import sys, json, time, re, hashlib, datetime, pathlib, urllib.request, urllib.p
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import eassembly as e
 ROOT = pathlib.Path(__file__).resolve().parent.parent; A = ROOT / "archive/eassembly"; ANS = A / "answers"; ANS.mkdir(exist_ok=True)
 owner, name = int(sys.argv[1]), sys.argv[2]; P = A / f"laq_owner_{owner}.json"
-def retry(f, *a):
-    for k in range(40):
+def retry(f, *a, tries=40):
+    for k in range(tries):
         try: return f(*a)
         except Exception as ex: time.sleep(min(60, 3 + 3 * k))
     raise RuntimeError("network down")
@@ -32,7 +32,7 @@ for i in J["items"]:
         b = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "GoaNeetiResearch/0.1 (public-interest)", "Referer": "https://eassemblygoa.gov.in/"}), timeout=60).read()
         if not b.startswith(b"%PDF"): raise ValueError("not a pdf")
         return b
-    try: b = retry(dl)
+    try: b = retry(dl, tries=3)
     except Exception: fail += 1; continue
     p.write_bytes(b); idx[fn] = dict(owner=owner, name=name, app=i["application_id"], no=d["QuestionNo"], qtype=d.get("QuestionType"), title=d["Title"], date=str(i["inward"])[:10], sess=d["SessionId"], uid=u["uniqueId"], fn=u["fileName"], file=fn, sha=hashlib.sha256(b).hexdigest(), size=len(b)); n += 1
     if n % 20 == 0: json.dump(idx, open(idxp, "w", encoding="utf8")); print("pdf", n, flush=True)

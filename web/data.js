@@ -3065,7 +3065,7 @@ window.GN_DATA = {
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "b1371f63466e773a8c2bd6dc0d0e60538bb0ed8a6534e2f776fbfed5e18793ed",
+   "content_hash": "a884dfb45aa3453f2e9bc2446457eb212802ded97433c2b69058985bce2e4667",
    "archive": "archive/eassembly/laq_owner_245.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=245, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=245",
@@ -3113,7 +3113,7 @@ window.GN_DATA = {
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "7bdc83bd3c21f14d10a6806bb49c82edc885c40b5cf35f6261b2e05068b9eb84",
+   "content_hash": "47c8845a18f808852ac4365ff362a5f11c58306d17f306eeae9b563600062122",
    "archive": "archive/eassembly/laq_owner_255.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=255, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=255",
@@ -18211,102 +18211,103 @@ window.GN_DATA = {
     "electors": 28994
    },
    "own_questions": {
-    "total": 1000,
+    "total": 1087,
     "by_year": {
      "2022": 121,
      "2023": 283,
      "2024": 305,
-     "2025": 291
+     "2025": 351,
+     "2026": 27
     },
     "topics": {
-     "Other": 436,
-     "Jobs & welfare": 90,
-     "Education & skills": 86,
-     "Tourism, sports & culture": 78,
-     "Mining & environment": 66,
-     "Land & housing": 52,
-     "Water & sanitation": 45,
-     "Roads & transport": 43,
-     "Law, police & courts": 43,
+     "Other": 470,
+     "Jobs & welfare": 97,
+     "Education & skills": 94,
+     "Tourism, sports & culture": 88,
+     "Mining & environment": 74,
+     "Land & housing": 59,
+     "Law, police & courts": 48,
+     "Water & sanitation": 47,
+     "Roads & transport": 46,
      "Health": 25,
-     "Power & energy": 20,
-     "Agriculture & fisheries": 16
+     "Power & energy": 21,
+     "Agriculture & fisheries": 18
     },
     "recent": [
      {
-      "date": "2025-07-15",
-      "no": "171",
-      "title": "Temple Idols"
-     },
-     {
-      "date": "2025-07-15",
-      "no": "043",
-      "title": "Home Stays And B & B In Crz Areas"
-     },
-     {
-      "date": "2025-07-15",
-      "no": "041",
-      "title": "Property Leased For Projects"
-     },
-     {
-      "date": "2025-07-15",
-      "no": "040",
-      "title": "Original Entry In Survey Numbers 147/12 & 147/7 Of Village Moira In Bardez"
-     },
-     {
-      "date": "2025-07-15",
-      "no": "039",
-      "title": "Land Survey Allocation Ordered Within One Month"
-     },
-     {
-      "date": "2025-07-15",
+      "date": "2026-02-11",
       "no": "038",
-      "title": "Permission/Noc Under Crz Regulations"
+      "title": "Construction Of Cricket Stadium In Loutolim"
      },
      {
-      "date": "2025-07-15",
+      "date": "2026-02-11",
       "no": "037",
-      "title": "Sanad Issued For All Properties"
+      "title": "Waste Management By Panchayats"
      },
      {
-      "date": "2025-07-15",
+      "date": "2026-02-11",
       "no": "036",
-      "title": "Meeting Of The Delegates Of All Communidades Held"
+      "title": "Gst Collections In The State"
      },
      {
-      "date": "2025-07-15",
+      "date": "2026-02-11",
       "no": "035",
-      "title": "Code Of Communidades"
+      "title": "Vat And Excise Collection"
      },
      {
-      "date": "2025-07-15",
-      "no": "004A",
-      "title": "Construction Of Hard Wall In Survey No.99/2 Of Bambolm Village"
+      "date": "2026-02-11",
+      "no": "034",
+      "title": "Idc Revenue Collection"
      },
      {
-      "date": "2025-07-14",
-      "no": "002B",
-      "title": "Organ Donation"
+      "date": "2026-02-11",
+      "no": "033",
+      "title": "Compensation On Account Of Gst To Goa"
      },
      {
-      "date": "2025-07-14",
-      "no": "002A",
-      "title": "Digitization Of Records – Central Government Funding"
+      "date": "2026-02-11",
+      "no": "032",
+      "title": "Mining Dumps Auctioned In The State"
      },
      {
-      "date": "2025-07-13",
-      "no": "046",
-      "title": "Mamta Scheme"
+      "date": "2026-02-11",
+      "no": "031",
+      "title": "Rule Mandating Scrapping Of Commercial Vehicles"
      },
      {
-      "date": "2025-07-13",
-      "no": "045",
-      "title": "Smart City Panaji"
+      "date": "2026-02-11",
+      "no": "030",
+      "title": "Department-Wise Budget Performance And Administrative Status"
      },
      {
-      "date": "2025-07-13",
-      "no": "044",
-      "title": "Mapusa Municipal Council."
+      "date": "2026-02-11",
+      "no": "029",
+      "title": "Budget Allocation Made To The Department"
+     },
+     {
+      "date": "2026-02-11",
+      "no": "028",
+      "title": "Budget Allocation For Public Works Department"
+     },
+     {
+      "date": "2026-02-11",
+      "no": "027",
+      "title": "Events Hoisted By The Government Of Goa Or Government Corporations/Government Entities"
+     },
+     {
+      "date": "2026-02-11",
+      "no": "026",
+      "title": "Cases Of Religious Conversions"
+     },
+     {
+      "date": "2026-02-11",
+      "no": "025",
+      "title": "Proposals Received For Works In Aldona Constituency"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "042",
+      "title": "The Number Of Events Organized And Sponsored By The Government Of Goa"
      }
     ],
     "claim_id": "CLM-10-laq-tabled",
@@ -18675,102 +18676,103 @@ window.GN_DATA = {
     "electors": 28959
    },
    "own_questions": {
-    "total": 1000,
+    "total": 1514,
     "by_year": {
      "2022": 229,
      "2023": 382,
      "2024": 363,
-     "2025": 26
+     "2025": 372,
+     "2026": 168
     },
     "topics": {
-     "Other": 466,
-     "Tourism, sports & culture": 123,
-     "Jobs & welfare": 68,
-     "Mining & environment": 63,
-     "Land & housing": 58,
-     "Education & skills": 50,
-     "Agriculture & fisheries": 39,
-     "Law, police & courts": 34,
-     "Health": 31,
-     "Water & sanitation": 24,
-     "Roads & transport": 23,
-     "Power & energy": 21
+     "Other": 676,
+     "Tourism, sports & culture": 154,
+     "Jobs & welfare": 106,
+     "Education & skills": 105,
+     "Land & housing": 101,
+     "Mining & environment": 100,
+     "Law, police & courts": 55,
+     "Agriculture & fisheries": 49,
+     "Water & sanitation": 48,
+     "Roads & transport": 46,
+     "Health": 41,
+     "Power & energy": 33
     },
     "recent": [
      {
-      "date": "2025-03-03",
-      "no": "172",
-      "title": "Sub-Division Scheme And 17A Noc"
+      "date": "2026-11-25",
+      "no": "111",
+      "title": "National Education Policy 2020"
      },
      {
-      "date": "2025-03-03",
-      "no": "171",
-      "title": "Waste Management In Village Panchayats"
+      "date": "2026-11-25",
+      "no": "110",
+      "title": "Sale Deeds Referred For Undervaluation"
      },
      {
-      "date": "2025-03-03",
-      "no": "170",
-      "title": "Seniority Of Staff"
+      "date": "2026-11-25",
+      "no": "109",
+      "title": "Guidelines Introduced By The Department Of Transport"
      },
      {
-      "date": "2025-03-03",
-      "no": "169",
-      "title": "Tcp Board And Far Committee Under The Tcp Act"
+      "date": "2026-11-25",
+      "no": "108",
+      "title": "Mud Excavated And Transported In The Industrial Estate"
      },
      {
-      "date": "2025-03-03",
-      "no": "168",
-      "title": "Hill Cutting Details"
+      "date": "2026-11-25",
+      "no": "107",
+      "title": "Plots Allotted In Panchwadi Industrial Estate"
      },
      {
-      "date": "2025-03-03",
-      "no": "167",
-      "title": "Land Use Change In Regional Plan 2021"
+      "date": "2026-11-25",
+      "no": "106",
+      "title": "Encroachments On Gidc Land By Allottees/Third Parties"
      },
      {
-      "date": "2025-03-03",
-      "no": "166",
-      "title": "Issue Of Zoning Certificate By Tcp Offices"
+      "date": "2026-11-25",
+      "no": "105",
+      "title": "Financial Management Of Gidc"
      },
      {
-      "date": "2025-03-03",
-      "no": "165",
-      "title": "Appointment Of Staff"
+      "date": "2026-11-25",
+      "no": "104",
+      "title": "Tourism Growth, Impact And Sustainability In Goa"
      },
      {
-      "date": "2025-03-03",
-      "no": "164",
-      "title": "Review Of Private Forest"
+      "date": "2026-11-25",
+      "no": "103",
+      "title": "Negative Declaration"
      },
      {
-      "date": "2025-03-03",
-      "no": "163",
-      "title": "Completion Certificate"
+      "date": "2026-11-25",
+      "no": "102",
+      "title": "Beach Cleaning Contracts"
      },
      {
-      "date": "2025-03-03",
-      "no": "010B",
-      "title": "Repair Licenses By Panchayats"
+      "date": "2026-11-25",
+      "no": "101",
+      "title": "Extra Height And Far"
      },
      {
-      "date": "2025-01-10",
-      "no": "147",
-      "title": "Sections 17 A And B And 17(2) Of The Tcp Act"
+      "date": "2026-11-25",
+      "no": "100",
+      "title": "Rising State Debt"
      },
      {
-      "date": "2025-01-10",
-      "no": "015A",
-      "title": "Commercial Activities In The Crz Area"
+      "date": "2026-11-25",
+      "no": "099",
+      "title": "Cases Pending In Goa Courts"
      },
      {
-      "date": "2025-01-09",
-      "no": "145",
-      "title": "Homestay And Bed And Breakfast Policy Implementation"
+      "date": "2026-11-25",
+      "no": "098",
+      "title": "Accident Blackspots"
      },
      {
-      "date": "2025-01-09",
-      "no": "144",
-      "title": "Application Under Section(S) 17 (2) And 39A Of The Tcp Act"
+      "date": "2026-11-25",
+      "no": "097",
+      "title": "District Mineral Foundation"
      }
     ],
     "claim_id": "CLM-32-laq-tabled",

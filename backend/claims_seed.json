@@ -1748,7 +1748,7 @@
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "b1371f63466e773a8c2bd6dc0d0e60538bb0ed8a6534e2f776fbfed5e18793ed",
+   "content_hash": "a884dfb45aa3453f2e9bc2446457eb212802ded97433c2b69058985bce2e4667",
    "archive": "archive/eassembly/laq_owner_245.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=245, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=245",
@@ -1796,7 +1796,7 @@
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "7bdc83bd3c21f14d10a6806bb49c82edc885c40b5cf35f6261b2e05068b9eb84",
+   "content_hash": "47c8845a18f808852ac4365ff362a5f11c58306d17f306eeae9b563600062122",
    "archive": "archive/eassembly/laq_owner_255.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=255, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=255",
@@ -9552,7 +9552,7 @@
    "entity_type": "constituency_mla",
    "entity_id": "AC10",
    "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
-   "original_value": 1000,
+   "original_value": 1087,
    "sources": [
     "SRC-EAS-LAQ-10"
    ],
@@ -10087,7 +10087,7 @@
    "entity_type": "constituency_mla",
    "entity_id": "AC32",
    "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
-   "original_value": 1000,
+   "original_value": 1514,
    "sources": [
     "SRC-EAS-LAQ-32"
    ],
