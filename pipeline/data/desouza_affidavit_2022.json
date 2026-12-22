@@ -1,0 +1,240 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2448; uploaded 2022-01-27). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 5,
+ "ac": "Mapusa",
+ "candidate": "Joshua Peter De Souza",
+ "party": "Bharatiya Janata Party",
+ "uploaded": "2022-01-27",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Mapusa, 2022 (portal id 2448; uploaded 2022-01-27)",
+  "archive": "archive/eci_affidavits/desouza_2022_a2448.pdf",
+  "sha256": "cb1ba93dea771028faf89dc23f64e1ee55b9fd6fc7145052a02aa43971895049",
+  "pages": 20,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case is declared (item 5, page 3) and no conviction (item 6).",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2016-17": 562222,
+   "2017-18": 1718219,
+   "2018-19": 1512366,
+   "2019-20": 9888806,
+   "2020-21": 6949187
+  },
+  "spouse": {}
+ },
+ "totals": {
+  "self_assets": 41597663,
+  "spouse_assets": 0,
+  "self_liab": 3292761,
+  "spouse_liab": 0,
+  "movable_self": 35064787,
+  "immovable_self": 6532876
+ },
+ "loan_lenders": {
+  "self": {
+   "HDFC Bank (bike loan)": 606000,
+   "HDFC Bank (car loan)": 1506761,
+   "Car loan listed as \"Govt\"": 1180000
+  },
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [
+  {
+   "name": "Automotives De Cristel LLP",
+   "kind": "LLP in which the candidate declares an investment of Rs 68,72,420 and a profit share",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 68,72,420"
+  },
+  {
+   "name": "Crystal Tradelinks",
+   "kind": "Business concern: investment Rs 49,88,209 and partners remuneration",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 49,88,209"
+  },
+  {
+   "name": "Gao Properties LLP",
+   "kind": "LLP: capital shown as minus Rs 73,139",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "-Rs 73,139"
+  },
+  {
+   "name": "Food Way",
+   "kind": "Business concern: investment Rs 7,44,570",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 7,44,570"
+  },
+  {
+   "name": "Royal Aqua Global Pvt Ltd",
+   "kind": "Private company: sundry receivable Rs 3,12,000",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 3,12,000"
+  }
+ ],
+ "notes": [
+  "Sworn 28 Jan 2022 (BJP candidate); values as on 19 Jan 2022 or 31 Mar 2021.",
+  "No pending case or conviction is declared.",
+  "No spouse or dependants are declared (spouse: NIL), so no spouse assets or income appear.",
+  "The insurance figure is the sum assured, not a value. The affidavit lists the candidate as having received MLA salary in the income year. A second filing (portal id 4266, uploaded the same day) exists; the earlier-numbered filing was used and the two were not compared.",
+  "The residential address, telephone numbers, e-mail, PAN, policy numbers and vehicle registrations are omitted."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared: \"NOT APPLICABLE\" in the pending-cases table",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me; table: NOT APPLICABLE",
+   "page": 3
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None: the candidate declares he has not been convicted of any criminal offence",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offense",
+   "page": 3
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: businessman (source of income: business); spouse: not applicable",
+   "excerpt": "(9) Self: Businessman; Source: Business, as per Annexure 10 (income details)",
+   "page": 8
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax returns (candidate)",
+   "value": "FY 2020-21 Rs 69,49,187; 2019-20 Rs 98,88,806; 2018-19 Rs 15,12,366; 2017-18 Rs 17,18,219; 2016-17 Rs 5,62,222. Annexure 10 lists business income, MLA salary (Rs 23,88,000), rent (Rs 16,94,500), profit share in four business concerns, partners remuneration, interest on capital, dividend and interest",
+   "excerpt": "Self: 2020-21 6949187; 2019-20 9888806; 2018-19 1512366; 2017-18 1718219; 2016-17 562222; Annexure 10 total Rs.69,49,187.00",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax returns (spouse)",
+   "value": "Spouse and dependants: NIL",
+   "excerpt": "Spouse NIL; Dependents 1-3 NIL",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 3,50,64,787 in total (gross total value): cash Rs 91,200; bank deposits Rs 20,78,408; investments in shares, units and mutual funds Rs 71,01,489; life-insurance policies with Rs 24,60,000 sum assured (a sum assured, not a value); Rs 1,25,32,060 invested in or advanced to four business concerns (two LLPs, a partnership and a food business); six vehicles Rs 1,03,24,130; 100 g inherited jewellery Rs 3,27,500; trade advance Rs 1,50,000",
+   "excerpt": "(7)A(ix) Gross Total Value Self Rs.35064787.00",
+   "page": 5
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "NIL (no spouse or dependants declared)",
+   "excerpt": "Spouse NIL",
+   "page": 5
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Rs 65,32,876 in total, all inherited, mostly undivided 1/4 shares: agricultural land Rs 27,201; commercial buildings Rs 13,60,675; residential buildings Rs 51,45,000. No self-acquired immovable property",
+   "excerpt": "(7)B(iii) Inherited assets (Total Value) Rs:6532876.00",
+   "page": 9
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "NIL",
+   "excerpt": "Spouse NIL",
+   "page": 9
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 32,92,761 in loans from banks and others; no government dues",
+   "excerpt": "(9)(ii) Loans from Bank, Financial Institutions and others (Total) Rs.3292761.00",
+   "page": 9
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "NIL",
+   "excerpt": "Spouse NIL",
+   "page": 9
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank and other loans declared",
+   "value": "Three vehicle loans taken in 2020: HDFC Bank bike loan Rs 6,06,000; HDFC Bank car loan Rs 15,06,761; a car loan listed as \"Govt\" Rs 11,80,000 (outstanding as on 20 Jan 2022)",
+   "excerpt": "Annexure 9: bank loans as on 20th Jan 2022: HDFC Bank bike loan 6,06,000; HDFC Bank car loan 15,06,761; Govt car loan 11,80,000; total 32,92,761",
+   "page": 19
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse or dependants",
+   "excerpt": "(9B) contracts with appropriate Government: NIL",
+   "page": 8
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "Rs 1,25,32,060 invested in or advanced to Automotives De Cristel LLP (Rs 68,72,420), Crystal Tradelinks (Rs 49,88,209), Gao Properties LLP (minus Rs 73,139) and Food Way (Rs 7,44,570); Royal Aqua Global Pvt Ltd Rs 3,12,000 is listed as a sundry receivable",
+   "excerpt": "Annexure 4: Investment in business concerns: total Rs.125,32,060.00",
+   "page": 14
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from companies and other lenders (candidate)",
+   "value": "No unsecured loans from companies or others are declared; the loans declared are the three vehicle loans listed above",
+   "excerpt": "Pointer, not a quotation: see the page and annexure cited for the declared figures",
+   "page": 19
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from companies and other lenders (spouse)",
+   "value": "Not applicable: no spouse or dependants are declared",
+   "excerpt": "Pointer, not a quotation: see the page and annexure cited for the declared figures",
+   "page": 19
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities (candidate)",
+   "value": "None declared beyond the loans: no government dues and no disputed liabilities",
+   "excerpt": "Pointer, not a quotation: see the page and annexure cited for the declared figures",
+   "page": 9
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Royal Aqua Global Pvt Ltd Rs 3,12,000 and a trade advance of Rs 1,50,000 are shown as sundry receivable and advance; they appear in the annexures",
+   "excerpt": "Pointer, not a quotation: see the page and annexure cited for the declared figures",
+   "page": 14
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 and Annexure 9 (pages 7 and 19)",
+ "education": {
+  "category": "Graduate",
+  "detail": "B.Com., 2009, St. Xavier's College, Mapusa, Goa University",
+  "page": 10
+ }
+}

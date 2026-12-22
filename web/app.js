@@ -580,7 +580,7 @@
   }
   function affDoes(ac) {
     const o = AFFO()[ac], d = dirBy[ac], q = o && o.own_questions; if (!q) return "";
-    const S0 = GM.stats || {}, t17 = (S0.to17 || {})[ac], T = [], plc = {};
+    const S0 = GM.stats || {}, t17r = (S0.to17 || {})[ac], t17 = t17r && { cm: t17r.cm || 0, other: t17r.other || 0 }, T = [], plc = {};
     GM.items.filter((x) => x.k === "laq" && x.ac === ac).forEach((x) => (x.p || []).forEach((n) => (plc[n] = (plc[n] || 0) + 1)));
     T.push(tile("navy", "vote", "What he does", `<ul class="plain" style="margin:0;font-size:15px">${[`Elected MLA for ${esc(d.ac)} since 2022`, `Has asked ${fmt(q.total)} questions in the Assembly`, d.office ? esc(d.office) : ""].filter(Boolean).map((x) => `<li>${x}</li>`).join("")}</ul>`, "Questions are asked by him, not put to him.", cb(q.claim_id, "Questions tabled", [q.source])));
     if (t17) T.push(tile("cream", "talk", "Who he asks", `<p class="mult dk">${fmt(q.total)}</p><div class="sbar" style="background:rgba(16,40,58,.12)"><i style="width:${(100 * t17.cm) / Math.max(t17.cm + t17.other, 1)}%;background:#F28C28"></i><i style="flex:1;background:#164B3B"></i></div><div class="slegend"><span><i style="background:#F28C28"></i>Chief Minister <b>${t17.cm}</b></span><span><i style="background:#164B3B"></i>Other ministers <b>${t17.other}</b></span></div>` + colChart(Object.entries(q.by_year).map(([y, v]) => [y, v]), fmt, "#164B3B"), "Questions he has tabled by year and by the minister addressed.", cb(q.claim_id, "Questions tabled", [q.source])));

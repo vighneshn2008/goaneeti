@@ -3696,6 +3696,54 @@ window.GN_DATA = {
    "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; may lag the registry.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-DESOUZA": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Mapusa, 2022 (portal id 2448; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T14:07:06Z",
+   "published": "2022-01-27",
+   "content_hash": "cb1ba93dea771028faf89dc23f64e1ee55b9fd6fc7145052a02aa43971895049",
+   "archive": "archive/eci_affidavits/desouza_2022_a2448.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-DESOUZA": {
+   "title": "Joshua De Souza (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joshua_De_Souza",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T14:09:09Z",
+   "published": null,
+   "content_hash": "447ed0e21229a725c36ad85375ffc08abf865b8c7d5a37fc8ca64068766fa0c1",
+   "archive": "archive/corp/wiki_desouza.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox, personal life and posts held",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-5": {
+   "title": "eAssembly archive search: questions tabled by Joshua De Souza, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "b94bca1bfd99d83b667b7b5c8bbfaad36fe16a27ca532f6fb1517505ee87a941",
+   "archive": "archive/eassembly/laq_owner_192.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=192, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=192",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -24547,6 +24595,518 @@ window.GN_DATA = {
     }
    ],
    "registry_note": "Company-registry check (ZaubaCorp page in the browser pane; MCA portal not used): only Dereck Developers Pvt. Ltd. was checked. The proprietary concern and other holdings declared in the affidavit have not been searched in this pass."
+  },
+  "5": {
+   "ac": 5,
+   "candidate": "Joshua Peter De Souza",
+   "source": "SRC-ECI-AFF-DESOUZA",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared: \"NOT APPLICABLE\" in the pending-cases table",
+     "claim_id": "CLM-05-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None: the candidate declares he has not been convicted of any criminal offence",
+     "claim_id": "CLM-05-aff-cases-convicted",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: businessman (source of income: business); spouse: not applicable",
+     "claim_id": "CLM-05-aff-profession",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax returns (candidate)",
+     "value": "FY 2020-21 Rs 69,49,187; 2019-20 Rs 98,88,806; 2018-19 Rs 15,12,366; 2017-18 Rs 17,18,219; 2016-17 Rs 5,62,222. Annexure 10 lists business income, MLA salary (Rs 23,88,000), rent (Rs 16,94,500), profit share in four business concerns, partners remuneration, interest on capital, dividend and interest",
+     "claim_id": "CLM-05-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax returns (spouse)",
+     "value": "Spouse and dependants: NIL",
+     "claim_id": "CLM-05-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 3,50,64,787 in total (gross total value): cash Rs 91,200; bank deposits Rs 20,78,408; investments in shares, units and mutual funds Rs 71,01,489; life-insurance policies with Rs 24,60,000 sum assured (a sum assured, not a value); Rs 1,25,32,060 invested in or advanced to four business concerns (two LLPs, a partnership and a food business); six vehicles Rs 1,03,24,130; 100 g inherited jewellery Rs 3,27,500; trade advance Rs 1,50,000",
+     "claim_id": "CLM-05-aff-movable-self",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "NIL (no spouse or dependants declared)",
+     "claim_id": "CLM-05-aff-movable-spouse",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Rs 65,32,876 in total, all inherited, mostly undivided 1/4 shares: agricultural land Rs 27,201; commercial buildings Rs 13,60,675; residential buildings Rs 51,45,000. No self-acquired immovable property",
+     "claim_id": "CLM-05-aff-immovable-self",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "NIL",
+     "claim_id": "CLM-05-aff-immovable-spouse",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 32,92,761 in loans from banks and others; no government dues",
+     "claim_id": "CLM-05-aff-liab-self",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "NIL",
+     "claim_id": "CLM-05-aff-liab-spouse",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank and other loans declared",
+     "value": "Three vehicle loans taken in 2020: HDFC Bank bike loan Rs 6,06,000; HDFC Bank car loan Rs 15,06,761; a car loan listed as \"Govt\" Rs 11,80,000 (outstanding as on 20 Jan 2022)",
+     "claim_id": "CLM-05-aff-bank-loan",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse or dependants",
+     "claim_id": "CLM-05-aff-contracts",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Rs 1,25,32,060 invested in or advanced to Automotives De Cristel LLP (Rs 68,72,420), Crystal Tradelinks (Rs 49,88,209), Gao Properties LLP (minus Rs 73,139) and Food Way (Rs 7,44,570); Royal Aqua Global Pvt Ltd Rs 3,12,000 is listed as a sundry receivable",
+     "claim_id": "CLM-05-aff-other-assets",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from companies and other lenders (candidate)",
+     "value": "No unsecured loans from companies or others are declared; the loans declared are the three vehicle loans listed above",
+     "claim_id": "CLM-05-aff-loans-self",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from companies and other lenders (spouse)",
+     "value": "Not applicable: no spouse or dependants are declared",
+     "claim_id": "CLM-05-aff-loans-spouse",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities (candidate)",
+     "value": "None declared beyond the loans: no government dues and no disputed liabilities",
+     "claim_id": "CLM-05-aff-other-liab",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Royal Aqua Global Pvt Ltd Rs 3,12,000 and a trade advance of Rs 1,50,000 are shown as sundry receivable and advance; they appear in the annexures",
+     "claim_id": "CLM-05-aff-debtors",
+     "page": 14,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 41597663,
+    "spouse_assets": 0,
+    "self_liab": 3292761,
+    "spouse_liab": 0,
+    "movable_self": 35064787,
+    "immovable_self": 6532876
+   },
+   "income": {
+    "self": {
+     "2016-17": 562222,
+     "2017-18": 1718219,
+     "2018-19": 1512366,
+     "2019-20": 9888806,
+     "2020-21": 6949187
+    },
+    "spouse": {}
+   },
+   "notes": [
+    "Sworn 28 Jan 2022 (BJP candidate); values as on 19 Jan 2022 or 31 Mar 2021.",
+    "No pending case or conviction is declared.",
+    "No spouse or dependants are declared (spouse: NIL), so no spouse assets or income appear.",
+    "The insurance figure is the sum assured, not a value. The affidavit lists the candidate as having received MLA salary in the income year. A second filing (portal id 4266, uploaded the same day) exists; the earlier-numbered filing was used and the two were not compared.",
+    "The residential address, telephone numbers, e-mail, PAN, policy numbers and vehicle registrations are omitted."
+   ],
+   "loan_lenders": {
+    "self": {
+     "HDFC Bank (bike loan)": 606000,
+     "HDFC Bank (car loan)": 1506761,
+     "Car loan listed as \"Govt\"": 1180000
+    },
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case is declared (item 5, page 3) and no conviction (item 6).",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 and Annexure 9 (pages 7 and 19)",
+   "case_types": [],
+   "extra_entities": [
+    {
+     "name": "Automotives De Cristel LLP",
+     "kind": "LLP in which the candidate declares an investment of Rs 68,72,420 and a profit share",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 68,72,420",
+     "claim_id": "CLM-05-aff-other-assets",
+     "page": 14
+    },
+    {
+     "name": "Crystal Tradelinks",
+     "kind": "Business concern: investment Rs 49,88,209 and partners remuneration",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 49,88,209",
+     "claim_id": "CLM-05-aff-other-assets",
+     "page": 14
+    },
+    {
+     "name": "Gao Properties LLP",
+     "kind": "LLP: capital shown as minus Rs 73,139",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "-Rs 73,139",
+     "claim_id": "CLM-05-aff-other-assets",
+     "page": 14
+    },
+    {
+     "name": "Food Way",
+     "kind": "Business concern: investment Rs 7,44,570",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 7,44,570",
+     "claim_id": "CLM-05-aff-other-assets",
+     "page": 14
+    },
+    {
+     "name": "Royal Aqua Global Pvt Ltd",
+     "kind": "Private company: sundry receivable Rs 3,12,000",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 3,12,000",
+     "claim_id": "CLM-05-aff-other-assets",
+     "page": 14
+    }
+   ],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2019-05-28",
+      "party": "BJP",
+      "event": "Won the Mapusa by-election on a BJP ticket after the death of his father, the sitting MLA, and became the MLA on 28 May 2019 (Wikipedia)",
+      "claim_id": "CLM-05-party-bypoll19",
+      "sources": [
+       "SRC-WIKI-DESOUZA"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Mapusa on a BJP ticket in the 2022 election, defeating Sudhir Kandolkar (INC)",
+      "claim_id": "CLM-05-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-DESOUZA"
+      ],
+      "note": null
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [
+    {
+     "name": "Francis D'Souza",
+     "relation": "Father (died 14 Feb 2019)",
+     "role": "Former Deputy Chief Minister of Goa and the Mapusa MLA before him (Wikipedia)",
+     "claim_id": "CLM-5-rel-father",
+     "sources": [
+      "SRC-WIKI-DESOUZA"
+     ]
+    }
+   ],
+   "education": {
+    "category": "Graduate",
+    "detail": "B.Com., 2009, St. Xavier's College, Mapusa, Goa University",
+    "claim_id": "CLM-05-education",
+    "source": "SRC-ECI-AFF-DESOUZA",
+    "page": 10
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Joshua Peter De Souza",
+      "party": "BJP",
+      "votes": 10195,
+      "pct": 44.06,
+      "electors": 29294,
+      "claim_id": "CLM-05-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Sudhir Rama Kandolkar",
+      "party": "INC",
+      "votes": 8548,
+      "pct": 36.94,
+      "electors": 29294,
+      "claim_id": "CLM-05-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Rahul Mhambre",
+      "party": "AAAP",
+      "votes": 1511,
+      "pct": 6.53,
+      "electors": 29294,
+      "claim_id": "CLM-05-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Tarak Arolkar",
+      "party": "AITC",
+      "votes": 1366,
+      "pct": 5.9,
+      "electors": 29294,
+      "claim_id": "CLM-05-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Rohan Salgaonkar",
+      "party": "RVLTGONP",
+      "votes": 996,
+      "pct": 4.3,
+      "electors": 29294,
+      "claim_id": "CLM-05-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 296,
+      "pct": 1.28,
+      "electors": 29294,
+      "claim_id": "CLM-05-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Jitesh Jivaji Kamat",
+      "party": "SHS",
+      "votes": 126,
+      "pct": 0.54,
+      "electors": 29294,
+      "claim_id": "CLM-05-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Neeta Paresh Khanvilkar",
+      "party": "IND",
+      "votes": 60,
+      "pct": 0.26,
+      "electors": 29294,
+      "claim_id": "CLM-05-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Sudesh Digamber Hasotikar",
+      "party": "IND",
+      "votes": 40,
+      "pct": 0.17,
+      "electors": 29294,
+      "claim_id": "CLM-05-cand-9"
+     }
+    ],
+    "margin": 1647,
+    "margin_claim": "CLM-05-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 29294
+   },
+   "own_questions": {
+    "total": 12,
+    "by_year": {
+     "2022": 12
+    },
+    "topics": {
+     "Water & sanitation": 5,
+     "Education & skills": 2,
+     "Roads & transport": 2,
+     "Other": 2,
+     "Health": 1
+    },
+    "recent": [
+     {
+      "date": "2022-06-26",
+      "no": "057",
+      "title": "Waste Management In Village Panchayats"
+     },
+     {
+      "date": "2022-06-25",
+      "no": "059",
+      "title": "Beautification Project By Gtdc"
+     },
+     {
+      "date": "2022-06-25",
+      "no": "058",
+      "title": "Garbage Collection By Village Pancahayat"
+     },
+     {
+      "date": "2022-06-25",
+      "no": "017A",
+      "title": "Buildings In Dilapidated Conditions"
+     },
+     {
+      "date": "2022-06-24",
+      "no": "062",
+      "title": "Staff Strength At Sub-Div. Ii Workdiv Xvii (Phe) Pwd, Mapusa"
+     },
+     {
+      "date": "2022-06-24",
+      "no": "061",
+      "title": "Staff Strength At Sub-Div. Iv Works Div  Xiii(Roads) Pwd, Mapusa"
+     },
+     {
+      "date": "2022-06-23",
+      "no": "063",
+      "title": "Uninterrupted Supply Of Water To Mapusa Constituency"
+     },
+     {
+      "date": "2022-06-23",
+      "no": "049",
+      "title": "Desilting Of Nullahs In Mapusa"
+     },
+     {
+      "date": "2022-06-23",
+      "no": "017B",
+      "title": "Rising Demand For Water"
+     },
+     {
+      "date": "2022-06-23",
+      "no": "017B",
+      "title": "Garbage Collection In Municipalities"
+     },
+     {
+      "date": "2022-06-23",
+      "no": "017A",
+      "title": "Staffing In Municipalities"
+     },
+     {
+      "date": "2022-06-23",
+      "no": "015A",
+      "title": "Interim  Bus Stand At Mapusa"
+     }
+    ],
+    "claim_id": "CLM-05-laq-tabled",
+    "source": "SRC-EAS-LAQ-5"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Office held",
+     "Partly researched",
+     "Wikipedia reports that he has been Deputy Speaker of the Goa Legislative Assembly since 22 July 2022; the Assembly's own pages were not checked."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "Four business concerns and one private company are declared in the affidavit; none was searched in this pass."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit declares investments in Automotives De Cristel LLP, Crystal Tradelinks, Gao Properties LLP, Food Way and a sundry receivable from Royal Aqua Global Pvt Ltd. None of these was searched in the company registry in this pass."
   }
  },
  "dept_questions": {
