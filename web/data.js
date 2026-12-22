@@ -4064,6 +4064,54 @@ window.GN_DATA = {
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-KHAUNTE-ACQ": {
+   "title": "Bengaluru Court Acquits Goa Tourism Minister Rohan Khaunte In Illegal Mining Case",
+   "publisher": "The Free Press Journal (PTI)",
+   "url": "https://www.freepressjournal.in/india/bengaluru-court-acquits-goa-tourism-minister-rohan-khaunte-in-illegal-mining-case",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T16:16:17Z",
+   "published": "2025-03-07",
+   "content_hash": "2b78a95085641ccc1cdfe8b6409e7f82fdb4a2a09f09cb7a1d8a0a916a9aba94",
+   "archive": "archive/party/fpj_khaunte_acquittal.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Report (page saved); a second outlet carried a same-day headline",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-KHAUNTE": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Porvorim, 2022 (portal id 2929; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T16:14:39Z",
+   "published": "2022-01-28",
+   "content_hash": "62036590687a042eb0254941f92c87b7f4157bdaac535004168dd0f50a38edd6",
+   "archive": "archive/eci_affidavits/khaunte_2022_a2929.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-KHAUNTE": {
+   "title": "Rohan Khaunte (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rohan_Khaunte",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T16:13:59Z",
+   "published": null,
+   "content_hash": "693877b228f4094d468edf224a325b615bb592bcc9ce7dee354ac1af0c151dd9",
+   "archive": "archive/corp/wiki_khaunte.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and political career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -29752,6 +29800,577 @@ window.GN_DATA = {
     ]
    ],
    "registry_note": "Company-registry check: the affidavit names several private companies as lenders or holdings (Palmyra Realtors, Meridian Estates, Vedas Realtors, Karapur Agro, Karapur Estates, Biotech Agro, Devaa Fortune Villas, Bienvenue Beach Villa Hospitality, Devyang Realty Holdings). No director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing."
+  },
+  "9": {
+   "ac": 9,
+   "candidate": "Rohan Khaunte",
+   "source": "SRC-ECI-AFF-KHAUNTE",
+   "uploaded": "2022-01-28",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "1 declared (an accusation, not a finding): see Overview",
+     "claim_id": "CLM-09-aff-cases-pending",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-09-aff-cases-convicted",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate and spouse: business. Sources: business, bank interest, salaries and mutual funds (candidate); business, interest and mutual funds (spouse)",
+     "claim_id": "CLM-09-aff-profession",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 18,39,980; 2019-20 Rs 33,17,540; 2018-19 Rs 1,24,31,130; 2017-18 Rs 1,60,02,410; 2016-17 Rs 1,57,69,670",
+     "claim_id": "CLM-09-aff-income-self",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21 Rs 11,21,180; 2019-20 Rs 24,26,900; 2018-19 Rs 14,82,670; 2017-18 Rs 12,12,210; 2016-17 Rs 11,72,070",
+     "claim_id": "CLM-09-aff-income-spouse",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 11,34,20,321 (abstract): bank deposits, mutual funds, shares in listed and private companies, insurance and pension policies, loans and advances to firms, a trust and companies, vehicles, jewellery",
+     "claim_id": "CLM-09-aff-movable-self",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 1,36,21,819 (abstract); dependants: Rs 39,47,274 and Rs 39,84,913 (not named here)",
+     "claim_id": "CLM-09-aff-movable-spouse",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Current market value Rs 4,06,89,000 (self-acquired Rs 3,86,10,000, inherited Rs 20,79,000); purchase price Rs 2,79,35,437 plus construction cost Rs 68,00,000. Several properties are held 50:50 jointly with the spouse",
+     "claim_id": "CLM-09-aff-immovable-self",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "The same totals are printed for the spouse (joint 50% holdings): Rs 4,06,89,000; not additive",
+     "claim_id": "CLM-09-aff-immovable-spouse",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 3,36,53,814: partners' current-account dues to Shiv Samarth Developers Rs 84,88,901 and Landmark Builders and Developers Rs 77,34,559, and Rs 1,74,30,354 due to K V Realtors for the purchase of an immovable property; no bank loan, no government dues",
+     "claim_id": "CLM-09-aff-liab-self",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-09-aff-liab-spouse",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "None: loans or dues to banks and financial institutions are Nil",
+     "claim_id": "CLM-09-aff-bank-loan",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Dues to firms and parties (candidate)",
+     "value": "Shiv Samarth Developers Rs 84,88,901 (partners' current account); Landmark Builders and Developers Rs 77,34,559 (partners' current account); K V Realtors Rs 1,74,30,354 (due against purchase of an immovable property)",
+     "claim_id": "CLM-09-aff-loans-self",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Dues to firms and parties (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-09-aff-loans-spouse",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None; government dues Nil and nothing in dispute (he declares occupying a government minister's bungalow with no dues)",
+     "claim_id": "CLM-09-aff-other-liab",
+     "page": 18,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Loans and advances to Shiv Samarth Motoriders (Rs 41,53,547), Shiv Samarth Engineering (Rs 14,38,784), Shiv Samarth Motors (Rs 5,92,167), companies including Samatma Estates Pvt Ltd (Rs 1,70,04,082), Shivsamarth Motoriders Pvt Ltd (Rs 8,67,491), Samah Estates and Hospitality Pvt Ltd (Rs 3,35,000), Buildmore Infrastructures India Pvt Ltd (Rs 27,250) and Porvorim Yuwa Welfare Trust (Rs 30,71,790); and unlisted shares in several private companies (Annexure)",
+     "claim_id": "CLM-09-aff-other-assets",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Personal loan of Rs 40,00,000 to a family member (a relative who is not a public representative; not named here) and the advances above",
+     "claim_id": "CLM-09-aff-debtors",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-09-aff-contracts",
+     "page": 19,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 154109321,
+    "spouse_assets": 54310820,
+    "self_liab": 33653814,
+    "spouse_liab": 0,
+    "movable_self": 113420321,
+    "immovable_self": 40689000
+   },
+   "income": {
+    "self": {
+     "2016-17": 15769670,
+     "2017-18": 16002410,
+     "2018-19": 12431130,
+     "2019-20": 3317540,
+     "2020-21": 1839980
+    },
+    "spouse": {
+     "2016-17": 1172070,
+     "2017-18": 1212210,
+     "2018-19": 1482670,
+     "2019-20": 2426900,
+     "2020-21": 1121180
+    }
+   },
+   "notes": [
+    "Sworn on 28 Jan 2022 at Porvorim (BJP candidate); the filing is a scan, read from the page images. Two filings by this candidate appear on the portal (ids 1168 and 2929); the later, 2929, was used.",
+    "The assets are partly held jointly 50:50 with the spouse, so the spouse column repeats the candidate market value; the figures are not additive.",
+    "Dependants (minors) and the spouse are not named; a relative who is not a public representative and who is listed as a borrower is not named.",
+    "The home address, telephone, e-mail, PAN, account and policy numbers and vehicle registrations are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Shiv Samarth Developers (partners current account)": 8488900,
+     "Landmark Builders and Developers (partners current account)": 7734559,
+     "K V Realtors (property purchase dues)": 17430354
+    },
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 1,
+   "cases_text": "One pending case is declared (item 5, page 4), an accusation and not a finding: a Karnataka Lokayukta complaint (Cr. No. 15/2015, special case 488/2016 before the XXIII Additional City Civil and Sessions Judge, Bengaluru) under sections 21, 23 and 4(1), 4(1A) of the Mines and Minerals (Development and Regulation) Act 1957, IPC sections 409, 420 and 120B and a Karnataka Forest Rules provision. He is accused no. 8 as a former director of a logistics company (accused no. 6) alleged with other accused to have transported goods without valid permits in 2009-10. Charges have not been framed, and an application for his discharge has been pending since 7 January 2021. No conviction is declared.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 9 and the liabilities annexure (page 17)",
+   "case_types": [
+    "Alleged illegal transport of ore without permits in 2009-10, as a former director of a company (charges not framed; discharge application pending)"
+   ],
+   "extra_entities": [
+    {
+     "name": "Naivedya Logistics Pvt Ltd",
+     "kind": "Private company named in the pending case: he is described as a former director",
+     "who": "Self",
+     "key": "cases-pending",
+     "val": "Former director (per the case description)",
+     "claim_id": "CLM-09-aff-cases-pending",
+     "page": 4
+    },
+    {
+     "name": "Shiv Samarth Developers",
+     "kind": "Firm: dues owed to it on partners current account",
+     "who": "Self",
+     "key": "loans-self",
+     "val": "Rs 84,88,901",
+     "claim_id": "CLM-09-aff-loans-self",
+     "page": 17
+    },
+    {
+     "name": "Landmark Builders and Developers",
+     "kind": "Firm: dues owed to it on partners current account",
+     "who": "Self",
+     "key": "loans-self",
+     "val": "Rs 77,34,559",
+     "claim_id": "CLM-09-aff-loans-self",
+     "page": 17
+    },
+    {
+     "name": "K V Realtors",
+     "kind": "Firm: dues owed against purchase of an immovable property",
+     "who": "Self",
+     "key": "loans-self",
+     "val": "Rs 1,74,30,354",
+     "claim_id": "CLM-09-aff-loans-self",
+     "page": 17
+    },
+    {
+     "name": "Samatma Estates Pvt Ltd",
+     "kind": "Private company: advance given by the candidate",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 1,70,04,082",
+     "claim_id": "CLM-09-aff-other-assets",
+     "page": 11
+    },
+    {
+     "name": "Shivsamarth Motoriders Pvt Ltd",
+     "kind": "Private company: advance given by the candidate",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 8,67,491",
+     "claim_id": "CLM-09-aff-other-assets",
+     "page": 11
+    },
+    {
+     "name": "Samah Estates and Hospitality Pvt Ltd",
+     "kind": "Private company: advance given by the candidate",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 3,35,000",
+     "claim_id": "CLM-09-aff-other-assets",
+     "page": 11
+    },
+    {
+     "name": "Buildmore Infrastructures India Pvt Ltd",
+     "kind": "Private company: advance given by the candidate",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 27,250",
+     "claim_id": "CLM-09-aff-other-assets",
+     "page": 11
+    }
+   ],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2012-03-06",
+      "party": "Independent",
+      "event": "Elected to the Goa Legislative Assembly from Porvorim as an independent candidate in 2012, when the constituency was created, and re-elected in 2017 (Wikipedia)",
+      "claim_id": "CLM-09-party-ind12",
+      "sources": [
+       "SRC-WIKI-KHAUNTE"
+      ],
+      "note": "Wikipedia only; the date is a placeholder for sorting."
+     },
+     {
+      "date": "2017-03-14",
+      "party": "Independent",
+      "event": "Served as Minister for Information Technology, Labour and Employment between 2017 and 2019 (Wikipedia)",
+      "claim_id": "CLM-09-party-min17",
+      "sources": [
+       "SRC-WIKI-KHAUNTE"
+      ],
+      "note": "Wikipedia only; the dates within 2017 and 2019 are not given."
+     },
+     {
+      "date": "2021-12-01",
+      "party": "BJP",
+      "event": "Joined the BJP ahead of the 2022 election (Wikipedia, citing a Gomantak Times report)",
+      "claim_id": "CLM-09-party-bjp21",
+      "sources": [
+       "SRC-WIKI-KHAUNTE"
+      ],
+      "note": "Wikipedia only; the month is not given and December is a placeholder for sorting."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Porvorim on a Bharatiya Janata Party ticket in the 2022 election, his third consecutive win (Wikipedia)",
+      "claim_id": "CLM-09-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-KHAUNTE",
+       "SRC-WIKI-KHAUNTE"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-03-28",
+      "party": "BJP",
+      "event": "Sworn in as a Cabinet Minister; portfolios: Tourism, Information Technology, Electronics and Communications, and Printing and Stationery",
+      "claim_id": "CLM-09-party-min22",
+      "sources": [
+       "SRC-GLA-38",
+       "SRC-WIKI-KHAUNTE"
+      ],
+      "note": "Council of Ministers entry and Wikipedia."
+     },
+     {
+      "date": "2025-03-07",
+      "party": "BJP",
+      "event": "Reported acquitted by a Bengaluru special court in the illegal iron-ore mining and transport case that he declared as pending in his 2022 affidavit (PTI report in the Free Press Journal, 7 March 2025)",
+      "claim_id": "CLM-09-party-acq25",
+      "sources": [
+       "SRC-NEWS-KHAUNTE-ACQ"
+      ],
+      "note": "News report; the court order itself was not read."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Others",
+    "detail": "Diploma in Industrial Electronics, Board of Technical Examinations, Goa, 1996",
+    "claim_id": "CLM-09-education",
+    "source": "SRC-ECI-AFF-KHAUNTE",
+    "page": 21
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Rohan Khaunte",
+      "party": "BJP",
+      "votes": 11714,
+      "pct": 55.16,
+      "electors": 27097,
+      "claim_id": "CLM-09-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Sandeep Vazarkar",
+      "party": "AITC",
+      "votes": 3764,
+      "pct": 17.72,
+      "electors": 27097,
+      "claim_id": "CLM-09-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Vikas Ramchandra Prabhudesai",
+      "party": "INC",
+      "votes": 3595,
+      "pct": 16.93,
+      "electors": 27097,
+      "claim_id": "CLM-09-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Ritesh Chodankar",
+      "party": "AAAP",
+      "votes": 1535,
+      "pct": 7.23,
+      "electors": 27097,
+      "claim_id": "CLM-09-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 473,
+      "pct": 2.23,
+      "electors": 27097,
+      "claim_id": "CLM-09-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Shankar Phadte",
+      "party": "NCP",
+      "votes": 156,
+      "pct": 0.73,
+      "electors": 27097,
+      "claim_id": "CLM-09-cand-6"
+     }
+    ],
+    "margin": 7950,
+    "margin_claim": "CLM-09-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 27097
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Researched",
+     "No questions are recorded under this member in the 8th Assembly archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "Several private companies and firms are named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative holding public office is listed: the affidavit names the spouse and minor dependants, who are not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names a logistics company (as the company of which he is described as a former director in the pending case) and several private companies, firms and a trust in which he or his family hold interests or to which advances were given (Samatma Estates, Shivsamarth Motoriders, Samah Estates and Hospitality, Buildmore Infrastructures, Shiv Samarth firms, Landmark Builders and Developers, K V Realtors). No director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing.",
+   "questions_note": "No question is recorded under him as a member: he has been a Cabinet Minister since March 2022, and ministers answer rather than table questions. Questions put to his departments are shown on the Ministry tab.",
+   "dept_questions": {
+    "total": 1078,
+    "by_year": {
+     "2022": 136,
+     "2023": 174,
+     "2024": 348,
+     "2025": 308,
+     "2026": 112
+    },
+    "topics": {
+     "Tourism, beaches and GTDC": 546,
+     "Other": 342,
+     "Information technology and start-ups": 175,
+     "Printing and stationery": 15
+    },
+    "recent": [
+     {
+      "sitting": 296,
+      "no": "147",
+      "title": "Tourism Road Shows"
+     },
+     {
+      "sitting": 296,
+      "no": "104",
+      "title": "Tourism Growth, Impact And Sustainability In Goa"
+     },
+     {
+      "sitting": 296,
+      "no": "102",
+      "title": "Beach Cleaning Contracts"
+     },
+     {
+      "sitting": 296,
+      "no": "091",
+      "title": "Illumination And Beautification Projects Under Gtdc"
+     },
+     {
+      "sitting": 296,
+      "no": "085",
+      "title": "Bsnl Towers In Poriem"
+     },
+     {
+      "sitting": 296,
+      "no": "064",
+      "title": "Developmental Works Undertaken In Bicholim Constituency By Tourism Dept."
+     },
+     {
+      "sitting": 296,
+      "no": "051",
+      "title": "Pr Agencies Appointed By The Tourism Department"
+     },
+     {
+      "sitting": 296,
+      "no": "050",
+      "title": "Event Promotion, Roadshows And Tourism Fairs"
+     },
+     {
+      "sitting": 296,
+      "no": "018",
+      "title": "Cola Beach Shacks"
+     },
+     {
+      "sitting": 295,
+      "no": "185",
+      "title": "Vacancies In The Department Of Information And Technology"
+     },
+     {
+      "sitting": 295,
+      "no": "184",
+      "title": "Electronic City In Tuem"
+     },
+     {
+      "sitting": 295,
+      "no": "183",
+      "title": "Gati Shakti Sanchar Portal"
+     },
+     {
+      "sitting": 295,
+      "no": "182",
+      "title": "Hotels Leased By Tourism Department/ Gtdc"
+     },
+     {
+      "sitting": 295,
+      "no": "181",
+      "title": "Home Stay Facilities"
+     },
+     {
+      "sitting": 295,
+      "no": "180",
+      "title": "Hinterland Tourism"
+     }
+    ],
+    "claim_id": "CLM-9-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   }
  },
  "dept_questions": {
@@ -30055,6 +30674,101 @@ window.GN_DATA = {
     }
    ],
    "claim_id": "CLM-26-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "9": {
+   "total": 1078,
+   "by_year": {
+    "2022": 136,
+    "2023": 174,
+    "2024": 348,
+    "2025": 308,
+    "2026": 112
+   },
+   "topics": {
+    "Tourism, beaches and GTDC": 546,
+    "Other": 342,
+    "Information technology and start-ups": 175,
+    "Printing and stationery": 15
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "147",
+     "title": "Tourism Road Shows"
+    },
+    {
+     "sitting": 296,
+     "no": "104",
+     "title": "Tourism Growth, Impact And Sustainability In Goa"
+    },
+    {
+     "sitting": 296,
+     "no": "102",
+     "title": "Beach Cleaning Contracts"
+    },
+    {
+     "sitting": 296,
+     "no": "091",
+     "title": "Illumination And Beautification Projects Under Gtdc"
+    },
+    {
+     "sitting": 296,
+     "no": "085",
+     "title": "Bsnl Towers In Poriem"
+    },
+    {
+     "sitting": 296,
+     "no": "064",
+     "title": "Developmental Works Undertaken In Bicholim Constituency By Tourism Dept."
+    },
+    {
+     "sitting": 296,
+     "no": "051",
+     "title": "Pr Agencies Appointed By The Tourism Department"
+    },
+    {
+     "sitting": 296,
+     "no": "050",
+     "title": "Event Promotion, Roadshows And Tourism Fairs"
+    },
+    {
+     "sitting": 296,
+     "no": "018",
+     "title": "Cola Beach Shacks"
+    },
+    {
+     "sitting": 295,
+     "no": "185",
+     "title": "Vacancies In The Department Of Information And Technology"
+    },
+    {
+     "sitting": 295,
+     "no": "184",
+     "title": "Electronic City In Tuem"
+    },
+    {
+     "sitting": 295,
+     "no": "183",
+     "title": "Gati Shakti Sanchar Portal"
+    },
+    {
+     "sitting": 295,
+     "no": "182",
+     "title": "Hotels Leased By Tourism Department/ Gtdc"
+    },
+    {
+     "sitting": 295,
+     "no": "181",
+     "title": "Home Stay Facilities"
+    },
+    {
+     "sitting": 295,
+     "no": "180",
+     "title": "Hinterland Tourism"
+    }
+   ],
+   "claim_id": "CLM-9-laq-addressed",
    "source": "SRC-EAS-LAQ-ALL"
   },
   "11": {

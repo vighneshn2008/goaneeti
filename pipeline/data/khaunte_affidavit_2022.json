@@ -1,0 +1,269 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2929; uploaded 2022-01-28). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 9,
+ "ac": "Porvorim",
+ "candidate": "Rohan Khaunte",
+ "party": "Bharatiya Janata Party",
+ "uploaded": "2022-01-28",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Porvorim, 2022 (portal id 2929; uploaded 2022-01-28)",
+  "archive": "archive/eci_affidavits/khaunte_2022_a2929.pdf",
+  "sha256": "62036590687a042eb0254941f92c87b7f4157bdaac535004168dd0f50a38edd6",
+  "pages": 21,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 1,
+ "cases_text": "One pending case is declared (item 5, page 4), an accusation and not a finding: a Karnataka Lokayukta complaint (Cr. No. 15/2015, special case 488/2016 before the XXIII Additional City Civil and Sessions Judge, Bengaluru) under sections 21, 23 and 4(1), 4(1A) of the Mines and Minerals (Development and Regulation) Act 1957, IPC sections 409, 420 and 120B and a Karnataka Forest Rules provision. He is accused no. 8 as a former director of a logistics company (accused no. 6) alleged with other accused to have transported goods without valid permits in 2009-10. Charges have not been framed, and an application for his discharge has been pending since 7 January 2021. No conviction is declared.",
+ "case_types": [
+  "Alleged illegal transport of ore without permits in 2009-10, as a former director of a company (charges not framed; discharge application pending)"
+ ],
+ "income": {
+  "self": {
+   "2016-17": 15769670,
+   "2017-18": 16002410,
+   "2018-19": 12431130,
+   "2019-20": 3317540,
+   "2020-21": 1839980
+  },
+  "spouse": {
+   "2016-17": 1172070,
+   "2017-18": 1212210,
+   "2018-19": 1482670,
+   "2019-20": 2426900,
+   "2020-21": 1121180
+  }
+ },
+ "totals": {
+  "self_assets": 154109321,
+  "spouse_assets": 54310820,
+  "self_liab": 33653814,
+  "spouse_liab": 0,
+  "movable_self": 113420321,
+  "immovable_self": 40689000
+ },
+ "loan_lenders": {
+  "self": {
+   "Shiv Samarth Developers (partners current account)": 8488900,
+   "Landmark Builders and Developers (partners current account)": 7734559,
+   "K V Realtors (property purchase dues)": 17430354
+  },
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [
+  {
+   "name": "Naivedya Logistics Pvt Ltd",
+   "kind": "Private company named in the pending case: he is described as a former director",
+   "who": "Self",
+   "key": "cases-pending",
+   "val": "Former director (per the case description)"
+  },
+  {
+   "name": "Shiv Samarth Developers",
+   "kind": "Firm: dues owed to it on partners current account",
+   "who": "Self",
+   "key": "loans-self",
+   "val": "Rs 84,88,901"
+  },
+  {
+   "name": "Landmark Builders and Developers",
+   "kind": "Firm: dues owed to it on partners current account",
+   "who": "Self",
+   "key": "loans-self",
+   "val": "Rs 77,34,559"
+  },
+  {
+   "name": "K V Realtors",
+   "kind": "Firm: dues owed against purchase of an immovable property",
+   "who": "Self",
+   "key": "loans-self",
+   "val": "Rs 1,74,30,354"
+  },
+  {
+   "name": "Samatma Estates Pvt Ltd",
+   "kind": "Private company: advance given by the candidate",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 1,70,04,082"
+  },
+  {
+   "name": "Shivsamarth Motoriders Pvt Ltd",
+   "kind": "Private company: advance given by the candidate",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 8,67,491"
+  },
+  {
+   "name": "Samah Estates and Hospitality Pvt Ltd",
+   "kind": "Private company: advance given by the candidate",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 3,35,000"
+  },
+  {
+   "name": "Buildmore Infrastructures India Pvt Ltd",
+   "kind": "Private company: advance given by the candidate",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 27,250"
+  }
+ ],
+ "notes": [
+  "Sworn on 28 Jan 2022 at Porvorim (BJP candidate); the filing is a scan, read from the page images. Two filings by this candidate appear on the portal (ids 1168 and 2929); the later, 2929, was used.",
+  "The assets are partly held jointly 50:50 with the spouse, so the spouse column repeats the candidate market value; the figures are not additive.",
+  "Dependants (minors) and the spouse are not named; a relative who is not a public representative and who is listed as a borrower is not named.",
+  "The home address, telephone, e-mail, PAN, account and policy numbers and vehicle registrations are omitted.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "1 declared (an accusation, not a finding): see Overview",
+   "excerpt": "(5)(ii) FIR Complaint Cr. No. 15/2015, Karnataka Lokayukta, Bengaluru; Spl. C.C. No. 488/2016, XXIII Addl. City Civil and Sessions Judge, Bengaluru; Part B item 5: One",
+   "page": 4
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "(6) Cases of conviction: NOT APPLICABLE; Part B item 6: Nil",
+   "page": 5
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate and spouse: business. Sources: business, bank interest, salaries and mutual funds (candidate); business, interest and mutual funds (spouse)",
+   "excerpt": "(9) Self: Business; Spouse: Business; (9A) Self: Business/Bank Interest/Salaries/Mutual Funds",
+   "page": 19
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 18,39,980; 2019-20 Rs 33,17,540; 2018-19 Rs 1,24,31,130; 2017-18 Rs 1,60,02,410; 2016-17 Rs 1,57,69,670",
+   "excerpt": "(4) Self: 1839980; 3317540; 12431130; 16002410; 15769670",
+   "page": 3
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "FY 2020-21 Rs 11,21,180; 2019-20 Rs 24,26,900; 2018-19 Rs 14,82,670; 2017-18 Rs 12,12,210; 2016-17 Rs 11,72,070",
+   "excerpt": "(4) Spouse: 1121180; 2426900; 1482670; 1212210; 1172070",
+   "page": 3
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 11,34,20,321 (abstract): bank deposits, mutual funds, shares in listed and private companies, insurance and pension policies, loans and advances to firms, a trust and companies, vehicles, jewellery",
+   "excerpt": "(8)A Moveable Assets Self Rs. 113420321.39",
+   "page": 20
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 1,36,21,819 (abstract); dependants: Rs 39,47,274 and Rs 39,84,913 (not named here)",
+   "excerpt": "(8)A Spouse Rs.13621819.61; Dependent-1 Rs.3947273.59; Dependent-2 Rs.3984913.06",
+   "page": 20
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Current market value Rs 4,06,89,000 (self-acquired Rs 3,86,10,000, inherited Rs 20,79,000); purchase price Rs 2,79,35,437 plus construction cost Rs 68,00,000. Several properties are held 50:50 jointly with the spouse",
+   "excerpt": "(8)B Approximate Current Market Price Self Rs.40689000/-; purchase price Rs.27935437",
+   "page": 20
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "The same totals are printed for the spouse (joint 50% holdings): Rs 4,06,89,000; not additive",
+   "excerpt": "(8)B Spouse Rs.40689000/-",
+   "page": 20
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 3,36,53,814: partners' current-account dues to Shiv Samarth Developers Rs 84,88,901 and Landmark Builders and Developers Rs 77,34,559, and Rs 1,74,30,354 due to K V Realtors for the purchase of an immovable property; no bank loan, no government dues",
+   "excerpt": "(9) Grand total of liabilities Self Rs.33653814.04",
+   "page": 17
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Nil",
+   "excerpt": "(9) Spouse: Nil",
+   "page": 17
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "None: loans or dues to banks and financial institutions are Nil",
+   "excerpt": "(9)(i) Loan or dues to Bank/Financial Institution: Nil",
+   "page": 17
+  },
+  {
+   "key": "loans-self",
+   "label": "Dues to firms and parties (candidate)",
+   "value": "Shiv Samarth Developers Rs 84,88,901 (partners' current account); Landmark Builders and Developers Rs 77,34,559 (partners' current account); K V Realtors Rs 1,74,30,354 (due against purchase of an immovable property)",
+   "excerpt": "(9) Loan or dues to any other individuals/entity: 1) Shiv Samarth Developers Rs.8488900.55; 2) Landmark Builders and Developers Rs.7734559.49; 3) K V Realtors Rs.17430354",
+   "page": 17
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Dues to firms and parties (spouse)",
+   "value": "Nil",
+   "excerpt": "(9) Spouse: Nil",
+   "page": 17
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "None; government dues Nil and nothing in dispute (he declares occupying a government minister's bungalow with no dues)",
+   "excerpt": "(9) Any other liability: Nil; Government dues: Nil",
+   "page": 18
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "Loans and advances to Shiv Samarth Motoriders (Rs 41,53,547), Shiv Samarth Engineering (Rs 14,38,784), Shiv Samarth Motors (Rs 5,92,167), companies including Samatma Estates Pvt Ltd (Rs 1,70,04,082), Shivsamarth Motoriders Pvt Ltd (Rs 8,67,491), Samah Estates and Hospitality Pvt Ltd (Rs 3,35,000), Buildmore Infrastructures India Pvt Ltd (Rs 27,250) and Porvorim Yuwa Welfare Trust (Rs 30,71,790); and unlisted shares in several private companies (Annexure)",
+   "excerpt": "(7)(v) Personal loans/advance given: loans and advances to firms, trust and companies",
+   "page": 11
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Personal loan of Rs 40,00,000 to a family member (a relative who is not a public representative; not named here) and the advances above",
+   "excerpt": "(7)(v) Personal Loans: Rs 4000000",
+   "page": 12
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": 19
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 9 and the liabilities annexure (page 17)",
+ "education": {
+  "category": "Others",
+  "detail": "Diploma in Industrial Electronics, Board of Technical Examinations, Goa, 1996",
+  "page": 21
+ }
+}

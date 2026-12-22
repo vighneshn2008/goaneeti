@@ -2747,6 +2747,54 @@
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-KHAUNTE-ACQ": {
+   "title": "Bengaluru Court Acquits Goa Tourism Minister Rohan Khaunte In Illegal Mining Case",
+   "publisher": "The Free Press Journal (PTI)",
+   "url": "https://www.freepressjournal.in/india/bengaluru-court-acquits-goa-tourism-minister-rohan-khaunte-in-illegal-mining-case",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T16:16:17Z",
+   "published": "2025-03-07",
+   "content_hash": "2b78a95085641ccc1cdfe8b6409e7f82fdb4a2a09f09cb7a1d8a0a916a9aba94",
+   "archive": "archive/party/fpj_khaunte_acquittal.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Report (page saved); a second outlet carried a same-day headline",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-KHAUNTE": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Porvorim, 2022 (portal id 2929; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T16:14:39Z",
+   "published": "2022-01-28",
+   "content_hash": "62036590687a042eb0254941f92c87b7f4157bdaac535004168dd0f50a38edd6",
+   "archive": "archive/eci_affidavits/khaunte_2022_a2929.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-KHAUNTE": {
+   "title": "Rohan Khaunte (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rohan_Khaunte",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T16:13:59Z",
+   "published": null,
+   "content_hash": "693877b228f4094d468edf224a325b615bb592bcc9ce7dee354ac1af0c151dd9",
+   "archive": "archive/corp/wiki_khaunte.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and political career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -8999,6 +9047,22 @@
    "alternatives": null,
    "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 26; matched because the titles fall in his departments (transport, industries, panchayats), not from a published key. Treat the count as approximate.",
    "claim_description": "Count of archive question records whose addressed minister code is 26",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-9-laq-addressed",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)",
+   "original_value": 1078,
+   "sources": [
+    "SRC-EAS-LAQ-ALL"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 9; matched because the titles fall in his departments (tourism, information technology, electronics and communications, printing and stationery), not from a published key. Treat the count as approximate.",
+   "claim_description": "Count of archive question records whose addressed minister code is 9",
    "origin": "researcher_pipeline"
   },
   {
@@ -21899,6 +21963,575 @@
    "alternatives": null,
    "note": "Named because he held public office.",
    "claim_description": "A publicly stated family relationship",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "1 declared (an accusation, not a finding): see Overview",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(ii) FIR Complaint Cr. No. 15/2015, Karnataka Lokayukta, Bengaluru; Spl. C.C. No. 488/2016, XXIII Addl. City Civil and Sessions Judge, Bengaluru; Part B item 5: One",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6) Cases of conviction: NOT APPLICABLE; Part B item 6: Nil",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate and spouse: business. Sources: business, bank interest, salaries and mutual funds (candidate); business, interest and mutual funds (spouse)",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: Business; Spouse: Business; (9A) Self: Business/Bank Interest/Salaries/Mutual Funds",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21 Rs 18,39,980; 2019-20 Rs 33,17,540; 2018-19 Rs 1,24,31,130; 2017-18 Rs 1,60,02,410; 2016-17 Rs 1,57,69,670",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: 1839980; 3317540; 12431130; 16002410; 15769670",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "FY 2020-21 Rs 11,21,180; 2019-20 Rs 24,26,900; 2018-19 Rs 14,82,670; 2017-18 Rs 12,12,210; 2016-17 Rs 11,72,070",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: 1121180; 2426900; 1482670; 1212210; 1172070",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 11,34,20,321 (abstract): bank deposits, mutual funds, shares in listed and private companies, insurance and pension policies, loans and advances to firms, a trust and companies, vehicles, jewellery",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)A Moveable Assets Self Rs. 113420321.39",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 1,36,21,819 (abstract); dependants: Rs 39,47,274 and Rs 39,84,913 (not named here)",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)A Spouse Rs.13621819.61; Dependent-1 Rs.3947273.59; Dependent-2 Rs.3984913.06",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Current market value Rs 4,06,89,000 (self-acquired Rs 3,86,10,000, inherited Rs 20,79,000); purchase price Rs 2,79,35,437 plus construction cost Rs 68,00,000. Several properties are held 50:50 jointly with the spouse",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)B Approximate Current Market Price Self Rs.40689000/-; purchase price Rs.27935437",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "The same totals are printed for the spouse (joint 50% holdings): Rs 4,06,89,000; not additive",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)B Spouse Rs.40689000/-",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 3,36,53,814: partners' current-account dues to Shiv Samarth Developers Rs 84,88,901 and Landmark Builders and Developers Rs 77,34,559, and Rs 1,74,30,354 due to K V Realtors for the purchase of an immovable property; no bank loan, no government dues",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Grand total of liabilities Self Rs.33653814.04",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Spouse: Nil",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Bank loans declared",
+   "original_value": "None: loans or dues to banks and financial institutions are Nil",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9)(i) Loan or dues to Bank/Financial Institution: Nil",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Dues to firms and parties (candidate)",
+   "original_value": "Shiv Samarth Developers Rs 84,88,901 (partners' current account); Landmark Builders and Developers Rs 77,34,559 (partners' current account); K V Realtors Rs 1,74,30,354 (due against purchase of an immovable property)",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Loan or dues to any other individuals/entity: 1) Shiv Samarth Developers Rs.8488900.55; 2) Landmark Builders and Developers Rs.7734559.49; 3) K V Realtors Rs.17430354",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Dues to firms and parties (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Spouse: Nil",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Other liabilities",
+   "original_value": "None; government dues Nil and nothing in dispute (he declares occupying a government minister's bungalow with no dues)",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Any other liability: Nil; Government dues: Nil",
+   "page": "18",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Other declared assets (business concerns)",
+   "original_value": "Loans and advances to Shiv Samarth Motoriders (Rs 41,53,547), Shiv Samarth Engineering (Rs 14,38,784), Shiv Samarth Motors (Rs 5,92,167), companies including Samatma Estates Pvt Ltd (Rs 1,70,04,082), Shivsamarth Motoriders Pvt Ltd (Rs 8,67,491), Samah Estates and Hospitality Pvt Ltd (Rs 3,35,000), Buildmore Infrastructures India Pvt Ltd (Rs 27,250) and Porvorim Yuwa Welfare Trust (Rs 30,71,790); and unlisted shares in several private companies (Annexure)",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)(v) Personal loans/advance given: loans and advances to firms, trust and companies",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "Personal loan of Rs 40,00,000 to a family member (a relative who is not a public representative; not named here) and the advances above",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)(v) Personal Loans: Rs 4000000",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-KHAUNTE"
+  },
+  {
+   "claim_id": "CLM-09-party-ind12",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Party history: Elected to the Goa Legislative Assembly from Porvorim as an ",
+   "original_value": "Elected to the Goa Legislative Assembly from Porvorim as an independent candidate in 2012, when the constituency was created, and re-elected in 2017 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2012-03-06",
+   "alternatives": null,
+   "note": "Wikipedia only; the date is a placeholder for sorting.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-party-min17",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Party history: Served as Minister for Information Technology, Labour and Em",
+   "original_value": "Served as Minister for Information Technology, Labour and Employment between 2017 and 2019 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2017-03-14",
+   "alternatives": null,
+   "note": "Wikipedia only; the dates within 2017 and 2019 are not given.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-party-bjp21",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Party history: Joined the BJP ahead of the 2022 election (Wikipedia, citing",
+   "original_value": "Joined the BJP ahead of the 2022 election (Wikipedia, citing a Gomantak Times report)",
+   "sources": [
+    "SRC-WIKI-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2021-12-01",
+   "alternatives": null,
+   "note": "Wikipedia only; the month is not given and December is a placeholder for sorting.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Party history: Won Porvorim on a Bharatiya Janata Party ticket in the 2022 ",
+   "original_value": "Won Porvorim on a Bharatiya Janata Party ticket in the 2022 election, his third consecutive win (Wikipedia)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-KHAUNTE",
+    "SRC-WIKI-KHAUNTE"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-party-min22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Party history: Sworn in as a Cabinet Minister; portfolios: Tourism, Informa",
+   "original_value": "Sworn in as a Cabinet Minister; portfolios: Tourism, Information Technology, Electronics and Communications, and Printing and Stationery",
+   "sources": [
+    "SRC-GLA-38",
+    "SRC-WIKI-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-03-28",
+   "alternatives": null,
+   "note": "Council of Ministers entry and Wikipedia.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-party-acq25",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Party history: Reported acquitted by a Bengaluru special court in the illeg",
+   "original_value": "Reported acquitted by a Bengaluru special court in the illegal iron-ore mining and transport case that he declared as pending in his 2022 affidavit (PTI report in the Free Press Journal, 7 March 2025)",
+   "sources": [
+    "SRC-NEWS-KHAUNTE-ACQ"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2025-03-07",
+   "alternatives": null,
+   "note": "News report; the court order itself was not read.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Others: Diploma in Industrial Electronics, Board of Technical Examinations, Goa, 1996",
+   "sources": [
+    "SRC-ECI-AFF-KHAUNTE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Rohan Khaunte (BJP): 11714 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sandeep Vazarkar (AITC): 3764 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Vikas Ramchandra Prabhudesai (INC): 3595 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Ritesh Chodankar (AAAP): 1535 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 473 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Shankar Phadte (NCP): 156 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-09-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC09",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "7950 votes (11714 minus 3764)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
    "origin": "researcher_pipeline"
   }
  ]
