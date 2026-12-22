@@ -18,8 +18,8 @@ for ac, qs in Q.items():
                 raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=45).read().decode("utf8", "ignore")
                 arts = json.loads(raw).get("articles", []) if raw.strip().startswith("{") else None
             except Exception as ex:
-                print("ERR", k, str(ex)[:50], flush=True); time.sleep(90); retry.append(1)
-                if len(retry) > 6: raise SystemExit("too many errors, stopping; rerun later (resumable)")
+                print("ERR", k, str(ex)[:50], flush=True); time.sleep(150); retry.append(1)
+                if len(retry) > 3: raise SystemExit("too many errors, stopping; rerun later (resumable)")
                 continue
             if arts is None: print("THROTTLED", k, flush=True); time.sleep(10); continue
             for a in arts:
@@ -28,4 +28,4 @@ for ac, qs in Q.items():
                 it = db["items"].setdefault(kk, dict(title=t, source=a.get("domain", ""), date=d, link=a["url"], snippet="", acs=[]))
                 if ac not in it["acs"]: it["acs"].append(ac)
             db["_done"].append(k); print(k, len(arts), len(db["items"]), flush=True)
-            json.dump(db, open(OUT, "w", encoding="utf8"), ensure_ascii=False); time.sleep(12); retry.clear()
+            json.dump(db, open(OUT, "w", encoding="utf8"), ensure_ascii=False); time.sleep(25); retry.clear()
