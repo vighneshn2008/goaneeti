@@ -7905,15 +7905,15 @@
    "claim_id": "CLM-19-rel-spouse",
    "entity_type": "constituency_mla",
    "entity_id": "AC19",
-   "attribute_name": "Relative: spouse (also an MLA)",
-   "original_value": "Wikipedia states his spouse also won the Poriem constituency on a BJP ticket in 2022",
+   "attribute_name": "Relative: Deviya Rane (spouse, also an MLA)",
+   "original_value": "Wikipedia states his spouse Deviya Rane also won the Poriem constituency on a BJP ticket in 2022",
    "sources": [
     "SRC-WIKI-RANE"
    ],
    "verification_status": "Single-source reported",
    "valid_from": "2026-12-22",
    "alternatives": null,
-   "note": "Her name is not republished here under the project's spouse-name rule. A family relationship only; no shared interest is implied.",
+   "note": "Named because she is herself an elected representative (public office). A family relationship only; no shared interest is implied.",
    "claim_description": "A publicly stated family relationship",
    "origin": "researcher_pipeline"
   },

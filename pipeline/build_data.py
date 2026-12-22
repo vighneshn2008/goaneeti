@@ -766,7 +766,7 @@ def affidavit_only(path, sid, fname):
     D_["totals"] = dict(self_assets=J["declared_total_assets_rs"]["self"], spouse_assets=J["declared_total_assets_rs"]["spouse"], self_liab=J["liabilities_rs"]["self_total"], spouse_liab=J["liabilities_rs"]["spouse_total"],
                         movable_self=J["movable_assets_rs"]["self"], immovable_self=J["immovable_assets_current_market_value_rs"]["self"])
     D_["income"] = it; D_["notes"] = J["neutral_notes"]
-    D_["spouse_in_politics"] = "The candidate's spouse is also an elected MLA (Poriem, 2022), per the ADR/MyNeta winners list. Her name is not republished here."
+    D_["spouse_in_politics"] = "The candidate's spouse, Deviya Rane, is also an elected MLA (Poriem, 2022), per the ADR/MyNeta winners list."
     D_["loan_lenders"] = dict(self=ls, spouse=lp); D_["shares"] = {k: v for k, v in sh.items() if k not in ("page", "total")}
     AFF_ONLY[ac] = D_
 affidavit_only(ROOT / "pipeline/data/valpoi_affidavit_2022.json", "SRC-ECI-AFF-RANE", "rane_2022_a2866.pdf")
@@ -786,9 +786,9 @@ _rane["party_history"] = dict(changed=True, events=[
     _pev(19, "win22", "2022-03-10", "BJP", "Won Valpoi on a BJP ticket in the 2022 election", ["SRC-ECI-DR-XLSX"], status="Primary-source verified"),
   ], note="Taken from Wikipedia only (one source); dates are as stated there. Wikipedia elsewhere says the 2022 win was in Poriem; the ECI result record shows Valpoi, so that line is treated as an error.")
 claim("CLM-19-rel-father", 19, "Relative: Pratapsingh Rane (father)", "Wikipedia states he is the son of former Chief Minister of Goa Pratapsingh Rane", ["SRC-WIKI-RANE"], "Single-source reported", "2026-12-22", desc="A publicly stated family relationship", note="A family relationship only; no shared interest is implied.")
-claim("CLM-19-rel-spouse", 19, "Relative: spouse (also an MLA)", "Wikipedia states his spouse also won the Poriem constituency on a BJP ticket in 2022", ["SRC-WIKI-RANE"], "Single-source reported", "2026-12-22", desc="A publicly stated family relationship", note="Her name is not republished here under the project's spouse-name rule. A family relationship only; no shared interest is implied.")
+claim("CLM-19-rel-spouse", 19, "Relative: Deviya Rane (spouse, also an MLA)", "Wikipedia states his spouse Deviya Rane also won the Poriem constituency on a BJP ticket in 2022", ["SRC-WIKI-RANE"], "Single-source reported", "2026-12-22", desc="A publicly stated family relationship", note="Named because she is herself an elected representative (public office). A family relationship only; no shared interest is implied.")
 _rane["relatives"] = [dict(name="Pratapsingh Rane", relation="Father", role="Former Chief Minister of Goa (public office)", claim_id="CLM-19-rel-father", sources=["SRC-WIKI-RANE"]),
-                      dict(name="Spouse", relation="Spouse", role="Also an elected MLA (Poriem, 2022)", claim_id="CLM-19-rel-spouse", sources=["SRC-WIKI-RANE"])]
+                      dict(name="Deviya Rane", relation="Spouse", role="MLA, Poriem (public office, elected 2022)", claim_id="CLM-19-rel-spouse", sources=["SRC-WIKI-RANE"])]
 _wsx2 = openpyxl.load_workbook(ECI_RAW / "10_Detailed_Results.xlsx", data_only=True).active
 _res = []
 for _r in _wsx2.iter_rows(values_only=True):

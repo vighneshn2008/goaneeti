@@ -11,7 +11,7 @@ Run for everyone by looping over the directory (38 constituencies; **Taleigao (1
 ## Hard rules (never break)
 1. **No fabrication.** Every fact has a registered source (`src(...)` in `pipeline/build_data.py`) and a claim with an excerpt. If it is not in a source, it is not on the site; show "not yet researched" / "not found in the sources checked" (never "does not exist").
 2. **Neutral.** No inferred guilt or conflict from surname, address, sector or association. Allegation ≠ fact. Keep conflicting evidence side by side. Sector overlap is worded as "a sector worth a closer look".
-3. **Privacy.** Never publish private addresses, PAN, phones, emails, bank/account numbers, the spouse's name (show "Spouse"), or minors' names.
+3. **Privacy.** Never publish private addresses, PAN, phones, emails, bank/account numbers, the name of a spouse who is NOT a public representative (show "Spouse"); a spouse who is an elected representative or holds public office is named, with the source, or minors' names.
 4. **No Taleigao / Ponda.** Not in any output, including place names inside affidavits (say "a flat" instead).
 5. **Permission gates.** Ask before: downloading any file (name source, files, size), making the repo public, publishing anything outward. Never use logins/CAPTCHAs (the MCA portal is NOT used; aggregators and data.gov.in only if downloadable without login). Never put the user's email in outside requests. Do not stop processes you did not start.
 6. AI-written text is always labelled as AI-written, with the source PDF named, and must say it can contain errors.
@@ -32,5 +32,5 @@ Run for everyone by looping over the directory (38 constituencies; **Taleigao (1
 
 ## Output checklist (all must be true before saying "done")
 - ingest: 0 rejected; tests pass; static export regenerated.
-- No spouse name, address, PAN, phone, email, account number, Taleigao/Ponda in the new data.
+- No private spouse's name (public representatives are named), address, PAN, phone, email, account number, Taleigao/Ponda in the new data.
 - Every figure on the page has an "Open" source link.

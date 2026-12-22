@@ -15553,7 +15553,7 @@ window.GN_DATA = {
     "The loan lenders and the flat advance are companies whose names suggest real estate. That is a sector worth a closer look; the affidavit gives no further detail and no wrongdoing is implied.",
     "EMI is not declared in affidavits."
    ],
-   "spouse_in_politics": "The candidate's spouse is also an elected MLA (Poriem, 2022), per the ADR/MyNeta winners list. Her name is not republished here.",
+   "spouse_in_politics": "The candidate's spouse, Deviya Rane, is also an elected MLA (Poriem, 2022), per the ADR/MyNeta winners list.",
    "loan_lenders": {
     "self": {
      "Palmyra Realtors Pvt Ltd": 10812826,
@@ -15651,9 +15651,9 @@ window.GN_DATA = {
      ]
     },
     {
-     "name": "Spouse",
+     "name": "Deviya Rane",
      "relation": "Spouse",
-     "role": "Also an elected MLA (Poriem, 2022)",
+     "role": "MLA, Poriem (public office, elected 2022)",
      "claim_id": "CLM-19-rel-spouse",
      "sources": [
       "SRC-WIKI-RANE"

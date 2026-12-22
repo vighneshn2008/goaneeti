@@ -12,7 +12,7 @@ items = {}
 def add(t, src, d, link, snip, acs):
     t = re.sub(r"\s+[-–|]\s+[^-–|]{3,40}$", "", t).strip()
     txt = (t + " " + (snip or "")).lower()
-    if re.search(r"taleigao|taleigaon|ponda|deviya", txt): return   # editorial exclusions: two constituencies not shown; spouse name not republished
+    if re.search(r"taleigao|taleigaon|ponda", txt): return   # editorial exclusions: two constituencies not shown
     hit = [a for a in KEY if re.search(KEY[a], txt)]
     if not hit: return
     k = re.sub(r"[^a-z0-9]", "", t.lower())[:80]

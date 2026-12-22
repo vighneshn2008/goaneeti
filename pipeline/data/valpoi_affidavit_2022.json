@@ -1,5 +1,5 @@
 {
- "_about": "Figures transcribed by an AI model from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2866, uploaded 28 Jan 2022). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, bank account numbers, the spouse's name, minors' names, lenders who are private individuals) are deliberately left out. Values as at 31 Mar 2021.",
+ "_about": "Figures transcribed by an AI model from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2866, uploaded 28 Jan 2022). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, bank account numbers, minors' names and the names of private spouses, lenders who are private individuals) are deliberately left out. Values as at 31 Mar 2021.",
  "ac_no": 19, "ac": "Valpoi", "candidate": "Vishwajit Pratapsingh Rane", "party": "Bharatiya Janata Party",
  "source": {"title": "ECI Candidate Affidavit portal: Form 26 affidavit, Valpoi, 2022 (portal id 2866; uploaded 28 Jan 2022)", "archive": "archive/eci_affidavits/rane_2022_a2866.pdf", "sha256": "0502816574cf07566b8d6ccc4f2a3f54c07bb279dd5764b0864e60ea9422d474", "pages": 17, "downloaded": "2026-12-22", "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"},
  "profession": {"self": "Business", "spouse": "Doctor", "page": 9},
@@ -16,6 +16,6 @@
  "shares_in_companies_spouse_rs": {"page": 13, "Devaa Fortune Villas Pvt Ltd": 2288771, "Bienvenue Beach Villa Hospitality Pvt Ltd": 3741414, "other": "mutual funds and bonds, total of the annexure Rs 1,24,85,305"},
  "contracts_with_government": {"page": 9, "text": "NIL for self, spouse, dependents, HUF, partnership firms and private companies"},
  "declared_public_accounts": {"page": 2, "text": "The affidavit lists a Twitter/X account for the candidate (@visrane)", "note": "Account declared by the candidate himself in the affidavit"},
- "relatives_in_politics": {"spouse": "Also an elected MLA (Poriem constituency, 2022): listed by MyNeta's winners list; name withheld here per the spouse-name rule"},
+ "relatives_in_politics": {"spouse": "Also an elected MLA (Poriem constituency, 2022): listed by MyNeta's winners list; named because she is an elected representative"},
  "neutral_notes": ["The loan lenders and the flat advance are companies whose names suggest real estate. That is a sector worth a closer look; the affidavit gives no further detail and no wrongdoing is implied.", "EMI is not declared in affidavits."]
 }
