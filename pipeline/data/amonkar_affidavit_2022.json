@@ -1,0 +1,252 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2207; uploaded 2022-01-28). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 24,
+ "ac": "Mormugao",
+ "candidate": "Sankalp Amonkar",
+ "party": "Indian National Congress",
+ "uploaded": "2022-01-28",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Mormugao, 2022 (portal id 2207; uploaded 2022-01-28)",
+  "archive": "archive/eci_affidavits/amonkar_2022_a2207.pdf",
+  "sha256": "87dd7adec0fc3697f5986f3520f470db2bf7db4e02daf8afd57d38254f164479",
+  "pages": 30,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 3,
+ "cases_text": "Three pending cases are declared (item 5, pages 4 and 5), all accusations and none a finding: (1) FIR 11/21 (Mormugao police station): an allegation that photos, videos or audio of a complainant were edited and circulated on social media (Indian Penal Code sections 384, 120B, 354D and Information Technology Act sections 66-D and 67-A), no charges framed; (2) FIR 40/17 (Crime Branch, Ribandar): possession of gambling articles and allowing a premises to be used as a common gaming house (Goa Public Gambling Act sections 3 and 4), charges framed on 14 Aug 2019; (3) FIR 22/16 (Mormugao police station): unlawful assembly, restraint of pedestrians and vehicles by blocking a road during a rally without permission (Indian Penal Code and the National Highways Act), no charges framed. Two convictions are declared (item 6, pages 5 and 6): a cheque-dishonour conviction under section 138 of the Negotiable Instruments Act (16 Jan 2015; three months simple imprisonment, modified on appeal in 2015 with a Rs 25,000 payment to the District Legal Services Authority, which the affidavit says was paid) and a 2007 conviction for wrongfully detaining a train at Vasco railway station (released on admonition under the Probation of Offenders Act).",
+ "case_types": [
+  "Photo and video editing and circulation allegation (FIR 2021, no charges framed)",
+  "Gambling-house allegation (FIR 2017, charges framed 14 Aug 2019)",
+  "Unlawful assembly and road blocking at a rally (FIR 2016, no charges framed)",
+  "Conviction: cheque dishonour (2015)",
+  "Conviction: wrongfully detaining a train (2007, admonition)"
+ ],
+ "income": {
+  "self": {
+   "2016-17": 645499,
+   "2017-18": 718281,
+   "2018-19": 756691,
+   "2019-20": 551620,
+   "2020-21": 841471
+  },
+  "spouse": {
+   "2016-17": 555517,
+   "2017-18": 629455,
+   "2018-19": 582009,
+   "2019-20": 436850,
+   "2020-21": 726149
+  }
+ },
+ "totals": {
+  "self_assets": 35863058,
+  "spouse_assets": 38990332,
+  "self_liab": 14643516,
+  "spouse_liab": 15904707,
+  "movable_self": 23496058,
+  "immovable_self": 12367000
+ },
+ "loan_lenders": {
+  "self": {
+   "West Coast Shipyard (firm)": 1600000
+  },
+  "spouse": {
+   "Amith Cargo Movers (firm)": 500000,
+   "Cabral & Company (firm)": 1000000
+  }
+ },
+ "shares": {},
+ "extra_entities": [
+  {
+   "name": "Amonkar Shipping",
+   "kind": "Business concern: capital Rs 17,73,103 and an advance of Rs 17,00,000",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 34,73,103"
+  },
+  {
+   "name": "West Coast Shipyard",
+   "kind": "Firm: advances from the candidate and spouse, and a loan to the candidate",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 25,00,000"
+  },
+  {
+   "name": "Amith Enterprises",
+   "kind": "Firm: advances by the candidate and spouse",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 25,00,000"
+  },
+  {
+   "name": "Amith Cargo Movers",
+   "kind": "Firm: advance by the spouse; a lender to the spouse",
+   "who": "Spouse",
+   "key": "other-assets",
+   "val": "Rs 25,00,000"
+  },
+  {
+   "name": "Amith Transport",
+   "kind": "Firm: advance by the spouse",
+   "who": "Spouse",
+   "key": "other-assets",
+   "val": "Rs 7,00,000"
+  }
+ ],
+ "notes": [
+  "Sworn January 2022 (INC candidate); values as on or near 31 Dec 2021.",
+  "Three pending cases and two convictions are declared by the candidate himself. Pending cases are accusations, not findings.",
+  "The affidavit text is a scan with imperfect character recognition; the figures were read from the page images.",
+  "The home address, telephone, e-mail, PAN, account and policy numbers, vehicle registrations and the dependants' names are omitted. A second filing (portal id 1181) exists; the later-numbered filing (2207) was used and the two were not compared. Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "3 declared (accusations, not findings): see Overview",
+   "excerpt": "(5)(ii) The following criminal cases are pending against me: FIR 11/21, 40/17 and 22/16",
+   "page": 4
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "2 declared: a cheque-dishonour conviction (16 Jan 2015) and a conviction for wrongfully detaining a train (30 Nov 2007): see Overview",
+   "excerpt": "(6)(ii) I have been convicted for the offences mentioned below: OA/285/2012/B and 5/S/2007/B",
+   "page": 5
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: businessman (source: business); spouse: businesswoman (source: business)",
+   "excerpt": "(9) Self: Businessman; Spouse: Businesswomen; (9A) Self: Business; Spouse: Business",
+   "page": 23
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 8,41,471; 2019-20 Rs 5,51,620; 2018-19 Rs 7,56,691; 2017-18 Rs 7,18,281; 2016-17 Rs 6,45,499",
+   "excerpt": "(4) Self: 2020-21 841471.00; 2019-20 551620.00; 2018-19 756691.00; 2017-18 718281.00; 2016-17 645499.00",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "FY 2020-21 Rs 7,26,149; 2019-20 Rs 4,36,850; 2018-19 Rs 5,82,009; 2017-18 Rs 6,29,455; 2016-17 Rs 5,55,517",
+   "excerpt": "(4) Spouse: 2020-21 726149.00; 2019-20 436850.00; 2018-19 582009.00; 2017-18 629455.00; 2016-17 555517.00",
+   "page": 3
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 2,34,96,058 in total: cash Rs 20,000; deposits in a co-operative society and banks; shares in a co-operative bank (Rs 15,000); LIC and HDFC Life surrender values; advances to business firms and others; three vehicles (Rs 3,65,000, Rs 19,05,000, Rs 13,33,496); gold 64 g (Rs 2,92,032); household items Rs 1,50,000",
+   "excerpt": "(7)A(ix) Gross total value, Self: Rs. 2,34,96,057.90",
+   "page": 11
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 2,96,23,332 in total: deposits, insurance surrender values, advances to firms and individuals, one two-wheeler (Rs 78,000), gold 542 g (Rs 24,73,146)",
+   "excerpt": "(7)A(ix) Gross total value, Spouse: Rs. 2,96,23,332.05",
+   "page": 11
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Self-acquired: purchase price Rs 68,00,000; approximate current market value Rs 1,23,67,000. Nothing inherited",
+   "excerpt": "Abstract B: purchase price Self Rs. 68,00,000.00; current market (a) self-acquired Rs. 1,23,67,000.00; (b) inherited Nil",
+   "page": 24
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Self-acquired: purchase price Rs 88,00,000; approximate current market value Rs 93,67,000. Nothing inherited",
+   "excerpt": "Abstract B: purchase price Spouse Rs. 88,00,000.00; current market Rs. 93,67,000.00",
+   "page": 24
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 1,46,43,516 in loans from banks, financial institutions and others; no government dues",
+   "excerpt": "9. Liabilities (ii) Loans from Bank, Financial Institution and others Self Rs. 1,46,43,516.00; Grand total of liabilities Rs. 1,46,43,516.00",
+   "page": 21
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Rs 1,59,04,707 in loans from banks, financial institutions and others; no government dues",
+   "excerpt": "Spouse Rs. 1,59,04,707.00",
+   "page": 21
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank and other loans declared",
+   "value": "Loans from banks and from private individuals and firms: the candidate lists a Rs 16,00,000 loan from West Coast Shipyard; the spouse lists Rs 5,00,000 from Amith Cargo Movers and Rs 10,00,000 from Cabral & Company, among other private lenders (individuals are not named here)",
+   "excerpt": "Liabilities table: West Coast Shipyard Rs. 1600000.00; Amith cargo Movers 500000.00; Cabral & company Rs 1000000.00",
+   "page": 21
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from companies and other lenders (candidate)",
+   "value": "A firm lender is named (West Coast Shipyard, Rs 16,00,000); the other lenders are banks and individuals",
+   "excerpt": "Liabilities table, Self column",
+   "page": 21
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from companies and other lenders (spouse)",
+   "value": "Firm lenders named: Amith Cargo Movers (Rs 5,00,000) and Cabral & Company (Rs 10,00,000); the others are banks and individuals",
+   "excerpt": "Liabilities table, Spouse column",
+   "page": 21
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities (candidate)",
+   "value": "None in dispute and no other liability (Nil); government dues: Nil",
+   "excerpt": "Any other liability: Nil; (ix) liabilities in dispute: No",
+   "page": 23
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "Advances and capital in business firms: Amonkar Shipping (capital Rs 17,73,103 and an advance of Rs 17,00,000), West Coast Shipyard (advance Rs 25,00,000), Amith Enterprises (advance Rs 25,00,000); the spouse lists advances to Amith Enterprises (Rs 50,00,000), Amith Cargo Movers (Rs 25,00,000), West Coast Shipyard (Rs 25,00,000), Amith Transport (Rs 7,00,000) and individuals",
+   "excerpt": "(7)A(v) Personal loans/advances given to any person or entity including Firm, Company, Trust: Capital Amonkar Shipping Rs. 1773103; Advances ...",
+   "page": 10
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Advances given to firms and individuals, as listed under other declared assets (individuals are not named here)",
+   "excerpt": "(7)A(v) advances list",
+   "page": 10
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "excerpt": "(9B) contracts with appropriate Government: Nil (a) to (f)",
+   "page": 23
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 9 (pages 19 to 22)",
+ "education": {
+  "category": "Graduate",
+  "detail": "Bachelor of Arts, April 1997, Mormugao Education Society, Zuarinagar, Goa University",
+  "page": 23
+ }
+}

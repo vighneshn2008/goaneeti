@@ -2459,6 +2459,38 @@
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-KAMAT": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Margao, 2022 (portal id 1827; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T14:28:12Z",
+   "published": "2022-01-27",
+   "content_hash": "2a5fd8030d42909e409338f8ecf5a47f0475d02e6e8e448f63b14e9b5c5dcbca",
+   "archive": "archive/eci_affidavits/kamat_2022_a1827.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-KAMAT": {
+   "title": "Digambar Kamat (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Digambar_Kamat",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T14:40:13Z",
+   "published": null,
+   "content_hash": "563a04e4620ec51d74b9d950c132fd3f5798d9ef19d7cb1b0864e82096be633f",
+   "archive": "archive/corp/wiki_kamat.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and political career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -8727,6 +8759,22 @@
    "alternatives": null,
    "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 23; matched because the titles fall in his departments (power, housing, new and renewable energy), not from a published key. Treat the count as approximate.",
    "claim_description": "Count of archive question records whose addressed minister code is 23",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-laq-addressed",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)",
+   "original_value": 160,
+   "sources": [
+    "SRC-EAS-LAQ-ALL"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 31; matched because the titles fall in his departments (public works, captain of ports and legal metrology), not from a published key. Treat the count as approximate.",
+   "claim_description": "Count of archive question records whose addressed minister code is 31",
    "origin": "researcher_pipeline"
   },
   {
@@ -17382,6 +17430,606 @@
    "entity_id": "AC23",
    "attribute_name": "Victory margin (2022), computed from ECI votes",
    "original_value": "9963 votes (13963 minus 4000)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "4 declared (accusations, not findings): see Overview",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(ii) The following criminal cases are pending against me: (a) FIR/ECIR table, cases (b) to (g)",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None: the candidate ticks that he has not been convicted of any criminal offence; abstract item 6: NIL",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence (ticked); (ii) NOT APPLICABLE",
+   "page": "6",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: agriculturist; spouse: housewife. Sources of income: candidate business, interest, salaries and capital gains; spouse business, interest and capital gains",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: Agriculturist; Spouse: Housewife; (9A) Self: From Business, Interest, Salaries & Capital Gains",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21 Rs 24,00,990; 2019-20 Rs 9,60,770; 2018-19 Rs 4,23,180; 2017-18 Rs 3,76,220; 2016-17 Rs 4,90,760",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: F.Y.-2020-2021 Rs. 24,00,990/-; 2019-2020 Rs. 9,60,770/-; 2018-2019 Rs. 4,23,180/-; 2017-2018 Rs. 3,76,220/-; 2016-2017 Rs. 4,90,760/-",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "The affidavit lists the same five yearly figures as the candidate's (FY 2020-21 Rs 24,00,990, down to FY 2016-17 Rs 4,90,760)",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: F.Y.-2020-2021 Rs. 24,00,990/-; 2019-2020 Rs. 9,60,770/-; ... 2016-2017 Rs. 4,90,760/-",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 6,87,43,025 in total: cash Rs 25,000; bank deposits (Annexure I) Rs 69,63,102; shares, units and mutual funds (Annexure II) Rs 5,37,49,150; a PPF account Rs 35,44,423 and a life policy with Rs 1,00,000 sum assured; one car Rs 24,41,835; gold 310 g Rs 15,67,050 and silverware Rs 3,52,465",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(ix) Gross total value, Self: Rs. 6,87,43,024.69",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 1,85,76,290 in total: cash Rs 40,000; bank deposits Rs 56,17,457; shares, units and mutual funds Rs 35,87,331; a PPF account Rs 10,21,082; gold 1,644 g Rs 83,10,420",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(ix) Gross total value, Spouse: Rs. 1,85,76,290.33",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Held jointly with the spouse, the candidate showing 50% of each value: purchase price Rs 60,29,790 and development cost Rs 1,55,50,000 (self-acquired); current market value Rs 3,34,95,200 (self-acquired) and Rs 3,07,50,800 (inherited). Agricultural land (0.56 acre), non-agricultural plots and buildings listed in the affidavit",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Abstract B: self-acquired immovable property purchase price Rs. 60,29,790/- (50% of the above); approximate current market price: self-acquired Rs. 3,34,95,200/- and inherited Rs. 3,07,50,800/- (each 50% of the above)",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Held jointly with the candidate; the spouse is shown with the other 50% of each value (self-acquired market value Rs 1,67,47,600; inherited Rs 1,53,75,400)",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse: Jointly with Spouse (50% of the above Rs. 1,67,47,600/-; Rs. 1,53,75,400/-)",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Government dues Rs 20,45,000 (a Rs 15,00,000 car loan and a Rs 5,45,000 home loan, both from the Goa State Legislature Department); loans from banks and others: NIL",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "9. Liabilities (i) Governments dues Rs. 20,45,000; (ii) Loans from Bank, Financial Institutions and others: NIL",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "NIL",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse: NIL",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Bank and other loans declared",
+   "original_value": "No bank loan is declared. The only loans are two from the Goa State Legislature Department: a car loan (Rs 15,00,000 as on 31 Oct 2021) and a home loan (Rs 5,45,000 as on 31 Mar 2021)",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(vii) Any other dues: Car loan from Goa State Legislature Department towards purchase of Hyundai Alcazar Rs. 15,00,000/-; Home loan ... Row House Rs 5,45,000/-",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Loans from companies and other lenders (candidate)",
+   "original_value": "None declared (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loans from Bank, Financial Institutions and others: NIL",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Loans from companies and other lenders (spouse)",
+   "original_value": "None declared (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse: NIL",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Other liabilities (candidate)",
+   "original_value": "None in dispute (NIL)",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(ix) Whether any other liabilities are in dispute: NIL",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Other declared assets",
+   "original_value": "Shares and mutual-fund units in many listed companies (Annexure II); PPF accounts; no firm or private company is named",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure II: shares, debentures and mutual funds",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "None: personal loans or advances given: NIL (candidate and spouse)",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(v) Personal loans/advance given to any person or entity: NIL",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-KAMAT"
+  },
+  {
+   "claim_id": "CLM-31-party-inc89",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Party history: Member of the Indian National Congress from 1989 to 1994 (Wi",
+   "original_value": "Member of the Indian National Congress from 1989 to 1994 (Wikipedia infobox)",
+   "sources": [
+    "SRC-WIKI-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-party-bjp94",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Party history: Joined the BJP in 1994 and has represented Margao since 1994",
+   "original_value": "Joined the BJP in 1994 and has represented Margao since 1994 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-party-inc05",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Party history: Returned to the Indian National Congress in 2005 (Wikipedia)",
+   "original_value": "Returned to the Indian National Congress in 2005 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-party-cm07",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Party history: Chief Minister of Goa from 8 June 2007 to 9 March 2012 (Wiki",
+   "original_value": "Chief Minister of Goa from 8 June 2007 to 9 March 2012 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2007-06-08",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-party-lop19",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Party history: Leader of the Opposition from 18 July 2019 to 31 March 2022 ",
+   "original_value": "Leader of the Opposition from 18 July 2019 to 31 March 2022 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2019-07-18",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Party history: Won Margao on an Indian National Congress ticket in the 2022",
+   "original_value": "Won Margao on an Indian National Congress ticket in the 2022 election",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-party-bjp22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Party history: Joined the BJP on 14 September 2022 with Michael Lobo and si",
+   "original_value": "Joined the BJP on 14 September 2022 with Michael Lobo and six other Congress MLAs (Wikipedia); Congress had sought the disqualification of two MLAs in July 2022",
+   "sources": [
+    "SRC-WIKI-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-09-14",
+   "alternatives": null,
+   "note": "Wikipedia only; the Speaker later dismissed the disqualification pleas (headlines, May 2024).",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-party-min25",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Party history: Sworn in as a Cabinet Minister in August 2025 and given Publ",
+   "original_value": "Sworn in as a Cabinet Minister in August 2025 and given Public Works, Captain of Ports and Legal Metrology",
+   "sources": [
+    "SRC-GLA-25",
+    "SRC-WIKI-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2025-08-27",
+   "alternatives": null,
+   "note": "The Council of Ministers entry gives 27 Aug 2025; Wikipedia gives 21 Aug 2025 (the swearing-in).",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate: Bachelor of Science, 1973, Smt. Parvatibai Chowgule College, University of Bombay",
+   "sources": [
+    "SRC-ECI-AFF-KAMAT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Digambar Kamat (INC): 13674 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Ajgaonkar Manohar (Babu) (BJP): 5880 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Lincoln Anthony Vaz (AAAP): 1173 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Mahesh Amonkar (AITC): 923 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Shashiraj Subha Naik Shirodkar (RVLTGONP): 722 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 261 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-31-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC31",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "7794 votes (13674 minus 5880)",
    "sources": [
     "SRC-ECI-DR-XLSX"
    ],

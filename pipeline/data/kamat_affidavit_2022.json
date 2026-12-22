@@ -1,0 +1,214 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 1827; uploaded 2022-01-27). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 31,
+ "ac": "Margao",
+ "candidate": "Digambar Kamat",
+ "party": "Indian National Congress",
+ "uploaded": "2022-01-27",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Margao, 2022 (portal id 1827; uploaded 2022-01-27)",
+  "archive": "archive/eci_affidavits/kamat_2022_a1827.pdf",
+  "sha256": "2a5fd8030d42909e409338f8ecf5a47f0475d02e6e8e448f63b14e9b5c5dcbca",
+  "pages": 46,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 4,
+ "cases_text": "Four pending cases are declared (item 5, pages 3 to 6), all accusations and none a finding: (1) an Enforcement Directorate money-laundering case (PMLA/1/2018, Additional Sessions Court, North Goa, Mapusa) in which charges were framed on 22 Jul 2021, with an appeal or revision filed; (2) a case from FIR 15/2013 (CID Crime Branch, Dona Paula), alleging that as a minister he condoned a delay in filing a lease renewal application, under the Indian Penal Code, the Prevention of Corruption Act and mining rules, no charges framed; (3) a case from FIR 93/2015 (Crime Branch, Ribandar), alleging gratification for a consultancy contract, under the Prevention of Corruption Act and the Indian Penal Code, no charges framed; (4) a case from FIR 53/2014 (CID Crime Branch, Dona Paula) in which the affidavit says he was discharged in SPCC/1/2018 by the Additional Sessions Judge-I, South Goa, Margao, by a judgment and order dated 3 Nov 2020, and that the State has filed a criminal revision application in the High Court challenging the discharge, pending. No conviction is declared.",
+ "case_types": [
+  "Money laundering (ED case, charges framed 22 Jul 2021)",
+  "Corruption and mining-lease allegations (FIR 2013, no charges framed)",
+  "Corruption and consultancy-contract allegation (FIR 2015, no charges framed)",
+  "Corruption and mining-lease allegations (FIR 2014, discharged Nov 2020; State revision pending)"
+ ],
+ "income": {
+  "self": {
+   "2016-17": 490760,
+   "2017-18": 376220,
+   "2018-19": 423180,
+   "2019-20": 960770,
+   "2020-21": 2400990
+  },
+  "spouse": {
+   "2016-17": 490760,
+   "2017-18": 376220,
+   "2018-19": 423180,
+   "2019-20": 960770,
+   "2020-21": 2400990
+  }
+ },
+ "totals": {
+  "self_assets": 132989025,
+  "spouse_assets": 18576290,
+  "self_liab": 2045000,
+  "spouse_liab": 0,
+  "movable_self": 68743025,
+  "immovable_self": 64246000
+ },
+ "loan_lenders": {
+  "self": {
+   "Goa State Legislature Department (car loan)": 1500000,
+   "Goa State Legislature Department (home loan)": 545000
+  },
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [],
+ "notes": [
+  "Values as stated in the affidavit (sworn 27 Jan 2022; bank and investment values as on 31 Dec 2021 or 31 Mar 2021, as each annexure states).",
+  "Four pending criminal cases are declared. These are accusations, not findings; one is stated to have ended in his discharge in Nov 2020, with a State revision pending.",
+  "Immovable property is held jointly with the spouse, with each shown at 50% of the value; the spouse is not named here because she is not a public representative.",
+  "The income table lists the same five yearly figures for the candidate and the spouse, exactly as the affidavit prints them.",
+  "The home address, telephone number, e-mail, PAN, bank account numbers and vehicle registration are omitted. A second filing (portal id 1792, uploaded the same day) exists; the later-numbered filing was used and the two were not compared. Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "4 declared (accusations, not findings): see Overview",
+   "excerpt": "(5)(ii) The following criminal cases are pending against me: (a) FIR/ECIR table, cases (b) to (g)",
+   "page": 3
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None: the candidate ticks that he has not been convicted of any criminal offence; abstract item 6: NIL",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence (ticked); (ii) NOT APPLICABLE",
+   "page": 6
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: agriculturist; spouse: housewife. Sources of income: candidate business, interest, salaries and capital gains; spouse business, interest and capital gains",
+   "excerpt": "(9) Self: Agriculturist; Spouse: Housewife; (9A) Self: From Business, Interest, Salaries & Capital Gains",
+   "page": 13
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 24,00,990; 2019-20 Rs 9,60,770; 2018-19 Rs 4,23,180; 2017-18 Rs 3,76,220; 2016-17 Rs 4,90,760",
+   "excerpt": "(4) Self: F.Y.-2020-2021 Rs. 24,00,990/-; 2019-2020 Rs. 9,60,770/-; 2018-2019 Rs. 4,23,180/-; 2017-2018 Rs. 3,76,220/-; 2016-2017 Rs. 4,90,760/-",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "The affidavit lists the same five yearly figures as the candidate's (FY 2020-21 Rs 24,00,990, down to FY 2016-17 Rs 4,90,760)",
+   "excerpt": "(4) Spouse: F.Y.-2020-2021 Rs. 24,00,990/-; 2019-2020 Rs. 9,60,770/-; ... 2016-2017 Rs. 4,90,760/-",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 6,87,43,025 in total: cash Rs 25,000; bank deposits (Annexure I) Rs 69,63,102; shares, units and mutual funds (Annexure II) Rs 5,37,49,150; a PPF account Rs 35,44,423 and a life policy with Rs 1,00,000 sum assured; one car Rs 24,41,835; gold 310 g Rs 15,67,050 and silverware Rs 3,52,465",
+   "excerpt": "(7)A(ix) Gross total value, Self: Rs. 6,87,43,024.69",
+   "page": 9
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 1,85,76,290 in total: cash Rs 40,000; bank deposits Rs 56,17,457; shares, units and mutual funds Rs 35,87,331; a PPF account Rs 10,21,082; gold 1,644 g Rs 83,10,420",
+   "excerpt": "(7)A(ix) Gross total value, Spouse: Rs. 1,85,76,290.33",
+   "page": 9
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Held jointly with the spouse, the candidate showing 50% of each value: purchase price Rs 60,29,790 and development cost Rs 1,55,50,000 (self-acquired); current market value Rs 3,34,95,200 (self-acquired) and Rs 3,07,50,800 (inherited). Agricultural land (0.56 acre), non-agricultural plots and buildings listed in the affidavit",
+   "excerpt": "Abstract B: self-acquired immovable property purchase price Rs. 60,29,790/- (50% of the above); approximate current market price: self-acquired Rs. 3,34,95,200/- and inherited Rs. 3,07,50,800/- (each 50% of the above)",
+   "page": 15
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Held jointly with the candidate; the spouse is shown with the other 50% of each value (self-acquired market value Rs 1,67,47,600; inherited Rs 1,53,75,400)",
+   "excerpt": "Spouse: Jointly with Spouse (50% of the above Rs. 1,67,47,600/-; Rs. 1,53,75,400/-)",
+   "page": 15
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Government dues Rs 20,45,000 (a Rs 15,00,000 car loan and a Rs 5,45,000 home loan, both from the Goa State Legislature Department); loans from banks and others: NIL",
+   "excerpt": "9. Liabilities (i) Governments dues Rs. 20,45,000; (ii) Loans from Bank, Financial Institutions and others: NIL",
+   "page": 15
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "NIL",
+   "excerpt": "Spouse: NIL",
+   "page": 15
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank and other loans declared",
+   "value": "No bank loan is declared. The only loans are two from the Goa State Legislature Department: a car loan (Rs 15,00,000 as on 31 Oct 2021) and a home loan (Rs 5,45,000 as on 31 Mar 2021)",
+   "excerpt": "(vii) Any other dues: Car loan from Goa State Legislature Department towards purchase of Hyundai Alcazar Rs. 15,00,000/-; Home loan ... Row House Rs 5,45,000/-",
+   "page": 13
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from companies and other lenders (candidate)",
+   "value": "None declared (Nil)",
+   "excerpt": "Loans from Bank, Financial Institutions and others: NIL",
+   "page": 15
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from companies and other lenders (spouse)",
+   "value": "None declared (Nil)",
+   "excerpt": "Spouse: NIL",
+   "page": 15
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities (candidate)",
+   "value": "None in dispute (NIL)",
+   "excerpt": "(ix) Whether any other liabilities are in dispute: NIL",
+   "page": 13
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets",
+   "value": "Shares and mutual-fund units in many listed companies (Annexure II); PPF accounts; no firm or private company is named",
+   "excerpt": "Annexure II: shares, debentures and mutual funds",
+   "page": 8
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "None: personal loans or advances given: NIL (candidate and spouse)",
+   "excerpt": "(v) Personal loans/advance given to any person or entity: NIL",
+   "page": 8
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": 14
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Items 8 and 9 (pages 13 and 15)",
+ "education": {
+  "category": "Graduate",
+  "detail": "Bachelor of Science, 1973, Smt. Parvatibai Chowgule College, University of Bombay",
+  "page": 15
+ }
+}

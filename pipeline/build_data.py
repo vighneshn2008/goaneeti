@@ -817,7 +817,8 @@ def _topic26(t):
         if re.search(r, t): return n
     return "Other"
 # Further ministers: archive QuestionToMember code -> (AC, departments text, topic regexes). Added as each minister's constituency is done.
-_EXTRA = {23: (23, "power, housing, new and renewable energy", [("Housing and the Housing Board", r"housing|flat|colony|allot"), ("Museum, archives and historical records", r"museum|archive|gazetteer|historical|records of"), ("New and renewable energy, solar and EVs", r"solar|renewable|green energy|geda|bess|electric vehicle|\bev\b|energy"), ("Power: supply, cabling, meters and staff", r"electric|power|transformer|sub-?station|cabl|load|voltage|lineman|line helper|meter|street ?light|led|tariff|outage|fluctuat")])}
+_EXTRA = {23: (23, "power, housing, new and renewable energy", [("Housing and the Housing Board", r"housing|flat|colony|allot"), ("Museum, archives and historical records", r"museum|archive|gazetteer|historical|records of"), ("New and renewable energy, solar and EVs", r"solar|renewable|green energy|geda|bess|electric vehicle|\bev\b|energy"), ("Power: supply, cabling, meters and staff", r"electric|power|transformer|sub-?station|cabl|load|voltage|lineman|line helper|meter|street ?light|led|tariff|outage|fluctuat")]),
+          31: (31, "public works, captain of ports and legal metrology", [("Legal metrology and consumer weights", r"metrology|weights|measures|weighing|petrol pump|dispens"), ("Ports, rivers, jetties and ferries", r"port|jetty|river|dredg|ferry|marina|captain|barge|navigation|canal"), ("Roads, bridges and public works (PWD)", r"pwd|public works|road|bridge|highway|bypass|flyover|footpath|drain|building|work|staff|contract|tender|junction|culvert")])}
 def _topicx(code, t):
     t = t.lower()
     for n, r in _EXTRA[code][2]:

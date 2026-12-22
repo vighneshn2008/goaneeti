@@ -3776,6 +3776,38 @@ window.GN_DATA = {
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-KAMAT": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Margao, 2022 (portal id 1827; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T14:28:12Z",
+   "published": "2022-01-27",
+   "content_hash": "2a5fd8030d42909e409338f8ecf5a47f0475d02e6e8e448f63b14e9b5c5dcbca",
+   "archive": "archive/eci_affidavits/kamat_2022_a1827.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-KAMAT": {
+   "title": "Digambar Kamat (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Digambar_Kamat",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T14:40:13Z",
+   "published": null,
+   "content_hash": "563a04e4620ec51d74b9d950c132fd3f5798d9ef19d7cb1b0864e82096be633f",
+   "archive": "archive/corp/wiki_kamat.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and political career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -25648,6 +25680,522 @@ window.GN_DATA = {
     "claim_id": "CLM-23-laq-addressed",
     "source": "SRC-EAS-LAQ-ALL"
    }
+  },
+  "31": {
+   "ac": 31,
+   "candidate": "Digambar Kamat",
+   "source": "SRC-ECI-AFF-KAMAT",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "4 declared (accusations, not findings): see Overview",
+     "claim_id": "CLM-31-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None: the candidate ticks that he has not been convicted of any criminal offence; abstract item 6: NIL",
+     "claim_id": "CLM-31-aff-cases-convicted",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: agriculturist; spouse: housewife. Sources of income: candidate business, interest, salaries and capital gains; spouse business, interest and capital gains",
+     "claim_id": "CLM-31-aff-profession",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 24,00,990; 2019-20 Rs 9,60,770; 2018-19 Rs 4,23,180; 2017-18 Rs 3,76,220; 2016-17 Rs 4,90,760",
+     "claim_id": "CLM-31-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "The affidavit lists the same five yearly figures as the candidate's (FY 2020-21 Rs 24,00,990, down to FY 2016-17 Rs 4,90,760)",
+     "claim_id": "CLM-31-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 6,87,43,025 in total: cash Rs 25,000; bank deposits (Annexure I) Rs 69,63,102; shares, units and mutual funds (Annexure II) Rs 5,37,49,150; a PPF account Rs 35,44,423 and a life policy with Rs 1,00,000 sum assured; one car Rs 24,41,835; gold 310 g Rs 15,67,050 and silverware Rs 3,52,465",
+     "claim_id": "CLM-31-aff-movable-self",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 1,85,76,290 in total: cash Rs 40,000; bank deposits Rs 56,17,457; shares, units and mutual funds Rs 35,87,331; a PPF account Rs 10,21,082; gold 1,644 g Rs 83,10,420",
+     "claim_id": "CLM-31-aff-movable-spouse",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Held jointly with the spouse, the candidate showing 50% of each value: purchase price Rs 60,29,790 and development cost Rs 1,55,50,000 (self-acquired); current market value Rs 3,34,95,200 (self-acquired) and Rs 3,07,50,800 (inherited). Agricultural land (0.56 acre), non-agricultural plots and buildings listed in the affidavit",
+     "claim_id": "CLM-31-aff-immovable-self",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Held jointly with the candidate; the spouse is shown with the other 50% of each value (self-acquired market value Rs 1,67,47,600; inherited Rs 1,53,75,400)",
+     "claim_id": "CLM-31-aff-immovable-spouse",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Government dues Rs 20,45,000 (a Rs 15,00,000 car loan and a Rs 5,45,000 home loan, both from the Goa State Legislature Department); loans from banks and others: NIL",
+     "claim_id": "CLM-31-aff-liab-self",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "NIL",
+     "claim_id": "CLM-31-aff-liab-spouse",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank and other loans declared",
+     "value": "No bank loan is declared. The only loans are two from the Goa State Legislature Department: a car loan (Rs 15,00,000 as on 31 Oct 2021) and a home loan (Rs 5,45,000 as on 31 Mar 2021)",
+     "claim_id": "CLM-31-aff-bank-loan",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from companies and other lenders (candidate)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-31-aff-loans-self",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from companies and other lenders (spouse)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-31-aff-loans-spouse",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities (candidate)",
+     "value": "None in dispute (NIL)",
+     "claim_id": "CLM-31-aff-other-liab",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets",
+     "value": "Shares and mutual-fund units in many listed companies (Annexure II); PPF accounts; no firm or private company is named",
+     "claim_id": "CLM-31-aff-other-assets",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "None: personal loans or advances given: NIL (candidate and spouse)",
+     "claim_id": "CLM-31-aff-debtors",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-31-aff-contracts",
+     "page": 14,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 132989025,
+    "spouse_assets": 18576290,
+    "self_liab": 2045000,
+    "spouse_liab": 0,
+    "movable_self": 68743025,
+    "immovable_self": 64246000
+   },
+   "income": {
+    "self": {
+     "2016-17": 490760,
+     "2017-18": 376220,
+     "2018-19": 423180,
+     "2019-20": 960770,
+     "2020-21": 2400990
+    },
+    "spouse": {
+     "2016-17": 490760,
+     "2017-18": 376220,
+     "2018-19": 423180,
+     "2019-20": 960770,
+     "2020-21": 2400990
+    }
+   },
+   "notes": [
+    "Values as stated in the affidavit (sworn 27 Jan 2022; bank and investment values as on 31 Dec 2021 or 31 Mar 2021, as each annexure states).",
+    "Four pending criminal cases are declared. These are accusations, not findings; one is stated to have ended in his discharge in Nov 2020, with a State revision pending.",
+    "Immovable property is held jointly with the spouse, with each shown at 50% of the value; the spouse is not named here because she is not a public representative.",
+    "The income table lists the same five yearly figures for the candidate and the spouse, exactly as the affidavit prints them.",
+    "The home address, telephone number, e-mail, PAN, bank account numbers and vehicle registration are omitted. A second filing (portal id 1792, uploaded the same day) exists; the later-numbered filing was used and the two were not compared. Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Goa State Legislature Department (car loan)": 1500000,
+     "Goa State Legislature Department (home loan)": 545000
+    },
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 4,
+   "cases_text": "Four pending cases are declared (item 5, pages 3 to 6), all accusations and none a finding: (1) an Enforcement Directorate money-laundering case (PMLA/1/2018, Additional Sessions Court, North Goa, Mapusa) in which charges were framed on 22 Jul 2021, with an appeal or revision filed; (2) a case from FIR 15/2013 (CID Crime Branch, Dona Paula), alleging that as a minister he condoned a delay in filing a lease renewal application, under the Indian Penal Code, the Prevention of Corruption Act and mining rules, no charges framed; (3) a case from FIR 93/2015 (Crime Branch, Ribandar), alleging gratification for a consultancy contract, under the Prevention of Corruption Act and the Indian Penal Code, no charges framed; (4) a case from FIR 53/2014 (CID Crime Branch, Dona Paula) in which the affidavit says he was discharged in SPCC/1/2018 by the Additional Sessions Judge-I, South Goa, Margao, by a judgment and order dated 3 Nov 2020, and that the State has filed a criminal revision application in the High Court challenging the discharge, pending. No conviction is declared.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Items 8 and 9 (pages 13 and 15)",
+   "case_types": [
+    "Money laundering (ED case, charges framed 22 Jul 2021)",
+    "Corruption and mining-lease allegations (FIR 2013, no charges framed)",
+    "Corruption and consultancy-contract allegation (FIR 2015, no charges framed)",
+    "Corruption and mining-lease allegations (FIR 2014, discharged Nov 2020; State revision pending)"
+   ],
+   "extra_entities": [],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "1989",
+      "party": "INC",
+      "event": "Member of the Indian National Congress from 1989 to 1994 (Wikipedia infobox)",
+      "claim_id": "CLM-31-party-inc89",
+      "sources": [
+       "SRC-WIKI-KAMAT"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "1994",
+      "party": "BJP",
+      "event": "Joined the BJP in 1994 and has represented Margao since 1994 (Wikipedia)",
+      "claim_id": "CLM-31-party-bjp94",
+      "sources": [
+       "SRC-WIKI-KAMAT"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2005",
+      "party": "INC",
+      "event": "Returned to the Indian National Congress in 2005 (Wikipedia)",
+      "claim_id": "CLM-31-party-inc05",
+      "sources": [
+       "SRC-WIKI-KAMAT"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2007-06-08",
+      "party": "INC",
+      "event": "Chief Minister of Goa from 8 June 2007 to 9 March 2012 (Wikipedia)",
+      "claim_id": "CLM-31-party-cm07",
+      "sources": [
+       "SRC-WIKI-KAMAT"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2019-07-18",
+      "party": "INC",
+      "event": "Leader of the Opposition from 18 July 2019 to 31 March 2022 (Wikipedia)",
+      "claim_id": "CLM-31-party-lop19",
+      "sources": [
+       "SRC-WIKI-KAMAT"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "INC",
+      "event": "Won Margao on an Indian National Congress ticket in the 2022 election",
+      "claim_id": "CLM-31-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-KAMAT"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-09-14",
+      "party": "BJP",
+      "event": "Joined the BJP on 14 September 2022 with Michael Lobo and six other Congress MLAs (Wikipedia); Congress had sought the disqualification of two MLAs in July 2022",
+      "claim_id": "CLM-31-party-bjp22",
+      "sources": [
+       "SRC-WIKI-KAMAT"
+      ],
+      "note": "Wikipedia only; the Speaker later dismissed the disqualification pleas (headlines, May 2024)."
+     },
+     {
+      "date": "2025-08-27",
+      "party": "BJP",
+      "event": "Sworn in as a Cabinet Minister in August 2025 and given Public Works, Captain of Ports and Legal Metrology",
+      "claim_id": "CLM-31-party-min25",
+      "sources": [
+       "SRC-GLA-25",
+       "SRC-WIKI-KAMAT"
+      ],
+      "note": "The Council of Ministers entry gives 27 Aug 2025; Wikipedia gives 21 Aug 2025 (the swearing-in)."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate",
+    "detail": "Bachelor of Science, 1973, Smt. Parvatibai Chowgule College, University of Bombay",
+    "claim_id": "CLM-31-education",
+    "source": "SRC-ECI-AFF-KAMAT",
+    "page": 15
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Digambar Kamat",
+      "party": "INC",
+      "votes": 13674,
+      "pct": 60.42,
+      "electors": 29508,
+      "claim_id": "CLM-31-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Ajgaonkar Manohar (Babu)",
+      "party": "BJP",
+      "votes": 5880,
+      "pct": 25.98,
+      "electors": 29508,
+      "claim_id": "CLM-31-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Lincoln Anthony Vaz",
+      "party": "AAAP",
+      "votes": 1173,
+      "pct": 5.18,
+      "electors": 29508,
+      "claim_id": "CLM-31-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Mahesh Amonkar",
+      "party": "AITC",
+      "votes": 923,
+      "pct": 4.08,
+      "electors": 29508,
+      "claim_id": "CLM-31-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Shashiraj Subha Naik Shirodkar",
+      "party": "RVLTGONP",
+      "votes": 722,
+      "pct": 3.19,
+      "electors": 29508,
+      "claim_id": "CLM-31-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 261,
+      "pct": 1.15,
+      "electors": 29508,
+      "claim_id": "CLM-31-cand-6"
+     }
+    ],
+    "margin": 7794,
+    "margin_claim": "CLM-31-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 29508
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Researched",
+     "No questions are recorded under this member in the 8th Assembly archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "No private company is named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative is listed: the affidavit names the spouse, who is not a public representative."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names no private company or firm in which he or his spouse holds an interest; his declared assets are bank deposits, listed-company shares and mutual funds, PPF accounts and property. No director search was run on his name in this pass.",
+   "questions_note": "Questions he tabled as a member (Leader of the Opposition until March 2022, then a member until he became a Cabinet Minister in August 2025) were not collected in this pass. Questions put to his departments are shown on the Ministry tab.",
+   "dept_questions": {
+    "total": 160,
+    "by_year": {
+     "2025": 40,
+     "2026": 120
+    },
+    "topics": {
+     "Roads, bridges and public works (PWD)": 105,
+     "Other": 29,
+     "Ports, rivers, jetties and ferries": 22,
+     "Legal metrology and consumer weights": 4
+    },
+    "recent": [
+     {
+      "sitting": 296,
+      "no": "138",
+      "title": "Land For The Proposed 8.00 M Wide Road From Azossim To Mandur"
+     },
+     {
+      "sitting": 296,
+      "no": "136",
+      "title": "Road Infrastructure Improvement And Pending Works In St. Andre Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "096",
+      "title": "Walking Track To The Service Roads"
+     },
+     {
+      "sitting": 296,
+      "no": "080",
+      "title": "Road Linking Kadamba Plateau To Neura Tiswadi"
+     },
+     {
+      "sitting": 296,
+      "no": "078",
+      "title": "Foot Over Bridge At Bambolim"
+     },
+     {
+      "sitting": 296,
+      "no": "074",
+      "title": "Traditional Fishing Stake Operators"
+     },
+     {
+      "sitting": 296,
+      "no": "061",
+      "title": "Developmental Works Undertaken In Bicholim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "039",
+      "title": "Projects Completed In Cortalim Constituency Under Mla-Lad Funds"
+     },
+     {
+      "sitting": 296,
+      "no": "036",
+      "title": "Construction Of Gabion Wall At Pajentar And Cortalim Junction"
+     },
+     {
+      "sitting": 296,
+      "no": "035",
+      "title": "Projects Undertaken By Pwd(Roads) In Cortalim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "014",
+      "title": "Public Works In Curtorim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "012A",
+      "title": "Approvals And Status Of Work Of Twin Observatory Towers On Zuari Bridge"
+     },
+     {
+      "sitting": 296,
+      "no": "005C",
+      "title": "Delay In Construction Of Culverts"
+     },
+     {
+      "sitting": 294,
+      "no": "223",
+      "title": "Land Acquistion Process"
+     },
+     {
+      "sitting": 294,
+      "no": "201",
+      "title": "Road Infrastructure"
+     }
+    ],
+    "claim_id": "CLM-31-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   }
  },
  "dept_questions": {
@@ -26047,6 +26595,98 @@ window.GN_DATA = {
     }
    ],
    "claim_id": "CLM-23-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "31": {
+   "total": 160,
+   "by_year": {
+    "2025": 40,
+    "2026": 120
+   },
+   "topics": {
+    "Roads, bridges and public works (PWD)": 105,
+    "Other": 29,
+    "Ports, rivers, jetties and ferries": 22,
+    "Legal metrology and consumer weights": 4
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "138",
+     "title": "Land For The Proposed 8.00 M Wide Road From Azossim To Mandur"
+    },
+    {
+     "sitting": 296,
+     "no": "136",
+     "title": "Road Infrastructure Improvement And Pending Works In St. Andre Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "096",
+     "title": "Walking Track To The Service Roads"
+    },
+    {
+     "sitting": 296,
+     "no": "080",
+     "title": "Road Linking Kadamba Plateau To Neura Tiswadi"
+    },
+    {
+     "sitting": 296,
+     "no": "078",
+     "title": "Foot Over Bridge At Bambolim"
+    },
+    {
+     "sitting": 296,
+     "no": "074",
+     "title": "Traditional Fishing Stake Operators"
+    },
+    {
+     "sitting": 296,
+     "no": "061",
+     "title": "Developmental Works Undertaken In Bicholim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "039",
+     "title": "Projects Completed In Cortalim Constituency Under Mla-Lad Funds"
+    },
+    {
+     "sitting": 296,
+     "no": "036",
+     "title": "Construction Of Gabion Wall At Pajentar And Cortalim Junction"
+    },
+    {
+     "sitting": 296,
+     "no": "035",
+     "title": "Projects Undertaken By Pwd(Roads) In Cortalim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "014",
+     "title": "Public Works In Curtorim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "012A",
+     "title": "Approvals And Status Of Work Of Twin Observatory Towers On Zuari Bridge"
+    },
+    {
+     "sitting": 296,
+     "no": "005C",
+     "title": "Delay In Construction Of Culverts"
+    },
+    {
+     "sitting": 294,
+     "no": "223",
+     "title": "Land Acquistion Process"
+    },
+    {
+     "sitting": 294,
+     "no": "201",
+     "title": "Road Infrastructure"
+    }
+   ],
+   "claim_id": "CLM-31-laq-addressed",
    "source": "SRC-EAS-LAQ-ALL"
   }
  }
