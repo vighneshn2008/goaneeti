@@ -3568,6 +3568,70 @@ window.GN_DATA = {
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-SARDESAI": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Fatorda, 2022 (portal id 1729; uploaded 2022-01-25)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T11:53:31Z",
+   "published": "2022-01-25",
+   "content_hash": "89255aeafdca2e4f3c5692a72b8bed8fbb202994191b48a337e167954cb0b1f3",
+   "archive": "archive/eci_affidavits/sardesai_2022_a1729.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-SARDESAI": {
+   "title": "Vijai Sardesai (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vijai_Sardesai",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T11:54:40Z",
+   "published": null,
+   "content_hash": "47a5c50799d031d908e1ad6476b8b44aa5746b798d29f8cd4b6508755b82e9b1",
+   "archive": "archive/corp/wiki_sardesai.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and article text",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-30": {
+   "title": "eAssembly archive search: questions tabled by Vijai Sardesai, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "3e0a58e1a554106d14df40a829ee224066e8a3ca03a9942d028002876afc5fc8",
+   "archive": "archive/eassembly/laq_owner_30.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=30, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=30",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-SARDESAI": {
+   "title": "ZaubaCorp: Konkan Coast Recipes Private Limited",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/KONKAN-COAST-RECIPES-PRIVATE-LIMITED-U51909GA2018PTC013553",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T12:02:36Z",
+   "published": null,
+   "content_hash": "6756ccb596ba8e4acf60c6d4b727e1f5d594fd274805b327c29924f628fa08be",
+   "archive": "archive/corp/zauba_fatorda.txt",
+   "method": "Public company page opened in the browser pane (no login, no CAPTCHA); key facts saved",
+   "locator": "Company information and directors",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; may lag the registry.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -23267,6 +23331,563 @@ window.GN_DATA = {
     ]
    ],
    "questions_note": "No question is recorded under him as a member: he has been a Cabinet Minister since April 2017 (Wikipedia), and ministers answer rather than table questions. Questions put to his departments have not been collected in this pass."
+  },
+  "30": {
+   "ac": 30,
+   "candidate": "Vijai Sardesai",
+   "source": "SRC-ECI-AFF-SARDESAI",
+   "uploaded": "2022-01-25",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "1 pending case: FIR No. 77/2021, Fatorda Police Station; IPC 143, 341, 353 read with 149 (unlawful assembly, wrongful restraint, assault or criminal force to deter a public servant); under investigation, no charge sheet filed and no charges framed. The alleged offence is blocking a four-road junction near the Damodar Ling temple with about 100 persons while protesting the stoppage of PWD works",
+     "claim_id": "CLM-30-aff-cases-pending",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-30-aff-cases-convicted",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession (self; spouse)",
+     "value": "Business (self); business and art (spouse)",
+     "claim_id": "CLM-30-aff-profession",
+     "page": 23,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax returns (candidate)",
+     "value": "FY 2020-21 Rs 4,79,820; 2019-20 Rs 25,46,870; 2018-19 Rs 26,02,770; 2017-18 Rs 10,31,350; 2016-17 Rs 4,77,570",
+     "claim_id": "CLM-30-aff-income-self",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax returns (spouse)",
+     "value": "FY 2020-21 Rs 2,85,910; 2019-20 Rs 14,54,590; 2018-19 Rs 22,74,310; 2017-18 Rs 7,88,320; 2016-17 Rs 4,77,570",
+     "claim_id": "CLM-30-aff-income-spouse",
+     "page": 3,
+     "who": "Spouse"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets, gross total (candidate)",
+     "value": "Rs 1,21,66,865: bank balances, shares (Delta Corp, Western India), insurance, two cars (Toyota Innova and Jaguar F-Pace), jewellery, partnership capital in Wolvi Network, Suvi Infra and The Estate Firm, and a licensed pistol and revolver",
+     "claim_id": "CLM-30-aff-movable-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets, gross total (spouse)",
+     "value": "Rs 6,74,19,106: includes advances and receivables of Rs 4,60,79,690 (among them Rs 3.73 crore advanced to Matrix Beach Resort LLP), mutual funds Rs 36.3 lakh, bank deposits, insurance, two cars, jewellery, and capital in Heritage Builders & Developers, Jupiter Enterprises, Matrix Beach Resort LLP, Wind Water Fishing & Ecolifestyle and The Estate Firm",
+     "claim_id": "CLM-30-aff-movable-spouse",
+     "page": 12,
+     "who": "Spouse"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets, current market value (candidate)",
+     "value": "Rs 2,85,49,673 (his share of land and buildings, largely held through partnership firms)",
+     "claim_id": "CLM-30-aff-immovable-self",
+     "page": 24,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets, current market value (spouse)",
+     "value": "Rs 24,35,10,741: land at Seraulim held in a 50% share of the firm Heritage Builders & Developers, land at Virar West (Maharashtra) in a 20% share of Jupiter Enterprises, and a share of a property held through The Estate Firm",
+     "claim_id": "CLM-30-aff-immovable-spouse",
+     "page": 24,
+     "who": "Spouse"
+    },
+    {
+     "key": "liab-self",
+     "label": "Grand total of liabilities (candidate)",
+     "value": "Rs 22,10,167 (HDFC vehicle loans Rs 20,34,167 and Rs 1,76,000 owed to Goa Forward Party), plus government dues of Rs 7,35,000 (Goa Legislature car loan)",
+     "claim_id": "CLM-30-aff-liab-self",
+     "page": 21,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Grand total of liabilities (spouse)",
+     "value": "Rs 6,23,64,184: bank loans Rs 45,46,433, personal loans Rs 5,76,18,701 (of which Rs 5,50,13,517 to the firm Heritage Builders & Developers) and Rs 1,99,050 payable",
+     "claim_id": "CLM-30-aff-liab-spouse",
+     "page": 21,
+     "who": "Spouse"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans",
+     "value": "Candidate: HDFC Bank car loans (Innova Rs 1,39,635; Jaguar Rs 18,94,532), total Rs 20,34,167. Spouse: Saraswat Co-op Bank (two loans, Rs 21.55 lakh) and HDFC Bank (Thar vehicle loan Rs 11.81 lakh and a gold loan Rs 12.1 lakh), total Rs 45,46,433",
+     "claim_id": "CLM-30-aff-bank-loan",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Other loans (candidate)",
+     "value": "Goa Forward Party Rs 1,76,000",
+     "claim_id": "CLM-30-aff-loans-self",
+     "page": 21,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Other loans (spouse)",
+     "value": "Rs 5,76,18,701: Heritage Builders & Developers Rs 5,50,13,517 (balance at 31.03.2021), LPK Water Front Rs 7,00,000, We For Fatorda Charitable Trust Rs 5,184 and one individual Rs 19,00,000 (not named here)",
+     "claim_id": "CLM-30-aff-loans-spouse",
+     "page": 21,
+     "who": "Spouse"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liability",
+     "value": "Candidate nil; spouse payable Rs 1,99,050. Government dues of the candidate: Rs 7,35,000 car loan from the Goa Legislature Department",
+     "claim_id": "CLM-30-aff-other-liab",
+     "page": 23,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Business interests (partnership capital, shares)",
+     "value": "Candidate: capital in Wolvi Network (Rs 3,00,000), Suvi Infra, The Estate Firm (Rs 22.6 lakh); shares in Delta Corp (Rs 2.92 lakh) and Western India (Rs 8,800). Spouse: capital in Heritage Builders & Developers (Rs 5 lakh), Jupiter Enterprises (Rs 18.4 lakh), Matrix Beach Resort LLP (Rs 2.02 lakh), Wind Water Fishing & Ecolifestyle and The Estate Firm (Rs 55 lakh); 900 shares of Konkan Coast Recipe Pvt Ltd (Rs 9,000); mutual funds Rs 36.3 lakh",
+     "claim_id": "CLM-30-aff-other-assets",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Loans or advances given (spouse)",
+     "value": "Rs 4,60,79,690 advances and receivables, including Rs 3,73,02,570 to Matrix Beach Resort LLP, Rs 11,83,985 to General Contractors and smaller amounts to firms and individuals",
+     "claim_id": "CLM-30-aff-debtors",
+     "page": 10,
+     "who": "Spouse"
+    },
+    {
+     "key": "contracts",
+     "label": "Contracts with government or public companies",
+     "value": "None for the candidate, spouse, dependants, HUF, partnership firms or private companies",
+     "claim_id": "CLM-30-aff-contracts",
+     "page": 23,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 40716538,
+    "spouse_assets": 310929847,
+    "self_liab": 2210167,
+    "spouse_liab": 62364184,
+    "movable_self": 12166865,
+    "immovable_self": 28549673
+   },
+   "income": {
+    "self": {
+     "2016-17": 477570,
+     "2017-18": 1031350,
+     "2018-19": 2602770,
+     "2019-20": 2546870,
+     "2020-21": 479820
+    },
+    "spouse": {
+     "2016-17": 477570,
+     "2017-18": 788320,
+     "2018-19": 2274310,
+     "2019-20": 1454590,
+     "2020-21": 285910
+    }
+   },
+   "notes": [
+    "Sworn 25 Jan 2022; values mostly as at 31 Dec 2021 or 31 Mar 2021.",
+    "The spouse's declared wealth is mostly interests in partnership firms, an LLP and advances to them; the firm Heritage Builders & Developers is both a 50% owner of Seraulim land and a creditor of Rs 5.5 crore. The figures are as printed and have not been checked against any registry.",
+    "The case is an FIR arising from a protest; an FIR is not a finding of guilt and no charges have been framed.",
+    "The spouse and the dependant are not named because they are not public representatives. An individual lender (Rs 19,00,000) is not named. Vehicle registrations and policy numbers are omitted.",
+    "A UK bank balance of about Rs 1,192 for the dependant is listed as an offshore account."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Goa Forward Party": 176000
+    },
+    "spouse": {
+     "Heritage Builders & Developers (firm)": 55013517,
+     "LPK Water Front": 700000,
+     "We For Fatorda Charitable Trust": 5184
+    }
+   },
+   "shares": {
+    "Delta Corp Ltd": 292150,
+    "Western India (shares)": 8800,
+    "Konkan Coast Recipe Pvt Ltd (spouse)": 9000
+   },
+   "cases_count": 1,
+   "cases_text": "One pending case is declared (item 5, page 4): an FIR for blocking a junction while protesting the stoppage of PWD works; it is under investigation and no charges are framed. No conviction is declared.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (pages 20-21, 23)",
+   "case_types": [
+    "Protest-related FIR (unlawful assembly, wrongful restraint, deterring a public servant); under investigation, no charges framed"
+   ],
+   "extra_entities": [
+    {
+     "name": "Heritage Builders & Developers",
+     "kind": "Partnership firm: spouse's capital Rs 5,00,000 and Rs 5.50 crore owed to the firm; owns Seraulim land (50% share)",
+     "who": "Spouse",
+     "key": "loans-spouse",
+     "val": "Rs 5,50,13,517",
+     "claim_id": "CLM-30-aff-loans-spouse",
+     "page": 21
+    },
+    {
+     "name": "Matrix Beach Resort LLP",
+     "kind": "LLP: spouse's capital Rs 2,02,160 and advances of Rs 3,73,02,570",
+     "who": "Spouse",
+     "key": "debtors",
+     "val": "Rs 3,73,02,570",
+     "claim_id": "CLM-30-aff-debtors",
+     "page": 10
+    },
+    {
+     "name": "Jupiter Enterprises",
+     "kind": "Partnership firm (20% share in Virar West land), capital Rs 18,41,074",
+     "who": "Spouse",
+     "key": "other-assets",
+     "val": "Rs 18,41,074",
+     "claim_id": "CLM-30-aff-other-assets",
+     "page": 11
+    },
+    {
+     "name": "The Estate Firm",
+     "kind": "Partnership firm: candidate capital Rs 22,60,031, spouse Rs 55,08,951",
+     "who": "Candidate",
+     "key": "other-assets",
+     "val": "Rs 22,60,031",
+     "claim_id": "CLM-30-aff-other-assets",
+     "page": 11
+    },
+    {
+     "name": "Konkan Coast Recipe Pvt Ltd",
+     "kind": "900 shares (Rs 9,000), held by the spouse",
+     "who": "Spouse",
+     "key": "other-assets",
+     "val": "Rs 9,000",
+     "claim_id": "CLM-30-aff-other-assets",
+     "page": 11
+    }
+   ],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "to 2012",
+      "party": "INC",
+      "event": "Began in student politics (Goa University Students Council chairman), was president of the Goa Pradesh Youth Congress and a co-opted councillor of the Margao Municipal Council, all with the Indian National Congress (Wikipedia)",
+      "claim_id": "CLM-30-party-inc",
+      "sources": [
+       "SRC-WIKI-SARDESAI"
+      ],
+      "note": "Wikipedia only; dates of these posts are not given."
+     },
+     {
+      "date": "2012",
+      "party": "IND",
+      "event": "Denied the Congress ticket for Fatorda in 2012, quit the party and won as an independent (Wikipedia)",
+      "claim_id": "CLM-30-party-ind12",
+      "sources": [
+       "SRC-WIKI-SARDESAI"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2017-01-16",
+      "party": "GFP",
+      "event": "Joined the Goa Forward Party (launched 25 Jan 2016) on 16 Jan 2017 and won Fatorda in 2017 (Wikipedia)",
+      "claim_id": "CLM-30-party-gfp17",
+      "sources": [
+       "SRC-WIKI-SARDESAI"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2017-03-14",
+      "party": "GFP",
+      "event": "After the 2017 election GFP's three MLAs supported the BJP government; he became a cabinet minister on 14 Mar 2017 and was Deputy Chief Minister from 19 Mar to 13 Jul 2019 (Wikipedia)",
+      "claim_id": "CLM-30-party-min17",
+      "sources": [
+       "SRC-WIKI-SARDESAI"
+      ],
+      "note": "Wikipedia only; the end of the arrangement in July 2019 is not described in the portion read."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "GFP",
+      "event": "Won Fatorda on a Goa Forward Party ticket in the 2022 election (GFP contested in alliance with the Congress per news headlines of Jun 2022)",
+      "claim_id": "CLM-30-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-SARDESAI"
+      ],
+      "note": "The alliance detail comes from news headlines."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate",
+    "detail": "B.Sc. (Agriculture), July 1992, Konkan Krishi Vidyapeeth, Dapoli, Ratnagiri, Maharashtra",
+    "claim_id": "CLM-30-education",
+    "source": "SRC-ECI-AFF-SARDESAI",
+    "page": 23
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Vijai Sardesai",
+      "party": "GFP",
+      "votes": 11063,
+      "pct": 45.81,
+      "electors": 30845,
+      "claim_id": "CLM-30-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Damu G. Naik",
+      "party": "BJP",
+      "votes": 9536,
+      "pct": 39.49,
+      "electors": 30845,
+      "claim_id": "CLM-30-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Adv. Valerie Fernandes",
+      "party": "RVLTGONP",
+      "votes": 1556,
+      "pct": 6.44,
+      "electors": 30845,
+      "claim_id": "CLM-30-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Sandesh Teleikar",
+      "party": "AAAP",
+      "votes": 1050,
+      "pct": 4.35,
+      "electors": 30845,
+      "claim_id": "CLM-30-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Seoula Vas",
+      "party": "AITC",
+      "votes": 635,
+      "pct": 2.63,
+      "electors": 30845,
+      "claim_id": "CLM-30-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 254,
+      "pct": 1.05,
+      "electors": 30845,
+      "claim_id": "CLM-30-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Michael Ferns",
+      "party": "IND",
+      "votes": 56,
+      "pct": 0.23,
+      "electors": 30845,
+      "claim_id": "CLM-30-cand-7"
+     }
+    ],
+    "margin": 1527,
+    "margin_claim": "CLM-30-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 30845
+   },
+   "own_questions": {
+    "total": 1498,
+    "by_year": {
+     "2022": 202,
+     "2023": 361,
+     "2024": 382,
+     "2025": 375,
+     "2026": 178
+    },
+    "topics": {
+     "Other": 618,
+     "Education & skills": 141,
+     "Tourism, sports & culture": 128,
+     "Jobs & welfare": 112,
+     "Roads & transport": 103,
+     "Land & housing": 88,
+     "Mining & environment": 88,
+     "Water & sanitation": 56,
+     "Law, police & courts": 51,
+     "Agriculture & fisheries": 43,
+     "Health": 40,
+     "Power & energy": 30
+    },
+    "recent": [
+     {
+      "date": "2026-11-25",
+      "no": "113",
+      "title": "Solar Ferry And Diesel Supply"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "112",
+      "title": "Expenditure On Government Events, Procurement, Grants And Sponsorships"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "126",
+      "title": "Crimes Against Minors In Goa"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "125",
+      "title": "Reservation Of Assembly Seats For Scheduled Tribes"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "124",
+      "title": "Revenue Receipts"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "123",
+      "title": "Applications Received Under Mhaje Ghar Scheme"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "122",
+      "title": "Ppp Projects With Nbcc And Proposed Ifsc In Goa"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "121",
+      "title": "Restoration Of Shree Saptakoteshwar Temple And Koti Tirth, Divar"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "120",
+      "title": "Public Transport And Mobility In Goa"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "119",
+      "title": "Implementation Of Goa Ashraya Yojana"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "118",
+      "title": "Investment Promotion Projects And Investment Promotion Areas"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "117",
+      "title": "New Wholesale And Retail Fish Market Complex"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "116",
+      "title": "Fire Safety Infrastructure In Goa"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "115",
+      "title": "Sarkar Tumchya Dari Programme"
+     },
+     {
+      "date": "2026-11-24",
+      "no": "114",
+      "title": "Bachelor Of Psychology Programme In Goa"
+     }
+    ],
+    "claim_id": "CLM-30-laq-tabled",
+    "source": "SRC-EAS-LAQ-30"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Partially researched",
+     "One private company declared in the affidavit (Konkan Coast Recipes Pvt. Ltd.) was checked on ZaubaCorp; the LLP, partnerships and other concerns declared were not searched in this pass."
+    ]
+   ],
+   "registry": [
+    {
+     "entity": "Konkan Coast Recipes Pvt. Ltd. (900 shares declared by the spouse)",
+     "result": "Found on ZaubaCorp: active private company, ROC Goa, incorporated 2018; a director shares the spouse's name (name match only)",
+     "claim_id": "CLM-30-corp-registry",
+     "source": "SRC-ZAUBA-SARDESAI"
+    }
+   ],
+   "registry_note": "Company-registry check (ZaubaCorp page in the browser pane; MCA portal not used): only Konkan Coast Recipes Pvt. Ltd. was checked. Matrix Beach Resort LLP, the partnerships and other concerns declared in the affidavit have not been searched in this pass."
   }
  },
  "dept_questions": {

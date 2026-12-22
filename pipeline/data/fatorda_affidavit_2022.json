@@ -1,0 +1,260 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 1729; uploaded 2022-01-25). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 30,
+ "ac": "Fatorda",
+ "candidate": "Vijai Sardesai",
+ "party": "Goa Forward Party",
+ "uploaded": "2022-01-25",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Fatorda, 2022 (portal id 1729; uploaded 2022-01-25)",
+  "archive": "archive/eci_affidavits/sardesai_2022_a1729.pdf",
+  "sha256": "89255aeafdca2e4f3c5692a72b8bed8fbb202994191b48a337e167954cb0b1f3",
+  "pages": 26,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 1,
+ "cases_text": "One pending case is declared (item 5, page 4): an FIR for blocking a junction while protesting the stoppage of PWD works; it is under investigation and no charges are framed. No conviction is declared.",
+ "case_types": [
+  "Protest-related FIR (unlawful assembly, wrongful restraint, deterring a public servant); under investigation, no charges framed"
+ ],
+ "income": {
+  "self": {
+   "2016-17": 477570,
+   "2017-18": 1031350,
+   "2018-19": 2602770,
+   "2019-20": 2546870,
+   "2020-21": 479820
+  },
+  "spouse": {
+   "2016-17": 477570,
+   "2017-18": 788320,
+   "2018-19": 2274310,
+   "2019-20": 1454590,
+   "2020-21": 285910
+  }
+ },
+ "totals": {
+  "self_assets": 40716538,
+  "spouse_assets": 310929847,
+  "self_liab": 2210167,
+  "spouse_liab": 62364184,
+  "movable_self": 12166865,
+  "immovable_self": 28549673
+ },
+ "loan_lenders": {
+  "self": {
+   "Goa Forward Party": 176000
+  },
+  "spouse": {
+   "Heritage Builders & Developers (firm)": 55013517,
+   "LPK Water Front": 700000,
+   "We For Fatorda Charitable Trust": 5184
+  }
+ },
+ "shares": {
+  "Delta Corp Ltd": 292150,
+  "Western India (shares)": 8800,
+  "Konkan Coast Recipe Pvt Ltd (spouse)": 9000
+ },
+ "extra_entities": [
+  {
+   "name": "Heritage Builders & Developers",
+   "kind": "Partnership firm: spouse's capital Rs 5,00,000 and Rs 5.50 crore owed to the firm; owns Seraulim land (50% share)",
+   "who": "Spouse",
+   "key": "loans-spouse",
+   "val": "Rs 5,50,13,517"
+  },
+  {
+   "name": "Matrix Beach Resort LLP",
+   "kind": "LLP: spouse's capital Rs 2,02,160 and advances of Rs 3,73,02,570",
+   "who": "Spouse",
+   "key": "debtors",
+   "val": "Rs 3,73,02,570"
+  },
+  {
+   "name": "Jupiter Enterprises",
+   "kind": "Partnership firm (20% share in Virar West land), capital Rs 18,41,074",
+   "who": "Spouse",
+   "key": "other-assets",
+   "val": "Rs 18,41,074"
+  },
+  {
+   "name": "The Estate Firm",
+   "kind": "Partnership firm: candidate capital Rs 22,60,031, spouse Rs 55,08,951",
+   "who": "Candidate",
+   "key": "other-assets",
+   "val": "Rs 22,60,031"
+  },
+  {
+   "name": "Konkan Coast Recipe Pvt Ltd",
+   "kind": "900 shares (Rs 9,000), held by the spouse",
+   "who": "Spouse",
+   "key": "other-assets",
+   "val": "Rs 9,000"
+  }
+ ],
+ "notes": [
+  "Sworn 25 Jan 2022; values mostly as at 31 Dec 2021 or 31 Mar 2021.",
+  "The spouse's declared wealth is mostly interests in partnership firms, an LLP and advances to them; the firm Heritage Builders & Developers is both a 50% owner of Seraulim land and a creditor of Rs 5.5 crore. The figures are as printed and have not been checked against any registry.",
+  "The case is an FIR arising from a protest; an FIR is not a finding of guilt and no charges have been framed.",
+  "The spouse and the dependant are not named because they are not public representatives. An individual lender (Rs 19,00,000) is not named. Vehicle registrations and policy numbers are omitted.",
+  "A UK bank balance of about Rs 1,192 for the dependant is listed as an offshore account."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "1 pending case: FIR No. 77/2021, Fatorda Police Station; IPC 143, 341, 353 read with 149 (unlawful assembly, wrongful restraint, assault or criminal force to deter a public servant); under investigation, no charge sheet filed and no charges framed. The alleged offence is blocking a four-road junction near the Damodar Ling temple with about 100 persons while protesting the stoppage of PWD works",
+   "excerpt": "(5)(ii) FIR No. 77/2021, Fatorda Police Station, South Goa; Sections 143, 341, 353 R/W 149 IPC; Case is under investigation and has not been charge sheeted before any court of law; Alleged offence is that self along with 100 persons formed unlawful assembly protesting the stoppage of PWD works sanctioned by the Goa Govt. in Fatorda Constituency and blocked four road junction near Damodar Ling temple, Fatorda; charges framed NO",
+   "page": 4
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence",
+   "page": 5
+  },
+  {
+   "key": "profession",
+   "label": "Profession (self; spouse)",
+   "value": "Business (self); business and art (spouse)",
+   "excerpt": "(9) (a) Self - BUSINESS (b) Spouse - BUSINESS, ARTIST; (9A) Self: Business; Spouse: Business",
+   "page": 23
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax returns (candidate)",
+   "value": "FY 2020-21 Rs 4,79,820; 2019-20 Rs 25,46,870; 2018-19 Rs 26,02,770; 2017-18 Rs 10,31,350; 2016-17 Rs 4,77,570",
+   "excerpt": "Self: 2016-17 4,77,570; 2017-18 10,31,350; 2018-19 26,02,770; 2019-20 25,46,870; 2020-21 4,79,820",
+   "page": 3
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax returns (spouse)",
+   "value": "FY 2020-21 Rs 2,85,910; 2019-20 Rs 14,54,590; 2018-19 Rs 22,74,310; 2017-18 Rs 7,88,320; 2016-17 Rs 4,77,570",
+   "excerpt": "Spouse: 2016-17 4,77,570; 2017-18 7,88,320; 2018-19 22,74,310; 2019-20 14,54,590; 2020-21 2,85,910",
+   "page": 3,
+   "who": "Spouse"
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets, gross total (candidate)",
+   "value": "Rs 1,21,66,865: bank balances, shares (Delta Corp, Western India), insurance, two cars (Toyota Innova and Jaguar F-Pace), jewellery, partnership capital in Wolvi Network, Suvi Infra and The Estate Firm, and a licensed pistol and revolver",
+   "excerpt": "(ix) Gross Total value: Self Rs. 1,21,66,865/-",
+   "page": 12
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets, gross total (spouse)",
+   "value": "Rs 6,74,19,106: includes advances and receivables of Rs 4,60,79,690 (among them Rs 3.73 crore advanced to Matrix Beach Resort LLP), mutual funds Rs 36.3 lakh, bank deposits, insurance, two cars, jewellery, and capital in Heritage Builders & Developers, Jupiter Enterprises, Matrix Beach Resort LLP, Wind Water Fishing & Ecolifestyle and The Estate Firm",
+   "excerpt": "(ix) Gross Total value: Spouse Rs. 6,74,19,106/-",
+   "page": 12,
+   "who": "Spouse"
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets, current market value (candidate)",
+   "value": "Rs 2,85,49,673 (his share of land and buildings, largely held through partnership firms)",
+   "excerpt": "(III)(a) Self-acquired assets (Total Value): Self Rs. 2,85,49,673/-",
+   "page": 24
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets, current market value (spouse)",
+   "value": "Rs 24,35,10,741: land at Seraulim held in a 50% share of the firm Heritage Builders & Developers, land at Virar West (Maharashtra) in a 20% share of Jupiter Enterprises, and a share of a property held through The Estate Firm",
+   "excerpt": "(III)(a) Spouse Rs. 24,35,10,741/-",
+   "page": 24,
+   "who": "Spouse"
+  },
+  {
+   "key": "liab-self",
+   "label": "Grand total of liabilities (candidate)",
+   "value": "Rs 22,10,167 (HDFC vehicle loans Rs 20,34,167 and Rs 1,76,000 owed to Goa Forward Party), plus government dues of Rs 7,35,000 (Goa Legislature car loan)",
+   "excerpt": "Grand total of liabilities: Self Rs. 22,10,167/-; (vii) Any other dues: The Goa State Legislature Department Car Loan (Innova) Rs. 7,35,000/-",
+   "page": 21
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Grand total of liabilities (spouse)",
+   "value": "Rs 6,23,64,184: bank loans Rs 45,46,433, personal loans Rs 5,76,18,701 (of which Rs 5,50,13,517 to the firm Heritage Builders & Developers) and Rs 1,99,050 payable",
+   "excerpt": "Grand total of liabilities: Spouse Rs. 6,23,64,184/-",
+   "page": 21,
+   "who": "Spouse"
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans",
+   "value": "Candidate: HDFC Bank car loans (Innova Rs 1,39,635; Jaguar Rs 18,94,532), total Rs 20,34,167. Spouse: Saraswat Co-op Bank (two loans, Rs 21.55 lakh) and HDFC Bank (Thar vehicle loan Rs 11.81 lakh and a gold loan Rs 12.1 lakh), total Rs 45,46,433",
+   "excerpt": "Loan or dues to Bank/Financial Institution(s): Self total Rs. 20,34,167/-; Spouse total Rs. 45,46,433/-",
+   "page": 20
+  },
+  {
+   "key": "loans-self",
+   "label": "Other loans (candidate)",
+   "value": "Goa Forward Party Rs 1,76,000",
+   "excerpt": "Loan or dues to any other individuals/entity: Goa Forward Party (GFP) Rs.1,76,000/-",
+   "page": 21
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Other loans (spouse)",
+   "value": "Rs 5,76,18,701: Heritage Builders & Developers Rs 5,50,13,517 (balance at 31.03.2021), LPK Water Front Rs 7,00,000, We For Fatorda Charitable Trust Rs 5,184 and one individual Rs 19,00,000 (not named here)",
+   "excerpt": "Personal Loans: M/s Heritage Builders & Developers Rs. 5,50,13,517/-; LPK Water Front Rs. 7,00,000/-; We For Fatorda Charitable Trust Rs. 5,184/-; Total Rs. 5,76,18,701/-",
+   "page": 21,
+   "who": "Spouse"
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liability",
+   "value": "Candidate nil; spouse payable Rs 1,99,050. Government dues of the candidate: Rs 7,35,000 car loan from the Goa Legislature Department",
+   "excerpt": "Any other liability: Self Nil; Spouse Payable Rs.1,99,050/-; Grand total of all Government dues Rs.7,35,000/-",
+   "page": 23
+  },
+  {
+   "key": "other-assets",
+   "label": "Business interests (partnership capital, shares)",
+   "value": "Candidate: capital in Wolvi Network (Rs 3,00,000), Suvi Infra, The Estate Firm (Rs 22.6 lakh); shares in Delta Corp (Rs 2.92 lakh) and Western India (Rs 8,800). Spouse: capital in Heritage Builders & Developers (Rs 5 lakh), Jupiter Enterprises (Rs 18.4 lakh), Matrix Beach Resort LLP (Rs 2.02 lakh), Wind Water Fishing & Ecolifestyle and The Estate Firm (Rs 55 lakh); 900 shares of Konkan Coast Recipe Pvt Ltd (Rs 9,000); mutual funds Rs 36.3 lakh",
+   "excerpt": "Investment in Partnership Firms as on 31.03.2021; Shares; Konkan Coast Recipe Pvt Ltd (900 Shares @10) Rs.9,000/-",
+   "page": 11
+  },
+  {
+   "key": "debtors",
+   "label": "Loans or advances given (spouse)",
+   "value": "Rs 4,60,79,690 advances and receivables, including Rs 3,73,02,570 to Matrix Beach Resort LLP, Rs 11,83,985 to General Contractors and smaller amounts to firms and individuals",
+   "excerpt": "(v) Personal loans/advance given: Advances Matrix Beach Resort LLP Rs.3,73,02,570/-; General Contractors Rs. 11,83,985/-; Total Rs. 4,60,79,690/-",
+   "page": 10,
+   "who": "Spouse"
+  },
+  {
+   "key": "contracts",
+   "label": "Contracts with government or public companies",
+   "value": "None for the candidate, spouse, dependants, HUF, partnership firms or private companies",
+   "excerpt": "(9B) (a) to (f): NOT APPLICABLE",
+   "page": 23
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (pages 20-21, 23)",
+ "education": {
+  "category": "Graduate",
+  "detail": "B.Sc. (Agri.), July 1992, Konkan Krishi Vidyapeeth, Dapoli, Ratnagiri, Maharashtra",
+  "page": 23
+ }
+}

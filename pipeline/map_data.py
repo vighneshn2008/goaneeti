@@ -110,7 +110,7 @@ stats = dict(all_topics=dict(all_topics.most_common()), to17={str(k): dict(v) fo
              to_cm=dict(total=sum(to_cm.values()), by_year={str(k): v for k, v in sorted(to_cm.items(), key=lambda kv: str(kv[0]))}, topics=dict(to_cm_topics.most_common()), recent=[dict(sitting=a, no=b, title=t, owner=o) for a, b, t, o in to_cm_recent[:8]]),
              unplaced={f"{k[0]}|{k[1]}": v for k, v in unplaced.items()}, owners=len(by_owner))
 facilities = {f[0]: dict(n=f[1], kind=f[2], lat=f[3], lon=f[4], osm=f[5], note=f[6]) for f in FAC if f[3] and any(f[0] in it.get("f", []) for it in items)}
-payload = dict(owners={str(a): dict(owner=o, name=v[1], area=v[2]) for o, v in json.load(open(pathlib.Path(__file__).resolve().parent / "owners.json", encoding="utf8")).items() for a in [v[0]]}, built=datetime.date.today().isoformat(), facilities=facilities, places=places, items=items, stats=stats,
+payload = dict(owners={str(a): dict(owner=int(o), name=v[1], area=v[2]) for o, v in json.load(open(pathlib.Path(__file__).resolve().parent / "owners.json", encoding="utf8")).items() for a in [v[0]]}, built=datetime.date.today().isoformat(), facilities=facilities, places=places, items=items, stats=stats,
                gazetteer="OpenStreetMap contributors (ODbL): place nodes within Goa via the Overpass API, plus individual Nominatim lookups. Base map tiles: OpenStreetMap.")
 (ROOT / "web/map.js").write_text("window.GN_MAP = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf8")
 print("items", len(items), "places pinned", len(places), "unplaced", sum(unplaced.values()), "all-assembly", total_all, "to CM", sum(to_cm.values()))

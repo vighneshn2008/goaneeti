@@ -2251,6 +2251,70 @@
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-SARDESAI": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Fatorda, 2022 (portal id 1729; uploaded 2022-01-25)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T11:53:31Z",
+   "published": "2022-01-25",
+   "content_hash": "89255aeafdca2e4f3c5692a72b8bed8fbb202994191b48a337e167954cb0b1f3",
+   "archive": "archive/eci_affidavits/sardesai_2022_a1729.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-SARDESAI": {
+   "title": "Vijai Sardesai (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vijai_Sardesai",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T11:54:40Z",
+   "published": null,
+   "content_hash": "47a5c50799d031d908e1ad6476b8b44aa5746b798d29f8cd4b6508755b82e9b1",
+   "archive": "archive/corp/wiki_sardesai.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and article text",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-30": {
+   "title": "eAssembly archive search: questions tabled by Vijai Sardesai, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "3e0a58e1a554106d14df40a829ee224066e8a3ca03a9942d028002876afc5fc8",
+   "archive": "archive/eassembly/laq_owner_30.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=30, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=30",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-SARDESAI": {
+   "title": "ZaubaCorp: Konkan Coast Recipes Private Limited",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/KONKAN-COAST-RECIPES-PRIVATE-LIMITED-U51909GA2018PTC013553",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T12:02:36Z",
+   "published": null,
+   "content_hash": "6756ccb596ba8e4acf60c6d4b727e1f5d594fd274805b327c29924f628fa08be",
+   "archive": "archive/corp/zauba_fatorda.txt",
+   "method": "Public company page opened in the browser pane (no login, no CAPTCHA); key facts saved",
+   "locator": "Company information and directors",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; may lag the registry.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -14840,6 +14904,606 @@
    "alternatives": null,
    "note": "Computed from the ECI detailed results.",
    "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "1 pending case: FIR No. 77/2021, Fatorda Police Station; IPC 143, 341, 353 read with 149 (unlawful assembly, wrongful restraint, assault or criminal force to deter a public servant); under investigation, no charge sheet filed and no charges framed. The alleged offence is blocking a four-road junction near the Damodar Ling temple with about 100 persons while protesting the stoppage of PWD works",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(ii) FIR No. 77/2021, Fatorda Police Station, South Goa; Sections 143, 341, 353 R/W 149 IPC; Case is under investigation and has not been charge sheeted before any court of law; Alleged offence is that self along with 100 persons formed unlawful assembly protesting the stoppage of PWD works sanctioned by the Goa Govt. in Fatorda Constituency and blocked four road junction near Damodar Ling temple, Fatorda; charges framed NO",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Profession (self; spouse)",
+   "original_value": "Business (self); business and art (spouse)",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) (a) Self - BUSINESS (b) Spouse - BUSINESS, ARTIST; (9A) Self: Business; Spouse: Business",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Income shown in tax returns (candidate)",
+   "original_value": "FY 2020-21 Rs 4,79,820; 2019-20 Rs 25,46,870; 2018-19 Rs 26,02,770; 2017-18 Rs 10,31,350; 2016-17 Rs 4,77,570",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Self: 2016-17 4,77,570; 2017-18 10,31,350; 2018-19 26,02,770; 2019-20 25,46,870; 2020-21 4,79,820",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Income shown in tax returns (spouse)",
+   "original_value": "FY 2020-21 Rs 2,85,910; 2019-20 Rs 14,54,590; 2018-19 Rs 22,74,310; 2017-18 Rs 7,88,320; 2016-17 Rs 4,77,570",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse: 2016-17 4,77,570; 2017-18 7,88,320; 2018-19 22,74,310; 2019-20 14,54,590; 2020-21 2,85,910",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Movable assets, gross total (candidate)",
+   "original_value": "Rs 1,21,66,865: bank balances, shares (Delta Corp, Western India), insurance, two cars (Toyota Innova and Jaguar F-Pace), jewellery, partnership capital in Wolvi Network, Suvi Infra and The Estate Firm, and a licensed pistol and revolver",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(ix) Gross Total value: Self Rs. 1,21,66,865/-",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Movable assets, gross total (spouse)",
+   "original_value": "Rs 6,74,19,106: includes advances and receivables of Rs 4,60,79,690 (among them Rs 3.73 crore advanced to Matrix Beach Resort LLP), mutual funds Rs 36.3 lakh, bank deposits, insurance, two cars, jewellery, and capital in Heritage Builders & Developers, Jupiter Enterprises, Matrix Beach Resort LLP, Wind Water Fishing & Ecolifestyle and The Estate Firm",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(ix) Gross Total value: Spouse Rs. 6,74,19,106/-",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Immovable assets, current market value (candidate)",
+   "original_value": "Rs 2,85,49,673 (his share of land and buildings, largely held through partnership firms)",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(III)(a) Self-acquired assets (Total Value): Self Rs. 2,85,49,673/-",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Immovable assets, current market value (spouse)",
+   "original_value": "Rs 24,35,10,741: land at Seraulim held in a 50% share of the firm Heritage Builders & Developers, land at Virar West (Maharashtra) in a 20% share of Jupiter Enterprises, and a share of a property held through The Estate Firm",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(III)(a) Spouse Rs. 24,35,10,741/-",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Grand total of liabilities (candidate)",
+   "original_value": "Rs 22,10,167 (HDFC vehicle loans Rs 20,34,167 and Rs 1,76,000 owed to Goa Forward Party), plus government dues of Rs 7,35,000 (Goa Legislature car loan)",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Grand total of liabilities: Self Rs. 22,10,167/-; (vii) Any other dues: The Goa State Legislature Department Car Loan (Innova) Rs. 7,35,000/-",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Grand total of liabilities (spouse)",
+   "original_value": "Rs 6,23,64,184: bank loans Rs 45,46,433, personal loans Rs 5,76,18,701 (of which Rs 5,50,13,517 to the firm Heritage Builders & Developers) and Rs 1,99,050 payable",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Grand total of liabilities: Spouse Rs. 6,23,64,184/-",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Bank loans",
+   "original_value": "Candidate: HDFC Bank car loans (Innova Rs 1,39,635; Jaguar Rs 18,94,532), total Rs 20,34,167. Spouse: Saraswat Co-op Bank (two loans, Rs 21.55 lakh) and HDFC Bank (Thar vehicle loan Rs 11.81 lakh and a gold loan Rs 12.1 lakh), total Rs 45,46,433",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan or dues to Bank/Financial Institution(s): Self total Rs. 20,34,167/-; Spouse total Rs. 45,46,433/-",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Other loans (candidate)",
+   "original_value": "Goa Forward Party Rs 1,76,000",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan or dues to any other individuals/entity: Goa Forward Party (GFP) Rs.1,76,000/-",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Other loans (spouse)",
+   "original_value": "Rs 5,76,18,701: Heritage Builders & Developers Rs 5,50,13,517 (balance at 31.03.2021), LPK Water Front Rs 7,00,000, We For Fatorda Charitable Trust Rs 5,184 and one individual Rs 19,00,000 (not named here)",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Personal Loans: M/s Heritage Builders & Developers Rs. 5,50,13,517/-; LPK Water Front Rs. 7,00,000/-; We For Fatorda Charitable Trust Rs. 5,184/-; Total Rs. 5,76,18,701/-",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Other liability",
+   "original_value": "Candidate nil; spouse payable Rs 1,99,050. Government dues of the candidate: Rs 7,35,000 car loan from the Goa Legislature Department",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Any other liability: Self Nil; Spouse Payable Rs.1,99,050/-; Grand total of all Government dues Rs.7,35,000/-",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Business interests (partnership capital, shares)",
+   "original_value": "Candidate: capital in Wolvi Network (Rs 3,00,000), Suvi Infra, The Estate Firm (Rs 22.6 lakh); shares in Delta Corp (Rs 2.92 lakh) and Western India (Rs 8,800). Spouse: capital in Heritage Builders & Developers (Rs 5 lakh), Jupiter Enterprises (Rs 18.4 lakh), Matrix Beach Resort LLP (Rs 2.02 lakh), Wind Water Fishing & Ecolifestyle and The Estate Firm (Rs 55 lakh); 900 shares of Konkan Coast Recipe Pvt Ltd (Rs 9,000); mutual funds Rs 36.3 lakh",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Investment in Partnership Firms as on 31.03.2021; Shares; Konkan Coast Recipe Pvt Ltd (900 Shares @10) Rs.9,000/-",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Loans or advances given (spouse)",
+   "original_value": "Rs 4,60,79,690 advances and receivables, including Rs 3,73,02,570 to Matrix Beach Resort LLP, Rs 11,83,985 to General Contractors and smaller amounts to firms and individuals",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(v) Personal loans/advance given: Advances Matrix Beach Resort LLP Rs.3,73,02,570/-; General Contractors Rs. 11,83,985/-; Total Rs. 4,60,79,690/-",
+   "page": "10",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Contracts with government or public companies",
+   "original_value": "None for the candidate, spouse, dependants, HUF, partnership firms or private companies",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) (a) to (f): NOT APPLICABLE",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-SARDESAI"
+  },
+  {
+   "claim_id": "CLM-30-party-inc",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Party history: Began in student politics (Goa University Students Council c",
+   "original_value": "Began in student politics (Goa University Students Council chairman), was president of the Goa Pradesh Youth Congress and a co-opted councillor of the Margao Municipal Council, all with the Indian National Congress (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia only; dates of these posts are not given.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-party-ind12",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Party history: Denied the Congress ticket for Fatorda in 2012, quit the par",
+   "original_value": "Denied the Congress ticket for Fatorda in 2012, quit the party and won as an independent (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-party-gfp17",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Party history: Joined the Goa Forward Party (launched 25 Jan 2016) on 16 Ja",
+   "original_value": "Joined the Goa Forward Party (launched 25 Jan 2016) on 16 Jan 2017 and won Fatorda in 2017 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2017-01-16",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-party-min17",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Party history: After the 2017 election GFP's three MLAs supported the BJP g",
+   "original_value": "After the 2017 election GFP's three MLAs supported the BJP government; he became a cabinet minister on 14 Mar 2017 and was Deputy Chief Minister from 19 Mar to 13 Jul 2019 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2017-03-14",
+   "alternatives": null,
+   "note": "Wikipedia only; the end of the arrangement in July 2019 is not described in the portion read.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Party history: Won Fatorda on a Goa Forward Party ticket in the 2022 electi",
+   "original_value": "Won Fatorda on a Goa Forward Party ticket in the 2022 election (GFP contested in alliance with the Congress per news headlines of Jun 2022)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "The alliance detail comes from news headlines.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate: B.Sc. (Agriculture), July 1992, Konkan Krishi Vidyapeeth, Dapoli, Ratnagiri, Maharashtra",
+   "sources": [
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Vijai Sardesai (GFP): 11063 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Damu G. Naik (BJP): 9536 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Adv. Valerie Fernandes (RVLTGONP): 1556 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sandesh Teleikar (AAAP): 1050 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Seoula Vas (AITC): 635 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 254 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Michael Ferns (IND): 56 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "1527 votes (11063 minus 9536)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 1498,
+   "sources": [
+    "SRC-EAS-LAQ-30"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 30",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-30-corp-registry",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC30",
+   "attribute_name": "Company-registry check: Konkan Coast Recipes Pvt. Ltd. (shares declared in the affidavit)",
+   "original_value": "The affidavit declares 900 shares (Rs 9,000) in Konkan Coast Recipes Pvt. Ltd. held by the declared spouse. ZaubaCorp lists a private company of that name (CIN U51909GA2018PTC013553, incorporated 2 May 2018, ROC Goa, active, paid-up capital Rs 1,11,110, last balance sheet filed for 31 Mar 2023, no charges shown) with three directors, one of whom bears the same name as the declared spouse. This is a name match only; being listed as a director is not evidence of any wrongdoing or relationship.",
+   "sources": [
+    "SRC-ZAUBA-SARDESAI",
+    "SRC-ECI-AFF-SARDESAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Name match only; no inference is drawn.",
+   "claim_description": "Result of a public company-data lookup",
    "origin": "researcher_pipeline"
   }
  ]
