@@ -156,3 +156,4 @@ ul.pp{margin:6px 0 0;padding-left:0;list-style:none;font-size:12.5px}ul.pp li{ma
 .pp li button{background:none;border:0;padding:0;font:inherit;text-align:left;cursor:pointer;color:inherit;text-decoration:underline dotted}.leaflet-container .pin{font-size:18px}
 .sumcard{border-left:4px solid #F28C28;margin-bottom:18px}.sum li{margin:6px 0;line-height:1.5}.sum b{color:var(--navy)}
 table.t.loans{display:table;height:auto}table.t.loans td{vertical-align:top}
+.mrow{margin:0 0 6px;padding:6px 8px;border:1px solid #e3e6e8;border-radius:8px;background:#fff}.mrow summary{cursor:pointer}

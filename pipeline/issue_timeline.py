@@ -132,17 +132,17 @@ M17 = [
 for _k, _v in ((19, M19), (17, M17)): T[_k] = T[_k] + _v
 
 M19 += [
- ("msum", "Health (including food and drug safety)", ("", "Headlines report new cancer, MRI and dialysis facilities, ambulances and several schemes announced (latest Dec 2026), while the opposition demanded his sacking and protested outside the Goa Medical College hospital (Jun 2025) and alleged a Rs 7 crore loss (Mar 2025), which he said was no issue; a doctor at the Valpoi health centre was suspended after a boy's leg was lost (May 2026). These are reports and allegations, not findings."),
+ ("msum", "Health (including food and drug safety)", ("", "New hospital facilities and schemes reported (latest Dec 2026); opposition demanded his sacking (Jun 2025) and alleged a Rs 7 crore loss, which he denied. Allegations, not findings."),
    ["Cong Raises Allegations Against Vishwajit Rane Over Rs 7 Cr", "Congress party demands sacking", "Protests outside GMCH", "Doctor suspended for medical negligence", "Goa plans more dialysis centres"]),
- ("msum", "Town and country planning and urban development", ("", "Headlines report fines for illegal hill cutting, No Development Zone conversions and Rs 710 crore of TCP revenue in five years, while protesters and opponents demanded his resignation over the Section 39A land-use law (Feb to Jul 2026) and he replied that it permanently protects eco-sensitive areas; Mapusa market vendors also kept a shutdown going (Apr 2026). The law's critics are allegations and opinions, not findings."),
+ ("msum", "Town and country planning and urban development", ("", "Hill-cutting fines and No Development Zone conversions reported; protesters demanded his resignation over Section 39A (Feb to Jul 2026) and he said it protects eco-sensitive land. Opinions, not findings."),
    ["Protesters march to minister", "Anti-39A Anger Grows", "Section 39A to Permanently Protect", "TCP Dept Generated Rs 710 Crore", "Mapusa Market Vendors Continue Shutdown"]),
- ("msum", "Forests, wildlife and environment", ("", "Headlines report a wildlife sanctuary extension (May 2025), a policy on human-wildlife conflict (Mar 2026) and a marine conservation task force (Dec 2026), while Valpoi farmers protested against a forest reserve in 2019; no opposition aimed at his forest work as minister was found in the headlines checked."),
+ ("msum", "Forests, wildlife and environment", ("", "Sanctuary extension, a human-wildlife policy and a marine task force reported; Valpoi farmers protested a forest reserve in 2019. No other opposition found."),
    ["Valpoi farmers don't want forest reserve", "Vagheri Hills to Be Included in Wildlife Sanctuary", "Frame Policy to Tackle Rising Human", "Marine Conservation Task Force"]),
- ("msum", "Women and child development", ("", "Headlines report only a call to identify land for anganwadis (Mar 2025) and a nutrition-month event (Oct 2025); no opposition or criticism specific to this portfolio was found in the headlines checked."),
+ ("msum", "Women and child development", ("", "Only an anganwadi land call (Mar 2025) and a nutrition-month event (Oct 2025) reported; no opposition found."),
    ["Identify land to build cluster based Anganwadi", "Rashtriya Poshan Maah"]),
 ]
 M17 += [
- ("msum", "Chief Minister", ("", "Headlines report bridge, water, bus-stand and fire-station projects, mining and jobs announcements and cabinet changes, while the opposition demanded his resignation and Congress leaders criticised his December 2026 remark linking rape cases to live-in relationships, which he answered by challenging Rahul Gandhi to a debate. Opposition statements are allegations or opinions, not findings."),
+ ("msum", "Chief Minister", ("", "Bridge, water, bus-stand and fire-station projects, mining and jobs announcements reported; opposition demanded his resignation and criticised his Dec 2026 remark on rape cases. Opinions, not findings."),
    ["Opposition Leaders Demand Resignation Of CM", "Congress Slams Goa CM Pramod Sawant Over", "Sawant hits back at Rahul", "Gaundalim overbridge to open", "Union Mines Minister Kishan Reddy"]),
 ]
 for _k, _v in ((19, M19[-4:]), (17, M17[-1:])): T[_k] = T[_k] + _v

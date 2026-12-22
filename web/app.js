@@ -353,7 +353,7 @@
     };
     box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
   }
-  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=75").then((r) => r.json()).catch(() => ({})));
+  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=77").then((r) => r.json()).catch(() => ({})));
   function issueTimeline(ac) {
     const id = "itl" + ac; AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const T = (await issuesTL())[ac] || [];
       if (!T.length) { box.innerHTML = ""; return; }
@@ -368,7 +368,7 @@
         ${sec("Works and positions reported", "work", "Headlines of work, announcements or positions linked to the MLA or the constituency. Announcements are not completions.")}${sec("Criticism reported", "critic", "Headlines of opponents, residents or rivals criticising the government or the MLA. Allegations and statements, not findings.")}`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading the issue timeline…</p></div>`;
   }
-  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=75").then((r) => r.json()).catch(() => null));
+  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=77").then((r) => r.json()).catch(() => null));
   function xPanel(filterAc) {
     const id = "xp" + (filterAc || "all"); AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const X = await xAcc(); if (!X) { box.innerHTML = ""; return; }
       const row = (n, sub, h, src, url) => `<div class="proj"><b>${esc(n)}</b>${sub ? " · " + esc(sub) : ""}<br>${h ? `<a href="https://x.com/${esc(h)}" target="_blank" rel="noopener noreferrer">@${esc(h)} on X ↗</a>` : `<span class="chip">Handle not confirmed</span>`} <small>· ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(src)}</a>` : esc(src)}</small></div>`;
@@ -404,7 +404,7 @@
       box.innerHTML = (crit.length || open.length) ? `<h3 style="margin:0 0 4px">Opposition reported</h3><p class="sub" style="margin:0 0 10px">What opponents, residents and rival parties have said, and problems still reported open, from news headlines (newest first). Statements are allegations or opinions, not findings; the MLA's replies are not collected here unless a headline carries them. Headlines only.</p>${crit.length ? `<h4 style="margin:14px 0 6px">Opposition statements and criticism</h4><div class="plist">${crit.map(blk).join("")}</div>` : `<p class="sub">No opposition statements about this MLA found in the headlines collected so far.</p>`}${open.length ? `<h4 style="margin:18px 0 6px">Problems still reported open</h4><div class="plist">${open.map(blk).join("")}</div>` : ""}` : `<div class="empty">No opposition statements found in the headlines collected so far. This is not evidence that there is none; this constituency's news has not been fully researched.</div>`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading…</p></div>`;
   }
-  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=75").then((r) => r.json()).catch(() => ({})));
+  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=77").then((r) => r.json()).catch(() => ({})));
   const dayFmt = (d) => (d ? fdate(d) : "date not stated");
   const DEVTP = ["Roads & transport", "Water & sanitation", "Health", "Power & energy", "Land & housing", "Agriculture & fisheries", "Education & skills", "Mining & environment"];
   function devQuestions(only) {
@@ -611,7 +611,7 @@
     q = q || (D.dept_questions || {})[ac]; if (!q) return "";
     const who = ac === 17 ? "the Chief Minister" : "his departments", me = ac === 17 ? "He" : "He";
     const yr = Object.entries(q.by_year).filter(([y]) => y !== "unknown"), top = Object.entries(q.topics), mx = Math.max(...top.map((t) => t[1]));
-    return `<h3 style="margin:22px 0 8px">Questions put to ${who}</h3><p class="sub">As a minister he answers questions; he does not table them. Members have put <b>${fmt(q.total)}</b> question titles to ${ac === 17 ? "him" : "his departments"} in the 8th Assembly ${cb(q.claim_id, "Questions addressed", [q.source])}. ${ac === 19 ? "The match of the archive's code to him rests on department topics, so treat the count as approximate. " : ""}Titles only: the questions and replies have not been read.</p>
+    return `<h3 style="margin:22px 0 8px">Questions put to ${who}</h3><p class="sub"><b>${fmt(q.total)}</b> question titles in the 8th Assembly ${cb(q.claim_id, "Questions addressed", [q.source])}. Titles only; replies not read.${ac === 19 ? " Count approximate (department match)." : ""}</p>
       <div class="tiles">${tile("navy", "talk", "Questions per year", lineChart(yr.map(([y, n]) => [y, n]), fmt, "#F28C28"), "2026 is part of a year. Year is estimated from the sitting number.", cb(q.claim_id, "Questions addressed", [q.source]))}
       ${tile("white", "chart", "What they are about", top.map(([t, n]) => `<div class="b" style="grid-template-columns:200px 1fr"><span>${esc(t)}</span><span><i style="display:block;height:10px;width:${Math.max(3, Math.round((n / mx) * 100))}%;background:#F28C28"></i> <small>${fmt(n)}</small></span></div>`).join(""), "Topic read from title keywords only; 'Other' means no keyword matched.", "")}</div>
       <h3 style="margin:18px 0 8px">Most recent question titles</h3><ul class="plain">${q.recent.map((r) => `<li>${esc(r.title)} <small>· sitting ${r.sitting}, no. ${esc(r.no)}</small></li>`).join("")}</ul>`;
@@ -621,13 +621,13 @@
     AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const ALL = (await issuesTL())[ac] || [], T = ALL.filter((t) => t.kind === "ministry"), SUM = ALL.filter((t) => t.kind === "msum");
       if (!T.length && !SUM.length) { box.innerHTML = `<div class="empty">No works under his portfolios have been grouped from the news yet.</div>`; return; }
       const hl = (x) => `<li><a href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">${esc(x.t)}</a><small> · ${esc(x.s)} · ${esc(fdate(x.d))}</small></li>`;
-      const th = (t) => `<div class="proj"><b>${esc(t.topic)}</b> <span class="chip">${esc(t.status)}</span><br><small>${esc(t.basis)}</small><details style="margin-top:6px"><summary><small>${t.items.length} headlines</small></summary><ul class="plain">${[...t.items].reverse().map(hl).join("")}</ul></details></div>`;
+      const th = (t) => `<details class="mrow"><summary><b>${esc(t.topic.replace(/^[^:]+: /, ""))}</b> <small>· ${t.items.length}</small></summary><span class="chip">${esc(t.status)}</span><p class="sub" style="margin:6px 0">${esc(t.basis)}</p><ul class="plain">${[...t.items].reverse().map(hl).join("")}</ul></details>`;
       const groups = SUM.map((s) => ({ s, th: T.filter((t) => t.ptf === s.topic), op: ALL.filter((t) => t.kind === "critic" && t.ptf === s.topic) })), loose = T.filter((t) => !SUM.some((s) => s.topic === t.ptf));
-      box.innerHTML = `<p class="sub" style="margin:22px 0 10px">Announcements, openings and decisions across the state, grouped from headlines. A status says only what the latest headline says; an announcement is not a completed work, and nothing here is checked against official records. Each portfolio opens with one sentence combining the work reported and the opposition reported.</p>
-        ${groups.map((g) => `<div class="phist sumcard" style="margin:0 0 18px"><h3 style="margin:0 0 6px">${esc(g.s.topic)}</h3><p style="margin:0 0 10px"><b>In one sentence:</b> ${esc(g.s.basis)}</p><details style="margin-bottom:10px"><summary><small>${g.s.items.length} headlines behind this sentence</small></summary><ul class="plain">${[...g.s.items].reverse().map(hl).join("")}</ul></details>${g.th.map(th).join("")}<h4 style="margin:14px 0 6px">Opposition reported for this portfolio</h4>${g.op.length ? g.op.map(th).join("") : `<div class="empty">No opposition aimed at this portfolio was found in the headlines checked. This does not mean there is none.</div>`}</div>`).join("")}${loose.map(th).join("")}`; });
+      box.innerHTML = `<p class="sub" style="margin:18px 0 10px">Statewide works and decisions from news headlines. Open a line for details. Announcements are not completed works.</p>
+        ${groups.map((g) => `<div class="phist sumcard" style="margin:0 0 16px"><h3 style="margin:0 0 4px">${esc(g.s.topic)}</h3><p style="margin:0 0 10px">${esc(g.s.basis)}</p><div class="two"><div><h4 style="margin:0 0 6px">Work reported</h4>${g.th.map(th).join("") || '<small>None grouped yet.</small>'}</div><div><h4 style="margin:0 0 6px">Opposition reported</h4>${g.op.length ? g.op.map(th).join("") : "<small>None found in the headlines checked.</small>"}</div></div><details style="margin-top:8px"><summary><small>${g.s.items.length} headlines behind the sentence</small></summary><ul class="plain">${[...g.s.items].reverse().map(hl).join("")}</ul></details></div>`).join("")}${loose.map(th).join("")}`; });
     return `<h3 style="margin:0 0 8px">Office and portfolios</h3><table class="t"><tr><th>Office</th><td>${esc(d.office || "")} ${cb("", "Assembly page", [d.source])}</td></tr>${pf ? `<tr><th>Portfolios</th><td>${esc(pf)} ${cb(d.council_claim, "Council of Ministers entry")}</td></tr>` : ""}</table>
-      <p class="sub" style="margin-top:10px">This tab shows what he does in office for the whole state. The other tabs show his own constituency.</p><div id="${id}"><div class="empty">Reading the news index…</div></div>${deptQ(ac)}
-      <div class="hint" style="margin-top:14px">The replies given to these questions have not been read yet, so works and figures from the answers are not included. They are added once the reply documents are downloaded and read.</div>`;
+      <div id="${id}"><div class="empty">Reading the news index…</div></div>${deptQ(ac)}
+      <div class="hint" style="margin-top:14px">Replies to these questions are not included yet.</div>`;
   }
   function affLegislative(ac) {
     const d = dirBy[ac], o = AFFO()[ac]; const pf = d.council && d.council.portfolios_text, q = o.dept_questions;
@@ -735,7 +735,7 @@
   pages.corporate = () => stub("Corporate interests", "Firms, companies and shareholdings that the three researched MLAs declared in their 2022 election affidavits. Company-registry (MCA) data is not included.", `
     <div class="ins">${insCard(String(D.constituencies.reduce((s, c) => s + ((c.corporate || { entries: [] }).entries.length), 0)), "declared business interests across the three MLAs.", "")}${insCard("0", "government contracts declared by any of the three.", "")}</div>
     ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)} · ${esc(strip(c.mla))}</h3>${corpBlock(c)}`).join("")}`);
-  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=75").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
+  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=77").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
   function newsIndex() {
     AFTER.push(async () => { const box = document.getElementById("nfx"); if (!box) return; const F = await newsFeed(), it = F.items, inp = box.querySelector("input"), ac = box.querySelector("[data-ac]"), yr = box.querySelector("[data-yr]"), list = box.querySelector(".nlist"), cnt = box.querySelector(".ncount"), more = box.querySelector("button.more"); let shown = 50; const cnts = {}; it.forEach((x) => x.acs.forEach((c) => (cnts[c] = (cnts[c] || 0) + 1))); ac.innerHTML = `<option value="">All constituencies</option>` + Object.keys(cnts).map(Number).sort((p, q) => cnts[q] - cnts[p]).map((c) => `<option value="${c}">${esc((dirBy[c] || {}).ac || c)} (${cnts[c]})</option>`).join("");
       const draw = () => { const t = inp.value.toLowerCase(), m = it.filter((x) => (!ac.value || x.acs.includes(+ac.value)) && (!yr.value || x.d.startsWith(yr.value)) && (!t || (x.t + " " + x.s).toLowerCase().includes(t))); cnt.textContent = m.length + " of " + it.length + " headlines";
