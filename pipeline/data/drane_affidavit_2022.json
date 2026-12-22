@@ -1,0 +1,266 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2814; uploaded 2022-01-25). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 18,
+ "ac": "Poriem",
+ "candidate": "Deviya Rane",
+ "party": "Bharatiya Janata Party",
+ "uploaded": "2022-01-25",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Poriem, 2022 (portal id 2814; uploaded 2022-01-25)",
+  "archive": "archive/eci_affidavits/drane_2022_a2814.pdf",
+  "sha256": "665477cd7a944066f2bb687af62928418cb0ab10cbb88cc8c25fa4854ce910ba",
+  "pages": 17,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case and no conviction is declared: items 5 and 6 read \"not applicable\".",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2016-17": 4203303,
+   "2017-18": 3320186,
+   "2018-19": 3088580,
+   "2019-20": 4374696,
+   "2020-21": 1113349
+  },
+  "spouse": {
+   "2016-17": 6642560,
+   "2017-18": 6704840,
+   "2018-19": 6286100,
+   "2019-20": 7041757,
+   "2020-21": 5478717
+  }
+ },
+ "totals": {
+  "self_assets": 67731509,
+  "spouse_assets": 163662087,
+  "self_liab": 80354190,
+  "spouse_liab": 35944735,
+  "movable_self": 40355221,
+  "immovable_self": 27376288
+ },
+ "loan_lenders": {
+  "self": {
+   "Palmyra Realtors Pvt Ltd": 70166343,
+   "Meridian Estate Pvt Ltd": 7859639,
+   "Vedas Realtors Pvt Ltd": 37946
+  },
+  "spouse": {
+   "Palmyra Realtors Pvt Ltd": 10812826,
+   "Meridian Estates Pvt Ltd": 9256867,
+   "Vedas Realtors Pvt Ltd": 2507529,
+   "Devyang Realty Holdings Pvt Ltd": 1120100,
+   "State Bank of India (vehicle loan)": 187413
+  }
+ },
+ "shares": {},
+ "extra_entities": [
+  {
+   "name": "Palmyra Realtors Pvt Ltd",
+   "kind": "Private company: lender to the candidate (Rs 7.02 cr) and the spouse (Rs 1.08 cr)",
+   "who": "Self",
+   "key": "loans-self",
+   "val": "Rs 7,01,66,343"
+  },
+  {
+   "name": "Meridian Estate Pvt Ltd",
+   "kind": "Private company: lender to the candidate and the spouse; the spouse also holds 5,700 shares",
+   "who": "Self",
+   "key": "loans-self",
+   "val": "Rs 78,59,639"
+  },
+  {
+   "name": "Vedas Realtors Pvt Ltd",
+   "kind": "Private company: lender",
+   "who": "Self",
+   "key": "loans-self",
+   "val": "Rs 37,946"
+  },
+  {
+   "name": "Karapur Agro Pvt Ltd",
+   "kind": "Private company: spouse holds 40,400 shares (Rs 48,52,000)",
+   "who": "Spouse",
+   "key": "other-assets",
+   "val": "Rs 48,52,000"
+  },
+  {
+   "name": "Biotech Agro Pvt Ltd",
+   "kind": "Private company: advance given (Rs 2,44,000 by the candidate; Rs 1,25,000 by the spouse)",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 2,44,000"
+  },
+  {
+   "name": "Devaa Fortune Villas Pvt Ltd",
+   "kind": "Private company: candidate holds shares or funds (Annexure B)",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 22,88,771"
+  },
+  {
+   "name": "Bienvenue Beach Villa Hospitality Pvt Ltd",
+   "kind": "Private company: candidate holds shares or funds (Annexure B)",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 37,41,414"
+  }
+ ],
+ "notes": [
+  "Sworn in January 2022 at Panaji (BJP candidate); the filing is a scan, read from the page images.",
+  "The spouse is Vishwajit Rane, a public representative, and is named; the figures in Annexure E and the deponent-wise annexures are set out under each person (the spouse annexures carry the spouse name in their heading).",
+  "Annexure E is headed with the spouse name for the first block (the spouse loans) and the candidate name for the second block; both blocks are taken as printed.",
+  "The home address, telephone, e-mail, PAN, account numbers and vehicle registrations are omitted, as are the dependants (including a minor) and private individuals who lent or borrowed.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared (\"not applicable\")",
+   "excerpt": "(5) pending cases: Not Applicable; Part B item 5: Not Applicable",
+   "page": 3
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared (\"not applicable\")",
+   "excerpt": "(6) cases of conviction: Not Applicable; Part B item 6: Not Applicable",
+   "page": 4
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: doctor (salary, rent and bank interest); spouse: business (salary, agricultural income and bank interest)",
+   "excerpt": "(9) Self - Doctor; Spouse - Business; (9A) Self - Salary, Rent & Bank Interest; Spouse - Salary, Agriculture Income & Bank Interest",
+   "page": 9
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 11,13,349; 2019-20 Rs 43,74,696; 2018-19 Rs 30,88,580; 2017-18 Rs 33,20,186; 2016-17 Rs 42,03,303",
+   "excerpt": "(4) Self: 42,03,303; 33,20,186; 30,88,580; 43,74,696; 11,13,349",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "FY 2020-21 Rs 54,78,717; 2019-20 Rs 70,41,757; 2018-19 Rs 62,86,100; 2017-18 Rs 67,04,840; 2016-17 Rs 66,42,560",
+   "excerpt": "(4) Spouse: 66,42,560; 67,04,840; 62,86,100; 70,41,757; 54,78,717",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 4,03,55,221: cash Rs 48,704; deposits Rs 52,42,506; bonds, shares and mutual funds Rs 1,24,85,305; provident fund Rs 21,04,565; an advance to a private company Rs 2,44,000; vehicles; gold and silver; art and painting Rs 1,99,223; salary receivable Rs 7,50,000",
+   "excerpt": "(7)(ix) Gross Total value: Self Rs.4,03,55,221/-",
+   "page": 5
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 2,18,11,887: cash Rs 28,876; deposits Rs 2,33,048; shares in a co-operative bank and private companies Rs 55,92,020; personal loans and advances given Rs 28,77,515; two cars; jewellery Rs 23,37,286; household goods Rs 42,94,145; tax receivable Rs 18,82,595",
+   "excerpt": "(7)(ix) Gross Total value: Spouse Rs.2,18,11,887/-",
+   "page": 5
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Current market value Rs 2,73,76,288 (self-acquired Rs 2,40,13,288, inherited Rs 33,63,000); purchase price of self-acquired property Rs 35,29,205; includes a residential flat at Miramar, Goa",
+   "excerpt": "(7)B Total of current market value Self Rs.2,73,76,288/-; Part B: self-acquired Rs 2,40,13,288, inherited Rs 33,63,000",
+   "page": 7
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Current market value Rs 14,18,50,200 (purchase price Rs 4,38,95,819), including a residential flat in Mumbai",
+   "excerpt": "(7)B Total of current market value Spouse Rs.14,18,50,200/-",
+   "page": 7
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 8,03,54,190 in total: loans or dues to individuals and entities Rs 7,98,37,843 and other liability Rs 5,16,347; no bank loan, no government dues",
+   "excerpt": "(8) Grand total of liabilities Self Rs.8,03,54,190/-",
+   "page": 8
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Rs 3,59,44,735 in total: a State Bank of India vehicle loan Rs 1,87,413, other loans and dues Rs 2,49,97,322 and other liability Rs 1,07,60,000",
+   "excerpt": "(8) Grand total of liabilities Spouse Rs.3,59,44,735/-",
+   "page": 8
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "The spouse has a State Bank of India (Miramar) vehicle loan of Rs 1,87,413; the candidate declares none",
+   "excerpt": "(8)(i) Loan or dues to Bank: Self NIL; Spouse State Bank of India Rs 1,87,413",
+   "page": 8
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from companies and individuals (candidate)",
+   "value": "Unsecured loans Rs 7,98,37,843 as at 31 March 2021: Palmyra Realtors Pvt Ltd Rs 7,01,66,343; Meridian Estate Pvt Ltd Rs 78,59,639; Vedas Realtors Pvt Ltd Rs 37,946; and Rs 17,73,915 from the spouse",
+   "excerpt": "Annexure E (candidate): Palmyra Realtors 70166343; Vishwajit Rane 1773915; Meridian Estate 7859639; Vedas Realtors 37946; Total 79837843",
+   "page": 16
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from companies and individuals (spouse)",
+   "value": "Unsecured loans Rs 2,49,97,322: Palmyra Realtors Pvt Ltd Rs 1,08,12,826; Meridian Estates Pvt Ltd Rs 92,56,867; Vedas Realtors Pvt Ltd Rs 25,07,529; Devyang Realty Holdings Pvt Ltd Rs 11,20,100; and an individual Rs 13,00,000 (not named here)",
+   "excerpt": "Annexure E (spouse): Total 24997322",
+   "page": 16
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "Candidate Rs 5,16,347; spouse Rs 1,07,60,000 (Annexure F); no government dues and nothing in dispute",
+   "excerpt": "(8) Any other liability: Self Rs 5,16,347; Spouse Rs 1,07,60,000",
+   "page": 8
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "Candidate: advance to Biotech Agro Pvt Ltd Rs 2,44,000 and shares and funds Rs 1,24,85,305; spouse: shares in Karapur Agro Pvt Ltd (40,400 shares, Rs 48,52,000), Karapur Estates Pvt Ltd, Meridian Estates Pvt Ltd (5,700 shares, Rs 5,70,000), Sterling Resorts and a co-operative bank",
+   "excerpt": "Annexure B (shares) and C (advances given)",
+   "page": 13
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Spouse: personal loans and advances given Rs 28,77,515 (Annexure C), including to Biotech Agro Pvt Ltd, Macrotech Construction Pvt Ltd, Sumer Builders, Action Agro India Pvt Ltd and a relative who is a public representative; candidate: Rs 2,44,000 advance",
+   "excerpt": "Annexure C total Rs 28,77,515",
+   "page": 14
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": 9
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (page 8) and Annexure E (page 16)",
+ "education": {
+  "category": "Graduate Professional",
+  "detail": "MBBS, Goa Medical College and Hospitals, 1995",
+  "page": 9
+ }
+}

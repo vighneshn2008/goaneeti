@@ -2699,6 +2699,54 @@
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-DRANE": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Poriem, 2022 (portal id 2814; uploaded 2022-01-25)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T15:58:37Z",
+   "published": "2022-01-25",
+   "content_hash": "665477cd7a944066f2bb687af62928418cb0ab10cbb88cc8c25fa4854ce910ba",
+   "archive": "archive/eci_affidavits/drane_2022_a2814.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-DRANE": {
+   "title": "Deviya Rane (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deviya_Rane",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T15:58:03Z",
+   "published": null,
+   "content_hash": "977ab7050d5f7190905fec029c8afad56055e9c9ef10d5eb8f693532bed53e04",
+   "archive": "archive/corp/wiki_drane.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and personal life",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-18": {
+   "title": "eAssembly archive search: questions tabled by Deviya Rane, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "af4f679c77fb83ec2a879640e3e6c02985985bbd5b63cefa37a7e8bba12b5a96",
+   "archive": "archive/eassembly/laq_owner_250.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=250, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=250",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -21282,6 +21330,575 @@
    "alternatives": null,
    "note": "Archive titles only; replies have not been read.",
    "claim_description": "Count of archive question records under OwnerId 241",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "None declared (\"not applicable\")",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5) pending cases: Not Applicable; Part B item 5: Not Applicable",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared (\"not applicable\")",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6) cases of conviction: Not Applicable; Part B item 6: Not Applicable",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: doctor (salary, rent and bank interest); spouse: business (salary, agricultural income and bank interest)",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self - Doctor; Spouse - Business; (9A) Self - Salary, Rent & Bank Interest; Spouse - Salary, Agriculture Income & Bank Interest",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21 Rs 11,13,349; 2019-20 Rs 43,74,696; 2018-19 Rs 30,88,580; 2017-18 Rs 33,20,186; 2016-17 Rs 42,03,303",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: 42,03,303; 33,20,186; 30,88,580; 43,74,696; 11,13,349",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "FY 2020-21 Rs 54,78,717; 2019-20 Rs 70,41,757; 2018-19 Rs 62,86,100; 2017-18 Rs 67,04,840; 2016-17 Rs 66,42,560",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: 66,42,560; 67,04,840; 62,86,100; 70,41,757; 54,78,717",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 4,03,55,221: cash Rs 48,704; deposits Rs 52,42,506; bonds, shares and mutual funds Rs 1,24,85,305; provident fund Rs 21,04,565; an advance to a private company Rs 2,44,000; vehicles; gold and silver; art and painting Rs 1,99,223; salary receivable Rs 7,50,000",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)(ix) Gross Total value: Self Rs.4,03,55,221/-",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 2,18,11,887: cash Rs 28,876; deposits Rs 2,33,048; shares in a co-operative bank and private companies Rs 55,92,020; personal loans and advances given Rs 28,77,515; two cars; jewellery Rs 23,37,286; household goods Rs 42,94,145; tax receivable Rs 18,82,595",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)(ix) Gross Total value: Spouse Rs.2,18,11,887/-",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Current market value Rs 2,73,76,288 (self-acquired Rs 2,40,13,288, inherited Rs 33,63,000); purchase price of self-acquired property Rs 35,29,205; includes a residential flat at Miramar, Goa",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Total of current market value Self Rs.2,73,76,288/-; Part B: self-acquired Rs 2,40,13,288, inherited Rs 33,63,000",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Current market value Rs 14,18,50,200 (purchase price Rs 4,38,95,819), including a residential flat in Mumbai",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Total of current market value Spouse Rs.14,18,50,200/-",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 8,03,54,190 in total: loans or dues to individuals and entities Rs 7,98,37,843 and other liability Rs 5,16,347; no bank loan, no government dues",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Grand total of liabilities Self Rs.8,03,54,190/-",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Rs 3,59,44,735 in total: a State Bank of India vehicle loan Rs 1,87,413, other loans and dues Rs 2,49,97,322 and other liability Rs 1,07,60,000",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Grand total of liabilities Spouse Rs.3,59,44,735/-",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Bank loans declared",
+   "original_value": "The spouse has a State Bank of India (Miramar) vehicle loan of Rs 1,87,413; the candidate declares none",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(i) Loan or dues to Bank: Self NIL; Spouse State Bank of India Rs 1,87,413",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Loans from companies and individuals (candidate)",
+   "original_value": "Unsecured loans Rs 7,98,37,843 as at 31 March 2021: Palmyra Realtors Pvt Ltd Rs 7,01,66,343; Meridian Estate Pvt Ltd Rs 78,59,639; Vedas Realtors Pvt Ltd Rs 37,946; and Rs 17,73,915 from the spouse",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure E (candidate): Palmyra Realtors 70166343; Vishwajit Rane 1773915; Meridian Estate 7859639; Vedas Realtors 37946; Total 79837843",
+   "page": "16",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Loans from companies and individuals (spouse)",
+   "original_value": "Unsecured loans Rs 2,49,97,322: Palmyra Realtors Pvt Ltd Rs 1,08,12,826; Meridian Estates Pvt Ltd Rs 92,56,867; Vedas Realtors Pvt Ltd Rs 25,07,529; Devyang Realty Holdings Pvt Ltd Rs 11,20,100; and an individual Rs 13,00,000 (not named here)",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure E (spouse): Total 24997322",
+   "page": "16",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Other liabilities",
+   "original_value": "Candidate Rs 5,16,347; spouse Rs 1,07,60,000 (Annexure F); no government dues and nothing in dispute",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Any other liability: Self Rs 5,16,347; Spouse Rs 1,07,60,000",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Other declared assets (business concerns)",
+   "original_value": "Candidate: advance to Biotech Agro Pvt Ltd Rs 2,44,000 and shares and funds Rs 1,24,85,305; spouse: shares in Karapur Agro Pvt Ltd (40,400 shares, Rs 48,52,000), Karapur Estates Pvt Ltd, Meridian Estates Pvt Ltd (5,700 shares, Rs 5,70,000), Sterling Resorts and a co-operative bank",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure B (shares) and C (advances given)",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "Spouse: personal loans and advances given Rs 28,77,515 (Annexure C), including to Biotech Agro Pvt Ltd, Macrotech Construction Pvt Ltd, Sumer Builders, Action Agro India Pvt Ltd and a relative who is a public representative; candidate: Rs 2,44,000 advance",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure C total Rs 28,77,515",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-DRANE"
+  },
+  {
+   "claim_id": "CLM-18-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Party history: Won Poriem on a Bharatiya Janata Party ticket in the 2022 el",
+   "original_value": "Won Poriem on a Bharatiya Janata Party ticket in the 2022 election by 13,943 votes, succeeding Pratapsingh Rane (Wikipedia)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-DRANE",
+    "SRC-WIKI-DRANE"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate Professional: MBBS, Goa Medical College and Hospitals, 1995",
+   "sources": [
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Deviya Vishwajit Rane (BJP): 17816 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Vishwajit Rane (AAAP): 3873 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sameer Satarkar (RVLTGONP): 3513 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Ganpat Gaonkar (AITC): 1500 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Ranjit Jayasingrao Rane (INC): 1488 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 542 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Gurudas Gaonkar (SHS): 267 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Jayeshwar Gawde (JMBP): 246 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "13943 votes (17816 minus 3873)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 436,
+   "sources": [
+    "SRC-EAS-LAQ-18"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 250",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-rel-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Relative: Vishwajit Rane (spouse, MLA and Cabinet Minister)",
+   "original_value": "Wikipedia names Vishwajit Rane as her spouse, and the 2022 affidavit lists him as the spouse and carries his income and assets.",
+   "sources": [
+    "SRC-WIKI-DRANE",
+    "SRC-ECI-AFF-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Named because he holds public office.",
+   "claim_description": "A publicly stated family relationship",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-18-rel-fil",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC18",
+   "attribute_name": "Relative: Pratapsingh Rane (father-in-law, former Chief Minister)",
+   "original_value": "Wikipedia's infobox lists Pratapsingh Rane as her father-in-law and as her predecessor in the Poriem seat.",
+   "sources": [
+    "SRC-WIKI-DRANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Named because he held public office.",
+   "claim_description": "A publicly stated family relationship",
    "origin": "researcher_pipeline"
   }
  ]

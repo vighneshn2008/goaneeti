@@ -4016,6 +4016,54 @@ window.GN_DATA = {
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-DRANE": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Poriem, 2022 (portal id 2814; uploaded 2022-01-25)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T15:58:37Z",
+   "published": "2022-01-25",
+   "content_hash": "665477cd7a944066f2bb687af62928418cb0ab10cbb88cc8c25fa4854ce910ba",
+   "archive": "archive/eci_affidavits/drane_2022_a2814.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-DRANE": {
+   "title": "Deviya Rane (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deviya_Rane",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T15:58:03Z",
+   "published": null,
+   "content_hash": "977ab7050d5f7190905fec029c8afad56055e9c9ef10d5eb8f693532bed53e04",
+   "archive": "archive/corp/wiki_drane.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and personal life",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-18": {
+   "title": "eAssembly archive search: questions tabled by Deviya Rane, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "af4f679c77fb83ec2a879640e3e6c02985985bbd5b63cefa37a7e8bba12b5a96",
+   "archive": "archive/eassembly/laq_owner_250.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=250, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=250",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -29139,6 +29187,571 @@ window.GN_DATA = {
     ]
    ],
    "registry_note": "Company-registry check: the affidavit names Sullo Hotels Pvt Ltd (an amount receivable) and First Choice Real Estate Pvt Ltd (shares held by the spouse). No director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing."
+  },
+  "18": {
+   "ac": 18,
+   "candidate": "Deviya Rane",
+   "source": "SRC-ECI-AFF-DRANE",
+   "uploaded": "2022-01-25",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared (\"not applicable\")",
+     "claim_id": "CLM-18-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (\"not applicable\")",
+     "claim_id": "CLM-18-aff-cases-convicted",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: doctor (salary, rent and bank interest); spouse: business (salary, agricultural income and bank interest)",
+     "claim_id": "CLM-18-aff-profession",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 11,13,349; 2019-20 Rs 43,74,696; 2018-19 Rs 30,88,580; 2017-18 Rs 33,20,186; 2016-17 Rs 42,03,303",
+     "claim_id": "CLM-18-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21 Rs 54,78,717; 2019-20 Rs 70,41,757; 2018-19 Rs 62,86,100; 2017-18 Rs 67,04,840; 2016-17 Rs 66,42,560",
+     "claim_id": "CLM-18-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 4,03,55,221: cash Rs 48,704; deposits Rs 52,42,506; bonds, shares and mutual funds Rs 1,24,85,305; provident fund Rs 21,04,565; an advance to a private company Rs 2,44,000; vehicles; gold and silver; art and painting Rs 1,99,223; salary receivable Rs 7,50,000",
+     "claim_id": "CLM-18-aff-movable-self",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 2,18,11,887: cash Rs 28,876; deposits Rs 2,33,048; shares in a co-operative bank and private companies Rs 55,92,020; personal loans and advances given Rs 28,77,515; two cars; jewellery Rs 23,37,286; household goods Rs 42,94,145; tax receivable Rs 18,82,595",
+     "claim_id": "CLM-18-aff-movable-spouse",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Current market value Rs 2,73,76,288 (self-acquired Rs 2,40,13,288, inherited Rs 33,63,000); purchase price of self-acquired property Rs 35,29,205; includes a residential flat at Miramar, Goa",
+     "claim_id": "CLM-18-aff-immovable-self",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Current market value Rs 14,18,50,200 (purchase price Rs 4,38,95,819), including a residential flat in Mumbai",
+     "claim_id": "CLM-18-aff-immovable-spouse",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 8,03,54,190 in total: loans or dues to individuals and entities Rs 7,98,37,843 and other liability Rs 5,16,347; no bank loan, no government dues",
+     "claim_id": "CLM-18-aff-liab-self",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 3,59,44,735 in total: a State Bank of India vehicle loan Rs 1,87,413, other loans and dues Rs 2,49,97,322 and other liability Rs 1,07,60,000",
+     "claim_id": "CLM-18-aff-liab-spouse",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "The spouse has a State Bank of India (Miramar) vehicle loan of Rs 1,87,413; the candidate declares none",
+     "claim_id": "CLM-18-aff-bank-loan",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from companies and individuals (candidate)",
+     "value": "Unsecured loans Rs 7,98,37,843 as at 31 March 2021: Palmyra Realtors Pvt Ltd Rs 7,01,66,343; Meridian Estate Pvt Ltd Rs 78,59,639; Vedas Realtors Pvt Ltd Rs 37,946; and Rs 17,73,915 from the spouse",
+     "claim_id": "CLM-18-aff-loans-self",
+     "page": 16,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from companies and individuals (spouse)",
+     "value": "Unsecured loans Rs 2,49,97,322: Palmyra Realtors Pvt Ltd Rs 1,08,12,826; Meridian Estates Pvt Ltd Rs 92,56,867; Vedas Realtors Pvt Ltd Rs 25,07,529; Devyang Realty Holdings Pvt Ltd Rs 11,20,100; and an individual Rs 13,00,000 (not named here)",
+     "claim_id": "CLM-18-aff-loans-spouse",
+     "page": 16,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "Candidate Rs 5,16,347; spouse Rs 1,07,60,000 (Annexure F); no government dues and nothing in dispute",
+     "claim_id": "CLM-18-aff-other-liab",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Candidate: advance to Biotech Agro Pvt Ltd Rs 2,44,000 and shares and funds Rs 1,24,85,305; spouse: shares in Karapur Agro Pvt Ltd (40,400 shares, Rs 48,52,000), Karapur Estates Pvt Ltd, Meridian Estates Pvt Ltd (5,700 shares, Rs 5,70,000), Sterling Resorts and a co-operative bank",
+     "claim_id": "CLM-18-aff-other-assets",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Spouse: personal loans and advances given Rs 28,77,515 (Annexure C), including to Biotech Agro Pvt Ltd, Macrotech Construction Pvt Ltd, Sumer Builders, Action Agro India Pvt Ltd and a relative who is a public representative; candidate: Rs 2,44,000 advance",
+     "claim_id": "CLM-18-aff-debtors",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-18-aff-contracts",
+     "page": 9,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 67731509,
+    "spouse_assets": 163662087,
+    "self_liab": 80354190,
+    "spouse_liab": 35944735,
+    "movable_self": 40355221,
+    "immovable_self": 27376288
+   },
+   "income": {
+    "self": {
+     "2016-17": 4203303,
+     "2017-18": 3320186,
+     "2018-19": 3088580,
+     "2019-20": 4374696,
+     "2020-21": 1113349
+    },
+    "spouse": {
+     "2016-17": 6642560,
+     "2017-18": 6704840,
+     "2018-19": 6286100,
+     "2019-20": 7041757,
+     "2020-21": 5478717
+    }
+   },
+   "notes": [
+    "Sworn in January 2022 at Panaji (BJP candidate); the filing is a scan, read from the page images.",
+    "The spouse is Vishwajit Rane, a public representative, and is named; the figures in Annexure E and the deponent-wise annexures are set out under each person (the spouse annexures carry the spouse name in their heading).",
+    "Annexure E is headed with the spouse name for the first block (the spouse loans) and the candidate name for the second block; both blocks are taken as printed.",
+    "The home address, telephone, e-mail, PAN, account numbers and vehicle registrations are omitted, as are the dependants (including a minor) and private individuals who lent or borrowed.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Palmyra Realtors Pvt Ltd": 70166343,
+     "Meridian Estate Pvt Ltd": 7859639,
+     "Vedas Realtors Pvt Ltd": 37946
+    },
+    "spouse": {
+     "Palmyra Realtors Pvt Ltd": 10812826,
+     "Meridian Estates Pvt Ltd": 9256867,
+     "Vedas Realtors Pvt Ltd": 2507529,
+     "Devyang Realty Holdings Pvt Ltd": 1120100,
+     "State Bank of India (vehicle loan)": 187413
+    }
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared: items 5 and 6 read \"not applicable\".",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 8) and Annexure E (page 16)",
+   "case_types": [],
+   "extra_entities": [
+    {
+     "name": "Palmyra Realtors Pvt Ltd",
+     "kind": "Private company: lender to the candidate (Rs 7.02 cr) and the spouse (Rs 1.08 cr)",
+     "who": "Self",
+     "key": "loans-self",
+     "val": "Rs 7,01,66,343",
+     "claim_id": "CLM-18-aff-loans-self",
+     "page": 16
+    },
+    {
+     "name": "Meridian Estate Pvt Ltd",
+     "kind": "Private company: lender to the candidate and the spouse; the spouse also holds 5,700 shares",
+     "who": "Self",
+     "key": "loans-self",
+     "val": "Rs 78,59,639",
+     "claim_id": "CLM-18-aff-loans-self",
+     "page": 16
+    },
+    {
+     "name": "Vedas Realtors Pvt Ltd",
+     "kind": "Private company: lender",
+     "who": "Self",
+     "key": "loans-self",
+     "val": "Rs 37,946",
+     "claim_id": "CLM-18-aff-loans-self",
+     "page": 16
+    },
+    {
+     "name": "Karapur Agro Pvt Ltd",
+     "kind": "Private company: spouse holds 40,400 shares (Rs 48,52,000)",
+     "who": "Spouse",
+     "key": "other-assets",
+     "val": "Rs 48,52,000",
+     "claim_id": "CLM-18-aff-other-assets",
+     "page": 13
+    },
+    {
+     "name": "Biotech Agro Pvt Ltd",
+     "kind": "Private company: advance given (Rs 2,44,000 by the candidate; Rs 1,25,000 by the spouse)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 2,44,000",
+     "claim_id": "CLM-18-aff-other-assets",
+     "page": 13
+    },
+    {
+     "name": "Devaa Fortune Villas Pvt Ltd",
+     "kind": "Private company: candidate holds shares or funds (Annexure B)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 22,88,771",
+     "claim_id": "CLM-18-aff-other-assets",
+     "page": 13
+    },
+    {
+     "name": "Bienvenue Beach Villa Hospitality Pvt Ltd",
+     "kind": "Private company: candidate holds shares or funds (Annexure B)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 37,41,414",
+     "claim_id": "CLM-18-aff-other-assets",
+     "page": 13
+    }
+   ],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Poriem on a Bharatiya Janata Party ticket in the 2022 election by 13,943 votes, succeeding Pratapsingh Rane (Wikipedia)",
+      "claim_id": "CLM-18-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-DRANE",
+       "SRC-WIKI-DRANE"
+      ],
+      "note": null
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [
+    {
+     "name": "Vishwajit Rane",
+     "relation": "Spouse",
+     "role": "Member of the Goa Legislative Assembly (Valpoi) and Cabinet Minister (Wikipedia; the affidavit names the spouse as Vishwajit Rane)",
+     "claim_id": "CLM-18-rel-spouse",
+     "sources": [
+      "SRC-WIKI-DRANE",
+      "SRC-ECI-AFF-DRANE"
+     ]
+    },
+    {
+     "name": "Pratapsingh Rane",
+     "relation": "Father-in-law",
+     "role": "Her predecessor as MLA for Poriem and a former Chief Minister (Wikipedia infobox)",
+     "claim_id": "CLM-18-rel-fil",
+     "sources": [
+      "SRC-WIKI-DRANE"
+     ]
+    }
+   ],
+   "education": {
+    "category": "Graduate Professional",
+    "detail": "MBBS, Goa Medical College and Hospitals, 1995",
+    "claim_id": "CLM-18-education",
+    "source": "SRC-ECI-AFF-DRANE",
+    "page": 9
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Deviya Vishwajit Rane",
+      "party": "BJP",
+      "votes": 17816,
+      "pct": 60.92,
+      "electors": 32985,
+      "claim_id": "CLM-18-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Vishwajit Rane",
+      "party": "AAAP",
+      "votes": 3873,
+      "pct": 13.24,
+      "electors": 32985,
+      "claim_id": "CLM-18-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Sameer Satarkar",
+      "party": "RVLTGONP",
+      "votes": 3513,
+      "pct": 12.01,
+      "electors": 32985,
+      "claim_id": "CLM-18-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Ganpat Gaonkar",
+      "party": "AITC",
+      "votes": 1500,
+      "pct": 5.13,
+      "electors": 32985,
+      "claim_id": "CLM-18-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Ranjit Jayasingrao Rane",
+      "party": "INC",
+      "votes": 1488,
+      "pct": 5.09,
+      "electors": 32985,
+      "claim_id": "CLM-18-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 542,
+      "pct": 1.85,
+      "electors": 32985,
+      "claim_id": "CLM-18-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Gurudas Gaonkar",
+      "party": "SHS",
+      "votes": 267,
+      "pct": 0.91,
+      "electors": 32985,
+      "claim_id": "CLM-18-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Jayeshwar Gawde",
+      "party": "JMBP",
+      "votes": 246,
+      "pct": 0.84,
+      "electors": 32985,
+      "claim_id": "CLM-18-cand-8"
+     }
+    ],
+    "margin": 13943,
+    "margin_claim": "CLM-18-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 32985
+   },
+   "own_questions": {
+    "total": 436,
+    "by_year": {
+     "2022": 85,
+     "2023": 37,
+     "2024": 146,
+     "2025": 67,
+     "2026": 101
+    },
+    "topics": {
+     "Other": 139,
+     "Education & skills": 49,
+     "Jobs & welfare": 42,
+     "Roads & transport": 40,
+     "Water & sanitation": 35,
+     "Power & energy": 33,
+     "Tourism, sports & culture": 25,
+     "Mining & environment": 22,
+     "Land & housing": 15,
+     "Agriculture & fisheries": 14,
+     "Health": 11,
+     "Law, police & courts": 11
+    },
+    "recent": [
+     {
+      "date": "2026-11-25",
+      "no": "089",
+      "title": "15 Mld Wtp At Morlem Colony"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "088",
+      "title": "Charawane And Anjunem Dam"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "087",
+      "title": "Rda Proposal In Poriem Constituency"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "086",
+      "title": "Substation At Honda"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "085",
+      "title": "Bsnl Towers In Poriem"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "010C",
+      "title": "Garbage Menace"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "010B",
+      "title": "Financial Assistance In The Form Of Grant-In-Aid To Bhajani/ Choir Groups/ Institutions"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "010A",
+      "title": "Requirement Of Public Buses In Poriem Constituency"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "092",
+      "title": "Drinking Water Works Undertaken In Poriem Constituency"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "091",
+      "title": "Water Supply To Mauxi, Dabem & Zarme Villages In Sattari Taluka"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "090",
+      "title": "Old And Damaged Water Pipelines In Poriem Constituency"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "089",
+      "title": "New Water Connections In Sattari Taluka"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "088",
+      "title": "Art Aqarium At Vp Keri, Poriem Sattari"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "087",
+      "title": "Meter Readers Of The Electricity Department"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "086",
+      "title": "11 Kv Sub-Station At Honda"
+     }
+    ],
+    "claim_id": "CLM-18-laq-tabled",
+    "source": "SRC-EAS-LAQ-18"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "Several private companies are named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Party history before 2022",
+     "Researched",
+     "Wikipedia gives only the BJP ticket; no earlier party membership was found in the sources checked. That is not proof there was none."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "The spouse (a Member of the Legislative Assembly and Cabinet Minister) and the father-in-law (her predecessor and a former Chief Minister) are named from Wikipedia and the affidavit."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names several private companies as lenders or holdings (Palmyra Realtors, Meridian Estates, Vedas Realtors, Karapur Agro, Karapur Estates, Biotech Agro, Devaa Fortune Villas, Bienvenue Beach Villa Hospitality, Devyang Realty Holdings). No director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing."
   }
  },
  "dept_questions": {
