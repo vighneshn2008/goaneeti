@@ -1748,7 +1748,7 @@
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "ba49b94c4e697a88f976b7ad6be1368b034d1d67a0d5920bc7e8f39939f35e68",
+   "content_hash": "b1371f63466e773a8c2bd6dc0d0e60538bb0ed8a6534e2f776fbfed5e18793ed",
    "archive": "archive/eassembly/laq_owner_245.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=245, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=245",
@@ -1796,12 +1796,44 @@
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "7d552116c7ba976f31d2922535a1fdeaa5ac7500c62e113ef494bce5192c1ed8",
+   "content_hash": "3f24b8e429a81667d9a761aac2fbad524f5561efb1fd745abac9d68606f717b6",
    "archive": "archive/eassembly/laq_owner_255.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=255, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=255",
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-MIS": {
+   "title": "ZaubaCorp company page: Marine Integrated Services Private Limited (and name searches for the other declared firms)",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/MARINE-INTEGRATED-SERVICES-PRIVATE-LIMITED-U50102GA2015PTC007639",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T08:57:51Z",
+   "published": null,
+   "content_hash": "f6d0c58b60516ba39a2b1bccf76b5b1d43b2ad1221d4fb3a3dd1346bebcd8832",
+   "archive": "archive/corp/zauba_marine_integrated.txt",
+   "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved, email and address omitted",
+   "locator": "Company information; directors table; search results",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a name match is not proof of identity and the official MCA portal was not used.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-VC": {
+   "title": "ZaubaCorp public name searches for firms declared by the Valpoi and Calangute MLAs",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/companysearchresults/BIENVENUE-BEACH-VILLA-HOSPITALITY",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T08:59:01Z",
+   "published": null,
+   "content_hash": "f2337bd116a0ba46a1ccf53b56e3c947959daafbb3333ced1aa7c283eea41f7f",
+   "archive": "archive/corp/zauba_valpoi_calangute.txt",
+   "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
+   "locator": "Search results and company pages",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a name match is not proof of identity, and the official MCA portal was not used.",
+   "reuse": "Cite with link",
    "verified_on": "2026-12-22"
   }
  },
@@ -10048,6 +10080,70 @@
    "alternatives": null,
    "note": "Archive titles only; replies have not been read.",
    "claim_description": "Count of archive question records under OwnerId 255",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-32-corp-registry-mis",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC32",
+   "attribute_name": "Company-registry check: Marine Integrated Services Pvt. Ltd. (declared in the affidavit)",
+   "original_value": "A company of this name is listed (CIN U50102GA2015PTC007639, private, ROC Goa, incorporated 24 Apr 2015, active, paid-up capital Rs 5,00,000). Its listed directors are Venzy Viegas, Shaji Ummer and Joselan Savio Pereira; the first matches the MLA by name only.",
+   "sources": [
+    "SRC-ZAUBA-MIS"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Matched on company name, state and director name; identity is not confirmed by a document. His declared shareholding (Rs 3,75,000) is below the paid-up capital shown.",
+   "claim_description": "Result of a public company-data lookup",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-32-corp-registry-other",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC32",
+   "attribute_name": "Company-registry check: MIS Trading Ltd, Marine Equipment Co, Mac Hotels (declared in the affidavit)",
+   "original_value": "MIS Trading Ltd and Marine Equipment Co: no clear name match in the search results. Mac Hotels Limited (CIN L55101GA1990PLC001100, public, Goa, active) exists; its listed directors do not include the MLA, consistent with a share investment.",
+   "sources": [
+    "SRC-ZAUBA-MIS"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "A name search is not proof that a firm does or does not exist; the firm may be unregistered or spelled differently.",
+   "claim_description": "Result of a public company-data lookup",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-corp-registry",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Company-registry check: firms declared in the affidavit",
+   "original_value": "Bienvenue Beach Villa Hospitality, Devaa Fortune Villas and Devyang Realty Holdings each have one registry entry, all registered in Maharashtra; the Bienvenue entry lists Deviya Vishwajit Rane (a public representative) and one other person as directors (directors of the other two were not read). Karapur Agro, Karapur Estates, Meridian Estates, Palmyra Realtors and Vedas Realtors: no record found.",
+   "sources": [
+    "SRC-ZAUBA-VC"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Matched by name only; no record found does not mean the firm does not exist. Being named as a director is not a finding about anyone.",
+   "claim_description": "Result of a public company-data lookup",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-corp-registry",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Company-registry check: firms named in the affidavit",
+   "original_value": "Elite Builders: the only exact-name entry is a Bangalore-registered private company, not in Goa. De Baga Deck Comforts and Dream Space Builders: no record found.",
+   "sources": [
+    "SRC-ZAUBA-VC"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "These are named only in an annexure as claims or interests. No record found does not mean the firm does not exist or is unrelated.",
+   "claim_description": "Result of a public company-data lookup",
    "origin": "researcher_pipeline"
   }
  ]

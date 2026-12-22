@@ -3065,7 +3065,7 @@ window.GN_DATA = {
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "ba49b94c4e697a88f976b7ad6be1368b034d1d67a0d5920bc7e8f39939f35e68",
+   "content_hash": "b1371f63466e773a8c2bd6dc0d0e60538bb0ed8a6534e2f776fbfed5e18793ed",
    "archive": "archive/eassembly/laq_owner_245.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=245, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=245",
@@ -3113,12 +3113,44 @@ window.GN_DATA = {
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "7d552116c7ba976f31d2922535a1fdeaa5ac7500c62e113ef494bce5192c1ed8",
+   "content_hash": "3f24b8e429a81667d9a761aac2fbad524f5561efb1fd745abac9d68606f717b6",
    "archive": "archive/eassembly/laq_owner_255.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=255, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=255",
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-MIS": {
+   "title": "ZaubaCorp company page: Marine Integrated Services Private Limited (and name searches for the other declared firms)",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/MARINE-INTEGRATED-SERVICES-PRIVATE-LIMITED-U50102GA2015PTC007639",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T08:57:51Z",
+   "published": null,
+   "content_hash": "f6d0c58b60516ba39a2b1bccf76b5b1d43b2ad1221d4fb3a3dd1346bebcd8832",
+   "archive": "archive/corp/zauba_marine_integrated.txt",
+   "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved, email and address omitted",
+   "locator": "Company information; directors table; search results",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a name match is not proof of identity and the official MCA portal was not used.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-VC": {
+   "title": "ZaubaCorp public name searches for firms declared by the Valpoi and Calangute MLAs",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/companysearchresults/BIENVENUE-BEACH-VILLA-HOSPITALITY",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T08:59:01Z",
+   "published": null,
+   "content_hash": "f2337bd116a0ba46a1ccf53b56e3c947959daafbb3333ced1aa7c283eea41f7f",
+   "archive": "archive/corp/zauba_valpoi_calangute.txt",
+   "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
+   "locator": "Search results and company pages",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a name match is not proof of identity, and the official MCA portal was not used.",
+   "reuse": "Cite with link",
    "verified_on": "2026-12-22"
   }
  },
@@ -16129,14 +16161,29 @@ window.GN_DATA = {
     "source": "SRC-ECI-DR-XLSX",
     "electors": 31958
    },
-   "registry_note": "Company-registry (ZaubaCorp) searches for the companies named in the affidavit were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Use the search links below to check by hand.",
+   "registry_note": "Company-registry check: ZaubaCorp public pages (opened in the browser pane) were searched by name; the official MCA portal was not used. Results are name matches only. Firms not listed in the check above have not been searched; use the links to search by hand.",
    "education": {
     "category": "Graduate",
     "detail": "B.Com. From Goa University, Year-1992 & PGDM From T.A. PAI Manipal Institute, Year-1994",
     "claim_id": "CLM-19-education",
     "source": "SRC-MN-2022-177",
     "page": null
-   }
+   },
+   "registry": [
+    {
+     "entity": "Bienvenue Beach Villa Hospitality; Devaa Fortune Villas; Devyang Realty Holdings",
+     "result": "Each listed once (Maharashtra); Bienvenue names Deviya Vishwajit Rane among its directors",
+     "claim_id": "CLM-19-corp-registry",
+     "source": "SRC-ZAUBA-VC"
+    },
+    {
+     "entity": "Karapur Agro; Karapur Estates; Meridian Estates; Palmyra Realtors; Vedas Realtors",
+     "result": "No record found in name searches",
+     "claim_id": "CLM-19-corp-registry",
+     "source": "SRC-ZAUBA-VC"
+    }
+   ],
+   "completeness": []
   },
   "8": {
    "ac": 8,
@@ -16537,7 +16584,7 @@ window.GN_DATA = {
     "source": "SRC-ECI-DR-XLSX",
     "electors": 25632
    },
-   "registry_note": "Company-registry (ZaubaCorp) searches were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Names above come only from the affidavit; nothing about them is implied.",
+   "registry_note": "Company-registry check: ZaubaCorp public pages (opened in the browser pane) were searched by name; the official MCA portal was not used. Results are name matches only. Firms not listed in the check above have not been searched; use the links to search by hand.",
    "own_questions": {
     "total": 206,
     "by_year": {
@@ -16673,14 +16720,14 @@ window.GN_DATA = {
      "No project has been documented with a source and a place."
     ],
     [
-     "Company registry check",
-     "Not yet researched",
-     "ZaubaCorp refused automated access; the MCA portal is not used."
-    ],
-    [
      "Earlier affidavits (2017, 2012)",
      "Not yet researched",
      "ADR links only the 2022 profile; earlier ones have not been found."
+    ],
+    [
+     "Company registry check",
+     "Researched",
+     "ZaubaCorp name searches; MCA portal not used."
     ]
    ],
    "education": {
@@ -16689,7 +16736,15 @@ window.GN_DATA = {
     "claim_id": "CLM-08-education",
     "source": "SRC-MN-2022-61",
     "page": null
-   }
+   },
+   "registry": [
+    {
+     "entity": "Elite Builders; De Baga Deck Comforts; Dream Space Builders",
+     "result": "Elite Builders: only a Bangalore entry; the other two: no record found",
+     "claim_id": "CLM-08-corp-registry",
+     "source": "SRC-ZAUBA-VC"
+    }
+   ]
   },
   "10": {
    "ac": 10,
@@ -17015,25 +17070,7 @@ window.GN_DATA = {
      "2022": 121,
      "2023": 283,
      "2024": 305,
-     "2025": 32,
-     "256": 9,
-     "257": 11,
-     "258": 13,
-     "259": 18,
-     "260": 17,
-     "261": 16,
-     "262": 14,
-     "263": 16,
-     "264": 13,
-     "265": 12,
-     "266": 13,
-     "267": 16,
-     "268": 14,
-     "269": 16,
-     "270": 15,
-     "271": 18,
-     "272": 18,
-     "273": 10
+     "2025": 291
     },
     "topics": {
      "Other": 436,
@@ -17051,79 +17088,79 @@ window.GN_DATA = {
     },
     "recent": [
      {
-      "date": "273",
+      "date": "2025-07-15",
+      "no": "171",
+      "title": "Temple Idols"
+     },
+     {
+      "date": "2025-07-15",
       "no": "043",
       "title": "Home Stays And B & B In Crz Areas"
      },
      {
-      "date": "273",
+      "date": "2025-07-15",
       "no": "041",
       "title": "Property Leased For Projects"
      },
      {
-      "date": "273",
+      "date": "2025-07-15",
       "no": "040",
       "title": "Original Entry In Survey Numbers 147/12 & 147/7 Of Village Moira In Bardez"
      },
      {
-      "date": "273",
-      "no": "040",
-      "title": "List Of Various Lawyers/ Law Firms Appointed To Defend The Interests Of Departments / State Of Goa"
-     },
-     {
-      "date": "273",
+      "date": "2025-07-15",
       "no": "039",
       "title": "Land Survey Allocation Ordered Within One Month"
      },
      {
-      "date": "273",
+      "date": "2025-07-15",
       "no": "038",
       "title": "Permission/Noc Under Crz Regulations"
      },
      {
-      "date": "273",
+      "date": "2025-07-15",
       "no": "037",
       "title": "Sanad Issued For All Properties"
      },
      {
-      "date": "273",
+      "date": "2025-07-15",
       "no": "036",
       "title": "Meeting Of The Delegates Of All Communidades Held"
      },
      {
-      "date": "273",
+      "date": "2025-07-15",
       "no": "035",
       "title": "Code Of Communidades"
      },
      {
-      "date": "273",
+      "date": "2025-07-15",
       "no": "004A",
       "title": "Construction Of Hard Wall In Survey No.99/2 Of Bambolm Village"
      },
      {
-      "date": "272",
+      "date": "2025-07-14",
+      "no": "002B",
+      "title": "Organ Donation"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "002A",
+      "title": "Digitization Of Records – Central Government Funding"
+     },
+     {
+      "date": "2025-07-13",
       "no": "046",
       "title": "Mamta Scheme"
      },
      {
-      "date": "272",
+      "date": "2025-07-13",
       "no": "045",
       "title": "Smart City Panaji"
      },
      {
-      "date": "272",
+      "date": "2025-07-13",
       "no": "044",
       "title": "Mapusa Municipal Council."
-     },
-     {
-      "date": "272",
-      "no": "043",
-      "title": "25 Liters Of Free Fuel To The Taxis On The Goa Taxi Driver App"
-     },
-     {
-      "date": "272",
-      "no": "042",
-      "title": "Goa Taxi App."
      }
     ],
     "claim_id": "CLM-10-laq-tabled",
@@ -17494,30 +17531,10 @@ window.GN_DATA = {
     "total": 1000,
     "by_year": {
      "2022": 229,
-     "2023": 152,
-     "213": 1,
-     "216": 11,
-     "217": 13,
-     "218": 17,
-     "219": 18,
-     "220": 16,
-     "221": 15,
-     "222": 15,
-     "223": 16,
-     "224": 18,
-     "225": 16,
-     "226": 17,
-     "227": 17,
-     "228": 20,
-     "229": 20,
-     "231": 15,
-     "232": 16,
-     "233": 18,
-     "234": 16,
-     "235": 16,
-     "236": 16,
-     "237": 16,
-     "238": 18,
+     "2023": 382,
+     "2024": 130,
+     "236": 1,
+     "238": 1,
      "239": 16,
      "240": 17,
      "241": 13,
@@ -17531,7 +17548,7 @@ window.GN_DATA = {
      "249": 15,
      "250": 14,
      "251": 15,
-     "252": 17,
+     "252": 16,
      "253": 16,
      "255": 15,
      "256": 11
@@ -17662,15 +17679,29 @@ window.GN_DATA = {
      "None documented yet."
     ],
     [
-     "Company registry check",
-     "Not yet researched",
-     "The registry lookup needs a CAPTCHA, which is not solved automatically."
-    ],
-    [
      "Earlier affidavits (2017, 2012)",
      "Not yet researched",
      "ADR links only the 2022 profile; earlier ones were not found."
+    ],
+    [
+     "Company registry check",
+     "Researched",
+     "ZaubaCorp pages opened in the browser pane; MCA portal not used."
     ]
+   ],
+   "registry": [
+    {
+     "entity": "Marine Integrated Services Pvt. Ltd.",
+     "result": "Listed: active private company, ROC Goa; he is named among its directors",
+     "claim_id": "CLM-32-corp-registry-mis",
+     "source": "SRC-ZAUBA-MIS"
+    },
+    {
+     "entity": "MIS Trading Ltd; Marine Equipment Co; Mac Hotels",
+     "result": "First two: no clear match. Mac Hotels Limited exists (listed public company); he is not among its directors",
+     "claim_id": "CLM-32-corp-registry-other",
+     "source": "SRC-ZAUBA-MIS"
+    }
    ]
   }
  },
