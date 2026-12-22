@@ -334,6 +334,31 @@
   const SECT_RANK = { "Real estate": 1, "Healthcare services": 2, "Construction & equipment": 3 };
   const SECT_TOPICS = { "Real estate": ["Land & housing"], "Healthcare services": ["Health"], "Construction & equipment": ["Roads & transport", "Water & sanitation"] };
   const SECT_ICON = { "Real estate": "build", "Healthcare services": "shield", "Construction & equipment": "build" };
+  const SECT_COL = { "Real estate": "#F28C28", "Healthcare services": "#B4533A", "Construction & equipment": "#C98A1B", "Public-sector appointment": "#164B3B" };
+  function netGraph(c) {
+    const k = c.corporate; if (!k) return "";
+    const L = [], R = [];
+    k.entries.forEach((e) => ((/spouse/i.test(e.who) ? R : L).push({ t: e.name, s: e.sector, kind: e.kind, c: e.claim_id, src: [k.source] })));
+    (k.appointments || []).forEach((p) => L.unshift({ t: p.post, s: p.sector, kind: "Appointment", c: p.claim_id, src: p.sources, sq: 1 }));
+    const rows = Math.max(L.length, R.length, 2), H = 70 + rows * 46, W = 900, cx = W / 2, cy = H / 2;
+    const clip = (s, n) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
+    const node = (n, i, cnt, side) => {
+      const y = 50 + (H - 100) * (cnt === 1 ? 0.5 : i / (cnt - 1)), x = side < 0 ? 40 : W - 40, col = SECT_COL[n.s] || "#747D82", hl = SECT_COL[n.s] ? 2.6 : 1.4;
+      const ex = side < 0 ? 270 : W - 270, tx = side < 0 ? x + 14 : x - 14, an = side < 0 ? "start" : "end", mx = (cx + ex) / 2;
+      return `<path d="M${cx - side * -0 + (side < 0 ? -62 : 62)} ${cy} C ${mx} ${cy}, ${mx} ${y}, ${side < 0 ? ex + 0 : ex} ${y}" fill="none" stroke="${col}" stroke-width="${hl}" ${side > 0 ? 'stroke-dasharray="5 4"' : ""} opacity=".75"/>
+        <line x1="${ex}" y1="${y}" x2="${x}" y2="${y}" stroke="${col}" stroke-width="${hl}" ${side > 0 ? 'stroke-dasharray="5 4"' : ""} opacity=".75"/>
+        <g class="gn" data-c="${esc(n.c)}" style="cursor:pointer">${n.sq ? `<rect x="${x - 7}" y="${y - 7}" width="14" height="14" fill="${col}"/>` : `<circle cx="${x}" cy="${y}" r="7" fill="${col}"/>`}
+        <text x="${tx + (side < 0 ? 0 : 0)}" y="${y - 6}" text-anchor="${an}" font-size="12.5" font-weight="600" fill="#10283A">${esc(clip(n.t, 34))}</text>
+        <text x="${tx}" y="${y + 9}" text-anchor="${an}" font-size="11" fill="#5b6870">${esc(clip(n.kind + (n.s ? " · " + n.s : ""), 44))}</text></g>`;
+    };
+    const legend = Object.entries(SECT_COL).map(([s, col]) => `<span><i style="background:${col}"></i>${esc(s)}</span>`).join("") + `<span><i style="background:#747D82"></i>Other</span><span>Solid line = declared by the candidate · dashed = declared for the spouse</span>`;
+    return `<div class="netg"><h3 style="margin:0 0 4px">Network of declared interests</h3><p class="sub" style="margin:0 0 8px">Every line is something the candidate's own 2022 affidavit declares. No link between firms, and no director or partner outside the affidavit, is inferred.${(k.registry || []).length ? " Registry searches found no further links." : ""}</p>
+      <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Network of declared interests for ${esc(c.mla)}" style="width:100%;height:auto;max-height:640px">
+      ${L.map((n, i) => node(n, i, L.length, -1)).join("")}${R.map((n, i) => node(n, i, R.length, 1)).join("")}
+      <circle cx="${cx}" cy="${cy}" r="62" fill="#10283A"/>${(() => { const w = strip(c.mla).split(" "), l2 = w.pop(), l1 = w.join(" "); return `<text x="${cx}" y="${cy - 10}" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">${esc(l1)}</text><text x="${cx}" y="${cy + 5}" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">${esc(l2)}</text><text x="${cx}" y="${cy + 22}" text-anchor="middle" fill="#cfd6db" font-size="10.5">MLA, ${esc(c.name)}</text>`; })()}
+      <text x="40" y="22" font-size="11" fill="#747D82" font-weight="700">CANDIDATE</text><text x="${W - 40}" y="22" text-anchor="end" font-size="11" fill="#747D82" font-weight="700">SPOUSE</text></svg>
+      <div class="netleg">${legend}</div></div>`;
+  }
   function corpBlock(c) {
     const k = c && c.corporate; if (!k) return "";
     const ac = c.ac_no, tp = ((GM.stats || {}).topics || {})[ac] || {}, lgT = LEG[ac] ? LEG[ac].total : 0;
@@ -345,7 +370,7 @@
     const tiles = [tile("navy", "brief", "Business interests declared", `<p class="mult">${k.entries.length}</p>`, "Firms, companies, societies and shareholdings listed in the 2022 affidavit.", cb("", "ECI affidavit", [k.source])),
       tile("white", "shield", "Government contracts declared", `<p class="mult dk">None</p>`, "The affidavit states Nil / Not applicable for contracts with the Government or public companies.", cb(k.contracts.claim_id, "Government contracts", [k.source]))];
     if ((k.appointments || []).length) tiles.push(tile("cream", "flag", "Public-sector post", `<p class="big2" style="font-size:26px">Chairman</p><p class="tn">${esc(k.appointments[0].post.replace("Chairman, ", ""))}</p>`, k.appointments[0].note, cb(k.appointments[0].claim_id, "Public-sector appointment", k.appointments[0].sources)));
-    return `<div class="tiles" style="margin-bottom:18px">${tiles.join("")}</div>
+    return `<div class="tiles" style="margin-bottom:18px">${tiles.join("")}</div>${netGraph(c)}
       ${flagged.length ? `<h3 style="margin:8px 0 8px">⚑ Sectors worth a closer look</h3><p class="sub" style="margin-bottom:10px">Declared interests in sectors that also come up in public decisions, highlighted in this order: real estate, services, construction. A sector overlap is a fact to look at, not a finding.</p><div class="plist">${Object.keys(bySec).sort((x, y) => SECT_RANK[x] - SECT_RANK[y]).map((sec) => `<div class="hlgroup"><div class="hlhead"><b>${esc(sec)}</b> <span>${overlap(sec)}</span></div>${bySec[sec].map((e) => card(e, true)).join("")}</div>`).join("")}</div>` : ""}
       ${rest.length ? `<h3 style="margin:22px 0 8px">Other declared interests</h3><div class="plist">${rest.map((e) => card(e, false)).join("")}</div>` : ""}
       ${(k.registry || []).length ? `<h3 style="margin:22px 0 8px">Company-registry check</h3><div class="plist">${k.registry.map((r) => `<div class="proj"><b>${esc(r.entity)}</b>${cb(r.claim_id, r.entity + ": registry search", [r.source])}<br><small>${esc(r.result)}. Searched in ZaubaCorp's public company data; the official MCA portal needs a login or CAPTCHA and was not used.</small></div>`).join("")}</div>` : ""}`;
