@@ -336,6 +336,35 @@ T[27] = [
    ["Congress ZP Candidate Valent Barbosa", "Cong decimated in Cortalim due to poor leadership", "Independent candidate Merciana Mendes E Vaz won Cortalim ZP by-polls", "Merciana Vas wins Cortalim ZP seat", "Former Cortalim ZP Member Mariano Rodrigues Joins Congress", "Kannadiga leader eyes Cortalim seat", "Congress challenges Sawant to reject Kannadiga votes"]),
 ]
 
+T[15] = [
+ ("issue", "Bainguinim waste plant", ("Reported open", "Headlines (Aug 2022 to Aug 2025): the MLA said he would not allow the Bainguinim waste plant to become reality; in Aug 2025 the government invited bids for it for the fourth time."),
+   ["Won't allow Bainguinim waste plant to become reality", "For fourth time, Goa govt invites bids for Bainguinim waste plant"]),
+ ("issue", "Old Goa heritage: tourist facilities, illegal bungalow and a mall", ("Reported open", "Headlines (Jul 2022 to Mar 2025): the MLA sought better tourist facilities at Old Goa and Divar, an official said an illegal bungalow at Old Goa would be demolished within six months (Sep 2023), and the MLA said no mall would be allowed at Old Goa."),
+   ["seeks better tourist facilities at Old Goa", "Old Goa illegal bungalow demolition in six months", "No Mall to Be Allowed at Old Goa"]),
+ ("issue", "Krishi Setu bridge and idle farmland", ("Reported open", "Headlines (Mar 2025): the sarpanch said farmers were not using the Krishi Setu bridge despite the government investment, and a report asked what its purpose was while fields lay fallow."),
+   ["Farmers Not Using Krishi Setu Bridge", "Krishi Setu Bridge Under Scrutiny"]),
+ ("issue", "Cumbarjua canal: barges, ferry and safety", ("Reported open", "Headlines (2023 to May 2026): speed curbs on barges in the canal, a youth reported missing in the canal, a ferry breakdown that averted a major mishap, and daylight navigation under a bridge."),
+   ["CoP imposes speed curbs on barges in Cumbarjua canal", "Missing youth yet to be found in Cumbarjua canal", "Ferry Breakdown Averts Major Mishap in Cumbarjua", "DAYLIGHT NAVIGATION THROUGH CUMBARJUA CANAL"]),
+ ("issue", "Cumbarjua-St Estevam bridge and illegal fishing", ("Reported", "Headlines: the NGT disposed of a plea seeking revocation of the NOC for the Cumbarjua-St Estevam bridge (Mar 2023); the MLA asked for a halt to illegal fishing in Cumbarjua (Jul 2022)."),
+   ["Cumbarjua-St Estevam bridge: NGT disposes plea", "Put halt to illegal fishing in Cumbarjua"]),
+ ("issue", "Naroa Aarti Ghat and the crematorium", ("Reported resolved", "Headlines (Feb 2026): the MLA and Naroa locals opposed encroachment of a crematorium for the Aarti Ghat project; the MLA then said the project was scrapped."),
+   ["Naroa Locals Oppose Encroachment Of Crematorium", "Naroa Ghat Aarti project scrapped"]),
+ ("work", "Road Over Bridge on the Old Goa-Cumbarjua road", ("Reported announced", "Headline (Sep 2024): a Rs 38.25 crore Road Over Bridge was announced to come up along the Old Goa-Cumbarjua road. No completion is reported in the sources checked."),
+   ["Road Over Bridge to come up along Old Goa-Cumbarjua Road"]),
+ ("work", "Sangodd festival support", ("Reported", "Headlines (2022 to 2025): the MLA asked for more government funds to scale up the Sangodd festival; the canal was closed to navigation for the Sangod Utsav and a minister attended in 2025."),
+   ["Traditional, modern floats dot Cumbarjua canal at Sangodd", "Need more govt funds to scale up Cumbarjua Sangodd festival", "Navigation Ban on Cumbarjua Canal for Sangod Ustav", "Transport Minister Mauvin Godinho Attends Sangodotsav", "Centuries-Old Sangod Utsav Lights Up Cumbarjua Canal"]),
+ ("work", "Sports ground, school events and a planetarium", ("Reported", "Headlines (2026): the MLA backed a new sports ground, the Chief Minister launched a mobile digital planetarium in Cumbarjua (Apr 2026) and the MLA posted about a school's annual gathering."),
+   ["Backs New Cumborjua Sports Ground", "mobile digital planetarium in Cumbarjua", "Annual Gathering and Prize Distribution Ceremony"]),
+ ("work", "Roles and public statements", ("Reported", "Headlines: nominated chairman of the Town and Country Planning board's TDR committee (Aug 2022); statements on the Mhadei case, the Sunburn festival and government jobs."),
+   ["Cumbarjua MLA nominated as chairman of TCP board", "MLA confident of Goa winning Mhadei case", "welcomes controversial Sunburn festival", "Not everyone can get a government job"]),
+ ("critic", "Switch from Congress to BJP", ("Reported", "Headlines (2022 to 2025): the Congress state chief said the MLA had been invited for a pooja at the BJP office (Apr 2022); he denied a split in the Congress (Jul 2022); the Congress targeted him in a campaign (Mar 2023) and its Cumbarjua block held meetings in 2025."),
+   ["Faldessai was invited for pooja at BJP office", "Rajesh Faldessai denies split in Congress", "Cong targets MLA at Cumbarjua", "Cumbarjua Mahila Block Congress Holds Block Meeting"]),
+ ("critic", "Road-rage complaint against the MLA's son", ("Complaint withdrawn", "Headlines (Sep 2026): a senior citizen complained of a road-rage attack and being chased by the MLA's son at Curchorem; the Chief Minister said the government would probe; the son apologised at the police station and the complaint was withdrawn. The affidavit declares one pending mining-related criminal case against the MLA himself, which is a separate matter."),
+   ["Complaint lodged against MLA", "Senior Citizen Alleges Road-Rage Attack", "Road rage case involving BJP MLA", "Road Rage Complaint Filed Against MLA", "apologises in Curchorem road rage case", "apologises following Curchorem road rage complaint", "son apologizes to senior citizen"]),
+ ("critic", "The 2027 contest for the seat", ("Reported", "Headlines (Aug to Oct 2026): a Cumbarjua 2027 election page and a political tussle between Sudin Dhavalikar and the MLA over the Cumbarjua seat."),
+   ["Political tussle erupts between Sudin, Rajesh over Cumbarjua seat", "Cumbarjua Assembly Election 2027"]),
+]
+
 SPLIT = {
  (32, "Works, clinics and announcements reported"): [
   ("Public clinic, cataract scheme and health units", ["AAP MLA unveils public clinic at Benaulim", "Free Cataract Operation scheme", "launches special healthcare scheme for Centenarians", "Inaugurates New Healthcare Unit at Fatrade"]),

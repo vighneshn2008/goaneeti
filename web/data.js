@@ -3296,6 +3296,70 @@ window.GN_DATA = {
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-FALDESSAI": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Cumbarjua, 2022 (portal id 2827; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T10:09:05Z",
+   "published": "2022-01-27",
+   "content_hash": "4a79aa839f9b3060476c32b2a71794a57911cc12afce1bffc8675bd028784ed3",
+   "archive": "archive/eci_affidavits/faldessai_2022_a2827.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-FALDESSAI": {
+   "title": "Rajesh Faldessai (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rajesh_Faldessai",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T10:09:44Z",
+   "published": null,
+   "content_hash": "40be3ffbc58087dfd2dbb3b23bef7dca2d936b00cf56563eceb5a2b63541d1c2",
+   "archive": "archive/corp/wiki_faldessai.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and article text",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-15": {
+   "title": "eAssembly archive search: questions tabled by Rajesh Faldessai, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "da31b5de5bbd19d932e8f5e572ce89e6361f3ca054cd4831cc4327d755d517ed",
+   "archive": "archive/eassembly/laq_owner_248.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=248, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=248",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-FALDESSAI": {
+   "title": "ZaubaCorp company pages: Faldessai Mines and Minerals International Private Limited; Aparanta Minerals Private Limited",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/FALDESSAI-MINES-AND-MINERALS-INTERNATIONAL-PRIVATE-LIMITED-U14200GA2012PTC006875",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T10:10:52Z",
+   "published": null,
+   "content_hash": "49f1ad2797419953b1d287951c15f9c5f30777675ebaedbd4961f8c69dbcf9e6",
+   "archive": "archive/corp/zauba_cumbarjua.txt",
+   "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved, e-mail and address omitted",
+   "locator": "Company information; directors table; other directorships",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a name match is not proof of identity and the official MCA portal was not used.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -20231,6 +20295,608 @@ window.GN_DATA = {
     ]
    ],
    "registry_note": "Company-registry check: no private company or firm is named in the affidavit (the declared interests are shares of a co-operative credit society and of a Comunidade, and his own fish-trading and bus business). Co-operative societies are not MCA companies. No director search was run on his name in this pass."
+  },
+  "15": {
+   "ac": 15,
+   "candidate": "Rajesh Faldessai",
+   "source": "SRC-ECI-AFF-FALDESSAI",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "1 pending case: crime no. 37/2012 (case 156/S/2016/A); IPC 408, 425, 467, 471, 420, 201 read with 120B; described as mining related; charges not framed",
+     "claim_id": "CLM-15-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-15-aff-cases-convicted",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession (self; spouse)",
+     "value": "Director in 2 companies (both); source of income: salary from the company and business",
+     "claim_id": "CLM-15-aff-profession",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax returns (candidate)",
+     "value": "AY 2021-22 Rs 12,60,637; AY 2020-21 Rs 24,33,270; AY 2019-20 Rs 10,48,150; AY 2018-19 Rs 10,70,050; AY 2017-18 no return filed (Rs 15,911 paid as income tax)",
+     "claim_id": "CLM-15-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax returns (spouse)",
+     "value": "AY 2021-22 Rs 12,60,637; AY 2020-21 Rs 4,99,690; AY 2019-20 Rs 10,08,150; AY 2018-19 Rs 10,70,050; AY 2017-18 no return filed (Rs 15,911 paid)",
+     "claim_id": "CLM-15-aff-income-spouse",
+     "page": 2,
+     "who": "Spouse"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets, gross total (candidate)",
+     "value": "Rs 3,08,20,449 (includes gold 2,691.4 g valued Rs 1,23,13,155 and silver 5.2 kg Rs 3,33,840; unlisted shares; six cars and two goods carriers)",
+     "claim_id": "CLM-15-aff-movable-self",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets, gross total (spouse)",
+     "value": "Rs 34,64,036 (includes gold 675.8 g valued Rs 30,91,785)",
+     "claim_id": "CLM-15-aff-movable-spouse",
+     "page": 9,
+     "who": "Spouse"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets, current market value (candidate)",
+     "value": "Rs 1,40,00,000: inherited agricultural land of 3.61 acres at Cavorem, Quepem (about Rs 90 lakh) and a house there (about Rs 50 lakh)",
+     "claim_id": "CLM-15-aff-immovable-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets, current market value (spouse)",
+     "value": "Rs 90,00,000: a flat in Panaji bought 14/05/2011 for Rs 41,60,000",
+     "claim_id": "CLM-15-aff-immovable-spouse",
+     "page": 12,
+     "who": "Spouse"
+    },
+    {
+     "key": "liab-self",
+     "label": "Grand total of liabilities (candidate)",
+     "value": "Rs 2,84,72,101 (bank loans plus unsecured loans from two companies)",
+     "claim_id": "CLM-15-aff-liab-self",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Grand total of liabilities (spouse)",
+     "value": "Rs 1,04,910",
+     "claim_id": "CLM-15-aff-liab-spouse",
+     "page": 13,
+     "who": "Spouse"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans (candidate)",
+     "value": "Bank of Maharashtra: vehicle loans Rs 39,727 and Rs 14,15,511 and a housing loan Rs 35,01,802. Federal Bank: business loan Rs 81,20,184. HDFC Bank: three vehicle loans taken in 2021 (Rs 64,18,242; Rs 14,62,781; Rs 14,47,048)",
+     "claim_id": "CLM-15-aff-bank-loan",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Unsecured loans (candidate)",
+     "value": "From two private companies: Aparanta Minerals Private Limited Rs 8,43,688 and Faldessai Mines and Minerals International Private Limited Rs 52,23,118 (both unsecured)",
+     "claim_id": "CLM-15-aff-loans-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Unsecured loans (spouse)",
+     "value": "From the same two companies: Rs 63,910 and Rs 41,000 (unsecured)",
+     "claim_id": "CLM-15-aff-loans-spouse",
+     "page": 12,
+     "who": "Spouse"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liability (candidate)",
+     "value": "Not applicable",
+     "claim_id": "CLM-15-aff-other-liab",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Investments in companies and funds (candidate; spouse)",
+     "value": "Candidate: 500 shares of Aparanta Minerals Private Limited (cost Rs 50,000); 16,392 shares of Faldessai Mines and Minerals International Private Limited (book value Rs 16,39,200); mutual funds Rs 29,999. Spouse: 500 shares of each of the two companies (Rs 50,000 each)",
+     "claim_id": "CLM-15-aff-other-assets",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Loans or advances given to others (debtors)",
+     "value": "None declared",
+     "claim_id": "CLM-15-aff-debtors",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Contracts with government or public companies",
+     "value": "None for the candidate, spouse, dependants, HUF, partnership firms or private companies",
+     "claim_id": "CLM-15-aff-contracts",
+     "page": 14,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 44820449,
+    "spouse_assets": 12464036,
+    "self_liab": 28472101,
+    "spouse_liab": 104910,
+    "movable_self": 30820449,
+    "immovable_self": 14000000
+   },
+   "income": {
+    "self": {
+     "AY 2017-18": 0,
+     "AY 2018-19": 1070050,
+     "AY 2019-20": 1048150,
+     "AY 2020-21": 2433270,
+     "AY 2021-22": 1260637
+    },
+    "spouse": {
+     "AY 2017-18": 0,
+     "AY 2018-19": 1070050,
+     "AY 2019-20": 1008150,
+     "AY 2020-21": 499690,
+     "AY 2021-22": 1260637
+    }
+   },
+   "notes": [
+    "Declared assets are as at 31 March 2021 and are the candidate's own statement; they are not checked against any registry.",
+    "Loans taken in May, July and September 2021 are listed under 'details as on 31 March 2021' in the affidavit; the figures are reproduced as printed.",
+    "Both the candidate and his spouse declare being directors in two companies. The spouse is not named here because she is not a public representative.",
+    "The affidavit gives the party as Indian National Congress; he later joined the BJP (see the party history)."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Aparanta Minerals Private Limited": 843688,
+     "Faldessai Mines and Minerals International Private Limited": 5223118
+    },
+    "spouse": {
+     "Aparanta Minerals Private Limited": 63910,
+     "Faldessai Mines and Minerals International Private Limited": 41000
+    }
+   },
+   "shares": {
+    "Aparanta Minerals Private Limited": 50000,
+    "Faldessai Mines and Minerals International Private Limited": 1639200
+   },
+   "cases_count": 1,
+   "cases_text": "One pending case is declared (item 5, page 3): crime no. 37/2012, case no. 156/S/2016/A, under IPC sections 408, 425, 467, 471, 420 and 201 read with 120B; described as mining related; charges not framed. No conviction (item 6).",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (p. 12-13)",
+   "case_types": [
+    "Mining-related case: breach of trust, mischief, forgery, cheating, destroying evidence and criminal conspiracy sections; charges not framed"
+   ],
+   "extra_entities": [
+    {
+     "name": "Aparanta Minerals Private Limited",
+     "kind": "Shares (Rs 50,000) and an unsecured loan of Rs 8,43,688 from the company",
+     "who": "Candidate",
+     "key": "other-assets",
+     "val": "Rs 50,000",
+     "claim_id": "CLM-15-aff-other-assets",
+     "page": 6
+    },
+    {
+     "name": "Faldessai Mines and Minerals International Private Limited",
+     "kind": "Shares (book value Rs 16,39,200) and an unsecured loan of Rs 52,23,118 from the company",
+     "who": "Candidate",
+     "key": "other-assets",
+     "val": "Rs 16,39,200",
+     "claim_id": "CLM-15-aff-other-assets",
+     "page": 6
+    }
+   ],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2022-03-10",
+      "party": "INC",
+      "event": "Won Cumbarjua on an Indian National Congress ticket in the 2022 election (the affidavit names the Indian National Congress as the party that set him up)",
+      "claim_id": "CLM-15-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-FALDESSAI"
+      ],
+      "note": "The Wikipedia infobox lists the Congress as his party from 2021 to 2022."
+     },
+     {
+      "date": "2022-09",
+      "party": "BJP",
+      "event": "Joined the Bharatiya Janata Party in September 2022 (Wikipedia: 'soon after' the election)",
+      "claim_id": "CLM-15-party-bjp22",
+      "sources": [
+       "SRC-WIKI-FALDESSAI"
+      ],
+      "note": "Wikipedia only; the date is given as a month. Not yet checked against a news report."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "12th Pass",
+    "detail": "XII in Arts, 2014, Haryana Council of Open Schooling",
+    "claim_id": "CLM-15-education",
+    "source": "SRC-ECI-AFF-FALDESSAI",
+    "page": 14
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Rajesh Faldessai",
+      "party": "INC",
+      "votes": 6776,
+      "pct": 31.44,
+      "electors": 26601,
+      "claim_id": "CLM-15-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Janita Pandurang Madkaikar",
+      "party": "BJP",
+      "votes": 3949,
+      "pct": 18.32,
+      "electors": 26601,
+      "claim_id": "CLM-15-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Rohan Ranganath Harmalkar",
+      "party": "IND",
+      "votes": 3870,
+      "pct": 17.96,
+      "electors": 26601,
+      "claim_id": "CLM-15-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Samil Audumber Volvaiker",
+      "party": "AITC",
+      "votes": 3072,
+      "pct": 14.26,
+      "electors": 26601,
+      "claim_id": "CLM-15-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Chhagan Narayan Naik",
+      "party": "RVLTGONP",
+      "votes": 2442,
+      "pct": 11.33,
+      "electors": 26601,
+      "claim_id": "CLM-15-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Gorakhanath Suresh Kerkar",
+      "party": "AAAP",
+      "votes": 1022,
+      "pct": 4.74,
+      "electors": 26601,
+      "claim_id": "CLM-15-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 328,
+      "pct": 1.52,
+      "electors": 26601,
+      "claim_id": "CLM-15-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Maria Christina Varela",
+      "party": "GSB",
+      "votes": 91,
+      "pct": 0.42,
+      "electors": 26601,
+      "claim_id": "CLM-15-cand-8"
+     }
+    ],
+    "margin": 2827,
+    "margin_claim": "CLM-15-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 26601
+   },
+   "own_questions": {
+    "total": 88,
+    "by_year": {
+     "2022": 32,
+     "2023": 20,
+     "2024": 14,
+     "2025": 20,
+     "2026": 2
+    },
+    "topics": {
+     "Other": 32,
+     "Roads & transport": 12,
+     "Tourism, sports & culture": 9,
+     "Education & skills": 8,
+     "Water & sanitation": 6,
+     "Land & housing": 5,
+     "Jobs & welfare": 5,
+     "Health": 4,
+     "Power & energy": 3,
+     "Agriculture & fisheries": 2,
+     "Mining & environment": 2
+    },
+    "recent": [
+     {
+      "date": "2026-02-12",
+      "no": "020A",
+      "title": "Traffic Congestion On National Highway Nh 748 From Banastari Bridge To Old Goa"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "007A",
+      "title": "Number Of Computers And Allied Peripherals Supplied To Government And Aided Schools"
+     },
+     {
+      "date": "2025-12-26",
+      "no": "082",
+      "title": "Beautification Of Diwar Church And Surrounding Areas"
+     },
+     {
+      "date": "2025-12-26",
+      "no": "014B",
+      "title": "Beautification Of Diwar Church And Surrounding Areas"
+     },
+     {
+      "date": "2025-12-26",
+      "no": "014A",
+      "title": "Parking And Traffic Congestion Of Old Goa World Heritage Site"
+     },
+     {
+      "date": "2025-12-24",
+      "no": "074",
+      "title": "Grant-In-Aid(Gi) Funds For Cumbarjua Constituency"
+     },
+     {
+      "date": "2025-12-24",
+      "no": "073",
+      "title": "Upgradation Of Phc Cumbharjua, Phc Diwar To Community Health Center (Chc)"
+     },
+     {
+      "date": "2025-12-23",
+      "no": "015B",
+      "title": "Utilisation Of Funds Under Mla-Lad In Cumbharjua Constituency And Proposals Pending There Under"
+     },
+     {
+      "date": "2025-12-23",
+      "no": "015A",
+      "title": "Flooding In Akhada Village, St. Estevam And Construction Of Retaining Wall"
+     },
+     {
+      "date": "2025-12-22",
+      "no": "014C",
+      "title": "Issue Of Underground Cabling In Cumbarjua Constituency"
+     },
+     {
+      "date": "2025-12-22",
+      "no": "014B",
+      "title": "Ferry Services And Connectivity In Cumbharjua Constituency"
+     },
+     {
+      "date": "2025-12-18",
+      "no": "014A",
+      "title": "Various Schemes Of Agriculture Department"
+     },
+     {
+      "date": "2025-07-07",
+      "no": "021A",
+      "title": "Schemes Implemented By Sports Authority Of Goa"
+     },
+     {
+      "date": "2025-07-04",
+      "no": "015B",
+      "title": "Dilapidated Condition Of Juvem Bridge At St. Estevam"
+     },
+     {
+      "date": "2025-07-04",
+      "no": "005B",
+      "title": "Information Of Department Of Planning, Statistics And Evaluation"
+     }
+    ],
+    "claim_id": "CLM-15-laq-tabled",
+    "source": "SRC-EAS-LAQ-15"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Researched",
+     "ZaubaCorp pages read for both declared private companies and their directors; MCA portal not used."
+    ]
+   ],
+   "registry": [
+    {
+     "entity": "Faldessai Mines and Minerals International Pvt. Ltd.",
+     "result": "Listed: active private company, ROC Goa, incorporated 2012; whole-time directors include a name match to the MLA",
+     "claim_id": "CLM-15-corp-registry",
+     "source": "SRC-ZAUBA-FALDESSAI"
+    },
+    {
+     "entity": "Aparanta Minerals Pvt. Ltd.",
+     "result": "Listed: active private company, ROC Goa, incorporated 2016; whole-time directors include a name match to the MLA",
+     "claim_id": "CLM-15-corp-registry",
+     "source": "SRC-ZAUBA-FALDESSAI"
+    }
+   ],
+   "registry_note": "Company-registry check (ZaubaCorp pages opened in the browser pane; MCA portal not used): the two private companies in which the affidavit declares shares and unsecured loans are listed with a director of the MLA's name. Both are in mining and quarrying; the affidavit declares one pending mining-related criminal case against him (charges not framed), which is a separate matter. Name match only.",
+   "registry_graph": {
+    "source": "SRC-ZAUBA-FALDESSAI",
+    "claim_id": "CLM-15-corp-registry",
+    "root": [
+     {
+      "t": "Faldessai Mines and Minerals International Pvt. Ltd.",
+      "s": "Active · Goa registrar",
+      "k": "co",
+      "info": [
+       "Private company, registrar of companies Goa, incorporated 6 Feb 2012, status Active; mining and quarrying n.e.c.",
+       "Declared in the 2022 affidavit: his 16,392 shares (book value Rs 16,39,200), an unsecured loan of Rs 52,23,118 from the company, and 500 shares held by the spouse."
+      ],
+      "kids": [
+       {
+        "t": "Rajesh Kushali Faldessai",
+        "s": "Whole-time director from 1 Apr 2020",
+        "k": "mla",
+        "info": [
+         "Listed as a director; earlier as a 'director' until 1 Apr 2020.",
+         "Shown as the MLA by full-name match only."
+        ],
+        "kids": [
+         {
+          "t": "Aparanta Minerals Pvt. Ltd.",
+          "s": "Whole-time director from 1 Apr 2020",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 4
+       },
+       {
+        "t": "Co-director (declared as his spouse)",
+        "s": "Whole-time director from 1 Apr 2020",
+        "k": "pe",
+        "info": [
+         "A director with the name the affidavit gives for the spouse; not named here because she is not a public representative."
+        ],
+        "kids": [],
+        "cap": 4
+       },
+       {
+        "t": "Shetty Shodhan",
+        "s": "Director from 30 Sep 2019",
+        "k": "pe",
+        "info": [
+         "Also listed as managing director of Sri Ashwatta Narayana Minerals India Pvt. Ltd. (Karnataka, from 2018) and a director of Taanish Resources Pvt. Ltd. (Karnataka, from 2021). Name match only; being listed together is not evidence of any wrongdoing or relationship."
+        ],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 4
+     },
+     {
+      "t": "Aparanta Minerals Pvt. Ltd.",
+      "s": "Active · Goa registrar",
+      "k": "co",
+      "info": [
+       "Private company, registrar of companies Goa, incorporated 1 Nov 2016, status Active; other mining and quarrying n.e.c.",
+       "Declared in the 2022 affidavit: his 500 shares (Rs 50,000), an unsecured loan of Rs 8,43,688 from the company, and 500 shares held by the spouse."
+      ],
+      "kids": [
+       {
+        "t": "Rajesh Kushali Faldessai",
+        "s": "Whole-time director from 1 Apr 2020",
+        "k": "mla",
+        "info": [
+         "Listed on this company too. Shown as the MLA by full-name match only."
+        ],
+        "kids": [],
+        "cap": 4
+       },
+       {
+        "t": "Co-director (declared as his spouse)",
+        "s": "Whole-time director from 1 Apr 2020",
+        "k": "pe",
+        "info": [
+         "Same name as above."
+        ],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 4
+     }
+    ]
+   }
   }
  },
  "dept_questions": {
