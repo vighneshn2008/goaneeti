@@ -3968,6 +3968,54 @@ window.GN_DATA = {
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-ARLEKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Pernem, 2022 (portal id 2462; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T15:47:44Z",
+   "published": "2022-01-27",
+   "content_hash": "ef9b583095dc01d8721ca568a3f128c1ca2f28f9332e06a20f5adb38a45ea118",
+   "archive": "archive/eci_affidavits/arlekar_2022_a2462.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-ARLEKAR": {
+   "title": "Pravin Arlekar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pravin_Arlekar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T15:47:02Z",
+   "published": null,
+   "content_hash": "e52c7364b833275e3c39d098797d92c2af492b51bff21735687cf97701a14221",
+   "archive": "archive/corp/wiki_arlekar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-2": {
+   "title": "eAssembly archive search: questions tabled by Pravin Arlekar, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "1b0cff86d82c8d65a250cb34dbf06f6728a89d7801b2fec85cbdb71106752882",
+   "archive": "archive/eassembly/laq_owner_241.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=241, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=241",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -24386,7 +24434,7 @@ window.GN_DATA = {
     {
      "key": "immovable-self",
      "label": "Immovable assets (candidate)",
-     "value": "Rs 6,97,59,500 current market value in total: agricultural and non-agricultural land and houses and flats in Dhargalim, Margao, Taleigao and Siolim; the affidavit notes all assets are held 50% jointly with the spouse under the Portuguese Civil Code",
+     "value": "Rs 6,97,59,500 current market value in total: agricultural and non-agricultural land and houses and flats in Dhargalim, Margao, Siolim and one other place; the affidavit notes all assets are held 50% jointly with the spouse under the Portuguese Civil Code",
      "claim_id": "CLM-01-aff-immovable-self",
      "page": 13,
      "who": "Candidate"
@@ -28568,6 +28616,529 @@ window.GN_DATA = {
     "claim_id": "CLM-11-laq-addressed",
     "source": "SRC-EAS-LAQ-ALL"
    }
+  },
+  "2": {
+   "ac": 2,
+   "candidate": "Pravin Arlekar",
+   "source": "SRC-ECI-AFF-ARLEKAR",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared (\"not applicable\")",
+     "claim_id": "CLM-02-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (\"not applicable\")",
+     "claim_id": "CLM-02-aff-cases-convicted",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate and spouse: business. Sources: rent and vehicle hire, tourist-related activities",
+     "claim_id": "CLM-02-aff-profession",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 12,25,290; 2019-20 Rs 13,99,760; 2018-19 Rs 5,51,076; 2017-18 Rs 3,74,740; 2016-17 Rs 7,29,459",
+     "claim_id": "CLM-02-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "The same figures are printed for the spouse (FY 2020-21 Rs 12,25,290)",
+     "claim_id": "CLM-02-aff-income-spouse",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 2,70,98,995 (abstract); the annexure total reads Rs 2,68,56,995. Includes bank balances Rs 1,23,670 and Rs 1,70,654, fixed deposit Rs 10,68,000, insurance policies, loans and advances given Rs 1,11,55,207 (half share of the spouse), vehicles (a commercial vehicle and several private cars and two-wheelers) and jewellery 100 g (Rs 37,00,000)",
+     "claim_id": "CLM-02-aff-movable-self",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 1,65,43,012 (abstract); the annexure total reads Rs 1,63,01,012. Includes bank balances and a fixed deposit, shares of First Choice Real Estate Pvt Ltd, a half share of loans and advances given, a scooter and jewellery 100 g (Rs 37,00,000)",
+     "claim_id": "CLM-02-aff-movable-spouse",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Rs 15,00,000 current market value (purchase price Rs 11,00,000): an investment in property declared as an advance towards a property at a named village",
+     "claim_id": "CLM-02-aff-immovable-self",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Rs 15,00,000 (printed identically; the same joint holding, not additive)",
+     "claim_id": "CLM-02-aff-immovable-spouse",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 23,58,072 in total: a secured loan from Union Bank of India Rs 19,91,572 and Rs 3,66,500 owed to private individuals (not named here); no government dues",
+     "claim_id": "CLM-02-aff-liab-self",
+     "page": 26,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 23,58,072 (printed identically for the spouse; the same joint loans, not additive)",
+     "claim_id": "CLM-02-aff-liab-spouse",
+     "page": 26,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "Union Bank of India, secured loan, Rs 19,91,572 (candidate and spouse columns)",
+     "claim_id": "CLM-02-aff-bank-loan",
+     "page": 26,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals (candidate)",
+     "value": "Rs 3,66,500 from three private individuals (not named here); none a public representative on the face of the affidavit",
+     "claim_id": "CLM-02-aff-loans-self",
+     "page": 26,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals (spouse)",
+     "value": "The same Rs 3,66,500 is printed in the spouse column",
+     "claim_id": "CLM-02-aff-loans-spouse",
+     "page": 26,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None beyond the loans above; liabilities in dispute NIL, government dues NIL",
+     "claim_id": "CLM-02-aff-other-liab",
+     "page": 16,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Loans and advances given Rs 1,11,55,207 each way, including an amount due from Sullo Hotels Pvt Ltd (Rs 12,31,897) and advances for a hotel property at Calangute, a property at Guirim, Pernem property and vehicles; spouse holds 5,000 shares of First Choice Real Estate Pvt Ltd (Rs 10 each)",
+     "claim_id": "CLM-02-aff-other-assets",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Rs 2,22,04,275 in other advances plus Rs 24,62,139 in specific advances (shown with a half share for the spouse); the individual borrowers are not named here",
+     "claim_id": "CLM-02-aff-debtors",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-02-aff-contracts",
+     "page": 14,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 28598995,
+    "spouse_assets": 18043012,
+    "self_liab": 2358072,
+    "spouse_liab": 2358072,
+    "movable_self": 27098995,
+    "immovable_self": 1500000
+   },
+   "income": {
+    "self": {
+     "2016-17": 729459,
+     "2017-18": 374740,
+     "2018-19": 551076,
+     "2019-20": 1399760,
+     "2020-21": 1225290
+    },
+    "spouse": {
+     "2016-17": 729459,
+     "2017-18": 374740,
+     "2018-19": 551076,
+     "2019-20": 1399760,
+     "2020-21": 1225290
+    }
+   },
+   "notes": [
+    "Sworn on 27 Jan 2022 at Pernem (BJP candidate); the filing is a scan, read from the page images.",
+    "The portal also lists a second candidate with a similar name from the same family on the BJP ticket (the spouse is a separate filing); id 2462 is the candidate himself.",
+    "The assets and liabilities in the spouse column are partly printed identically to the candidate (joint holdings); they are not additive.",
+    "The abstract totals differ slightly from the annexure totals (movable Rs 2,70,98,995 against Rs 2,68,56,995 for the candidate); both are shown.",
+    "The home address, telephone, e-mail, PAN, account and policy numbers, vehicle registrations and the names of private lenders and the dependants (minors) are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Union Bank of India (secured loan)": 1991572
+    },
+    "spouse": {
+     "Union Bank of India (secured loan)": 1991572
+    }
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared: items 5 and 6 of Part A and of the abstract read \"not applicable\".",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 9 and Annexure C (page 26)",
+   "case_types": [],
+   "extra_entities": [
+    {
+     "name": "Sullo Hotels Pvt Ltd",
+     "kind": "Private company: an amount receivable declared under loans and advances given",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 12,31,897",
+     "claim_id": "CLM-02-aff-other-assets",
+     "page": 20
+    },
+    {
+     "name": "First Choice Real Estate Pvt Ltd",
+     "kind": "Private company: spouse holds 5,000 shares of Rs 10 each (Annexure A item B)",
+     "who": "Spouse",
+     "key": "other-assets",
+     "val": "5,000 shares (Rs 10 each)",
+     "claim_id": "CLM-02-aff-other-assets",
+     "page": 20
+    }
+   ],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2022-01-04",
+      "party": "BJP",
+      "event": "Moved from the Maharashtrawadi Gomantak Party to the BJP in January 2022, shortly before the election; Wikipedia cites Times of India reports of 3 and 4 January 2022 that the BJP inducted the MGP candidate",
+      "claim_id": "CLM-02-party-mgp22",
+      "sources": [
+       "SRC-WIKI-ARLEKAR"
+      ],
+      "note": "Wikipedia only; the day is the date of the cited report."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Pernem on a Bharatiya Janata Party ticket in the 2022 election by 3,418 votes, succeeding Manohar Ajgaonkar (Wikipedia)",
+      "claim_id": "CLM-02-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-ARLEKAR",
+       "SRC-WIKI-ARLEKAR"
+      ],
+      "note": null
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "8th Pass",
+    "detail": "8th standard, Mark Fernandes Memorial High School, Goa Board, 1992",
+    "claim_id": "CLM-02-education",
+    "source": "SRC-ECI-AFF-ARLEKAR",
+    "page": 14
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Pravin Prabhakar Arlekar",
+      "party": "BJP",
+      "votes": 13063,
+      "pct": 44.73,
+      "electors": 33212,
+      "claim_id": "CLM-02-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Rajan Babuso Korgaonkar",
+      "party": "MAG",
+      "votes": 9645,
+      "pct": 33.03,
+      "electors": 33212,
+      "claim_id": "CLM-02-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Sujay D. Mhapsekar",
+      "party": "RVLTGONP",
+      "votes": 2755,
+      "pct": 9.43,
+      "electors": 33212,
+      "claim_id": "CLM-02-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Jitendra Yeshwant Gaonkar",
+      "party": "INC",
+      "votes": 1827,
+      "pct": 6.26,
+      "electors": 33212,
+      "claim_id": "CLM-02-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Vishnudas Korgaonkar",
+      "party": "IND",
+      "votes": 862,
+      "pct": 2.95,
+      "electors": 33212,
+      "claim_id": "CLM-02-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 363,
+      "pct": 1.24,
+      "electors": 33212,
+      "claim_id": "CLM-02-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Pundalik Dhargalkar",
+      "party": "AAAP",
+      "votes": 273,
+      "pct": 0.93,
+      "electors": 33212,
+      "claim_id": "CLM-02-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Subhash Barkelo Kerkar",
+      "party": "SHS",
+      "votes": 223,
+      "pct": 0.76,
+      "electors": 33212,
+      "claim_id": "CLM-02-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Kamlakar Shankar Gadkar",
+      "party": "IND",
+      "votes": 129,
+      "pct": 0.44,
+      "electors": 33212,
+      "claim_id": "CLM-02-cand-9"
+     },
+     {
+      "rank": 10,
+      "name": "Gurudas Virnodkar",
+      "party": "IND",
+      "votes": 63,
+      "pct": 0.22,
+      "electors": 33212,
+      "claim_id": "CLM-02-cand-10"
+     }
+    ],
+    "margin": 3418,
+    "margin_claim": "CLM-02-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 33212
+   },
+   "own_questions": {
+    "total": 347,
+    "by_year": {
+     "2022": 45,
+     "2023": 147,
+     "2024": 119,
+     "2025": 25,
+     "2026": 11
+    },
+    "topics": {
+     "Other": 141,
+     "Jobs & welfare": 47,
+     "Education & skills": 28,
+     "Roads & transport": 27,
+     "Land & housing": 20,
+     "Tourism, sports & culture": 16,
+     "Water & sanitation": 15,
+     "Agriculture & fisheries": 13,
+     "Health": 12,
+     "Law, police & courts": 10,
+     "Power & energy": 10,
+     "Mining & environment": 8
+    },
+    "recent": [
+     {
+      "date": "2026-08-07",
+      "no": "011B",
+      "title": "Electricity Sub-Station At Village Kasarvernem Or Chandel"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "011A",
+      "title": "Overhead  Water Tank At Pernem Constituency"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "162",
+      "title": "Hospitality  Project At Mopa Airport"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "079",
+      "title": "Registered Dairy Farmers At Pernem"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "071",
+      "title": "Staff Deployed At Revenue Office Pernem"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "016A",
+      "title": "Dr. Ambedkar Bhavan Project"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "010A",
+      "title": "Economic Zone At Mopa Airport"
+     },
+     {
+      "date": "2026-02-08",
+      "no": "095",
+      "title": "Small Scale Buisness At Mopa Airport."
+     },
+     {
+      "date": "2026-02-08",
+      "no": "084",
+      "title": "Goan Employees At Mopa Airport"
+     },
+     {
+      "date": "2026-02-08",
+      "no": "010A",
+      "title": "Power Supply"
+     },
+     {
+      "date": "2026-02-08",
+      "no": "002A",
+      "title": "Vegetable Farmers At Pernem Constituency"
+     },
+     {
+      "date": "2025-07-10",
+      "no": "078",
+      "title": "Development Works Proposed/Sanctioned In Pernem Constituency"
+     },
+     {
+      "date": "2025-07-06",
+      "no": "165",
+      "title": "Pending Court Cases Related To Dhargal Sports City"
+     },
+     {
+      "date": "2025-07-06",
+      "no": "012A",
+      "title": "Promote  Employment"
+     },
+     {
+      "date": "2025-07-06",
+      "no": "010B",
+      "title": "Business Establishments At Mopa Airport"
+     }
+    ],
+    "claim_id": "CLM-02-laq-tabled",
+    "source": "SRC-EAS-LAQ-2"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "Two private companies are named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Party history before 2022",
+     "Researched",
+     "Wikipedia and the cited Times of India reports give the MGP to BJP move in January 2022; no other earlier membership was found in the sources checked. That is not proof there was none."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative is listed as a public representative: the affidavit names the spouse and dependants, who are not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names Sullo Hotels Pvt Ltd (an amount receivable) and First Choice Real Estate Pvt Ltd (shares held by the spouse). No director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing."
   }
  },
  "dept_questions": {

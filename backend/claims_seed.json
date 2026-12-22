@@ -2651,6 +2651,54 @@
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-ARLEKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Pernem, 2022 (portal id 2462; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T15:47:44Z",
+   "published": "2022-01-27",
+   "content_hash": "ef9b583095dc01d8721ca568a3f128c1ca2f28f9332e06a20f5adb38a45ea118",
+   "archive": "archive/eci_affidavits/arlekar_2022_a2462.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-ARLEKAR": {
+   "title": "Pravin Arlekar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pravin_Arlekar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T15:47:02Z",
+   "published": null,
+   "content_hash": "e52c7364b833275e3c39d098797d92c2af492b51bff21735687cf97701a14221",
+   "archive": "archive/corp/wiki_arlekar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-2": {
+   "title": "eAssembly archive search: questions tabled by Pravin Arlekar, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "1b0cff86d82c8d65a250cb34dbf06f6728a89d7801b2fec85cbdb71106752882",
+   "archive": "archive/eassembly/laq_owner_241.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=241, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=241",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -16060,7 +16108,7 @@
    "entity_type": "constituency_mla",
    "entity_id": "AC01",
    "attribute_name": "Immovable assets (candidate)",
-   "original_value": "Rs 6,97,59,500 current market value in total: agricultural and non-agricultural land and houses and flats in Dhargalim, Margao, Taleigao and Siolim; the affidavit notes all assets are held 50% jointly with the spouse under the Portuguese Civil Code",
+   "original_value": "Rs 6,97,59,500 current market value in total: agricultural and non-agricultural land and houses and flats in Dhargalim, Margao, Siolim and one other place; the affidavit notes all assets are held 50% jointly with the spouse under the Portuguese Civil Code",
    "sources": [
     "SRC-ECI-AFF-AROLKAR"
    ],
@@ -20650,6 +20698,590 @@
    "alternatives": null,
    "note": "Named because he holds public office; the dues entry is a declared liability, not a finding of any kind.",
    "claim_description": "A publicly stated family relationship",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "None declared (\"not applicable\")",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5) Pending criminal cases: NOT APPLICABLE; Part B item 5: NOT APPLICABLE",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared (\"not applicable\")",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6) Cases of conviction: NOT APPLICABLE; Part B item 6: NOT APPLICABLE",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate and spouse: business. Sources: rent and vehicle hire, tourist-related activities",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: BUSINESS; Spouse: BUSINESS; (9A) Self and Spouse: RENT & VEHICLE HIRE, TOURIST RELATED ACTIVITIES",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21 Rs 12,25,290; 2019-20 Rs 13,99,760; 2018-19 Rs 5,51,076; 2017-18 Rs 3,74,740; 2016-17 Rs 7,29,459",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: 2016-17 729459; 2017-18 374740; 2018-19 551076; 2019-20 1399760; 2020-21 1225290",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "The same figures are printed for the spouse (FY 2020-21 Rs 12,25,290)",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: 2016-17 729459; 2017-18 374740; 2018-19 551076; 2019-20 1399760; Part B item 7 spouse F.Y. 20-21 1225290",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 2,70,98,995 (abstract); the annexure total reads Rs 2,68,56,995. Includes bank balances Rs 1,23,670 and Rs 1,70,654, fixed deposit Rs 10,68,000, insurance policies, loans and advances given Rs 1,11,55,207 (half share of the spouse), vehicles (a commercial vehicle and several private cars and two-wheelers) and jewellery 100 g (Rs 37,00,000)",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A Gross Total Value: Self Rs.2,70,98,995/-; Annexure A total Rs.2,68,56,995/-",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 1,65,43,012 (abstract); the annexure total reads Rs 1,63,01,012. Includes bank balances and a fixed deposit, shares of First Choice Real Estate Pvt Ltd, a half share of loans and advances given, a scooter and jewellery 100 g (Rs 37,00,000)",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A Gross Total Value: Spouse Rs.1,65,43,012/-; Annexure A total Rs.1,63,01,012/-",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Rs 15,00,000 current market value (purchase price Rs 11,00,000): an investment in property declared as an advance towards a property at a named village",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Immovable Assets: Self Rs.15,00,000/-; purchase price Rs.11,00,000/-; approximate current market price Rs.15,00,000/-",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Rs 15,00,000 (printed identically; the same joint holding, not additive)",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Immovable Assets: Spouse Rs.15,00,000/-",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 23,58,072 in total: a secured loan from Union Bank of India Rs 19,91,572 and Rs 3,66,500 owed to private individuals (not named here); no government dues",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure C Grand total of liabilities Self Rs.23,58,072/-",
+   "page": "26",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Rs 23,58,072 (printed identically for the spouse; the same joint loans, not additive)",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure C Grand total of liabilities Spouse Rs.23,58,072/-",
+   "page": "26",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Bank loans declared",
+   "original_value": "Union Bank of India, secured loan, Rs 19,91,572 (candidate and spouse columns)",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure C: UNION BANK PARRA SECURED LOAN Rs. 19,91,572",
+   "page": "26",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Loans from individuals (candidate)",
+   "original_value": "Rs 3,66,500 from three private individuals (not named here); none a public representative on the face of the affidavit",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure C: loans to individuals Rs 2,50,000, Rs 66,500 and Rs 50,000",
+   "page": "26",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Loans from individuals (spouse)",
+   "original_value": "The same Rs 3,66,500 is printed in the spouse column",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure C spouse column",
+   "page": "26",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Other liabilities",
+   "original_value": "None beyond the loans above; liabilities in dispute NIL, government dues NIL",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Government dues NIL; (10) in dispute: As per Annexure C",
+   "page": "16",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Other declared assets (business concerns)",
+   "original_value": "Loans and advances given Rs 1,11,55,207 each way, including an amount due from Sullo Hotels Pvt Ltd (Rs 12,31,897) and advances for a hotel property at Calangute, a property at Guirim, Pernem property and vehicles; spouse holds 5,000 shares of First Choice Real Estate Pvt Ltd (Rs 10 each)",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure A, B (shares) and D (loans and advances given)",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "Rs 2,22,04,275 in other advances plus Rs 24,62,139 in specific advances (shown with a half share for the spouse); the individual borrowers are not named here",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure A item D: Total Rs.1,11,55,207/- (1/2 share of the spouse)",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: NOT APPLICABLE (a) to (f)",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-ARLEKAR"
+  },
+  {
+   "claim_id": "CLM-02-party-mgp22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Party history: Moved from the Maharashtrawadi Gomantak Party to the BJP in ",
+   "original_value": "Moved from the Maharashtrawadi Gomantak Party to the BJP in January 2022, shortly before the election; Wikipedia cites Times of India reports of 3 and 4 January 2022 that the BJP inducted the MGP candidate",
+   "sources": [
+    "SRC-WIKI-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-04",
+   "alternatives": null,
+   "note": "Wikipedia only; the day is the date of the cited report.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Party history: Won Pernem on a Bharatiya Janata Party ticket in the 2022 el",
+   "original_value": "Won Pernem on a Bharatiya Janata Party ticket in the 2022 election by 3,418 votes, succeeding Manohar Ajgaonkar (Wikipedia)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-ARLEKAR",
+    "SRC-WIKI-ARLEKAR"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "8th Pass: 8th standard, Mark Fernandes Memorial High School, Goa Board, 1992",
+   "sources": [
+    "SRC-ECI-AFF-ARLEKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Pravin Prabhakar Arlekar (BJP): 13063 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Rajan Babuso Korgaonkar (MAG): 9645 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sujay D. Mhapsekar (RVLTGONP): 2755 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Jitendra Yeshwant Gaonkar (INC): 1827 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Vishnudas Korgaonkar (IND): 862 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 363 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Pundalik Dhargalkar (AAAP): 273 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Subhash Barkelo Kerkar (SHS): 223 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-cand-9",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Kamlakar Shankar Gadkar (IND): 129 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-cand-10",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Gurudas Virnodkar (IND): 63 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "3418 votes (13063 minus 9645)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-02-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC02",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 347,
+   "sources": [
+    "SRC-EAS-LAQ-2"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 241",
    "origin": "researcher_pipeline"
   }
  ]

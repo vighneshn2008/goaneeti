@@ -1,0 +1,226 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2462; uploaded 2022-01-27). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 2,
+ "ac": "Pernem",
+ "candidate": "Pravin Arlekar",
+ "party": "Bharatiya Janata Party",
+ "uploaded": "2022-01-27",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Pernem, 2022 (portal id 2462; uploaded 2022-01-27)",
+  "archive": "archive/eci_affidavits/arlekar_2022_a2462.pdf",
+  "sha256": "ef9b583095dc01d8721ca568a3f128c1ca2f28f9332e06a20f5adb38a45ea118",
+  "pages": 28,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case and no conviction is declared: items 5 and 6 of Part A and of the abstract read \"not applicable\".",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2016-17": 729459,
+   "2017-18": 374740,
+   "2018-19": 551076,
+   "2019-20": 1399760,
+   "2020-21": 1225290
+  },
+  "spouse": {
+   "2016-17": 729459,
+   "2017-18": 374740,
+   "2018-19": 551076,
+   "2019-20": 1399760,
+   "2020-21": 1225290
+  }
+ },
+ "totals": {
+  "self_assets": 28598995,
+  "spouse_assets": 18043012,
+  "self_liab": 2358072,
+  "spouse_liab": 2358072,
+  "movable_self": 27098995,
+  "immovable_self": 1500000
+ },
+ "loan_lenders": {
+  "self": {
+   "Union Bank of India (secured loan)": 1991572
+  },
+  "spouse": {
+   "Union Bank of India (secured loan)": 1991572
+  }
+ },
+ "shares": {},
+ "extra_entities": [
+  {
+   "name": "Sullo Hotels Pvt Ltd",
+   "kind": "Private company: an amount receivable declared under loans and advances given",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 12,31,897"
+  },
+  {
+   "name": "First Choice Real Estate Pvt Ltd",
+   "kind": "Private company: spouse holds 5,000 shares of Rs 10 each (Annexure A item B)",
+   "who": "Spouse",
+   "key": "other-assets",
+   "val": "5,000 shares (Rs 10 each)"
+  }
+ ],
+ "notes": [
+  "Sworn on 27 Jan 2022 at Pernem (BJP candidate); the filing is a scan, read from the page images.",
+  "The portal also lists a second candidate with a similar name from the same family on the BJP ticket (the spouse is a separate filing); id 2462 is the candidate himself.",
+  "The assets and liabilities in the spouse column are partly printed identically to the candidate (joint holdings); they are not additive.",
+  "The abstract totals differ slightly from the annexure totals (movable Rs 2,70,98,995 against Rs 2,68,56,995 for the candidate); both are shown.",
+  "The home address, telephone, e-mail, PAN, account and policy numbers, vehicle registrations and the names of private lenders and the dependants (minors) are omitted.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared (\"not applicable\")",
+   "excerpt": "(5) Pending criminal cases: NOT APPLICABLE; Part B item 5: NOT APPLICABLE",
+   "page": 3
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared (\"not applicable\")",
+   "excerpt": "(6) Cases of conviction: NOT APPLICABLE; Part B item 6: NOT APPLICABLE",
+   "page": 4
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate and spouse: business. Sources: rent and vehicle hire, tourist-related activities",
+   "excerpt": "(9) Self: BUSINESS; Spouse: BUSINESS; (9A) Self and Spouse: RENT & VEHICLE HIRE, TOURIST RELATED ACTIVITIES",
+   "page": 14
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 12,25,290; 2019-20 Rs 13,99,760; 2018-19 Rs 5,51,076; 2017-18 Rs 3,74,740; 2016-17 Rs 7,29,459",
+   "excerpt": "(4) Self: 2016-17 729459; 2017-18 374740; 2018-19 551076; 2019-20 1399760; 2020-21 1225290",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "The same figures are printed for the spouse (FY 2020-21 Rs 12,25,290)",
+   "excerpt": "(4) Spouse: 2016-17 729459; 2017-18 374740; 2018-19 551076; 2019-20 1399760; Part B item 7 spouse F.Y. 20-21 1225290",
+   "page": 3
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 2,70,98,995 (abstract); the annexure total reads Rs 2,68,56,995. Includes bank balances Rs 1,23,670 and Rs 1,70,654, fixed deposit Rs 10,68,000, insurance policies, loans and advances given Rs 1,11,55,207 (half share of the spouse), vehicles (a commercial vehicle and several private cars and two-wheelers) and jewellery 100 g (Rs 37,00,000)",
+   "excerpt": "(7)A Gross Total Value: Self Rs.2,70,98,995/-; Annexure A total Rs.2,68,56,995/-",
+   "page": 15
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 1,65,43,012 (abstract); the annexure total reads Rs 1,63,01,012. Includes bank balances and a fixed deposit, shares of First Choice Real Estate Pvt Ltd, a half share of loans and advances given, a scooter and jewellery 100 g (Rs 37,00,000)",
+   "excerpt": "(7)A Gross Total Value: Spouse Rs.1,65,43,012/-; Annexure A total Rs.1,63,01,012/-",
+   "page": 15
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Rs 15,00,000 current market value (purchase price Rs 11,00,000): an investment in property declared as an advance towards a property at a named village",
+   "excerpt": "(7)B Immovable Assets: Self Rs.15,00,000/-; purchase price Rs.11,00,000/-; approximate current market price Rs.15,00,000/-",
+   "page": 15
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Rs 15,00,000 (printed identically; the same joint holding, not additive)",
+   "excerpt": "(7)B Immovable Assets: Spouse Rs.15,00,000/-",
+   "page": 15
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 23,58,072 in total: a secured loan from Union Bank of India Rs 19,91,572 and Rs 3,66,500 owed to private individuals (not named here); no government dues",
+   "excerpt": "Annexure C Grand total of liabilities Self Rs.23,58,072/-",
+   "page": 26
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Rs 23,58,072 (printed identically for the spouse; the same joint loans, not additive)",
+   "excerpt": "Annexure C Grand total of liabilities Spouse Rs.23,58,072/-",
+   "page": 26
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "Union Bank of India, secured loan, Rs 19,91,572 (candidate and spouse columns)",
+   "excerpt": "Annexure C: UNION BANK PARRA SECURED LOAN Rs. 19,91,572",
+   "page": 26
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from individuals (candidate)",
+   "value": "Rs 3,66,500 from three private individuals (not named here); none a public representative on the face of the affidavit",
+   "excerpt": "Annexure C: loans to individuals Rs 2,50,000, Rs 66,500 and Rs 50,000",
+   "page": 26
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from individuals (spouse)",
+   "value": "The same Rs 3,66,500 is printed in the spouse column",
+   "excerpt": "Annexure C spouse column",
+   "page": 26
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "None beyond the loans above; liabilities in dispute NIL, government dues NIL",
+   "excerpt": "(9) Government dues NIL; (10) in dispute: As per Annexure C",
+   "page": 16
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "Loans and advances given Rs 1,11,55,207 each way, including an amount due from Sullo Hotels Pvt Ltd (Rs 12,31,897) and advances for a hotel property at Calangute, a property at Guirim, Pernem property and vehicles; spouse holds 5,000 shares of First Choice Real Estate Pvt Ltd (Rs 10 each)",
+   "excerpt": "Annexure A, B (shares) and D (loans and advances given)",
+   "page": 20
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Rs 2,22,04,275 in other advances plus Rs 24,62,139 in specific advances (shown with a half share for the spouse); the individual borrowers are not named here",
+   "excerpt": "Annexure A item D: Total Rs.1,11,55,207/- (1/2 share of the spouse)",
+   "page": 20
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "excerpt": "(9B) contracts with appropriate Government: NOT APPLICABLE (a) to (f)",
+   "page": 14
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 9 and Annexure C (page 26)",
+ "education": {
+  "category": "8th Pass",
+  "detail": "8th standard, Mark Fernandes Memorial High School, Goa Board, 1992",
+  "page": 14
+ }
+}
