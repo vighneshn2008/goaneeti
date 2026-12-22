@@ -2619,6 +2619,38 @@
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-MONSERRATE": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Panaji, 2022 (portal id 4173; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T15:39:59Z",
+   "published": "2022-01-28",
+   "content_hash": "b451d172be38c387cdbc9abcca1409d85cbc724f4e8eb35179e404a48d4da4ec",
+   "archive": "archive/eci_affidavits/monserrate_2022_a4173.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-MONSERRATE": {
+   "title": "Babush Monserrate (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Babush_Monserrate",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T15:39:14Z",
+   "published": null,
+   "content_hash": "ce60c24f6c78a802203ceb7c3064aa18876f3633e33a6a6a4e862937861bd646",
+   "archive": "archive/corp/wiki_monserrate.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and political career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -8871,6 +8903,22 @@
    "alternatives": null,
    "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 26; matched because the titles fall in his departments (transport, industries, panchayats), not from a published key. Treat the count as approximate.",
    "claim_description": "Count of archive question records whose addressed minister code is 26",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-laq-addressed",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)",
+   "original_value": 1117,
+   "sources": [
+    "SRC-EAS-LAQ-ALL"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 13; matched because the titles fall in his departments (revenue, labour and employment, waste management), not from a published key. Treat the count as approximate.",
+   "claim_description": "Count of archive question records whose addressed minister code is 13",
    "origin": "researcher_pipeline"
   },
   {
@@ -19919,6 +19967,689 @@
    "alternatives": null,
    "note": "Computed from the ECI detailed results.",
    "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "3 declared (accusations, not findings): see Overview",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(ii) The following criminal cases are pending against me: FIR 100/16; FIR 57/08; Crime no. 137 (FIR 137/19)",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6) cases of conviction: Not Applicable; Abstract item 6: NIL",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate and spouse: social worker and Member of the Legislative Assembly. Sources: rent, interest, dividends, MLA allowances (candidate); rent, interest, dividends, salary and allowances as MLA (spouse)",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: Social Worker - Member of Legislative Assembly; Spouse: Social Worker - Member of Legislative Assembly; (9A)",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21 Rs 13,48,945; 2019-20 Rs 19,34,360; 2018-19 Rs 28,44,550; 2017-18 Rs 1,69,74,760; 2016-17 Rs 51,54,920",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: 2020-21 13,48,945; 2019-20 19,34,360; 2018-19 28,44,550; 2017-18 1,69,74,760; 2016-17 51,54,920",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "FY 2020-21 Rs 25,21,151; 2019-20 Rs 27,35,420; 2018-19 Rs 28,44,550; 2017-18 Rs 1,69,74,760; 2016-17 Rs 51,54,920",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: 2020-21 25,21,151; 2019-20 27,35,420; 2018-19 28,44,550; 2017-18 1,69,74,760; 2016-17 51,54,920",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 6,57,02,340 (his 50% share of assets held under communion of assets): cash Rs 8,19,668; deposits Rs 1,25,33,200; shares and mutual funds Rs 91,73,534 (including unlisted shares in a private hospitality company); insurance Rs 12,50,000; loans and advances given Rs 2,32,17,869; vehicles Rs 1,13,41,481; gold 1,492 g (Rs 70,09,416); other Rs 3,57,172",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(ix) Gross Total Value: Self Rs. 6,57,02,340.30",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 6,57,02,340 (her 50% share, printed identically); the affidavit states the assets are held under communion of assets",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(ix) Gross Total Value: Spouse Rs. 6,57,02,340.30",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Agricultural land Rs 60,50,420; non-agricultural land Rs 3,59,14,194; commercial buildings Rs 2,76,18,128; residential buildings Rs 10,71,42,050; total current market value Rs 17,67,24,792, of which self-acquired Rs 16,34,74,372 (purchase price Rs 3,20,07,703, development cost Rs 69,53,575) and inherited Rs 1,32,50,420. Held under communion of assets",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B(vi) Total of current market value Self Rs. 17,67,24,792.00",
+   "page": "6",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "The same totals are printed for the spouse (a 50% share each under communion of assets); the figures are not additive",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B(vi) Spouse Rs. 17,67,24,792.00",
+   "page": "6",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 3,23,14,432 in total (his 50% share): bank vehicle loan Rs 2,86,073, loans and dues to individuals and entities Rs 3,20,15,409 and other liability Rs 12,950; no government dues",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Grand total of liabilities Self Rs. 3,23,14,432.00",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Rs 3,23,14,432 (her 50% share, printed identically)",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Grand total of liabilities Spouse Rs. 3,23,14,432.00",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Bank loans declared",
+   "original_value": "Vehicle loan from IndusInd Bank, Panaji (Rs 5,72,146 in all, shared 50-50)",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure XI: Indusind Bank Ltd, Panaji, Vehicle Loan 5,72,146.80",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Loans from companies and other lenders (candidate)",
+   "original_value": "Loans and dues to entities and individuals Rs 6,40,30,819 in all (shared 50-50), including an advance from Raj Hospitality Pvt Ltd towards sale of property (Rs 3,15,00,000), builders (Essar Builders, Rs 90,50,000 and an MOU Rs 5,00,000), rent deposits from a bank (Rs 15,00,000), a family member who is a public representative (Rohit Monserrate, Rs 77,35,486) and individuals who are not named here",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure XII: Advance from Raj Hospitality Pvt Ltd Towards Sale of Property 3,15,00,000; Essar Builders 90,50,000; Rohit Monserrate 77,35,486; Total 6,40,30,818.76",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Loans from companies and other lenders (spouse)",
+   "original_value": "Her 50% share of the same Annexure XII dues (Rs 3,20,15,409)",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure XII: 50% share Smt. Jennifer Monserrate 3,20,15,409",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Other liabilities (candidate)",
+   "original_value": "Amount payable towards expenses, Rs 25,900 in all (shared 50-50); no liabilities in dispute",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure XIII - Any Other Liability: 25,900",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Other declared assets (business concerns)",
+   "original_value": "Unlisted shares in Raj Hospitality Pvt Ltd (candidate: 1,000 shares, book value Rs 86,54,745; spouse: 897 shares, Rs 77,63,306); receivable from Raj Hospitality Pvt Ltd Rs 2,38,29,821 and a rent receivable; business advances to Palava Dwellers Pvt Ltd, Dwell Creation Pvt Ltd, HBC Enterprises, Velho Constructions and individuals; advances for property (Godrej Vihaa, Thane, Rs 28,61,242; a flat, Rs 14,79,479)",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure II (shares) and Annexure IV (business advances)",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "Rs 4,64,35,739 in all under Annexure IV (shared 50-50): business advances, advances towards property and prepaid taxes; individual borrowers are not named here",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure IV: Total 4,64,35,738.59; 50% share 2,32,17,869.30 each",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-MONSERRATE"
+  },
+  {
+   "claim_id": "CLM-11-party-ugdp02",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Party history: Won his first Assembly election in 2002 on a United Goans De",
+   "original_value": "Won his first Assembly election in 2002 on a United Goans Democratic Party ticket (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2002-02-01",
+   "alternatives": null,
+   "note": "Wikipedia only; the month is a placeholder for sorting.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-party-bjp04",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Party history: Became a BJP member in 2004 and a Town and Country Planning ",
+   "original_value": "Became a BJP member in 2004 and a Town and Country Planning minister in the Parrikar government (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2004-06-01",
+   "alternatives": null,
+   "note": "Wikipedia only; the month is a placeholder for sorting.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-party-inc05",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Party history: Resigned with two other ministers in January 2005, leaving t",
+   "original_value": "Resigned with two other ministers in January 2005, leaving the Parrikar government in a minority; won the following by-election on an INC ticket and became a minister (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2005-01-30",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-party-exp15",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Party history: Expelled from the Indian National Congress for six years for",
+   "original_value": "Expelled from the Indian National Congress for six years for anti-party activities (Wikipedia, citing a Times of India report of 12 March 2015)",
+   "sources": [
+    "SRC-WIKI-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2015-03-12",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-party-gfp17",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Party history: Joined the Goa Forward Party in July 2017 (Wikipedia; it als",
+   "original_value": "Joined the Goa Forward Party in July 2017 (Wikipedia; it also lists a United Goans Party tie in 2017); lost the 2017 Panaji election by about a thousand votes",
+   "sources": [
+    "SRC-WIKI-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2017-07-01",
+   "alternatives": null,
+   "note": "Wikipedia only; the day of the month is a placeholder.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-party-inc19",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Party history: Joined the Indian National Congress again in April 2019 (Wik",
+   "original_value": "Joined the Indian National Congress again in April 2019 (Wikipedia, citing the Indian Express of 18 April 2019)",
+   "sources": [
+    "SRC-WIKI-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2019-04-18",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-party-bjp19",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Party history: Won the 2019 Panaji by-election and, as one of ten Congress ",
+   "original_value": "Won the 2019 Panaji by-election and, as one of ten Congress MLAs, joined the BJP in July 2019 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2019-07-10",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Party history: Won Panaji on a BJP ticket in the 2022 election, defeating t",
+   "original_value": "Won Panaji on a BJP ticket in the 2022 election, defeating the Independent candidate Utpal Parrikar by over 700 votes (Wikipedia)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-MONSERRATE",
+    "SRC-WIKI-MONSERRATE"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-party-min22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Party history: Sworn in as a Cabinet Minister; portfolios reported as Reven",
+   "original_value": "Sworn in as a Cabinet Minister; portfolios reported as Revenue, Labour and Employment and Waste Management",
+   "sources": [
+    "SRC-GLA-29",
+    "SRC-WIKI-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-03-28",
+   "alternatives": null,
+   "note": "Council of Ministers entry; Wikipedia gives March 2022.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "12th Pass: Senior Secondary Examination, Council of Secondary Education, Mohali, 2009",
+   "sources": [
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Atanasio Monserrate (BJP): 6787 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Utpal Manohar Parrikar (IND): 6071 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Elvis Gomes (INC): 3175 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Valmiki Datta Naik (AAAP): 777 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Rajesh Vinayak Redkar (RVLTGONP): 359 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 173 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Devendra Sundaram (IND): 40 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Yeshwant Madar (IND): 37 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "716 votes (6787 minus 6071)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-rel-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Relative: Jennifer Monserrate (spouse, a former MLA)",
+   "original_value": "Wikipedia states that Atanasio Monserrate was married to Jennifer Monserrate, a Member of the Goa Legislative Assembly until her death in July 2026; the 2022 affidavit lists her as the spouse.",
+   "sources": [
+    "SRC-WIKI-MONSERRATE",
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Named because she held public office.",
+   "claim_description": "A publicly stated family relationship",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-11-rel-son",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC11",
+   "attribute_name": "Relative: Rohit Monserrate (son, Mayor of Panaji)",
+   "original_value": "Wikipedia states that the couple's son Rohit Monserrate is a five-time Mayor of Panaji; the affidavit lists a person of this name among those to whom dues are owed.",
+   "sources": [
+    "SRC-WIKI-MONSERRATE",
+    "SRC-ECI-AFF-MONSERRATE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Named because he holds public office; the dues entry is a declared liability, not a finding of any kind.",
+   "claim_description": "A publicly stated family relationship",
    "origin": "researcher_pipeline"
   }
  ]

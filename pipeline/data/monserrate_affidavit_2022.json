@@ -1,0 +1,249 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 4173; uploaded 2022-01-28). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 11,
+ "ac": "Panaji",
+ "candidate": "Atanasio Monserrate",
+ "party": "Bharatiya Janata Party",
+ "uploaded": "2022-01-28",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Panaji, 2022 (portal id 4173; uploaded 2022-01-28)",
+  "archive": "archive/eci_affidavits/monserrate_2022_a4173.pdf",
+  "sha256": "b451d172be38c387cdbc9abcca1409d85cbc724f4e8eb35179e404a48d4da4ec",
+  "pages": 17,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 3,
+ "cases_text": "Three pending cases are declared (item 5, page 4), all accusations and none a finding: (1) FIR 100/16 (Panaji police station), tried in the Additional Sessions Court, Mapusa, under Indian Penal Code sections 376, 342, 354 read with 34 and POSCO Act section 4 and Information Technology Act section 67-B(c), an allegation of serious sexual offences against a minor, charges framed on 26 Sep 2019; (2) FIR 57/08 (Panaji police station, re-registered with the CBI), Indian Penal Code sections including 143, 147, 148, 149, 153, 324 to 326, 333, 427, 435 and the Prevention of Damage to Public Property Act, an allegation of damaging a police station in the presence of a mob and causing injuries to police personnel, charges framed 12 Sep 2014, with an appeal or revision shown as disposed; (3) FIR 137/19 (Panaji police station) under Indian Penal Code sections 326, 354, 504, 506(ii) and 509 read with 34, an allegation of abusing and assaulting a complainant, with the complaint finalised on 7 Jul 2021 and no charges framed. No conviction is declared. Framing of charges is a stage of trial, not a finding.",
+ "case_types": [
+  "Allegation of sexual offences involving a minor (FIR 2016, charges framed 26 Sep 2019)",
+  "Mob damage to a police station and injury to police personnel (FIR 2008, charges framed 12 Sep 2014)",
+  "Allegation of abuse and assault of a complainant (FIR 2019, no charges framed)"
+ ],
+ "income": {
+  "self": {
+   "2016-17": 5154920,
+   "2017-18": 16974760,
+   "2018-19": 2844550,
+   "2019-20": 1934360,
+   "2020-21": 1348945
+  },
+  "spouse": {
+   "2016-17": 5154920,
+   "2017-18": 16974760,
+   "2018-19": 2844550,
+   "2019-20": 2735420,
+   "2020-21": 2521151
+  }
+ },
+ "totals": {
+  "self_assets": 242427132,
+  "spouse_assets": 242427132,
+  "self_liab": 32314432,
+  "spouse_liab": 32314432,
+  "movable_self": 65702340,
+  "immovable_self": 176724792
+ },
+ "loan_lenders": {
+  "self": {
+   "IndusInd Bank (vehicle loan, 50% share)": 286073,
+   "Raj Hospitality Pvt Ltd (advance, 50% share)": 15750000
+  },
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [
+  {
+   "name": "Raj Hospitality Pvt Ltd",
+   "kind": "Private company: unlisted shares; advance received towards a property sale; and sums receivable (candidate and spouse)",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 86,54,745 (candidate shares) and Rs 77,63,306 (spouse shares)"
+  },
+  {
+   "name": "Palava Dwellers Pvt Ltd",
+   "kind": "Private company: a business advance given (Rs 9,72,000 in all)",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 9,72,000"
+  },
+  {
+   "name": "Dwell Creation Pvt Ltd",
+   "kind": "Private company: a business advance given (Rs 5,00,000 in all)",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 5,00,000"
+  },
+  {
+   "name": "HBC Enterprises",
+   "kind": "Business concern: advance given (Rs 50,00,000 in all)",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 50,00,000"
+  },
+  {
+   "name": "Essar Builders",
+   "kind": "Builder: listed among the loans and dues payable by the candidate (Rs 90,50,000 and an MOU Rs 5,00,000)",
+   "who": "Self",
+   "key": "loans-self",
+   "val": "Rs 95,50,000"
+  }
+ ],
+ "notes": [
+  "Sworn about 28 Jan 2022 (BJP candidate); the filing is a scan, read from the page images.",
+  "Three filings by this candidate appear on the portal (ids 4173, 1838 and one without a document); 4173 was used.",
+  "The assets and liabilities are stated under communion of assets, 50% each; the self and spouse columns are printed identically and are not additive.",
+  "The home address, telephone, e-mail, PAN, account and policy numbers and vehicle registrations are omitted, as are the names of individual borrowers and lenders; the voter-roll constituency named in the affidavit is not reproduced.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "3 declared (accusations, not findings): see Overview",
+   "excerpt": "(5)(ii) The following criminal cases are pending against me: FIR 100/16; FIR 57/08; Crime no. 137 (FIR 137/19)",
+   "page": 4
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "(6) cases of conviction: Not Applicable; Abstract item 6: NIL",
+   "page": 4
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate and spouse: social worker and Member of the Legislative Assembly. Sources: rent, interest, dividends, MLA allowances (candidate); rent, interest, dividends, salary and allowances as MLA (spouse)",
+   "excerpt": "(9) Self: Social Worker - Member of Legislative Assembly; Spouse: Social Worker - Member of Legislative Assembly; (9A)",
+   "page": 7
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 13,48,945; 2019-20 Rs 19,34,360; 2018-19 Rs 28,44,550; 2017-18 Rs 1,69,74,760; 2016-17 Rs 51,54,920",
+   "excerpt": "(4) Self: 2020-21 13,48,945; 2019-20 19,34,360; 2018-19 28,44,550; 2017-18 1,69,74,760; 2016-17 51,54,920",
+   "page": 3
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "FY 2020-21 Rs 25,21,151; 2019-20 Rs 27,35,420; 2018-19 Rs 28,44,550; 2017-18 Rs 1,69,74,760; 2016-17 Rs 51,54,920",
+   "excerpt": "(4) Spouse: 2020-21 25,21,151; 2019-20 27,35,420; 2018-19 28,44,550; 2017-18 1,69,74,760; 2016-17 51,54,920",
+   "page": 3
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 6,57,02,340 (his 50% share of assets held under communion of assets): cash Rs 8,19,668; deposits Rs 1,25,33,200; shares and mutual funds Rs 91,73,534 (including unlisted shares in a private hospitality company); insurance Rs 12,50,000; loans and advances given Rs 2,32,17,869; vehicles Rs 1,13,41,481; gold 1,492 g (Rs 70,09,416); other Rs 3,57,172",
+   "excerpt": "(7)A(ix) Gross Total Value: Self Rs. 6,57,02,340.30",
+   "page": 5
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 6,57,02,340 (her 50% share, printed identically); the affidavit states the assets are held under communion of assets",
+   "excerpt": "(7)A(ix) Gross Total Value: Spouse Rs. 6,57,02,340.30",
+   "page": 5
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Agricultural land Rs 60,50,420; non-agricultural land Rs 3,59,14,194; commercial buildings Rs 2,76,18,128; residential buildings Rs 10,71,42,050; total current market value Rs 17,67,24,792, of which self-acquired Rs 16,34,74,372 (purchase price Rs 3,20,07,703, development cost Rs 69,53,575) and inherited Rs 1,32,50,420. Held under communion of assets",
+   "excerpt": "(7)B(vi) Total of current market value Self Rs. 17,67,24,792.00",
+   "page": 6
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "The same totals are printed for the spouse (a 50% share each under communion of assets); the figures are not additive",
+   "excerpt": "(7)B(vi) Spouse Rs. 17,67,24,792.00",
+   "page": 6
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 3,23,14,432 in total (his 50% share): bank vehicle loan Rs 2,86,073, loans and dues to individuals and entities Rs 3,20,15,409 and other liability Rs 12,950; no government dues",
+   "excerpt": "(8) Grand total of liabilities Self Rs. 3,23,14,432.00",
+   "page": 7
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Rs 3,23,14,432 (her 50% share, printed identically)",
+   "excerpt": "(8) Grand total of liabilities Spouse Rs. 3,23,14,432.00",
+   "page": 7
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "Vehicle loan from IndusInd Bank, Panaji (Rs 5,72,146 in all, shared 50-50)",
+   "excerpt": "Annexure XI: Indusind Bank Ltd, Panaji, Vehicle Loan 5,72,146.80",
+   "page": 17
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from companies and other lenders (candidate)",
+   "value": "Loans and dues to entities and individuals Rs 6,40,30,819 in all (shared 50-50), including an advance from Raj Hospitality Pvt Ltd towards sale of property (Rs 3,15,00,000), builders (Essar Builders, Rs 90,50,000 and an MOU Rs 5,00,000), rent deposits from a bank (Rs 15,00,000), a family member who is a public representative (Rohit Monserrate, Rs 77,35,486) and individuals who are not named here",
+   "excerpt": "Annexure XII: Advance from Raj Hospitality Pvt Ltd Towards Sale of Property 3,15,00,000; Essar Builders 90,50,000; Rohit Monserrate 77,35,486; Total 6,40,30,818.76",
+   "page": 17
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from companies and other lenders (spouse)",
+   "value": "Her 50% share of the same Annexure XII dues (Rs 3,20,15,409)",
+   "excerpt": "Annexure XII: 50% share Smt. Jennifer Monserrate 3,20,15,409",
+   "page": 17
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities (candidate)",
+   "value": "Amount payable towards expenses, Rs 25,900 in all (shared 50-50); no liabilities in dispute",
+   "excerpt": "Annexure XIII - Any Other Liability: 25,900",
+   "page": 17
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "Unlisted shares in Raj Hospitality Pvt Ltd (candidate: 1,000 shares, book value Rs 86,54,745; spouse: 897 shares, Rs 77,63,306); receivable from Raj Hospitality Pvt Ltd Rs 2,38,29,821 and a rent receivable; business advances to Palava Dwellers Pvt Ltd, Dwell Creation Pvt Ltd, HBC Enterprises, Velho Constructions and individuals; advances for property (Godrej Vihaa, Thane, Rs 28,61,242; a flat, Rs 14,79,479)",
+   "excerpt": "Annexure II (shares) and Annexure IV (business advances)",
+   "page": 11
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Rs 4,64,35,739 in all under Annexure IV (shared 50-50): business advances, advances towards property and prepaid taxes; individual borrowers are not named here",
+   "excerpt": "Annexure IV: Total 4,64,35,738.59; 50% share 2,32,17,869.30 each",
+   "page": 12
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": 7
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (page 7) and Annexures XI to XIII (page 17)",
+ "education": {
+  "category": "12th Pass",
+  "detail": "Senior Secondary Examination, Council of Secondary Education, Mohali, 2009",
+  "page": 8
+ }
+}

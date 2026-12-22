@@ -3936,6 +3936,38 @@ window.GN_DATA = {
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-MONSERRATE": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Panaji, 2022 (portal id 4173; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T15:39:59Z",
+   "published": "2022-01-28",
+   "content_hash": "b451d172be38c387cdbc9abcca1409d85cbc724f4e8eb35179e404a48d4da4ec",
+   "archive": "archive/eci_affidavits/monserrate_2022_a4173.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-MONSERRATE": {
+   "title": "Babush Monserrate (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Babush_Monserrate",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T15:39:14Z",
+   "published": null,
+   "content_hash": "ce60c24f6c78a802203ceb7c3064aa18876f3633e33a6a6a4e862937861bd646",
+   "archive": "archive/corp/wiki_monserrate.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and political career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -27922,6 +27954,620 @@ window.GN_DATA = {
    ],
    "registry_note": "Company-registry check: the affidavit names private companies and business concerns in which he holds shares or capital or to which he advanced money (Tonia Estates and Resorts Pvt Ltd, Ermelinda Resorts Pvt Ltd, Tonia Liquor Industries, Springfield Distilleries and two LLPs). A quick public search of a company-registry aggregator returned no usable results and no director search was completed. Being named in an affidavit is not evidence of wrongdoing.",
    "questions_note": "Questions he tabled as a member (before he became a minister in November 2023 and after he resigned in August 2025) were not attributed to him in this pass: his member id could not be matched from question titles alone. Nothing is shown rather than a guess."
+  },
+  "11": {
+   "ac": 11,
+   "candidate": "Atanasio Monserrate",
+   "source": "SRC-ECI-AFF-MONSERRATE",
+   "uploaded": "2022-01-28",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "3 declared (accusations, not findings): see Overview",
+     "claim_id": "CLM-11-aff-cases-pending",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-11-aff-cases-convicted",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate and spouse: social worker and Member of the Legislative Assembly. Sources: rent, interest, dividends, MLA allowances (candidate); rent, interest, dividends, salary and allowances as MLA (spouse)",
+     "claim_id": "CLM-11-aff-profession",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 13,48,945; 2019-20 Rs 19,34,360; 2018-19 Rs 28,44,550; 2017-18 Rs 1,69,74,760; 2016-17 Rs 51,54,920",
+     "claim_id": "CLM-11-aff-income-self",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21 Rs 25,21,151; 2019-20 Rs 27,35,420; 2018-19 Rs 28,44,550; 2017-18 Rs 1,69,74,760; 2016-17 Rs 51,54,920",
+     "claim_id": "CLM-11-aff-income-spouse",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 6,57,02,340 (his 50% share of assets held under communion of assets): cash Rs 8,19,668; deposits Rs 1,25,33,200; shares and mutual funds Rs 91,73,534 (including unlisted shares in a private hospitality company); insurance Rs 12,50,000; loans and advances given Rs 2,32,17,869; vehicles Rs 1,13,41,481; gold 1,492 g (Rs 70,09,416); other Rs 3,57,172",
+     "claim_id": "CLM-11-aff-movable-self",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 6,57,02,340 (her 50% share, printed identically); the affidavit states the assets are held under communion of assets",
+     "claim_id": "CLM-11-aff-movable-spouse",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Agricultural land Rs 60,50,420; non-agricultural land Rs 3,59,14,194; commercial buildings Rs 2,76,18,128; residential buildings Rs 10,71,42,050; total current market value Rs 17,67,24,792, of which self-acquired Rs 16,34,74,372 (purchase price Rs 3,20,07,703, development cost Rs 69,53,575) and inherited Rs 1,32,50,420. Held under communion of assets",
+     "claim_id": "CLM-11-aff-immovable-self",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "The same totals are printed for the spouse (a 50% share each under communion of assets); the figures are not additive",
+     "claim_id": "CLM-11-aff-immovable-spouse",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 3,23,14,432 in total (his 50% share): bank vehicle loan Rs 2,86,073, loans and dues to individuals and entities Rs 3,20,15,409 and other liability Rs 12,950; no government dues",
+     "claim_id": "CLM-11-aff-liab-self",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 3,23,14,432 (her 50% share, printed identically)",
+     "claim_id": "CLM-11-aff-liab-spouse",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "Vehicle loan from IndusInd Bank, Panaji (Rs 5,72,146 in all, shared 50-50)",
+     "claim_id": "CLM-11-aff-bank-loan",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from companies and other lenders (candidate)",
+     "value": "Loans and dues to entities and individuals Rs 6,40,30,819 in all (shared 50-50), including an advance from Raj Hospitality Pvt Ltd towards sale of property (Rs 3,15,00,000), builders (Essar Builders, Rs 90,50,000 and an MOU Rs 5,00,000), rent deposits from a bank (Rs 15,00,000), a family member who is a public representative (Rohit Monserrate, Rs 77,35,486) and individuals who are not named here",
+     "claim_id": "CLM-11-aff-loans-self",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from companies and other lenders (spouse)",
+     "value": "Her 50% share of the same Annexure XII dues (Rs 3,20,15,409)",
+     "claim_id": "CLM-11-aff-loans-spouse",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities (candidate)",
+     "value": "Amount payable towards expenses, Rs 25,900 in all (shared 50-50); no liabilities in dispute",
+     "claim_id": "CLM-11-aff-other-liab",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Unlisted shares in Raj Hospitality Pvt Ltd (candidate: 1,000 shares, book value Rs 86,54,745; spouse: 897 shares, Rs 77,63,306); receivable from Raj Hospitality Pvt Ltd Rs 2,38,29,821 and a rent receivable; business advances to Palava Dwellers Pvt Ltd, Dwell Creation Pvt Ltd, HBC Enterprises, Velho Constructions and individuals; advances for property (Godrej Vihaa, Thane, Rs 28,61,242; a flat, Rs 14,79,479)",
+     "claim_id": "CLM-11-aff-other-assets",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Rs 4,64,35,739 in all under Annexure IV (shared 50-50): business advances, advances towards property and prepaid taxes; individual borrowers are not named here",
+     "claim_id": "CLM-11-aff-debtors",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-11-aff-contracts",
+     "page": 7,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 242427132,
+    "spouse_assets": 242427132,
+    "self_liab": 32314432,
+    "spouse_liab": 32314432,
+    "movable_self": 65702340,
+    "immovable_self": 176724792
+   },
+   "income": {
+    "self": {
+     "2016-17": 5154920,
+     "2017-18": 16974760,
+     "2018-19": 2844550,
+     "2019-20": 1934360,
+     "2020-21": 1348945
+    },
+    "spouse": {
+     "2016-17": 5154920,
+     "2017-18": 16974760,
+     "2018-19": 2844550,
+     "2019-20": 2735420,
+     "2020-21": 2521151
+    }
+   },
+   "notes": [
+    "Sworn about 28 Jan 2022 (BJP candidate); the filing is a scan, read from the page images.",
+    "Three filings by this candidate appear on the portal (ids 4173, 1838 and one without a document); 4173 was used.",
+    "The assets and liabilities are stated under communion of assets, 50% each; the self and spouse columns are printed identically and are not additive.",
+    "The home address, telephone, e-mail, PAN, account and policy numbers and vehicle registrations are omitted, as are the names of individual borrowers and lenders; the voter-roll constituency named in the affidavit is not reproduced.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {
+     "IndusInd Bank (vehicle loan, 50% share)": 286073,
+     "Raj Hospitality Pvt Ltd (advance, 50% share)": 15750000
+    },
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 3,
+   "cases_text": "Three pending cases are declared (item 5, page 4), all accusations and none a finding: (1) FIR 100/16 (Panaji police station), tried in the Additional Sessions Court, Mapusa, under Indian Penal Code sections 376, 342, 354 read with 34 and POSCO Act section 4 and Information Technology Act section 67-B(c), an allegation of serious sexual offences against a minor, charges framed on 26 Sep 2019; (2) FIR 57/08 (Panaji police station, re-registered with the CBI), Indian Penal Code sections including 143, 147, 148, 149, 153, 324 to 326, 333, 427, 435 and the Prevention of Damage to Public Property Act, an allegation of damaging a police station in the presence of a mob and causing injuries to police personnel, charges framed 12 Sep 2014, with an appeal or revision shown as disposed; (3) FIR 137/19 (Panaji police station) under Indian Penal Code sections 326, 354, 504, 506(ii) and 509 read with 34, an allegation of abusing and assaulting a complainant, with the complaint finalised on 7 Jul 2021 and no charges framed. No conviction is declared. Framing of charges is a stage of trial, not a finding.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 7) and Annexures XI to XIII (page 17)",
+   "case_types": [
+    "Allegation of sexual offences involving a minor (FIR 2016, charges framed 26 Sep 2019)",
+    "Mob damage to a police station and injury to police personnel (FIR 2008, charges framed 12 Sep 2014)",
+    "Allegation of abuse and assault of a complainant (FIR 2019, no charges framed)"
+   ],
+   "extra_entities": [
+    {
+     "name": "Raj Hospitality Pvt Ltd",
+     "kind": "Private company: unlisted shares; advance received towards a property sale; and sums receivable (candidate and spouse)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 86,54,745 (candidate shares) and Rs 77,63,306 (spouse shares)",
+     "claim_id": "CLM-11-aff-other-assets",
+     "page": 11
+    },
+    {
+     "name": "Palava Dwellers Pvt Ltd",
+     "kind": "Private company: a business advance given (Rs 9,72,000 in all)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 9,72,000",
+     "claim_id": "CLM-11-aff-other-assets",
+     "page": 11
+    },
+    {
+     "name": "Dwell Creation Pvt Ltd",
+     "kind": "Private company: a business advance given (Rs 5,00,000 in all)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 5,00,000",
+     "claim_id": "CLM-11-aff-other-assets",
+     "page": 11
+    },
+    {
+     "name": "HBC Enterprises",
+     "kind": "Business concern: advance given (Rs 50,00,000 in all)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 50,00,000",
+     "claim_id": "CLM-11-aff-other-assets",
+     "page": 11
+    },
+    {
+     "name": "Essar Builders",
+     "kind": "Builder: listed among the loans and dues payable by the candidate (Rs 90,50,000 and an MOU Rs 5,00,000)",
+     "who": "Self",
+     "key": "loans-self",
+     "val": "Rs 95,50,000",
+     "claim_id": "CLM-11-aff-loans-self",
+     "page": 17
+    }
+   ],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2002-02-01",
+      "party": "UGDP",
+      "event": "Won his first Assembly election in 2002 on a United Goans Democratic Party ticket (Wikipedia)",
+      "claim_id": "CLM-11-party-ugdp02",
+      "sources": [
+       "SRC-WIKI-MONSERRATE"
+      ],
+      "note": "Wikipedia only; the month is a placeholder for sorting."
+     },
+     {
+      "date": "2004-06-01",
+      "party": "BJP",
+      "event": "Became a BJP member in 2004 and a Town and Country Planning minister in the Parrikar government (Wikipedia)",
+      "claim_id": "CLM-11-party-bjp04",
+      "sources": [
+       "SRC-WIKI-MONSERRATE"
+      ],
+      "note": "Wikipedia only; the month is a placeholder for sorting."
+     },
+     {
+      "date": "2005-01-30",
+      "party": "INC",
+      "event": "Resigned with two other ministers in January 2005, leaving the Parrikar government in a minority; won the following by-election on an INC ticket and became a minister (Wikipedia)",
+      "claim_id": "CLM-11-party-inc05",
+      "sources": [
+       "SRC-WIKI-MONSERRATE"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2015-03-12",
+      "party": "INC",
+      "event": "Expelled from the Indian National Congress for six years for anti-party activities (Wikipedia, citing a Times of India report of 12 March 2015)",
+      "claim_id": "CLM-11-party-exp15",
+      "sources": [
+       "SRC-WIKI-MONSERRATE"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2017-07-01",
+      "party": "GFP",
+      "event": "Joined the Goa Forward Party in July 2017 (Wikipedia; it also lists a United Goans Party tie in 2017); lost the 2017 Panaji election by about a thousand votes",
+      "claim_id": "CLM-11-party-gfp17",
+      "sources": [
+       "SRC-WIKI-MONSERRATE"
+      ],
+      "note": "Wikipedia only; the day of the month is a placeholder."
+     },
+     {
+      "date": "2019-04-18",
+      "party": "INC",
+      "event": "Joined the Indian National Congress again in April 2019 (Wikipedia, citing the Indian Express of 18 April 2019)",
+      "claim_id": "CLM-11-party-inc19",
+      "sources": [
+       "SRC-WIKI-MONSERRATE"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2019-07-10",
+      "party": "BJP",
+      "event": "Won the 2019 Panaji by-election and, as one of ten Congress MLAs, joined the BJP in July 2019 (Wikipedia)",
+      "claim_id": "CLM-11-party-bjp19",
+      "sources": [
+       "SRC-WIKI-MONSERRATE"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Panaji on a BJP ticket in the 2022 election, defeating the Independent candidate Utpal Parrikar by over 700 votes (Wikipedia)",
+      "claim_id": "CLM-11-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-MONSERRATE",
+       "SRC-WIKI-MONSERRATE"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-03-28",
+      "party": "BJP",
+      "event": "Sworn in as a Cabinet Minister; portfolios reported as Revenue, Labour and Employment and Waste Management",
+      "claim_id": "CLM-11-party-min22",
+      "sources": [
+       "SRC-GLA-29",
+       "SRC-WIKI-MONSERRATE"
+      ],
+      "note": "Council of Ministers entry; Wikipedia gives March 2022."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [
+    {
+     "name": "Jennifer Monserrate",
+     "relation": "Spouse (died July 2026)",
+     "role": "A Member of the Goa Legislative Assembly; the affidavit lists her as the spouse and as a social worker and MLA (Wikipedia)",
+     "claim_id": "CLM-11-rel-spouse",
+     "sources": [
+      "SRC-WIKI-MONSERRATE",
+      "SRC-ECI-AFF-MONSERRATE"
+     ]
+    },
+    {
+     "name": "Rohit Monserrate",
+     "relation": "Son",
+     "role": "Mayor of Panaji, reported to have served a full five-year term (Wikipedia); also listed among the persons to whom dues are owed in the affidavit",
+     "claim_id": "CLM-11-rel-son",
+     "sources": [
+      "SRC-WIKI-MONSERRATE",
+      "SRC-ECI-AFF-MONSERRATE"
+     ]
+    }
+   ],
+   "education": {
+    "category": "12th Pass",
+    "detail": "Senior Secondary Examination, Council of Secondary Education, Mohali, 2009",
+    "claim_id": "CLM-11-education",
+    "source": "SRC-ECI-AFF-MONSERRATE",
+    "page": 8
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Atanasio Monserrate",
+      "party": "BJP",
+      "votes": 6787,
+      "pct": 38.96,
+      "electors": 22408,
+      "claim_id": "CLM-11-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Utpal Manohar Parrikar",
+      "party": "IND",
+      "votes": 6071,
+      "pct": 34.85,
+      "electors": 22408,
+      "claim_id": "CLM-11-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Elvis Gomes",
+      "party": "INC",
+      "votes": 3175,
+      "pct": 18.23,
+      "electors": 22408,
+      "claim_id": "CLM-11-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Valmiki Datta Naik",
+      "party": "AAAP",
+      "votes": 777,
+      "pct": 4.46,
+      "electors": 22408,
+      "claim_id": "CLM-11-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Rajesh Vinayak Redkar",
+      "party": "RVLTGONP",
+      "votes": 359,
+      "pct": 2.06,
+      "electors": 22408,
+      "claim_id": "CLM-11-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 173,
+      "pct": 0.99,
+      "electors": 22408,
+      "claim_id": "CLM-11-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Devendra Sundaram",
+      "party": "IND",
+      "votes": 40,
+      "pct": 0.23,
+      "electors": 22408,
+      "claim_id": "CLM-11-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Yeshwant Madar",
+      "party": "IND",
+      "votes": 37,
+      "pct": 0.21,
+      "electors": 22408,
+      "claim_id": "CLM-11-cand-8"
+     }
+    ],
+    "margin": 716,
+    "margin_claim": "CLM-11-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 22408
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Researched",
+     "No questions are recorded under this member in the 8th Assembly archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "Several private companies and firms are named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "The spouse (a former Member of the Legislative Assembly) and a son (the Mayor) hold or held public office and are named; another son who is not a public representative is not named."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit declares unlisted shares in, advances from and receivables from Raj Hospitality Pvt Ltd, plus advances to Palava Dwellers Pvt Ltd, Dwell Creation Pvt Ltd, HBC Enterprises and others, and dues to Essar Builders. No director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing.",
+   "questions_note": "No question is recorded under him as a member: he has been a Cabinet Minister since March 2022, and ministers answer rather than table questions. Questions put to his departments are shown on the Ministry tab.",
+   "dept_questions": {
+    "total": 1117,
+    "by_year": {
+     "2022": 158,
+     "2023": 198,
+     "2024": 321,
+     "2025": 346,
+     "2026": 94
+    },
+    "topics": {
+     "Land, revenue, mutation and conversions": 496,
+     "Other": 313,
+     "Labour, jobs and employment": 180,
+     "Waste management and garbage": 128
+    },
+    "recent": [
+     {
+      "sitting": 296,
+      "no": "139",
+      "title": "Action Taken On Development Project At Curca"
+     },
+     {
+      "sitting": 296,
+      "no": "131",
+      "title": "Conversion Sanad"
+     },
+     {
+      "sitting": 296,
+      "no": "123",
+      "title": "Applications Received Under Mhaje Ghar Scheme"
+     },
+     {
+      "sitting": 296,
+      "no": "110",
+      "title": "Sale Deeds Referred For Undervaluation"
+     },
+     {
+      "sitting": 296,
+      "no": "103",
+      "title": "Negative Declaration"
+     },
+     {
+      "sitting": 296,
+      "no": "094",
+      "title": "Mhaje Ghar Yojana"
+     },
+     {
+      "sitting": 296,
+      "no": "077",
+      "title": "Hill Cutting/Land Filling/Dumping"
+     },
+     {
+      "sitting": 296,
+      "no": "075",
+      "title": "Tenants Association And Sluice Gate Auctions"
+     },
+     {
+      "sitting": 296,
+      "no": "073",
+      "title": "Government Properties Lying Vacant/Idle"
+     },
+     {
+      "sitting": 296,
+      "no": "069",
+      "title": "Mhaje Ghar Yojana Scheme"
+     },
+     {
+      "sitting": 296,
+      "no": "040",
+      "title": "Recruitment To Various  Group 'C' Posts"
+     },
+     {
+      "sitting": 296,
+      "no": "038",
+      "title": "New Market Complex At Zuarinagar In Cortalim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "009B",
+      "title": "Records Concerning Tenancy, Purchase, Mutation, Ownership Changes & Cancellation Relating To Azossim"
+     },
+     {
+      "sitting": 293,
+      "no": "231",
+      "title": "Status And Action Taken On Irregularities In Bhu-Naksha Land Records"
+     },
+     {
+      "sitting": 293,
+      "no": "228",
+      "title": "Double-Tracking Project At Velsao: Land Ownership, Survey, Acquisition And Compliance"
+     }
+    ],
+    "claim_id": "CLM-11-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   }
  },
  "dept_questions": {
@@ -28225,6 +28871,101 @@ window.GN_DATA = {
     }
    ],
    "claim_id": "CLM-26-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "11": {
+   "total": 1117,
+   "by_year": {
+    "2022": 158,
+    "2023": 198,
+    "2024": 321,
+    "2025": 346,
+    "2026": 94
+   },
+   "topics": {
+    "Land, revenue, mutation and conversions": 496,
+    "Other": 313,
+    "Labour, jobs and employment": 180,
+    "Waste management and garbage": 128
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "139",
+     "title": "Action Taken On Development Project At Curca"
+    },
+    {
+     "sitting": 296,
+     "no": "131",
+     "title": "Conversion Sanad"
+    },
+    {
+     "sitting": 296,
+     "no": "123",
+     "title": "Applications Received Under Mhaje Ghar Scheme"
+    },
+    {
+     "sitting": 296,
+     "no": "110",
+     "title": "Sale Deeds Referred For Undervaluation"
+    },
+    {
+     "sitting": 296,
+     "no": "103",
+     "title": "Negative Declaration"
+    },
+    {
+     "sitting": 296,
+     "no": "094",
+     "title": "Mhaje Ghar Yojana"
+    },
+    {
+     "sitting": 296,
+     "no": "077",
+     "title": "Hill Cutting/Land Filling/Dumping"
+    },
+    {
+     "sitting": 296,
+     "no": "075",
+     "title": "Tenants Association And Sluice Gate Auctions"
+    },
+    {
+     "sitting": 296,
+     "no": "073",
+     "title": "Government Properties Lying Vacant/Idle"
+    },
+    {
+     "sitting": 296,
+     "no": "069",
+     "title": "Mhaje Ghar Yojana Scheme"
+    },
+    {
+     "sitting": 296,
+     "no": "040",
+     "title": "Recruitment To Various  Group 'C' Posts"
+    },
+    {
+     "sitting": 296,
+     "no": "038",
+     "title": "New Market Complex At Zuarinagar In Cortalim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "009B",
+     "title": "Records Concerning Tenancy, Purchase, Mutation, Ownership Changes & Cancellation Relating To Azossim"
+    },
+    {
+     "sitting": 293,
+     "no": "231",
+     "title": "Status And Action Taken On Irregularities In Bhu-Naksha Land Records"
+    },
+    {
+     "sitting": 293,
+     "no": "228",
+     "title": "Double-Tracking Project At Velsao: Land Ownership, Survey, Acquisition And Compliance"
+    }
+   ],
+   "claim_id": "CLM-11-laq-addressed",
    "source": "SRC-EAS-LAQ-ALL"
   },
   "24": {
