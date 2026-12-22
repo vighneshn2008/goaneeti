@@ -173,3 +173,7 @@ table.t tr:last-child th,table.t tr:last-child td{border-bottom:0}
 .tiles .tile.wide{grid-column:span 2}@media(max-width:700px){.tiles .tile.wide{grid-column:auto}}
 .tiles{grid-auto-flow:dense}
 table.t.cols{display:table;height:auto;padding-top:0;gap:0}
+/* party-changes timeline: vertical, scrolls up and down inside the tile */
+.tl.h{display:block;overflow-x:hidden;overflow-y:auto;max-height:340px;border-left:2px solid #e3ddd0;padding:6px 6px 0 6px}
+.tl.h li{flex:none;flex-direction:row;gap:12px;padding:0 0 14px 14px;border-top:0}
+.tl.h li i{left:-11px;top:4px}
