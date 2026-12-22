@@ -17,18 +17,21 @@ def get(u):
         try: return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en", "Cookie": "CONSENT=YES+1; SOCS=CAI"}), timeout=30).read().decode("utf8", "ignore")
         except Exception as e: time.sleep(6 * (i + 1))
     return ""
+import threading
+from concurrent.futures import ThreadPoolExecutor
 S = json.load(open(OUT, encoding="utf8")) if OUT.exists() else {"items": {}, "_done": []}
-for ch, base in CH.items():
-    for term, ac in TERMS.items():
-        key = ch + "|" + term
-        if key in S["_done"]: continue
-        r = get(base + "/search?query=" + urllib.parse.quote(term))
-        m = re.search(r"ytInitialData\s*=\s*(\{.*?\});\s*</script>", r, re.S)
-        if not m: print("no data", key); continue
-        for vid, title in re.findall(r'"videoRenderer":\{"videoId":"([\w-]{11})".*?"title":\{"runs":\[\{"text":"([^"]+)"', m.group(1)):
-            if vid in S["items"] or term.lower() not in title.lower(): continue
-            w = get("https://www.youtube.com/watch?v=" + vid); pd = re.search(r'"publishDate":"(\d{4}-\d{2}-\d{2})', w); time.sleep(1)
-            if not pd: continue
-            S["items"][vid] = dict(title=json.loads('"' + title + '"') if "\\" in title else title, source=ch + " (YouTube)", date=pd.group(1), link="https://www.youtube.com/watch?v=" + vid, snippet="", acs=[ac])
-        S["_done"].append(key); json.dump(S, open(OUT, "w", encoding="utf8"), ensure_ascii=False); time.sleep(2)
+L = threading.Lock()
+def work(job):
+    ch, base, term, ac = job; key = ch + "|" + term
+    r = get(base + "/search?query=" + urllib.parse.quote(term))
+    m = re.search(r"ytInitialData\s*=\s*(\{.*?\});\s*</script>", r, re.S)
+    if not m: print("no data", key); return
+    for vid, title in re.findall(r'"videoRenderer":\{"videoId":"([\w-]{11})".*?"title":\{"runs":\[\{"text":"([^"]+)"', m.group(1)):
+        if vid in S["items"] or term.lower() not in title.lower(): continue
+        w = get("https://www.youtube.com/watch?v=" + vid); pd = re.search(r'"publishDate":"(\d{4}-\d{2}-\d{2})', w)
+        if not pd: continue
+        with L: S["items"][vid] = dict(title=json.loads('"' + title + '"') if "\\" in title else title, source=ch + " (YouTube)", date=pd.group(1), link="https://www.youtube.com/watch?v=" + vid, snippet="", acs=[ac])
+    with L: S["_done"].append(key); json.dump(S, open(OUT, "w", encoding="utf8"), ensure_ascii=False)
+jobs = [(ch, base, t, ac) for ch, base in CH.items() for t, ac in TERMS.items() if ch + "|" + t not in S["_done"]]
+with ThreadPoolExecutor(6) as ex: list(ex.map(work, jobs))
 print(len(S["items"]), "video titles")
