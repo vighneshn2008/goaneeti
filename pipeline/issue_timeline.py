@@ -149,7 +149,10 @@ for _k, _v in ((19, M19[-4:]), (17, M17[-1:])): T[_k] = T[_k] + _v
 PTF = {"Health: hospitals, cancer care and ambulances": "Health (including food and drug safety)", "Health: new schemes, policies and pilots": "Health (including food and drug safety)",
        "Health: inspections and responses to incidents": "Health (including food and drug safety)", "Food and drug safety (FDA)": "Health (including food and drug safety)",
        "Town and country planning (TCP)": "Town and country planning and urban development", "Urban development: markets": "Town and country planning and urban development",
-       "Forests, wildlife and environment": "Forests, wildlife and environment", "Women and child development": "Women and child development"}
+       "Forests, wildlife and environment": "Forests, wildlife and environment", "Women and child development": "Women and child development",
+       "Section 39A land-use law: protests and the minister's replies": "Town and country planning and urban development",
+       "Health-department jobs and loss allegations (2025)": "Health (including food and drug safety)",
+       "Opposition attacks on the Chief Minister": "Chief Minister"}
 
 out = {}
 for ac, th in T.items():
