@@ -165,3 +165,10 @@ table.t tr:nth-child(even) td{background:#fafbfb}
 table.t tr:last-child th,table.t tr:last-child td{border-bottom:0}
 .hero a,.head a,.rephead a{color:#cfe6f5}
 .profhead a{color:#cfe6f5}
+
+@media(min-width:1001px) and (max-width:1300px){.nav .btn{display:none}.sbox{min-width:170px}.links a{padding:23px 8px;font-size:13.5px}.nav .wrap{gap:14px}}
+.bars .b{display:grid;gap:6px 14px;align-items:start}
+@media(max-width:700px){.bars .b{grid-template-columns:1fr!important}}
+.tile .cbar,.tile .colchart i{min-height:2px}
+.tiles .tile.wide{grid-column:span 2}@media(max-width:700px){.tiles .tile.wide{grid-column:auto}}
+.tiles{grid-auto-flow:dense}
