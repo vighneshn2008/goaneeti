@@ -3143,9 +3143,9 @@ window.GN_DATA = {
    "url": "https://www.zaubacorp.com/companysearchresults/BIENVENUE-BEACH-VILLA-HOSPITALITY",
    "tier": 3,
    "category": "Aggregator",
-   "retrieved": "2026-12-22T09:21:42Z",
+   "retrieved": "2026-12-22T09:22:32Z",
    "published": null,
-   "content_hash": "1ed810159bfadde92ee9c6fb39dd795452ed7166f15e4286b1783b4785e53730",
+   "content_hash": "8a5a8f614eeb1042ebb705b0092443c9594966015083c271c7a442d4229ac422",
    "archive": "archive/corp/zauba_valpoi_calangute.txt",
    "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
    "locator": "Search results and company pages",
@@ -3159,9 +3159,9 @@ window.GN_DATA = {
    "url": "https://www.zaubacorp.com/directorsearchresults/PRAMOD-PANDURANG-SAWANT",
    "tier": 3,
    "category": "Aggregator",
-   "retrieved": "2026-12-22T09:15:23Z",
+   "retrieved": "2026-12-22T09:22:56Z",
    "published": null,
-   "content_hash": "6ff7a4e158ec50db1996ca96d5acdfafbe2d995e22a41d97ff1595af23d29bf7",
+   "content_hash": "d6b535cf3d8a94e556f22d64ba2c88bddc46bd2b1189fcdd56451f0cff36df6a",
    "archive": "archive/corp/zauba_sawant_fullname.txt",
    "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
    "locator": "Director search results; LLP page",
@@ -5653,10 +5653,11 @@ window.GN_DATA = {
       },
       {
        "t": "Farmboss Agritech Pvt. Ltd.",
-       "s": "Listed",
+       "s": "Goa company · 2022 (from CIN)",
        "k": "co",
        "info": [
-        "Listed under the same director number. Page not read: role and dates unknown."
+        "Listed under the same director number.",
+        "The registry number (CIN U01100GA2022PTC015643) shows a private company registered in Goa in 2022. The company page returned a server error, so directors, role and dates were not read."
        ],
        "kids": [],
        "cap": 4
@@ -16947,11 +16948,11 @@ window.GN_DATA = {
      },
      {
       "t": "Karapur Estates Pvt. Ltd.",
-      "s": "Listed",
+      "s": "Active · Goa registrar",
       "k": "co",
       "info": [
        "Declared in the 2022 affidavit.",
-       "Company page not read. Found through the directors' tables on other registry pages."
+       "Private company, registrar of companies Goa, incorporated 1 Jan 1998, status Active. Activity: growing of vegetables, horticultural specialties and nursery products."
       ],
       "kids": [
        {
@@ -16970,9 +16971,47 @@ window.GN_DATA = {
         "s": "Director from 2021",
         "k": "pub",
         "info": [
-         "Public representative by name match."
+         "Director from 29 Oct 2021 (additional director before that). Public representative by name match."
         ],
         "kids": [],
+        "cap": 4
+       },
+       {
+        "t": "Pratapsingh Rane",
+        "s": "Past director, to 2022",
+        "k": "pub",
+        "info": [
+         "Ceased on 27 Jan 2022. Same name as the relative named on this profile (name match only)."
+        ],
+        "kids": [
+         {
+          "t": "Organic Plantations Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 4
+       },
+       {
+        "t": "Vijayadevi Pratapsingh Rane",
+        "s": "Past director, to 2022",
+        "k": "pe",
+        "info": [
+         "Ceased on 27 Jan 2022."
+        ],
+        "kids": [
+         {
+          "t": "Organic Plantations Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
         "cap": 4
        }
       ],
