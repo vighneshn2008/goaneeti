@@ -4240,6 +4240,38 @@ window.GN_DATA = {
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-PHALDESSAI": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Sanguem, 2022 (portal id 3766; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T17:07:52Z",
+   "published": "2022-01-28",
+   "content_hash": "fa7cd5f7236ef940c877d070b7fc2e49790ad5cc344086fcaa80797737ef402d",
+   "archive": "archive/eci_affidavits/phaldessai_2022_a3766.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-PHALDESSAI": {
+   "title": "Subhash Phal Desai (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Subhash_Phal_Desai",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T17:07:21Z",
+   "published": null,
+   "content_hash": "8fdd253cdce7082bd52f55b34f5949484fe3c4fa16bc981aa4778487aea5b1e1",
+   "archive": "archive/corp/wiki_phaldessai.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -31895,6 +31927,521 @@ window.GN_DATA = {
     ]
    ],
    "registry_note": "Company-registry check: the affidavit names one business concern, the proprietary business Unique Fisheries (investment in fixed assets Rs 62.7 lakh), which is not a company. No registered company is named in it. Being named in an affidavit is not evidence of wrongdoing."
+  },
+  "39": {
+   "ac": 39,
+   "candidate": "Subhash Uttam Phal Dessai",
+   "source": "SRC-ECI-AFF-PHALDESSAI",
+   "uploaded": "2022-01-28",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-39-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-39-aff-cases-convicted",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: business; spouse: service. Sources of income: business income, income from other sources, dividend and interest (candidate); salary, business income, interest and dividend (spouse)",
+     "claim_id": "CLM-39-aff-profession",
+     "page": 21,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 20,83,100; 2019-20 Rs 10,65,920; 2018-19 Rs 1,69,820; 2017-18 Rs 37,06,450; 2016-17 Rs 18,67,220",
+     "claim_id": "CLM-39-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21 Rs 17,59,998; 2019-20 Rs 17,42,782; 2018-19 Rs 11,51,430; 2017-18 Rs 45,95,510; 2016-17 Rs 21,66,830",
+     "claim_id": "CLM-39-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 21,03,200 (plus a jointly held movable total of Rs 7,29,129): bank and co-operative bank deposits, shares of Shubhashakun Real Estate Pvt Ltd (Rs 25,00,000) and a 50% holding without capital in the partnership firm Shubhayog Realestate Developers, life-insurance policies, five vehicles (cars, a tipper truck and a two-wheeler) and gold 104 g (Rs 5,20,000)",
+     "claim_id": "CLM-39-aff-movable-self",
+     "page": 23,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 27,73,000: deposits, shares of Shubhashakun Real Estate Pvt Ltd (Rs 25,00,000), vehicles (including a tractor) and gold 370 g (Rs 18,50,000). A dependant child holds Rs 5,72,264",
+     "claim_id": "CLM-39-aff-movable-spouse",
+     "page": 23,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Current market value: Rs 79,85,430 held by the candidate alone, plus Rs 5,73,06,000 held jointly with the spouse (joint purchase price Rs 1,97,78,475 and development cost Rs 1,51,75,000). Agricultural and non-agricultural land at several places in the Sanguem and Quepem area, a commercial building, a flat, and a bungalow under construction",
+     "claim_id": "CLM-39-aff-immovable-self",
+     "page": 24,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Current market value Rs 88,20,280 held by the spouse alone (purchase price Rs 41,00,000); the Rs 5,73,06,000 jointly held is counted under the candidate row",
+     "claim_id": "CLM-39-aff-immovable-spouse",
+     "page": 24,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 68,32,155 held by the candidate alone plus Rs 48,70,000 jointly with the spouse (a housing loan from a co-operative bank); no government dues. Includes dues to the Goa Legislative Secretariat (vehicle loan Rs 4,27,000 and house building advance Rs 18,55,000) and other loans",
+     "claim_id": "CLM-39-aff-liab-self",
+     "page": 24,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 32,78,513: co-operative bank vehicle loan Rs 2,26,272, gold loans from a nationalised bank, and Rs 25,00,000 owed to the private company Shubhashakun Real Estate Pvt Ltd",
+     "claim_id": "CLM-39-aff-liab-spouse",
+     "page": 24,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "Candidate: Quepem Urban Co-op Society Ltd. (housing loan, joint account, Rs 48,70,000), SBI Curchorem gold loan Rs 5,54,166 and Goa State Co-op Bank Ltd. (Kamdhenu scheme) loan Rs 1,40,155. Spouse: Quepem Urban Co-op Society Ltd. vehicle loan Rs 2,26,272 and SBI Curchorem gold loan Rs 5,52,241",
+     "claim_id": "CLM-39-aff-bank-loan",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals and organisations (candidate)",
+     "value": "Goa Legislative Secretariat: vehicle loan Rs 4,27,000 and house building advance Rs 18,55,000; Goa Recruitment Society, Panaji: personal loan Rs 10,10,000; a private individual (not named here): Rs 9,00,000; Shubhashakun Real Estate Pvt Ltd: Rs 25,00,000",
+     "claim_id": "CLM-39-aff-loans-self",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from entities (spouse)",
+     "value": "Shubhashakun Real Estate Pvt Ltd: Rs 25,00,000",
+     "claim_id": "CLM-39-aff-loans-spouse",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None; no government dues, none in dispute; no government accommodation was occupied in the last ten years",
+     "claim_id": "CLM-39-aff-other-liab",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Shares of Shubhashakun Real Estate Pvt Ltd (Rs 25,00,000 each declared by the candidate and the spouse) and a 50% partnership holding, without infusion of capital, in Shubhayog Realestate Developers; a current account at a bank branch in the name of M/s Shubhra Petroleum",
+     "claim_id": "CLM-39-aff-other-assets",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "None declared as personal loans or advances given",
+     "claim_id": "CLM-39-aff-debtors",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-39-aff-contracts",
+     "page": 21,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 67394630,
+    "spouse_assets": 11593280,
+    "self_liab": 11702155,
+    "spouse_liab": 3278513,
+    "movable_self": 2103200,
+    "immovable_self": 65291430
+   },
+   "income": {
+    "self": {
+     "2016-17": 1867220,
+     "2017-18": 3706450,
+     "2018-19": 169820,
+     "2019-20": 1065920,
+     "2020-21": 2083100
+    },
+    "spouse": {
+     "2016-17": 2166830,
+     "2017-18": 4595510,
+     "2018-19": 1151430,
+     "2019-20": 1742782,
+     "2020-21": 1759998
+    }
+   },
+   "notes": [
+    "Sworn on 28 Jan 2022 at Quepem (BJP candidate); the filing is a scan, read from the page images. Two filings by this candidate appear on the portal (ids 1287 and 3766); the later, 3766, was used.",
+    "Joint figures are given separately in the affidavit (a \"JOINT\" line and separate self and spouse lines); the joint immovable value Rs 5,73,06,000 and joint housing loan Rs 48,70,000 are counted under the candidate and not repeated for the spouse.",
+    "The home address, telephone, e-mail, PAN, vehicle registrations, bank account and policy numbers and the names of private lenders and borrowers are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Shubhashakun Real Estate Pvt Ltd": 2500000,
+     "Goa Legislative Secretariat": 2282000,
+     "Goa Recruitment Society": 1010000
+    },
+    "spouse": {
+     "Shubhashakun Real Estate Pvt Ltd": 2500000
+    }
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared: items 5 and 6 read \"Nil\".",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (pages 19 and 20)",
+   "case_types": [],
+   "extra_entities": [
+    {
+     "name": "Shubhashakun Real Estate Pvt Ltd",
+     "kind": "Private company: shares held by the candidate and spouse; it also lent Rs 25,00,000 to each (loan to the candidate and the spouse)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Shares Rs 25,00,000 (candidate) and Rs 25,00,000 (spouse)",
+     "claim_id": "CLM-39-aff-other-assets",
+     "page": 9
+    },
+    {
+     "name": "Shubhayog Realestate Developers",
+     "kind": "Partnership firm: 50% holding without capital",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "50% partnership holding",
+     "claim_id": "CLM-39-aff-other-assets",
+     "page": 9
+    }
+   ],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2012-03-06",
+      "party": "BJP",
+      "event": "Elected to the Goa Legislative Assembly from Sanguem in 2012 and served until 2017; later Deputy Speaker (Wikipedia)",
+      "claim_id": "CLM-39-party-mla12",
+      "sources": [
+       "SRC-WIKI-PHALDESSAI"
+      ],
+      "note": "Wikipedia only; the date is a placeholder for sorting."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Sanguem on a Bharatiya Janata Party ticket in the 2022 election, by 1,429 votes, defeating an independent candidate (headline of 10 March 2022)",
+      "claim_id": "CLM-39-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-PHALDESSAI"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-04-08",
+      "party": "BJP",
+      "event": "Sworn in as a Cabinet Minister in the April 2022 expansion, after resigning as Deputy Speaker; portfolios: Social Welfare, Drinking Water, Empowerment of Persons with Disabilities, River Navigation (a headline of 8 April 2022 reports the oath that day; Wikipedia gives 9 April)",
+      "claim_id": "CLM-39-party-min22",
+      "sources": [
+       "SRC-GLA-40",
+       "SRC-WIKI-PHALDESSAI"
+      ],
+      "note": "Council of Ministers entry and Wikipedia; the headline date and Wikipedia differ by a day."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Post Graduate",
+    "detail": "Bachelor of Science, Bombay University, 1987; post-graduate diploma in computer application, Goa University, 1989",
+    "claim_id": "CLM-39-education",
+    "source": "SRC-ECI-AFF-PHALDESSAI",
+    "page": 22
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Subhash Uttam Phal Dessai",
+      "party": "BJP",
+      "votes": 8724,
+      "pct": 36.73,
+      "electors": 26659,
+      "claim_id": "CLM-39-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Savitri Chandrakant Kavlekar",
+      "party": "IND",
+      "votes": 7295,
+      "pct": 30.71,
+      "electors": 26659,
+      "claim_id": "CLM-39-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Prasad Shashikant Gaonkar",
+      "party": "INC",
+      "votes": 4644,
+      "pct": 19.55,
+      "electors": 26659,
+      "claim_id": "CLM-39-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Sunil Bombi Gaonkar",
+      "party": "RVLTGONP",
+      "votes": 1500,
+      "pct": 6.32,
+      "electors": 26659,
+      "claim_id": "CLM-39-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Abhijit Dessai",
+      "party": "AAAP",
+      "votes": 894,
+      "pct": 3.76,
+      "electors": 26659,
+      "claim_id": "CLM-39-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 241,
+      "pct": 1.01,
+      "electors": 26659,
+      "claim_id": "CLM-39-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Rakhi Naik",
+      "party": "AITC",
+      "votes": 185,
+      "pct": 0.78,
+      "electors": 26659,
+      "claim_id": "CLM-39-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Domacio Barreto",
+      "party": "NCP",
+      "votes": 174,
+      "pct": 0.73,
+      "electors": 26659,
+      "claim_id": "CLM-39-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Ramesh Gopal Velingkar",
+      "party": "IND",
+      "votes": 94,
+      "pct": 0.4,
+      "electors": 26659,
+      "claim_id": "CLM-39-cand-9"
+     }
+    ],
+    "margin": 1429,
+    "margin_claim": "CLM-39-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 26659
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Researched",
+     "No questions are recorded under this member in the 8th Assembly archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "The affidavit names a private company and a partnership firm; no director search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative holding public office is listed: the affidavit names the spouse and a dependant child, who are not named here. The spouse also appears in the portal's 2022 candidate list for this constituency; that is a nomination filing, not an office."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names a private company, Shubhashakun Real Estate Pvt Ltd (shares held by him and his spouse, and a Rs 25,00,000 loan from it to each), and the partnership firm Shubhayog Realestate Developers (a 50% holding without capital). No director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing.",
+   "questions_note": "No question is recorded under him as a member: he has been a Cabinet Minister since April 2022, and ministers answer rather than table questions. Questions put to his departments are shown on the Ministry tab.",
+   "dept_questions": {
+    "total": 872,
+    "by_year": {
+     "2022": 99,
+     "2023": 153,
+     "2024": 189,
+     "2025": 231,
+     "2026": 200
+    },
+    "topics": {
+     "Social welfare schemes (Dayanand, Atal Asra)": 279,
+     "Other": 165,
+     "Archaeology, heritage and temples": 128,
+     "River navigation, ferries and ro-ro": 96,
+     "Drinking water and supply": 87,
+     "Caste certificates, reservation and OBC/SC/ST": 67,
+     "Persons with disabilities": 50
+    },
+    "recent": [
+     {
+      "sitting": 296,
+      "no": "148",
+      "title": "Treated Drinking Water Supply"
+     },
+     {
+      "sitting": 296,
+      "no": "134",
+      "title": "Drinking Water Supply, Allocation And Shortfall"
+     },
+     {
+      "sitting": 296,
+      "no": "119",
+      "title": "Implementation Of Goa Ashraya Yojana"
+     },
+     {
+      "sitting": 296,
+      "no": "113",
+      "title": "Solar Ferry And Diesel Supply"
+     },
+     {
+      "sitting": 296,
+      "no": "089",
+      "title": "15 Mld Wtp At Morlem Colony"
+     },
+     {
+      "sitting": 296,
+      "no": "076",
+      "title": "Various Works Under Drinking Water"
+     },
+     {
+      "sitting": 296,
+      "no": "062",
+      "title": "Developmental Works Undertaken In Bicholim Constituency By Drinking Water Dept."
+     },
+     {
+      "sitting": 296,
+      "no": "056",
+      "title": "Schemes Implemented By The Department Of Social Welfare In Bicholim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "034",
+      "title": "Water Projects Approved And Completed"
+     },
+     {
+      "sitting": 296,
+      "no": "013A",
+      "title": "Establishment Of Beggar Homes Or Rehabilitation Centres In Goa"
+     },
+     {
+      "sitting": 296,
+      "no": "007",
+      "title": "Drinking Water  Works In Curtorim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "006C",
+      "title": "Release Of New Water Connection To Ehn House Number"
+     },
+     {
+      "sitting": 296,
+      "no": "006B",
+      "title": "Online Process Of Accepting Atal Asra Yojana Applications"
+     },
+     {
+      "sitting": 296,
+      "no": "002C",
+      "title": "Enhancement Of Pension Under Dayanand Social Security Scheme (Dsss)"
+     },
+     {
+      "sitting": 295,
+      "no": "192",
+      "title": "Utilisation Of Disability Welfare Funds"
+     }
+    ],
+    "claim_id": "CLM-39-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   }
  },
  "dept_questions": {
@@ -32198,6 +32745,104 @@ window.GN_DATA = {
     }
    ],
    "claim_id": "CLM-26-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "39": {
+   "total": 872,
+   "by_year": {
+    "2022": 99,
+    "2023": 153,
+    "2024": 189,
+    "2025": 231,
+    "2026": 200
+   },
+   "topics": {
+    "Social welfare schemes (Dayanand, Atal Asra)": 279,
+    "Other": 165,
+    "Archaeology, heritage and temples": 128,
+    "River navigation, ferries and ro-ro": 96,
+    "Drinking water and supply": 87,
+    "Caste certificates, reservation and OBC/SC/ST": 67,
+    "Persons with disabilities": 50
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "148",
+     "title": "Treated Drinking Water Supply"
+    },
+    {
+     "sitting": 296,
+     "no": "134",
+     "title": "Drinking Water Supply, Allocation And Shortfall"
+    },
+    {
+     "sitting": 296,
+     "no": "119",
+     "title": "Implementation Of Goa Ashraya Yojana"
+    },
+    {
+     "sitting": 296,
+     "no": "113",
+     "title": "Solar Ferry And Diesel Supply"
+    },
+    {
+     "sitting": 296,
+     "no": "089",
+     "title": "15 Mld Wtp At Morlem Colony"
+    },
+    {
+     "sitting": 296,
+     "no": "076",
+     "title": "Various Works Under Drinking Water"
+    },
+    {
+     "sitting": 296,
+     "no": "062",
+     "title": "Developmental Works Undertaken In Bicholim Constituency By Drinking Water Dept."
+    },
+    {
+     "sitting": 296,
+     "no": "056",
+     "title": "Schemes Implemented By The Department Of Social Welfare In Bicholim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "034",
+     "title": "Water Projects Approved And Completed"
+    },
+    {
+     "sitting": 296,
+     "no": "013A",
+     "title": "Establishment Of Beggar Homes Or Rehabilitation Centres In Goa"
+    },
+    {
+     "sitting": 296,
+     "no": "007",
+     "title": "Drinking Water  Works In Curtorim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "006C",
+     "title": "Release Of New Water Connection To Ehn House Number"
+    },
+    {
+     "sitting": 296,
+     "no": "006B",
+     "title": "Online Process Of Accepting Atal Asra Yojana Applications"
+    },
+    {
+     "sitting": 296,
+     "no": "002C",
+     "title": "Enhancement Of Pension Under Dayanand Social Security Scheme (Dsss)"
+    },
+    {
+     "sitting": 295,
+     "no": "192",
+     "title": "Utilisation Of Disability Welfare Funds"
+    }
+   ],
+   "claim_id": "CLM-39-laq-addressed",
    "source": "SRC-EAS-LAQ-ALL"
   },
   "9": {

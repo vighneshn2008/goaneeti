@@ -2827,6 +2827,134 @@
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-DCOSTA": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Quepem, 2022 (portal id 2037; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T16:33:27Z",
+   "published": "2022-01-27",
+   "content_hash": "043a336b32d211f9813c2803368261a3e5f3f0040f04805c8a59c21b8e96de2d",
+   "archive": "archive/eci_affidavits/dcosta_2022_a2037.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-DCOSTA": {
+   "title": "Altone D'Costa (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Altone_D%27Costa",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T16:32:30Z",
+   "published": null,
+   "content_hash": "112ce983513e24542b784376ca04bf85d553ab1ab2973fe14be3a4a3de8e0f5e",
+   "archive": "archive/corp/wiki_dcosta.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-36": {
+   "title": "eAssembly archive search: questions tabled by Altone D'Costa, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "8d4c9661d6f48518da683268b3aef6f8a86d295e6e6d60f9a8f87a267391b741",
+   "archive": "archive/eassembly/laq_owner_259.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=259, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=259",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-KNAIK": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Saligao, 2022 (portal id 3053; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T16:40:23Z",
+   "published": "2022-01-28",
+   "content_hash": "8fcc39ba83868e12a83eb15a0762b293fc19623b16f418f304936464277bf539",
+   "archive": "archive/eci_affidavits/knaik_2022_a3053.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-KNAIK": {
+   "title": "Kedar Naik (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kedar_Naik",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T16:39:37Z",
+   "published": null,
+   "content_hash": "cec2abdcd3f6e90585c9366b8dad0f56de0fb385f8049b7aaee14dc3e7fe9542",
+   "archive": "archive/corp/wiki_knaik.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-7": {
+   "title": "eAssembly archive search: questions tabled by Kedar Naik, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "c74c8bf500315f64bfb7619d72274e0bcef2d6b04378f635028a804d29427bc7",
+   "archive": "archive/eassembly/laq_owner_244.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=244, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=244",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-PHALDESSAI": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Sanguem, 2022 (portal id 3766; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T17:07:52Z",
+   "published": "2022-01-28",
+   "content_hash": "fa7cd5f7236ef940c877d070b7fc2e49790ad5cc344086fcaa80797737ef402d",
+   "archive": "archive/eci_affidavits/phaldessai_2022_a3766.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-PHALDESSAI": {
+   "title": "Subhash Phal Desai (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Subhash_Phal_Desai",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T17:07:21Z",
+   "published": null,
+   "content_hash": "8fdd253cdce7082bd52f55b34f5949484fe3c4fa16bc981aa4778487aea5b1e1",
+   "archive": "archive/corp/wiki_phaldessai.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -9079,6 +9207,22 @@
    "alternatives": null,
    "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 26; matched because the titles fall in his departments (transport, industries, panchayats), not from a published key. Treat the count as approximate.",
    "claim_description": "Count of archive question records whose addressed minister code is 26",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-laq-addressed",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)",
+   "original_value": 872,
+   "sources": [
+    "SRC-EAS-LAQ-ALL"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 39; matched because the titles fall in his departments (social welfare, drinking water, empowerment of persons with disabilities, river navigation, archives and archaeology), not from a published key. Treat the count as approximate.",
+   "claim_description": "Count of archive question records whose addressed minister code is 39",
    "origin": "researcher_pipeline"
   },
   {
@@ -23157,6 +23301,1662 @@
    "entity_id": "AC20",
    "attribute_name": "Victory margin (2022), computed from ECI votes",
    "original_value": "213 votes (11019 minus 10806)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "None declared (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5) Pending criminal cases: I declare that there is no pending criminal case against me; Part B item 5: NIL",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6) I declare that I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: businessman; spouse: businesswoman. Sources of income: business and interest (both)",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: Businessman; Spouse: Businesswoman; (9A) Self: Business, Interest; Spouse: Business, Interest",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21 Rs 37,12,530; 2019-20 Rs 4,35,530; 2018-19 Rs 32,05,773; 2017-18 Rs 39,19,616; 2016-17 Rs 36,55,302",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: F.Y 2020-2021 Rs.37,12,530; 2019-2020 Rs. 4,35,530; 2018-2019 Rs. 32,05,773; 2017-2018 Rs. 39,19,616; 2016-2017 Rs. 36,55,302",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "The same figures are printed for the spouse (FY 2020-21 Rs 37,12,530; 2019-20 Rs 4,35,530; 2018-19 Rs 32,05,774; 2017-18 Rs 39,19,616; 2016-17 Rs 36,55,300), consistent with joint income",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: Rs.37,12,530; Rs. 4,35,530; Rs. 32,05,774; Rs. 39,19,616; Rs. 36,55,300",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 6,31,56,967: cash Rs 25,000; deposits Rs 68,94,497; shares and mutual funds (Rs 2,005 and Rs 11,000); insurance and similar policies Rs 4,15,60,855; loans and advances given to private concerns (see other assets); vehicles Rs 12,91,962; gold 236 g (Rs 11,15,100); other assets including a licensed pistol and a 50% share in a partnership firm",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)A Moveable Assets (Total value) Self Rs. 6,31,56,967/-",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 3,16,69,318: cash Rs 30,000; deposits Rs 8,11,953; insurance and similar policies Rs 2,80,08,030; vehicles Rs 18,31,810; gold 209 g (Rs 9,87,525). Dependants: Rs 17,52,552 and Rs 55,74,737 (not named here)",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)A Spouse Rs. 3,16,69,318/-; Dependent-1 Rs. 17,52,552/-; Dependent-2 Rs. 55,74,737/-",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Current market value Rs 5,32,87,378 (self-acquired Rs 5,14,96,250, inherited Rs 17,91,129): agricultural land, non-agricultural land, a commercial hotel building and residential buildings, mostly under 50:50 co-ownership with the spouse; purchase price Rs 55,64,000 and development cost Rs 78,50,000",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B(vi) Total of current market value Self Rs. 5,32,87,378/-; Part B: self-acquired Rs. 5,14,96,250, inherited Rs. 17,91,129",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "The same Rs 5,32,87,378 is printed for the spouse (the properties are co-owned 50:50; not additive)",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B(vi) Spouse Rs. 5,32,87,378/-",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 30,66,500 in total: loans or dues to six individuals and a firm; no bank loan and no government dues",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Grand total of liabilities Self Rs. 30,66,500/-",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Spouse: NIL",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Bank loans declared",
+   "original_value": "None: loans or dues to banks and financial institutions are Nil",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s): NIL",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Loans from individuals and a firm (candidate)",
+   "original_value": "Rs 30,66,500 as on 31 March 2021: M/s Grace Constructions (a partnership firm in which he holds a share) Rs 6,95,533 and five private individuals (not named here) Rs 23,70,967",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Loan or dues to any individuals/entity: items 1 to 6, total Rs. 30,66,500/-",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Loans from individuals (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Spouse: NIL",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Other liabilities",
+   "original_value": "None; no government dues and none in dispute; no government accommodation was occupied in the last ten years",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Any other liability: NIL; Government Dues: NIL",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Other declared assets (business concerns)",
+   "original_value": "Loans and advances to M/s Grace Hospitalities (La Grace Resort Rs 61,57,018 and an advance Rs 6,25,030; Grace Majestic Rs 8,53,000) and a 50% share in the partnership firm M/s Grace Constructions; a licensed pistol (purchase value Rs 22,500)",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(v) Personal loans/advance given: 1 to 4; (viii) Any other assets",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "Loans and advances given: Rs 8,53,000, Rs 61,57,018 and an advance of Rs 6,25,030 to the hospitality concerns, and a personal loan of Rs 29,000 to an individual (not named here), as on 31 March 2021",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(v) Personal loans/advance given to any person or entity",
+   "page": "6",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-DCOSTA"
+  },
+  {
+   "claim_id": "CLM-36-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Party history: Won Quepem on an Indian National Congress ticket in the 2022",
+   "original_value": "Won Quepem on an Indian National Congress ticket in the 2022 election, defeating the four-term BJP MLA and former Deputy Chief Minister Chandrakant Kavlekar by 3,601 votes (Wikipedia)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-DCOSTA",
+    "SRC-WIKI-DCOSTA"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "10th Pass: Std X, Perpetual Succour Convent High School, Navelim, 1992; fitter course, Agnel Industrial Training Institute, Verna, 1994; electric and welding course, Agnel Trade School, Verna, 1995",
+   "sources": [
+    "SRC-ECI-AFF-DCOSTA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Altone D'Costa (INC): 14994 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Chandrakant Kavlekar (BJP): 11393 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Vishal Gauns Dessai (RVLTGONP): 1144 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Raul Pereira (AAAP): 315 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 246 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Aloysious D'Silva (NCP): 237 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Kanta Gaude (AITC): 161 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Alexy Fernandes (SHS): 66 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "3601 votes (14994 minus 11393)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-36-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC36",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 1000,
+   "sources": [
+    "SRC-EAS-LAQ-36"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 259",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "1 pending: FIR no. 03/2017, Crime Branch police station, Goa; allotment of plots of a communidade; IPC sections 468, 471, 403, 409 and 120-B read with sections 7 and 13(1)(a)(b)(c) and (2) of the Prevention of Corruption Act 1988; charges not framed; chargesheet not filed; no conviction",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(ii) F.I.R. No. 03/2017, Crime Branch P.S.; brief description: allotment of plots of Communidade; charges framed: NO; Part B item 5: 01 [F.I.R. lodged, chargesheet not filed, no conviction]",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6) I declare that I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: business; spouse: physiotherapist. Sources of income: business (candidate) and profession (spouse)",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: Business; Spouse: Physiotherapist; (9A) Self: Business; Spouse: Physiotherapist",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21 Rs 11,27,600; 2019-20 Rs 9,33,300; 2018-19 Rs 10,97,690; 2017-18 Rs 9,04,610; 2016-17 Rs 5,43,520",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: 2020-2021 Rs. 11,27,600/-; 2019-2020 Rs. 9,33,300/-; 2018-2019 Rs.10,97,690/-; 2017-2018 Rs. 9,04,610/-; 2016-2017 Rs.5,43,520/-",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "FY 2020-21 Rs 11,79,410; 2019-20 Rs 9,23,300; 2018-19 Rs 10,35,340; 2017-18 Rs 8,44,610; 2016-17 Rs 4,83,520",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: 2020-2021 Rs. 11,79,410/-; 2019-2020 Rs. 9,23,300/-; 2018-2019 Rs.10,35,340/-; 2017-2018 Rs. 8,44,610/-; 2016-2017 Rs.4,83,520/-",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 1,63,09,173.90: bank deposits about Rs 37.1 lakh (savings, current and two fixed deposits); shares of a co-operative bank Rs 50,000; insurance surrender values Rs 1,80,024 and Rs 61,641; loans and advances given to five individuals (not named here) Rs 30,68,361; a car bought in 2021 (Rs 23,88,685); gold 72 g (Rs 3,50,000); investment in fixed assets of the proprietary business \"Unique Fisheries\" Rs 62,67,483.57",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A Gross Total value: Self Rs.1,63,09,173.90",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 17,02,969.56: bank deposits, shares of a co-operative bank Rs 50,000, a car bought in 2018 (Rs 8,35,000) and gold 135 g (Rs 6,50,000)",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A Gross Total value: Spouse Rs.17,02,969.56",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Purchase price Rs 37,04,102 and development cost Rs 71,70,050 (total Rs 1,08,74,152); current market value Rs 2,44,50,000, all self-acquired: two commercial shops (Bardez and Tiswadi talukas), a residential house at Porvorim and a flat at Betim",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Immovable Assets Self Rs.1,08,74,152/-; III(a) self-acquired Rs.2,44,50,000/-; inherited Rs. NIL",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Immovable Assets Spouse: NIL",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 1,12,70,013.96 in total: seven loans from a co-operative bank (housing loan Rs 0, business loans, personal loan, business overdraft and a car loan) plus two loans from private individuals (not named here) totalling Rs 15,00,000",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Liabilities Self Rs.1,12,70,013.96/-",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Rs 84,66,237.22 in total: loans from a co-operative bank and Canara Bank (personal, business, loan against property and car loan) and a private loan of Rs 20,00,000 (lender not named here)",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Liabilities Spouse Rs.84,66,237.22/-",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Bank loans declared",
+   "original_value": "Candidate: Saraswat Co-operative Bank Ltd. (housing Rs 0; business Rs 17,03,276, Rs 24,23,405 and Rs 22,53,410; business overdraft Rs 15,65,732; personal Rs 3,14,955; car loan Rs 15,09,236). Spouse: Saraswat Co-operative Bank Ltd. (personal Rs 3,14,081, business Rs 6,81,087, loan against property Rs 51,08,316) and Canara Bank (car loan Rs 3,62,753)",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s): items 1 to 7 (Self); items 1 to 4 (Spouse)",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Loans from individuals (candidate)",
+   "original_value": "Two private individuals (not named here): Rs 15,00,000 and Rs 20,00,000 are listed in the row for loans from individuals; the Rs 15,00,000 line is the candidate's and the Rs 20,00,000 line is the spouse's",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Loan or dues to any individuals/entity: Rs. 15,00,000/- (Self); Rs. 20,00,000/- (Spouse)",
+   "page": "18",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Loans from individuals (spouse)",
+   "original_value": "Rs 20,00,000 from one private individual (not named here)",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Spouse: Rs. 20,00,000/-",
+   "page": "18",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Other liabilities",
+   "original_value": "None; no government dues and none in dispute; no government accommodation was occupied in the last ten years",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Any other liability: NIL; Government Dues: NIL",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Other declared assets (business concerns)",
+   "original_value": "Investment in the fixed assets of the proprietary business \"Unique Fisheries\": Rs 62,67,483.57",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(viii) Any other assets: Investment in Fixed Assets of Proprietary Business - \"UNIQUE FISHERIES\" Rs. 62,67,483.57",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "Personal loans and advances given to five private individuals (not named here): total Rs 30,68,361",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(v) Personal loans/advance given to any person or entity: Total Rs. 30,68,361/-",
+   "page": "10",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-KNAIK"
+  },
+  {
+   "claim_id": "CLM-07-party-sarp",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Party history: Sarpanch of the Reis Magos panchayat before winning the Sali",
+   "original_value": "Sarpanch of the Reis Magos panchayat before winning the Saligao seat in 2022 (Wikipedia, citing a November 2021 report)",
+   "sources": [
+    "SRC-WIKI-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2021-11-09",
+   "alternatives": null,
+   "note": "Wikipedia only; the date is that of the cited report, not of his term.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Party history: Won Saligao on an Indian National Congress ticket in the 202",
+   "original_value": "Won Saligao on an Indian National Congress ticket in the 2022 election, defeating the former BJP MLA Jayesh Salgaonkar by 1,899 votes (Wikipedia)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-KNAIK",
+    "SRC-WIKI-KNAIK"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-party-bjp22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Party history: Moved from the Indian National Congress to the BJP in Septem",
+   "original_value": "Moved from the Indian National Congress to the BJP in September 2022 (Wikipedia infobox: Congress till 2022, BJP 2022 to present); the exact joining date was not checked against a primary record",
+   "sources": [
+    "SRC-WIKI-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-09-14",
+   "alternatives": null,
+   "note": "Wikipedia only; the date is a placeholder for sorting, as the 2022 Congress legislators' move is reported for 14 September 2022 in other profiles.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate: Bachelor of Commerce, Madurai Kamaraj University, Madurai, November 2006",
+   "sources": [
+    "SRC-ECI-AFF-KNAIK"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Kedar Jayprakash Naik (INC): 10045 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Jayesh Salgaonkar (BJP): 8146 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Rohan Kalangutkar (RVLTGONP): 1928 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Mario Venancio Cordeiro (AAAP): 847 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Rupesh Damodar Naik (IND): 805 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Bholanath Ghadi Sakhalkar (AITC): 352 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 212 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "1899 votes (10045 minus 8146)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-07-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC07",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 365,
+   "sources": [
+    "SRC-EAS-LAQ-7"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 244",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "None declared (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5) Pending criminal cases: NOT APPLICABLE (no pending case); Part B item 5: NIL",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6) I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: business; spouse: service. Sources of income: business income, income from other sources, dividend and interest (candidate); salary, business income, interest and dividend (spouse)",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: Business; Spouse: Service; (9A) sources of income",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21 Rs 20,83,100; 2019-20 Rs 10,65,920; 2018-19 Rs 1,69,820; 2017-18 Rs 37,06,450; 2016-17 Rs 18,67,220",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: 2020-21 - 20,83,100; 2019-20 - 10,65,920; 2018-19 - 1,69,820; 2017-18 - 37,06,450; 2016-17 - 18,67,220",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "FY 2020-21 Rs 17,59,998; 2019-20 Rs 17,42,782; 2018-19 Rs 11,51,430; 2017-18 Rs 45,95,510; 2016-17 Rs 21,66,830",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: 2020-21 - 17,59,998; 2019-20 - 17,42,782; 2018-19 - 11,51,430; 2017-18 - 45,95,510; 2016-17 - 21,66,830",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 21,03,200 (plus a jointly held movable total of Rs 7,29,129): bank and co-operative bank deposits, shares of Shubhashakun Real Estate Pvt Ltd (Rs 25,00,000) and a 50% holding without capital in the partnership firm Shubhayog Realestate Developers, life-insurance policies, five vehicles (cars, a tipper truck and a two-wheeler) and gold 104 g (Rs 5,20,000)",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A Moveable Assets (Total value): Self Rs. 21,03,200/-; Gross total JOINT 7,29,129/-",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 27,73,000: deposits, shares of Shubhashakun Real Estate Pvt Ltd (Rs 25,00,000), vehicles (including a tractor) and gold 370 g (Rs 18,50,000). A dependant child holds Rs 5,72,264",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A Moveable Assets: Spouse Rs. 27,73,000/-; Dependent Rs. 5,72,264/-",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Current market value: Rs 79,85,430 held by the candidate alone, plus Rs 5,73,06,000 held jointly with the spouse (joint purchase price Rs 1,97,78,475 and development cost Rs 1,51,75,000). Agricultural and non-agricultural land at several places in the Sanguem and Quepem area, a commercial building, a flat, and a bungalow under construction",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Immovable: (a) Self-acquired: JOINT 5,73,06,000/-; Self Rs.79,85,430/-; Spouse Rs.88,20,280/-; Inherited NIL",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Current market value Rs 88,20,280 held by the spouse alone (purchase price Rs 41,00,000); the Rs 5,73,06,000 jointly held is counted under the candidate row",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Immovable: Spouse Rs.88,20,280/-; purchase Rs 41,00,000/-",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 68,32,155 held by the candidate alone plus Rs 48,70,000 jointly with the spouse (a housing loan from a co-operative bank); no government dues. Includes dues to the Goa Legislative Secretariat (vehicle loan Rs 4,27,000 and house building advance Rs 18,55,000) and other loans",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Liabilities: JOINT 48,70,000/-; Self Rs. 68,32,155/-; Spouse Rs. 32,78,513/-",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Rs 32,78,513: co-operative bank vehicle loan Rs 2,26,272, gold loans from a nationalised bank, and Rs 25,00,000 owed to the private company Shubhashakun Real Estate Pvt Ltd",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Spouse Rs. 32,78,513/-",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Bank loans declared",
+   "original_value": "Candidate: Quepem Urban Co-op Society Ltd. (housing loan, joint account, Rs 48,70,000), SBI Curchorem gold loan Rs 5,54,166 and Goa State Co-op Bank Ltd. (Kamdhenu scheme) loan Rs 1,40,155. Spouse: Quepem Urban Co-op Society Ltd. vehicle loan Rs 2,26,272 and SBI Curchorem gold loan Rs 5,52,241",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s)",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Loans from individuals and organisations (candidate)",
+   "original_value": "Goa Legislative Secretariat: vehicle loan Rs 4,27,000 and house building advance Rs 18,55,000; Goa Recruitment Society, Panaji: personal loan Rs 10,10,000; a private individual (not named here): Rs 9,00,000; Shubhashakun Real Estate Pvt Ltd: Rs 25,00,000",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Loan or dues to any other individuals/entity: (i) to (iv); 1) SHUBHASHAKUN REAL ESTATE PVT. LTD. Rs. 2500000/-",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Loans from entities (spouse)",
+   "original_value": "Shubhashakun Real Estate Pvt Ltd: Rs 25,00,000",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Spouse: 1) SHUBHASHAKUN REAL ESTATE PVT. LTD. Rs. 2500000/-",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Other liabilities",
+   "original_value": "None; no government dues, none in dispute; no government accommodation was occupied in the last ten years",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Any other liability: NIL; Government Dues: NIL; occupation of government accommodation: NO",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Other declared assets (business concerns)",
+   "original_value": "Shares of Shubhashakun Real Estate Pvt Ltd (Rs 25,00,000 each declared by the candidate and the spouse) and a 50% partnership holding, without infusion of capital, in Shubhayog Realestate Developers; a current account at a bank branch in the name of M/s Shubhra Petroleum",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(iii) Investment in shares of SHUBHASHAKUN REALESTATE PVT. LTD. Rs. 2500000/-; SHUBHAYOG REALESTATE DEVELOPERS, PARTNERSHIP FIRM, 50% PARTNERSHIP HOLDING WITHOUT INFUSION OF CAPITAL",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "None declared as personal loans or advances given",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(v) Personal loans/advance given: NIL",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: NIL",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-PHALDESSAI"
+  },
+  {
+   "claim_id": "CLM-39-party-mla12",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Party history: Elected to the Goa Legislative Assembly from Sanguem in 2012",
+   "original_value": "Elected to the Goa Legislative Assembly from Sanguem in 2012 and served until 2017; later Deputy Speaker (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2012-03-06",
+   "alternatives": null,
+   "note": "Wikipedia only; the date is a placeholder for sorting.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Party history: Won Sanguem on a Bharatiya Janata Party ticket in the 2022 e",
+   "original_value": "Won Sanguem on a Bharatiya Janata Party ticket in the 2022 election, by 1,429 votes, defeating an independent candidate (headline of 10 March 2022)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-party-min22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Party history: Sworn in as a Cabinet Minister in the April 2022 expansion, ",
+   "original_value": "Sworn in as a Cabinet Minister in the April 2022 expansion, after resigning as Deputy Speaker; portfolios: Social Welfare, Drinking Water, Empowerment of Persons with Disabilities, River Navigation (a headline of 8 April 2022 reports the oath that day; Wikipedia gives 9 April)",
+   "sources": [
+    "SRC-GLA-40",
+    "SRC-WIKI-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-04-08",
+   "alternatives": null,
+   "note": "Council of Ministers entry and Wikipedia; the headline date and Wikipedia differ by a day.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Post Graduate: Bachelor of Science, Bombay University, 1987; post-graduate diploma in computer application, Goa University, 1989",
+   "sources": [
+    "SRC-ECI-AFF-PHALDESSAI"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Subhash Uttam Phal Dessai (BJP): 8724 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Savitri Chandrakant Kavlekar (IND): 7295 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Prasad Shashikant Gaonkar (INC): 4644 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sunil Bombi Gaonkar (RVLTGONP): 1500 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Abhijit Dessai (AAAP): 894 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 241 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Rakhi Naik (AITC): 185 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Domacio Barreto (NCP): 174 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-cand-9",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Ramesh Gopal Velingkar (IND): 94 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-39-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC39",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "1429 votes (8724 minus 7295)",
    "sources": [
     "SRC-ECI-DR-XLSX"
    ],
