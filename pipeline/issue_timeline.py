@@ -99,12 +99,64 @@ T = {
    ["Arjun Gurav, Former Congress Block President", "Congress Makes Organisational Push in Sattari", "Congress Focuses On Grassroots Strengthening", "PK effect: Will MLA rulers of Valpoi", "Congress Draws Line on Defectors", "Congress workers protest vandalism of Milind Prabhu"]),
 ],
 }
+M19 = [
+ ("ministry", "Health: hospitals, cancer care and ambulances", ("Announcements and openings reported", "Latest headline (Dec 2026): the state plans more dialysis centres and 40 advanced ambulances. Earlier headlines report a second sub-district hospital planned at Curchorem (Jan 2024), operation theatres planned at Bicholim and Marcaim CHCs (Mar 2025), an MRI facility inaugurated at the South Goa District Hospital (Jul 2026) and chemotherapy services starting at the district hospitals (Jun 2026). Each rests on a news report; completion is not confirmed by the headlines."),
+   ["Curchorem to get Goa", "Soon, operation theatres at Bicholim", "Chemotherapy Services to Begin", "Reviews South Goa District Hospital", "Inaugurates MRI Facility at South Goa District Hospital", "Inspects Work on State Cancer Institute", "Goa to Commission 40 New Ambulances", "Goa plans more dialysis centres"]),
+ ("ministry", "Health: new schemes, policies and pilots", ("Announced", "Latest headline (Dec 2026): a Goa AI-based healthcare monitoring pilot for up to 550 patients was announced. Earlier: free hemophilia treatment (Apr 2026), an adult vaccination policy (Sep 2026), a Rs 120 crore yearly home-based care plan (Dec 2026) and an AI lung-cancer screening initiative (Dec 2026). These are announcements; results are not in the headlines."),
+   ["Free Treatment for Hemophilia", "Adult Vaccination Policy", "Ozempic-Like Drug", "Healthcare Expansion to Open Hundreds of Jobs", "Home-Based Care", "AI-Powered Lung Cancer Screening", "AI-Based Healthcare Monitoring Pilot"]),
+ ("ministry", "Health: inspections and responses to incidents", ("Actions reported", "Latest headline (Oct 2026): the minister pledged action on Margao infrastructure and service complaints, after a midnight inspection at the Goa Medical College hospital (Oct 2026). Earlier: an inquiry ordered into a power outage at the Mapusa district hospital (Jun 2026) and a project halted over water contamination at Dabolim (Apr 2026). The headlines do not report the outcomes."),
+   ["Orders Inquiry Into Four-Hour Power Outage", "Blames Builder, Orders Project Halt", "Midnight Inspection at GMCH", "Margao infrastructure and service complaints"]),
+ ("ministry", "Food and drug safety (FDA)", ("Enforcement reported", "Latest headline (Nov 2026): the Food and Drugs Administration destroyed 2,450 kg of chicken in Margao and Verna after seizing 6,000 kg in two months. Earlier headlines report a strengthened monitoring drive (May 2026)."),
+   ["FDA Strengthening Food", "Restaurants Buying Meat", "FDA Crackdown on Illegal Transportation", "FDA Seizes 6,000 Kg", "Destruction of 2,450 Kg"]),
+ ("ministry", "Town and country planning (TCP)", ("Statements reported", "Latest headline (Jul 2026): the minister said Section 39A will permanently protect eco-sensitive areas. Earlier: TCP revenue of Rs 710 crore in five years (Jan 2026), steep fines for illegal hill cutting (Jun 2026), 554 survey numbers converted into No Development Zone (Jun 2026). Protests against the law are on the Opposition tab. These are the minister's statements, not audited."),
+   ["TCP Dept Generated Rs 710 Crore", "Steep Fines for Illegal Hill Cutting", "TCP Board to Protect All Private Forests", "13,000 Mangrove Survey Numbers", "554 survey numbers converted into NDZ", "Section 39A to Permanently Protect"]),
+ ("ministry", "Forests, wildlife and environment", ("Statements reported", "Latest headline (Dec 2026): a marine conservation task force with NGOs and scientists is planned. Earlier: Vagheri Hills to be included in a wildlife sanctuary (May 2025), local sentiments on a tiger-reserve proposal conveyed to the CEC (Oct 2025) and a policy on human-wildlife conflict (Mar 2026)."),
+   ["Vagheri Hills to Be Included in Wildlife Sanctuary", "Conveys Local Sentiments to CEC on Tiger Reserve", "Frame Policy to Tackle Rising Human", "Meets Union Minister Bhupender Yadav", "Marine Conservation Task Force"]),
+ ("ministry", "Women and child development", ("Statements reported", "Latest headline (Oct 2025): Rashtriya Poshan Maah marked in Goa. Mar 2025: the minister asked MLAs to identify land for cluster-based anganwadis across Goa."),
+   ["Identify land to build cluster based Anganwadi", "Rashtriya Poshan Maah"]),
+ ("ministry", "Urban development: markets", ("Statements reported", "Latest headline (Oct 2026): Vasco market fire victims to get rebuilt shops through GSIDC, the minister said. Apr 2026: Mapusa market vendors continued a shutdown despite assurances."),
+   ["Mapusa Market Vendors Continue Shutdown", "Vasco market fire victims"]),
+]
+M17 = [
+ ("ministry", "Infrastructure and public works", ("Openings and launches reported", "Latest headline (Dec 2026): the Chief Minister said the Gaundalim overbridge will open before April 2027 and the Vasco fire station by January end. Earlier: the Zuari bridge (Dec 2022), a Tuem water plant due in March (Feb 2026) and the Bicholim bus stand (Sep 2026)."),
+   ["drives car on new Zuari bridge", "Har Ghar Nal Se Jal", "Tuem water plant to go live", "Gaundalim overbridge to open", "Vasco fire station project", "Redeveloped KTC Bus Stand at Bicholim", "CM inaugurates sub-yard building at Canacona"]),
+ ("ministry", "Mining", ("Statements reported", "Latest headline (Dec 2026): the Chief Minister met the Union Mines Minister to discuss the mining sector. Earlier: a mining block deal with Vedanta (Feb 2024), protection for temples and homes in leases (Jul 2024), an extended debt relief scheme (Apr 2026) and an appeal to locals not to oppose mining (Nov 2026)."),
+   ["MPDA Deal with Vedanta", "Temples and residences in mining leases", "mining debt relief scheme extended", "Urges Locals Not to Oppose Mining", "Union Mines Minister Kishan Reddy"]),
+ ("ministry", "Jobs and recruitment", ("Promises reported", "Latest headline (Dec 2026): the Chief Minister promised secure employment for every Goan youth by the next Liberation Day and said police vacancies will be filled in 8 months. Apr 2025: non-teaching jobs at the Tivim university to go to locals."),
+   ["non-teaching jobs at Tivim varsity", "Appointment Letters to 10 Freedom", "Police vacancies to be filled", "SECURE EMPLOYMENT FOR EVERY GOAN YOUTH"]),
+ ("ministry", "Cabinet changes", ("Changes reported", "Latest headline (Nov 2026): a new minister was sworn in ahead of the 2027 polls. Earlier: cabinet expansion (Apr 2022) and a minister dropped on Revolution Day (Jun 2025)."),
+   ["expands cabinet, inducts 3 new ministers", "Govind Gaude Dropped", "Sankalp Amonkar sworn in as minister"]),
+ ("ministry", "Responses to incidents and complaints", ("Actions reported", "Latest headline (Dec 2026): a vigilance probe into the Doddamani land case and an inspection of fish-meal plants at Cuncolim were ordered. Dec 2025: after a nightclub fire the Chief Minister announced Rs 5 lakh ex-gratia and ordered a shack demolished. The headlines do not report outcomes."),
+   ["announces 5 lakh ex-gratia", "orders demolition of Luthras", "Vigilance probe into Doddamani", "inspection of Cuncolim fish meal"]),
+]
+for _k, _v in ((19, M19), (17, M17)): T[_k] = T[_k] + _v
+
+M19 += [
+ ("msum", "Health (including food and drug safety)", ("", "Headlines report new cancer, MRI and dialysis facilities, ambulances and several schemes announced (latest Dec 2026), while the opposition demanded his sacking and protested outside the Goa Medical College hospital (Jun 2025) and alleged a Rs 7 crore loss (Mar 2025), which he said was no issue; a doctor at the Valpoi health centre was suspended after a boy's leg was lost (May 2026). These are reports and allegations, not findings."),
+   ["Cong Raises Allegations Against Vishwajit Rane Over Rs 7 Cr", "Congress party demands sacking", "Protests outside GMCH", "Doctor suspended for medical negligence", "Goa plans more dialysis centres"]),
+ ("msum", "Town and country planning and urban development", ("", "Headlines report fines for illegal hill cutting, No Development Zone conversions and Rs 710 crore of TCP revenue in five years, while protesters and opponents demanded his resignation over the Section 39A land-use law (Feb to Jul 2026) and he replied that it permanently protects eco-sensitive areas; Mapusa market vendors also kept a shutdown going (Apr 2026). The law's critics are allegations and opinions, not findings."),
+   ["Protesters march to minister", "Anti-39A Anger Grows", "Section 39A to Permanently Protect", "TCP Dept Generated Rs 710 Crore", "Mapusa Market Vendors Continue Shutdown"]),
+ ("msum", "Forests, wildlife and environment", ("", "Headlines report a wildlife sanctuary extension (May 2025), a policy on human-wildlife conflict (Mar 2026) and a marine conservation task force (Dec 2026), while Valpoi farmers protested against a forest reserve in 2019; no opposition aimed at his forest work as minister was found in the headlines checked."),
+   ["Valpoi farmers don't want forest reserve", "Vagheri Hills to Be Included in Wildlife Sanctuary", "Frame Policy to Tackle Rising Human", "Marine Conservation Task Force"]),
+ ("msum", "Women and child development", ("", "Headlines report only a call to identify land for anganwadis (Mar 2025) and a nutrition-month event (Oct 2025); no opposition or criticism specific to this portfolio was found in the headlines checked."),
+   ["Identify land to build cluster based Anganwadi", "Rashtriya Poshan Maah"]),
+]
+M17 += [
+ ("msum", "Chief Minister", ("", "Headlines report bridge, water, bus-stand and fire-station projects, mining and jobs announcements and cabinet changes, while the opposition demanded his resignation and Congress leaders criticised his December 2026 remark linking rape cases to live-in relationships, which he answered by challenging Rahul Gandhi to a debate. Opposition statements are allegations or opinions, not findings."),
+   ["Opposition Leaders Demand Resignation Of CM", "Congress Slams Goa CM Pramod Sawant Over", "Sawant hits back at Rahul", "Gaundalim overbridge to open", "Union Mines Minister Kishan Reddy"]),
+]
+for _k, _v in ((19, M19[-4:]), (17, M17[-1:])): T[_k] = T[_k] + _v
+PTF = {"Health: hospitals, cancer care and ambulances": "Health (including food and drug safety)", "Health: new schemes, policies and pilots": "Health (including food and drug safety)",
+       "Health: inspections and responses to incidents": "Health (including food and drug safety)", "Food and drug safety (FDA)": "Health (including food and drug safety)",
+       "Town and country planning (TCP)": "Town and country planning and urban development", "Urban development: markets": "Town and country planning and urban development",
+       "Forests, wildlife and environment": "Forests, wildlife and environment", "Women and child development": "Women and child development"}
+
 out = {}
 for ac, th in T.items():
     L = []
     for kind, topic, (lab, why), frags in th:
         it = [x for x in (find(f) for f in frags) if x]
-        it.sort(key=lambda x: x["d"]); L.append(dict(kind=kind, topic=topic, status=lab, basis=why, items=[dict(t=x["t"], s=x["s"], d=x["d"], u=x["u"]) for x in it]))
+        it.sort(key=lambda x: x["d"]); L.append(dict(ptf=PTF.get(topic, "Chief Minister" if ac == 17 and kind == "ministry" else ""), kind=kind, topic=topic, status=lab, basis=why, items=[dict(t=x["t"], s=x["s"], d=x["d"], u=x["u"]) for x in it]))
     out[ac] = L
 json.dump(out, open(R / "web/issues_timeline.json", "w", encoding="utf8"), ensure_ascii=False)
 print({a: (len(v), sum(len(t["items"]) for t in v)) for a, v in out.items()})
