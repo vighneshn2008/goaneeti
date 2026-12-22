@@ -797,7 +797,7 @@ src("SRC-WIKI-RANE", title="Vishwajit Rane (Wikipedia)", publisher="Wikipedia", 
     archive="archive/corp/wiki_rane.wikitext", method="MediaWiki raw export", locator="Infobox and 'Political career' section",
     reliability="Community-edited reference work. It contains an internal inconsistency (one sentence places his 2022 win in Poriem; the ECI result and the Assembly record say Valpoi). The ECI record is preferred.", reuse="Cite with link", verified_on="2026-12-22")
 # ---- Valpoi: questions put TO the minister's departments (archive titles only; not questions he tabled) ----
-import statistics as _st, collections as _co
+import statistics as _st, collections as _co, collections as _cl
 _TOP = [("Roads & transport", r"road|bridge|bypass|traffic|bus|transport|highway|flyover|pothole|rail"), ("Water & sanitation", r"water|pipeline|drain|sewage|sewer|sanitation|garbage|waste|toilet|lake"),
           ("Health", r"hospital|health|medical|doctor|clinic|ambulance|medicine|ayush|nurse|esi"), ("Education & skills", r"school|education|college|teacher|student|iti|skill|university|scholarship|anganwadi"),
           ("Mining & environment", r"mining|mineral|ore|forest|environment|wildlife|crz|eco|pollution|river|tree"), ("Power & energy", r"electric|power|solar|energy|wind|substation|transformer"),
@@ -816,7 +816,7 @@ if _ap.exists():
         for _i in json.load(open(A / f"eassembly/laq_owner_{_o}.json", encoding="utf8"))["items"]:
             _sy.setdefault(_i["detail"]["SittingId"], []).append(int(_i["inward"][:4]))
     _sy = {k: round(_st.median(v)) for k, v in _sy.items()}
-    _raw = json.load(open(_ap, encoding="utf8")); _stat = {19: [_co.Counter(), _co.Counter(), []], 17: [_co.Counter(), _co.Counter(), []]}
+    _raw = json.load(open(_ap, encoding="utf8")); _stat = {19: [_cl.Counter(), _cl.Counter(), []], 17: [_cl.Counter(), _cl.Counter(), []]}
     for _s, _rows in _raw["sittings"].items():
         for _r in _rows:
             _m = _r["AppSummary"]; _q = _m.get("QuestionToMember")
@@ -909,7 +909,7 @@ _lobo["result"] = dict(candidates=_res8, margin=_res8[0]["votes"] - _res8[1]["vo
 _lobo["registry_note"] = "Company-registry (ZaubaCorp) searches were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Names above come only from the affidavit; nothing about them is implied."
 _lq = A / "eassembly/laq_owner_8.json"
 if _lq.exists():
-    _li = json.load(open(_lq, encoding="utf8"))["items"]; _ly, _lt, _lr = _co.Counter(), _co.Counter(), []
+    _li = json.load(open(_lq, encoding="utf8"))["items"]; _ly, _lt, _lr = _cl.Counter(), _cl.Counter(), []
     for _i in _li:
         _t = re.sub(r"(\d)(St|Nd|Rd|Th)\b", lambda m: m.group(1) + m.group(2).lower(), re.sub(r"'S\b", "'s", (_i["summary"].get("Title") or "").strip().title())); _y = str(_i["inward"])[:4]
         _ly[_y] += 1; _lt[_topic19(_t)] += 1
@@ -940,7 +940,7 @@ def aff_result(ac):
 def aff_questions(ac, owner, who):
     f = A / f"eassembly/laq_owner_{owner}.json"
     if not f.exists(): return
-    J_ = json.load(open(f, encoding="utf8")); li = J_["items"]; ly, lt, lr = _co.Counter(), _co.Counter(), []
+    J_ = json.load(open(f, encoding="utf8")); li = J_["items"]; ly, lt, lr = _cl.Counter(), _cl.Counter(), []
     for i in li:
         t = re.sub(r"(\d)(St|Nd|Rd|Th)\b", lambda m: m.group(1) + m.group(2).lower(), re.sub(r"'S\b", "'s", (i["summary"].get("Title") or "").strip().title())); y = str(i["inward"])[:4]
         ly[y] += 1; lt[_topic19(t)] += 1

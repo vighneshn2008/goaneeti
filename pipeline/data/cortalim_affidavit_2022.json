@@ -1,0 +1,216 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2905; uploaded 2022-01-27). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 27,
+ "ac": "Cortalim",
+ "candidate": "Antonio Vas",
+ "party": "Independent",
+ "uploaded": "2022-01-27",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Cortalim, 2022 (portal id 2905; uploaded 2022-01-27)",
+  "archive": "archive/eci_affidavits/vas_2022_a2905.pdf",
+  "sha256": "2dc8b74e825be5cdc8619384c2272600f87caa593b4f52fe5853aee50c8aae17",
+  "pages": 14,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case and no conviction is declared (items 5 and 6, page 12).",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2016-17": 1326484,
+   "2017-18": 1738886,
+   "2018-19": 1700166,
+   "2019-20": 1470590,
+   "2020-21": 1405320
+  },
+  "spouse": {
+   "2016-17": 1326484,
+   "2017-18": 1738886,
+   "2018-19": 1700166,
+   "2019-20": 1470590,
+   "2020-21": 1405320
+  }
+ },
+ "totals": {
+  "self_assets": 36836969,
+  "spouse_assets": 12820607,
+  "self_liab": 13044719,
+  "spouse_liab": 411885,
+  "movable_self": 8136969,
+  "immovable_self": 28700000
+ },
+ "loan_lenders": {
+  "self": {
+   "Bank of Baroda": 10778490,
+   "IndusInd Bank Finance": 633867,
+   "Tata Motors Finance": 1398862
+  },
+  "spouse": {
+   "Bank of Baroda": 411885
+  }
+ },
+ "shares": {},
+ "extra_entities": [],
+ "notes": [
+  "Declared assets are as at 31 March 2021 and are the candidate's own statement; they are not checked against any registry.",
+  "The immovable total is Rs 2,87,00,000 on page 9 and the abstract on page 13 prints Rs 2,00,00,000 self-acquired plus Rs 45,00,000 inherited; the page 9 figure is used.",
+  "The spouse's five income figures are printed the same as the candidate's.",
+  "The declared interests are co-operative society and Comunidade shares and a bus and fish business; no private company is named."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared",
+   "excerpt": "Total number of pending criminal cases: NIL",
+   "page": 12
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "Total number of cases in which convicted: NIL",
+   "page": 12
+  },
+  {
+   "key": "profession",
+   "label": "Profession (self; spouse)",
+   "value": "Trader in fresh fish and bus operator; bus operator",
+   "excerpt": "(8) Details of profession: (a) Self: Trader in Fresh Fish, & Bus Operator; (b) Spouse: Bus Operator; income from business",
+   "page": 11
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax returns (candidate)",
+   "value": "FY 2016-17 Rs 13,26,484; 2017-18 Rs 17,38,886; 2018-19 Rs 17,00,166; 2019-20 Rs 14,70,590; 2020-21 Rs 14,05,320",
+   "excerpt": "Self: March 2021 Rs 14,05,320; 2020 Rs 14,70,590; 2019 Rs 17,00,166; 2018 Rs 17,38,886; 2017 Rs 13,26,484",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax returns (spouse)",
+   "value": "Printed with the same five figures as the candidate's (2020-21 Rs 14,05,320)",
+   "excerpt": "Spouse: March 2021 Rs 14,05,320; 2020 Rs 14,70,590; 2019 Rs 17,00,166; 2018 Rs 17,38,886; 2017 Rs 13,26,484",
+   "page": 2,
+   "who": "Spouse"
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets, gross total (candidate)",
+   "value": "Rs 81,36,969",
+   "excerpt": "Movable Assets (Total value): Self Rs 81,36,969/-",
+   "page": 12
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets, gross total (spouse)",
+   "value": "Rs 78,20,607",
+   "excerpt": "Movable Assets (Total value): Spouse Rs 78,20,607/-",
+   "page": 12,
+   "who": "Spouse"
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets, current market value (candidate)",
+   "value": "Rs 2,87,00,000 as totalled on page 9 (agricultural plot, building plot, a commercial building and shop, a house); the abstract on page 13 prints Rs 2,00,00,000 self-acquired and Rs 45,00,000 inherited",
+   "excerpt": "(vi) Total of current market value of (i) to (v): Self Rs 2,87,00,000/-",
+   "page": 9
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets, current market value (spouse)",
+   "value": "Rs 50,00,000",
+   "excerpt": "(vi) Total of current market value of (i) to (v): Spouse Rs 50,00,000/-",
+   "page": 9,
+   "who": "Spouse"
+  },
+  {
+   "key": "liab-self",
+   "label": "Grand total of liabilities (candidate)",
+   "value": "Rs 1,30,44,719 (bank and finance-company loans Rs 1,28,11,219; lease security deposit Rs 1,95,000; expenses payable Rs 38,500)",
+   "excerpt": "Grand Total of liabilities: Self Rs 1,30,44,719/-",
+   "page": 10
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Grand total of liabilities (spouse)",
+   "value": "Rs 4,11,885",
+   "excerpt": "Grand Total of liabilities: Spouse Rs 4,11,885/-",
+   "page": 10,
+   "who": "Spouse"
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank and finance loans (candidate; spouse)",
+   "value": "Candidate: Bank of Baroda term loans Rs 46,79,201, Rs 23,70,394 and Rs 37,28,895; IndusInd Bank Finance term loan Rs 6,33,867; Tata Motors Finance term loan for a bus Rs 13,98,862. Spouse: Bank of Baroda term loan Rs 4,11,885",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s): Bank of Baroda 46,79,201; 23,70,394; 37,28,895; IndusInd Bank Finance 6,33,867; Tata Motors Finance (bus) 13,98,862; spouse: Bank of Baroda 4,11,885",
+   "page": 10
+  },
+  {
+   "key": "loans-self",
+   "label": "Unsecured loans (candidate)",
+   "value": "Nil",
+   "excerpt": "Loan or dues to any other individuals/entity: NIL",
+   "page": 10
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Unsecured loans (spouse)",
+   "value": "Not applicable",
+   "excerpt": "Loan or dues to any other individuals/entity (spouse): NOT APPLICABLE",
+   "page": 10,
+   "who": "Spouse"
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liability (candidate)",
+   "value": "Rs 2,33,500: lease security deposit against a let-out property Rs 1,95,000 and expenses payable Rs 38,500",
+   "excerpt": "Any other liability: Lease Security Deposit against Let out Property Rs 1,95,000; Expenses Payable Rs 38,500",
+   "page": 10
+  },
+  {
+   "key": "other-assets",
+   "label": "Investments, deposits and shares (candidate; spouse)",
+   "value": "Candidate: shares of the Cortalim Urban Co-op Credit Society (Rs 1,80,000) and of the Concelho de Mormugao Comunidade (Cortalim), deposits with HDFC Bank and the Water Resource Department. Bank, co-operative society and fixed deposits are listed for both. 367.6 g of gold and other jewellery (candidate)",
+   "excerpt": "(iii) Shares of The Cortalim Urban Co-Op Credit Society Ltd 1800 shares of Rs 100 each Rs 1,80,000; Shares of Concelho De Mormugo (Comunidade De Cortalim) Rs 20; Security deposit Water Resource Dept. Margao Rs 30,203; deposits with HDFC Bank Rs 25,000",
+   "page": 6
+  },
+  {
+   "key": "debtors",
+   "label": "Loans or advances given to others (debtors)",
+   "value": "Advance taxes and TDS Rs 2,41,661; sundry debtors Rs 60,000",
+   "excerpt": "(v) Advance Taxes & TDS Rs 2,41,661; Sundry Debtors Rs 60,000",
+   "page": 6
+  },
+  {
+   "key": "contracts",
+   "label": "Contracts with government or public companies",
+   "value": "None for the candidate, spouse or dependents",
+   "excerpt": "(9B) Contracts with appropriate Government and any public company: NOT APPLICABLE (all items)",
+   "page": 11
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (p. 10)",
+ "education": {
+  "category": "10th Pass",
+  "detail": "S.S.C. (Xth) pass, Goa Board, Our Lady of Perpetual Succour High School, Cortalim, 1986",
+  "page": 13
+ }
+}

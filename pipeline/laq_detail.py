@@ -53,8 +53,9 @@ def annex(doc):
         rows = len(re.findall(r"(?m)(?:^|\s)(\d{1,4})[\.)]?\s+[A-Z]", pg.get_text()))
         res.append(f"Page {i + 1}: {kind} - {head}" + (f"; about {rows} numbered entries" if rows > 4 else ""))
     return res[:6]
+OWNER_PAIRS = [(int(o), v[0]) for o, v in json.load(open(pathlib.Path(__file__).resolve().parent / "owners.json", encoding="utf8")).items()]
 out = {}
-for o, ac in ((249, 16), (242, 3), (245, 10), (255, 32), (8, 8)):
+for o, ac in OWNER_PAIRS:
     for i in json.load(open(A / f"laq_owner_{o}.json", encoding="utf8"))["items"]:
         if not i.get("detail"): continue
         d = i["detail"]; e = dict(ac=ac, no=str(d["QuestionNo"]), st="Starred" if d.get("QuestionType") == 1 else "Unstarred", d=i["inward"][:10], ti=d["Title"].strip(), q=clean(d.get("QuestionText")), cm=d.get("QuestionToMember") == 17)

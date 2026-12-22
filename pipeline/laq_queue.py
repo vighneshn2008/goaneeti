@@ -20,6 +20,8 @@ else:
         out.append(dict(summary=r["AppSummary"], application_id=r["ApplicationId"], inward=d.get("InwardDate"), detail=d.get("ApplicationData"))); time.sleep(0.4)
         if n % 20 == 0: J["items"] = out + [dict(summary=x["AppSummary"], application_id=x["ApplicationId"], inward=str(x["AppSummary"].get("SittingId")), detail=None) for x in rows[n + 1:]]; json.dump(J, open(P, "w", encoding="utf8"), ensure_ascii=False); print("detail", n, len(rows), flush=True)
     J["items"] = out; J["retrieved"] = datetime.datetime.utcnow().isoformat() + "Z"; json.dump(J, open(P, "w", encoding="utf8"), ensure_ascii=False)
+import os
+if os.environ.get("LAQ_NOPDF"): print("DETAILS DONE", len(J["items"]), flush=True); sys.exit(0)   # light tier: question details only, no reply PDFs
 idxp = ANS / "index_all.json"; idx = json.load(open(idxp, encoding="utf8")) if idxp.exists() else {}; n = fail = 0
 for i in J["items"]:
     d = i["detail"] or {}; up = d.get("AnswerUpload") or []

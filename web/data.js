@@ -3216,6 +3216,86 @@ window.GN_DATA = {
    "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a name match is not proof of identity and the official MCA portal was not used.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-VAS-ZP1": {
+   "title": "Independent candidate Merciana Mendes E Vaz won Cortalim ZP by-polls",
+   "publisher": "Goa News Hub",
+   "url": "https://goanewshub.com/independent-candidate-merciana-mendes-e-vaz-won-cortalim-zp-by-polls/",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T09:56:26Z",
+   "published": "2022-10-18",
+   "content_hash": "346ff71edefc9e05235003704947956b1b7258c14043d588ca896a0df53574cb",
+   "archive": "archive/party/goanewshub_vas_zp.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Headline (page saved; body text not captured)",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-VAS-ZP2": {
+   "title": "Merciana Vas wins Cortalim ZP seat by 1,858 votes",
+   "publisher": "Goemkarponn",
+   "url": "https://goemkarponn.com/merciana-vas-wins-cortalim-zp-seat-by-1858-votes/",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T09:56:28Z",
+   "published": "2025-12-23",
+   "content_hash": "da43ac30943f85f5bf6afa0bf3cae137722736ebfc9eb4298169515c9259e5e0",
+   "archive": "archive/party/goemkarponn_vas_zp.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Headline (page saved; body text not captured)",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-VAS": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Cortalim, 2022 (portal id 2905; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T09:54:30Z",
+   "published": "2022-01-27",
+   "content_hash": "2dc8b74e825be5cdc8619384c2272600f87caa593b4f52fe5853aee50c8aae17",
+   "archive": "archive/eci_affidavits/vas_2022_a2905.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-VAS": {
+   "title": "Antonio Vas (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Antonio_Vas",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T09:55:28Z",
+   "published": null,
+   "content_hash": "32ae73cf71f1e2d0bceb3e39136cf8fa0a069277bcff2c03261c3865c54e95df",
+   "archive": "archive/corp/wiki_vas.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and article text",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-27": {
+   "title": "eAssembly archive search: questions tabled by Antonio Vas, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "6bf9f2dd18f26e0bbebf280ba9c7520e912f7f55320b14833ef63aefe66539a0",
+   "archive": "archive/eassembly/laq_owner_253.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=253, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=253",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -19656,6 +19736,501 @@ window.GN_DATA = {
      }
     ]
    }
+  },
+  "27": {
+   "ac": 27,
+   "candidate": "Antonio Vas",
+   "source": "SRC-ECI-AFF-VAS",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-27-aff-cases-pending",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-27-aff-cases-convicted",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession (self; spouse)",
+     "value": "Trader in fresh fish and bus operator; bus operator",
+     "claim_id": "CLM-27-aff-profession",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax returns (candidate)",
+     "value": "FY 2016-17 Rs 13,26,484; 2017-18 Rs 17,38,886; 2018-19 Rs 17,00,166; 2019-20 Rs 14,70,590; 2020-21 Rs 14,05,320",
+     "claim_id": "CLM-27-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax returns (spouse)",
+     "value": "Printed with the same five figures as the candidate's (2020-21 Rs 14,05,320)",
+     "claim_id": "CLM-27-aff-income-spouse",
+     "page": 2,
+     "who": "Spouse"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets, gross total (candidate)",
+     "value": "Rs 81,36,969",
+     "claim_id": "CLM-27-aff-movable-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets, gross total (spouse)",
+     "value": "Rs 78,20,607",
+     "claim_id": "CLM-27-aff-movable-spouse",
+     "page": 12,
+     "who": "Spouse"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets, current market value (candidate)",
+     "value": "Rs 2,87,00,000 as totalled on page 9 (agricultural plot, building plot, a commercial building and shop, a house); the abstract on page 13 prints Rs 2,00,00,000 self-acquired and Rs 45,00,000 inherited",
+     "claim_id": "CLM-27-aff-immovable-self",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets, current market value (spouse)",
+     "value": "Rs 50,00,000",
+     "claim_id": "CLM-27-aff-immovable-spouse",
+     "page": 9,
+     "who": "Spouse"
+    },
+    {
+     "key": "liab-self",
+     "label": "Grand total of liabilities (candidate)",
+     "value": "Rs 1,30,44,719 (bank and finance-company loans Rs 1,28,11,219; lease security deposit Rs 1,95,000; expenses payable Rs 38,500)",
+     "claim_id": "CLM-27-aff-liab-self",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Grand total of liabilities (spouse)",
+     "value": "Rs 4,11,885",
+     "claim_id": "CLM-27-aff-liab-spouse",
+     "page": 10,
+     "who": "Spouse"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank and finance loans (candidate; spouse)",
+     "value": "Candidate: Bank of Baroda term loans Rs 46,79,201, Rs 23,70,394 and Rs 37,28,895; IndusInd Bank Finance term loan Rs 6,33,867; Tata Motors Finance term loan for a bus Rs 13,98,862. Spouse: Bank of Baroda term loan Rs 4,11,885",
+     "claim_id": "CLM-27-aff-bank-loan",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Unsecured loans (candidate)",
+     "value": "Nil",
+     "claim_id": "CLM-27-aff-loans-self",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Unsecured loans (spouse)",
+     "value": "Not applicable",
+     "claim_id": "CLM-27-aff-loans-spouse",
+     "page": 10,
+     "who": "Spouse"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liability (candidate)",
+     "value": "Rs 2,33,500: lease security deposit against a let-out property Rs 1,95,000 and expenses payable Rs 38,500",
+     "claim_id": "CLM-27-aff-other-liab",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Investments, deposits and shares (candidate; spouse)",
+     "value": "Candidate: shares of the Cortalim Urban Co-op Credit Society (Rs 1,80,000) and of the Concelho de Mormugao Comunidade (Cortalim), deposits with HDFC Bank and the Water Resource Department. Bank, co-operative society and fixed deposits are listed for both. 367.6 g of gold and other jewellery (candidate)",
+     "claim_id": "CLM-27-aff-other-assets",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Loans or advances given to others (debtors)",
+     "value": "Advance taxes and TDS Rs 2,41,661; sundry debtors Rs 60,000",
+     "claim_id": "CLM-27-aff-debtors",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Contracts with government or public companies",
+     "value": "None for the candidate, spouse or dependents",
+     "claim_id": "CLM-27-aff-contracts",
+     "page": 11,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 36836969,
+    "spouse_assets": 12820607,
+    "self_liab": 13044719,
+    "spouse_liab": 411885,
+    "movable_self": 8136969,
+    "immovable_self": 28700000
+   },
+   "income": {
+    "self": {
+     "2016-17": 1326484,
+     "2017-18": 1738886,
+     "2018-19": 1700166,
+     "2019-20": 1470590,
+     "2020-21": 1405320
+    },
+    "spouse": {
+     "2016-17": 1326484,
+     "2017-18": 1738886,
+     "2018-19": 1700166,
+     "2019-20": 1470590,
+     "2020-21": 1405320
+    }
+   },
+   "notes": [
+    "Declared assets are as at 31 March 2021 and are the candidate's own statement; they are not checked against any registry.",
+    "The immovable total is Rs 2,87,00,000 on page 9 and the abstract on page 13 prints Rs 2,00,00,000 self-acquired plus Rs 45,00,000 inherited; the page 9 figure is used.",
+    "The spouse's five income figures are printed the same as the candidate's.",
+    "The declared interests are co-operative society and Comunidade shares and a bus and fish business; no private company is named."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Bank of Baroda": 10778490,
+     "IndusInd Bank Finance": 633867,
+     "Tata Motors Finance": 1398862
+    },
+    "spouse": {
+     "Bank of Baroda": 411885
+    }
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared (items 5 and 6, page 12).",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (p. 10)",
+   "case_types": [],
+   "extra_entities": [],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2022-03-10",
+      "party": "IND",
+      "event": "Won Cortalim as an Independent candidate in the 2022 election (the affidavit says he was not set up by any party)",
+      "claim_id": "CLM-27-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-VAS"
+      ],
+      "note": "Wikipedia gives a victory margin of 4,167 votes over a former BJP MLA; the ECI results used here show a margin of 1,178 votes over the second-placed candidate."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [
+    {
+     "name": "Merciana Vas (Mendes E Vaz)",
+     "relation": "Spouse (named in the affidavit)",
+     "role": "Zilla Panchayat member, Cortalim (elected at the Oct 2022 by-poll; re-elected Dec 2025): same-name match",
+     "claim_id": "CLM-27-rel-spouse",
+     "sources": [
+      "SRC-ECI-AFF-VAS",
+      "SRC-NEWS-VAS-ZP1",
+      "SRC-NEWS-VAS-ZP2"
+     ]
+    }
+   ],
+   "education": {
+    "category": "10th Pass",
+    "detail": "S.S.C. (Xth) pass, Goa Board, Our Lady of Perpetual Succour High School, Cortalim, 1986",
+    "claim_id": "CLM-27-education",
+    "source": "SRC-ECI-AFF-VAS",
+    "page": 13
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Antonio Vas",
+      "party": "IND",
+      "votes": 5522,
+      "pct": 23.08,
+      "electors": 30782,
+      "claim_id": "CLM-27-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Olencio Simoes",
+      "party": "INC",
+      "votes": 4344,
+      "pct": 18.16,
+      "electors": 30782,
+      "claim_id": "CLM-27-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Girish Pillai",
+      "party": "IND",
+      "votes": 4251,
+      "pct": 17.77,
+      "electors": 30782,
+      "claim_id": "CLM-27-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Gilbert Mariano Rodrigues",
+      "party": "AITC",
+      "votes": 3246,
+      "pct": 13.57,
+      "electors": 30782,
+      "claim_id": "CLM-27-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Teotonio Inacio Santana Costa",
+      "party": "RVLTGONP",
+      "votes": 2480,
+      "pct": 10.37,
+      "electors": 30782,
+      "claim_id": "CLM-27-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Narayan Naik",
+      "party": "BJP",
+      "votes": 2392,
+      "pct": 10.0,
+      "electors": 30782,
+      "claim_id": "CLM-27-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Alina Saldanha",
+      "party": "AAAP",
+      "votes": 1355,
+      "pct": 5.66,
+      "electors": 30782,
+      "claim_id": "CLM-27-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 213,
+      "pct": 0.89,
+      "electors": 30782,
+      "claim_id": "CLM-27-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Vishal Gajanan Naik",
+      "party": "IND",
+      "votes": 66,
+      "pct": 0.28,
+      "electors": 30782,
+      "claim_id": "CLM-27-cand-9"
+     },
+     {
+      "rank": 10,
+      "name": "Bhakti Bhalchandra Khadapkar",
+      "party": "SHS",
+      "votes": 55,
+      "pct": 0.23,
+      "electors": 30782,
+      "claim_id": "CLM-27-cand-10"
+     }
+    ],
+    "margin": 1178,
+    "margin_claim": "CLM-27-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 30782
+   },
+   "own_questions": {
+    "total": 385,
+    "by_year": {
+     "2022": 119,
+     "2023": 35,
+     "2024": 101,
+     "2025": 74,
+     "2026": 56
+    },
+    "topics": {
+     "Other": 125,
+     "Land & housing": 39,
+     "Education & skills": 33,
+     "Roads & transport": 33,
+     "Water & sanitation": 32,
+     "Jobs & welfare": 30,
+     "Tourism, sports & culture": 28,
+     "Mining & environment": 15,
+     "Health": 14,
+     "Law, police & courts": 14,
+     "Power & energy": 12,
+     "Agriculture & fisheries": 10
+    },
+    "recent": [
+     {
+      "date": "2026-11-24",
+      "no": "030",
+      "title": "Electrical Projects In Cortalim Constituency"
+     },
+     {
+      "date": "2026-11-23",
+      "no": "036",
+      "title": "Construction Of Gabion Wall At Pajentar And Cortalim Junction"
+     },
+     {
+      "date": "2026-11-23",
+      "no": "035",
+      "title": "Projects Undertaken By Pwd(Roads) In Cortalim Constituency"
+     },
+     {
+      "date": "2026-11-23",
+      "no": "034",
+      "title": "Water Projects Approved And Completed"
+     },
+     {
+      "date": "2026-11-23",
+      "no": "033",
+      "title": "Total Projects Completed In Cortalim Constituency"
+     },
+     {
+      "date": "2026-11-23",
+      "no": "032",
+      "title": "Beautification Of Kesarval Springs"
+     },
+     {
+      "date": "2026-11-23",
+      "no": "031",
+      "title": "School Teachers Deputed For Census Duties"
+     },
+     {
+      "date": "2026-11-19",
+      "no": "039",
+      "title": "Projects Completed In Cortalim Constituency Under Mla-Lad Funds"
+     },
+     {
+      "date": "2026-11-19",
+      "no": "038",
+      "title": "New Market Complex At Zuarinagar In Cortalim Constituency"
+     },
+     {
+      "date": "2026-11-19",
+      "no": "037",
+      "title": "Attendance Of  Zp Members"
+     },
+     {
+      "date": "2026-11-19",
+      "no": "011C",
+      "title": "Non-Allotment Of Shops And Other Premises At Sport Complex, Cansaulim"
+     },
+     {
+      "date": "2026-11-19",
+      "no": "011B",
+      "title": "Inauguration Of Kala Bhavan Auditorium At Sancoale"
+     },
+     {
+      "date": "2026-11-19",
+      "no": "011A",
+      "title": "Construction Of Panchayat Ghar At Sancoale"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "033",
+      "title": "Repairs To Market Complex At Thana, Cortalim"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "032",
+      "title": "Underground Power Cabling In Cortalim Constituency"
+     }
+    ],
+    "claim_id": "CLM-27-laq-tabled",
+    "source": "SRC-EAS-LAQ-27"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Researched",
+     "No private company is named in the affidavit; co-operative and Comunidade shares are not MCA companies."
+    ]
+   ],
+   "registry_note": "Company-registry check: no private company or firm is named in the affidavit (the declared interests are shares of a co-operative credit society and of a Comunidade, and his own fish-trading and bus business). Co-operative societies are not MCA companies. No director search was run on his name in this pass."
   }
  },
  "dept_questions": {
