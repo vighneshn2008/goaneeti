@@ -184,8 +184,8 @@ for r in wsx.iter_rows(values_only=True):
         nm = re.sub(r"^\d+\s+", "", str(r[3]).strip())
         ECI.setdefault(r[1], []).append(dict(rank=int(str(r[3]).split()[0]), name=nm, party=r[7] if r[7] != "NOTA" else "NOTA",
             votes=int(r[11]), general=int(r[9]), postal=int(r[10]), pct=float(r[12]), electors=int(r[13]), nota=(nm == "NOTA")))
-PARTY_FULL = {"IND": "Independent", "BJP": "Bharatiya Janata Party", "INC": "Indian National Congress", "MAG": "Maharashtrawadi Gomantak Party",
-              "GFP": "Goa Forward Party", "RVLTGONP": "Revolutionary Goans Party", "AAAP": "Aam Aadmi Party", "SHS": "Shiv Sena", "JMBP": "Jan Man Ki Baat Party"}
+PARTY_FULL = {"NCP": "Nationalist Congress Party", "IND": "Independent", "BJP": "Bharatiya Janata Party", "INC": "Indian National Congress", "MAG": "Maharashtrawadi Gomantak Party",
+              "GFP": "Goa Forward Party", "RVLTGONP": "Revolutionary Goans Party", "AAAP": "Aam Aadmi Party", "SHS": "Shiv Sena", "JMBP": "Jan Man Ki Baat Party", "SGF": "Save Goa Front"}
 ES = ["SRC-ECI-DR-XLSX", "SRC-ECI-DR-PDF"]
 for c in CONSTS:
     rows = sorted(ECI[c["ac_no"]], key=lambda x: x["rank"]); cand = [x for x in rows if not x["nota"]]

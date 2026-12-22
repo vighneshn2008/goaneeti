@@ -1,0 +1,216 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 3721; uploaded 2022-01-25). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 29,
+ "ac": "Curtorim",
+ "candidate": "Aleixo Reginaldo Lourenco",
+ "party": "Independent",
+ "uploaded": "2022-01-25",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Curtorim, 2022 (portal id 3721; uploaded 2022-01-25)",
+  "archive": "archive/eci_affidavits/lourenco_2022_a3721.pdf",
+  "sha256": "07c5ef294af39f154e68a6f0a79abf84c2efaaac2af8f8543217db7e054c39bf",
+  "pages": 17,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case and no conviction is declared (items 5 and 6, pages 2 and 3).",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2016-17": 912070,
+   "2017-18": 2050440,
+   "2018-19": 446160,
+   "2019-20": 846350,
+   "2020-21": 633186
+  },
+  "spouse": {
+   "2016-17": 912070,
+   "2017-18": 2050440,
+   "2018-19": 206660,
+   "2019-20": 610350,
+   "2020-21": 418366
+  }
+ },
+ "totals": {
+  "self_assets": 44758022,
+  "spouse_assets": 36303272,
+  "self_liab": 4911056,
+  "spouse_liab": 0,
+  "movable_self": 11213864,
+  "immovable_self": 33544158
+ },
+ "loan_lenders": {
+  "self": {
+   "Acme Advertising Solutions (firm)": 300000
+  },
+  "spouse": {}
+ },
+ "shares": {
+  "Communidade of Margao": 500000,
+  "Curtorim Co-operative Society Ltd": 5850
+ },
+ "extra_entities": [],
+ "notes": [
+  "The stamp-paper date is 25 Jan 2022; the candidate stood as an Independent. Values are mostly as at March 2021.",
+  "Immovable property is shown as half shares for the candidate and the spouse (same properties); most of it is inherited family land and the family house at Batora.",
+  "Page 12 (abstract) prints slightly different totals from the detail pages for the spouse's movable assets (Rs 27,47,456 against Rs 27,59,114) and for the 2020-21 income; both are given as printed.",
+  "The affidavit lists a vehicle loan from the Goa Legislative Assembly (Rs 9,68,000) under government dues.",
+  "Individuals who lent to or borrowed from the candidate, the spouse and the dependants are not named."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me",
+   "page": 2
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence",
+   "page": 3
+  },
+  {
+   "key": "profession",
+   "label": "Profession (self; spouse)",
+   "value": "Business (self); spouse housewife. Sources of income: salary, business, capital gains and other sources (self); other sources (spouse)",
+   "excerpt": "(9) Self: Business; Spouse: Housewife. (9A) Self: Salary, Business, Capital Gains, Income from other Sources",
+   "page": 11
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax returns (candidate)",
+   "value": "FY 2020-21 Rs 6,33,186; 2019-20 Rs 8,46,350; 2018-19 Rs 4,46,160; 2017-18 Rs 20,50,440; 2016-17 Rs 9,12,070",
+   "excerpt": "Self: 2020-21 6,33,186; 2019-20 8,46,350; 2018-19 4,46,160; 2017-18 20,50,440; 2016-17 9,12,070",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax returns (spouse)",
+   "value": "FY 2020-21 Rs 4,18,366; 2019-20 Rs 6,10,350; 2018-19 Rs 2,06,660; 2017-18 Rs 20,50,440; 2016-17 Rs 9,12,070",
+   "excerpt": "Spouse: 2020-21 4,18,366; 2019-20 6,10,350; 2018-19 2,06,660; 2017-18 20,50,440; 2016-17 9,12,070",
+   "page": 2,
+   "who": "Spouse"
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets, gross total (candidate)",
+   "value": "Rs 1,12,13,863.73: bank deposits, shares in a co-operative society and a communidade, loans given, two Toyota Innovas and a Maruti Eco, 45 g gold",
+   "excerpt": "(ix) Gross Total value: Self Rs. 1,12,13,863.73",
+   "page": 6
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets, gross total (spouse)",
+   "value": "Rs 27,59,114.46 on page 6 (the abstract on page 12 prints Rs 27,47,456.46)",
+   "excerpt": "(ix) Gross Total value: Spouse Rs. 27,59,114.46",
+   "page": 6,
+   "who": "Spouse"
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets, current market value (candidate)",
+   "value": "Rs 3,35,44,157.50 (half share): inherited agricultural land at Curtorim, non-agricultural land at St Jose de Areal and Raia, and the family residence at Batora; Rs 3,05,31,670 of it inherited, Rs 30,12,487.50 self-acquired",
+   "excerpt": "(vi) Total of current market value of (i) to (v) above: Rs. 3,35,44,157.50 (self)",
+   "page": 10
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets, current market value (spouse)",
+   "value": "Rs 3,35,44,157.50 (the other half share of the same properties)",
+   "excerpt": "(vi) Total of current market value: Spouse Rs. 3,35,44,157.50",
+   "page": 10,
+   "who": "Spouse"
+  },
+  {
+   "key": "liab-self",
+   "label": "Grand total of liabilities (candidate)",
+   "value": "Rs 49,11,056.33 (a vehicle loan of Rs 2,46,056 and personal loans from firms and individuals); plus Government dues of Rs 9,68,000 (Goa Assembly vehicle loan)",
+   "excerpt": "Grand total of liabilities: Rs. 49,11,056.33; Grand total of all Govt. dues Rs. 9,68,000",
+   "page": 11
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Grand total of liabilities (spouse)",
+   "value": "Nil",
+   "excerpt": "Grand total of liabilities: Spouse NIL",
+   "page": 11,
+   "who": "Spouse"
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans (candidate)",
+   "value": "Central Bank of India vehicle loan, Rs 2,46,056.33 outstanding",
+   "excerpt": "Central Bank of India Loan, Curtorim, Vehicle Loan, Amount Outstanding: Rs. 2,46,056.33/-",
+   "page": 10
+  },
+  {
+   "key": "loans-self",
+   "label": "Other personal loans taken (candidate)",
+   "value": "Personal loans of Rs 46.59 lakh from five lenders: Acme Advertising Solutions Rs 3,00,000 and four individuals (not named here)",
+   "excerpt": "Loan or dues to any individuals/ Entity other than mentioned in (i) above: Acme Advertising Solutions Rs. 3,00,000/-; four individuals Rs 5,00,000, 7,00,000, 21,06,000 and 10,59,000; Nature of Loans: Personal",
+   "page": 10
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans taken (spouse)",
+   "value": "Nil",
+   "excerpt": "Spouse: NIL",
+   "page": 10,
+   "who": "Spouse"
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liability (candidate)",
+   "value": "Nil; Government dues: a Goa Assembly vehicle loan of Rs 9,68,000 is listed under liabilities in dispute/other",
+   "excerpt": "Any other liability: NIL; (ix) Goa Assembly Loan, Government of Goa, vehicle loan, Amount Outstanding: Rs. 9,68,000/-",
+   "page": 11
+  },
+  {
+   "key": "other-assets",
+   "label": "Investments in shares (candidate)",
+   "value": "Curtorim Co-operative Society Ltd (85 shares, book value Rs 5,850); Communidade of Margao (50,000 shares of Rs 10, book value Rs 5,00,000)",
+   "excerpt": "(iii) Non-Listed Shares: Curtorim Cooperative Society Limited 85 & 100 shares, Rs 5,850; Shares in Communidade of Margao 50,000 shares, Rs 5,00,000",
+   "page": 5
+  },
+  {
+   "key": "debtors",
+   "label": "Personal loans or advances given by the candidate",
+   "value": "Rs 1,97,688 and amounts of Rs 9.5 lakh, 16 lakh, 1.5 lakh, 19.76 lakh, 3 lakh, 3 lakh and 1 lakh to individuals (not named here)",
+   "excerpt": "(v) Personal loans/advance given to any person or entity: seven or more individuals listed, 2018-2021",
+   "page": 5
+  },
+  {
+   "key": "contracts",
+   "label": "Contracts with government or public companies",
+   "value": "None for the candidate, spouse, dependants, HUF, partnership firms or private companies",
+   "excerpt": "(9B) (a) to (f): NIL",
+   "page": 11
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8, pages 10-11",
+ "education": {
+  "category": "10th Pass",
+  "detail": "Secondary School Certificate (S.S.C.), Goa Board, Loyola High School, Margao, 1985",
+  "page": 11
+ }
+}

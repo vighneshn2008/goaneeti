@@ -1,0 +1,227 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2733; uploaded 2022-01-26). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 34,
+ "ac": "Cuncolim",
+ "candidate": "Alemao Yuri Lenon Elias (Yuri Alemao)",
+ "party": "Indian National Congress",
+ "uploaded": "2022-01-26",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Cuncolim, 2022 (portal id 2733; uploaded 2022-01-26)",
+  "archive": "archive/eci_affidavits/alemao_2022_a2733.pdf",
+  "sha256": "2da0b68119ccaca58f95cc8160e797dbaf4288fba1209c32dff33abb4e7a6081",
+  "pages": 17,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case and no conviction is declared (items 5 and 6, pages 2 and 3).",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2016-17": 871070,
+   "2017-18": 1017410,
+   "2018-19": 970160,
+   "2019-20": 865630,
+   "2020-21": 1170280
+  },
+  "spouse": {
+   "2016-17": 871070,
+   "2017-18": 917410,
+   "2018-19": 640160,
+   "2019-20": 830630,
+   "2020-21": 1070280
+  }
+ },
+ "totals": {
+  "self_assets": 149653888,
+  "spouse_assets": 150053218,
+  "self_liab": 0,
+  "spouse_liab": 0,
+  "movable_self": 127236981,
+  "immovable_self": 22416907
+ },
+ "loan_lenders": {
+  "self": {},
+  "spouse": {}
+ },
+ "shares": {
+  "Paradise Inland Shipping Private Limited": 126162380
+ },
+ "extra_entities": [
+  {
+   "name": "Paradise Inland Shipping Private Limited",
+   "kind": "Unlisted shares (cost Rs 38,00,000; book value Rs 12,61,62,380); spouse holds shares of Rs 10,000 cost (Annexure II)",
+   "who": "Candidate",
+   "key": "other-assets",
+   "val": "Rs 12,61,62,380"
+  },
+  {
+   "name": "Paradise Retreat LLP",
+   "kind": "Capital Rs 98,92,000 and a current account of Rs 6,99,62,507 (Annexure VI); spouse also has a capital and a current account",
+   "who": "Candidate",
+   "key": "other-assets",
+   "val": "Rs 7,98,54,507"
+  }
+ ],
+ "notes": [
+  "Declared assets are as at 31 March 2021 (some values as at 15 Jan 2022) and are the candidate's own statement; they are not checked against any registry.",
+  "Several totals combine a 50% share of assets held in communion (shown separately for each spouse), so the candidate's and spouse's gross totals are near-equal; the figures are reproduced as printed.",
+  "The spouse and the child dependant are not named because they are not public representatives.",
+  "The affidavit gives the education as a commercial pilot licence (Australia), which is not a school or university degree; the education card shows it as printed."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me",
+   "page": 2
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence",
+   "page": 3
+  },
+  {
+   "key": "profession",
+   "label": "Profession (self; spouse)",
+   "value": "Business (both); sources of income: salaries, interest and business income (self); interest, business and profession income (spouse)",
+   "excerpt": "(9) Self - Business; Spouse - Business. (9A) Self - Salaries, Interest Income, Business Income; Spouse - Interest Income, Business and Profession Income",
+   "page": 6
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax returns (candidate)",
+   "value": "FY 2020-21 Rs 11,70,280; 2019-20 Rs 8,65,630; 2018-19 Rs 9,70,160; 2017-18 Rs 10,17,410; 2016-17 Rs 8,71,070",
+   "excerpt": "Self: 2020-21 11,70,280.00; 2019-20 8,65,630.00; 2018-19 9,70,160.00; 2017-18 10,17,410.00; 2016-17 8,71,070.00",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax returns (spouse)",
+   "value": "FY 2020-21 Rs 10,70,280; 2019-20 Rs 8,30,630; 2018-19 Rs 6,40,160; 2017-18 Rs 9,17,410; 2016-17 Rs 8,71,070",
+   "excerpt": "Spouse: 2020-21 10,70,280.00; 2019-20 8,30,630.00; 2018-19 6,40,160.00; 2017-18 9,17,410.00; 2016-17 8,71,070.00",
+   "page": 2,
+   "who": "Spouse"
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets, gross total (candidate)",
+   "value": "Rs 12,72,36,981 (includes shares and a 50% share of assets held in communion, insurance policies, gold, a share of capital and a current account in an LLP)",
+   "excerpt": "Gross Total Value: Self 12,72,36,981.00",
+   "page": 4
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets, gross total (spouse)",
+   "value": "Rs 12,76,36,311",
+   "excerpt": "Gross Total Value: Spouse 12,76,36,311.00",
+   "page": 4,
+   "who": "Spouse"
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets, current market value (candidate)",
+   "value": "Rs 2,24,16,907: agricultural land (Rs 8,56,407), non-agricultural land (Rs 5,00,000) and a residential building (Rs 2,10,60,500); purchase cost Rs 20,15,500 plus Rs 74,19,385 invested in development or construction",
+   "excerpt": "(vi) Total of current market value of (i) to (v): Self 2,24,16,907.00",
+   "page": 5
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets, current market value (spouse)",
+   "value": "Rs 2,24,16,907 (the same properties, shown for the spouse as well)",
+   "excerpt": "(vi) Total of current market value of (i) to (v): Spouse 2,24,16,907.00",
+   "page": 5,
+   "who": "Spouse"
+  },
+  {
+   "key": "liab-self",
+   "label": "Grand total of liabilities (candidate)",
+   "value": "Nil",
+   "excerpt": "Grand total of liabilities: Self NIL",
+   "page": 5
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Grand total of liabilities (spouse)",
+   "value": "Nil",
+   "excerpt": "Grand total of liabilities: Spouse NIL",
+   "page": 5,
+   "who": "Spouse"
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank and finance loans",
+   "value": "None declared (candidate or spouse)",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s): NIL",
+   "page": 5
+  },
+  {
+   "key": "loans-self",
+   "label": "Unsecured loans (candidate)",
+   "value": "Nil",
+   "excerpt": "Loan or dues to any other individuals/entity other than mentioned above: NIL",
+   "page": 5
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Unsecured loans (spouse)",
+   "value": "Nil",
+   "excerpt": "Loan or dues to any other individuals/entity (spouse): NIL",
+   "page": 5,
+   "who": "Spouse"
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liability (candidate)",
+   "value": "Nil",
+   "excerpt": "Any other liability: NIL",
+   "page": 5
+  },
+  {
+   "key": "other-assets",
+   "label": "Investments in companies, LLP and insurance (candidate; spouse)",
+   "value": "Candidate: shares in Paradise Inland Shipping Private Limited (unlisted), cost Rs 38,00,000, book value Rs 12,61,62,380 (spouse: shares of Rs 10,000 cost, book value Rs 26,135); a 50% share under communion of assets (Rs 6,30,94,258 each); capital of Rs 98,92,000 and a current account of Rs 6,99,62,507 in Paradise Retreat LLP (spouse: capital Rs 10,000 and a current account of Rs 27,88,183); insurance policies and a PPF account (Rs 1,33,73,499 each as a 50% share)",
+   "excerpt": "Annexure II: Shares in Paradise Inland Shipping Private Limited (Unlisted) - cost 38,00,000.00, book value 12,61,62,380.00 (self); 10,000.00 and 26,135.00 (spouse). Annexure VI: Capital in Paradise Retreat LLP 98,92,000.00; Current Account 6,99,62,507.00",
+   "page": 9
+  },
+  {
+   "key": "debtors",
+   "label": "Loans or advances given to others (debtors)",
+   "value": "Nil under item (v); amounts due from the LLP appear under 'other assets' (Annexure VI)",
+   "excerpt": "(v) Personal loans/advance given to any person or entity: Nil",
+   "page": 4
+  },
+  {
+   "key": "contracts",
+   "label": "Contracts with government or public companies",
+   "value": "None for the candidate, spouse, dependants or private companies",
+   "excerpt": "(9B) Contracts with appropriate Government and any public company: (a) to (f) NIL / Not Applicable",
+   "page": 6
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (p. 5)",
+ "education": {
+  "category": "Others",
+  "detail": "Commercial Pilot Licence, Basair Aviation College, New South Wales, Sydney, Australia, dated 15/08/2006",
+  "page": 6
+ }
+}
