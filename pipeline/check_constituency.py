@@ -7,7 +7,7 @@ TL = json.load(open(R / "web/issues_timeline.json", encoding="utf8")); GM = json
 NF = json.load(open(R / "web/newsfeed.json", encoding="utf8"))["items"]
 import os
 TIER = os.environ.get("GN_TIER", "full")   # "light" = everything except reply PDFs/registry graph; "full" = the whole skill
-MINISTERS = {17, 19, 40, 26}   # cabinet ministers answer questions; they table none (the Ministry tab covers questions put to their departments)
+MINISTERS = {17, 19, 40, 26, 23}   # cabinet ministers answer questions; they table none (the Ministry tab covers questions put to their departments)
 def check(ac):
     bad = []; O = D["affidavit_only"].get(str(ac)); full = any(c["ac_no"] == ac for c in D["constituencies"])
     if not O and not full: return ["no profile at all (no affidavit-only entry and no full profile)"]

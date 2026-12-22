@@ -816,6 +816,13 @@ def _topic26(t):
     for n, r in _TOP26:
         if re.search(r, t): return n
     return "Other"
+# Further ministers: archive QuestionToMember code -> (AC, departments text, topic regexes). Added as each minister's constituency is done.
+_EXTRA = {23: (23, "power, housing, new and renewable energy", [("Housing and the Housing Board", r"housing|flat|colony|allot"), ("Museum, archives and historical records", r"museum|archive|gazetteer|historical|records of"), ("New and renewable energy, solar and EVs", r"solar|renewable|green energy|geda|bess|electric vehicle|\bev\b|energy"), ("Power: supply, cabling, meters and staff", r"electric|power|transformer|sub-?station|cabl|load|voltage|lineman|line helper|meter|street ?light|led|tariff|outage|fluctuat")])}
+def _topicx(code, t):
+    t = t.lower()
+    for n, r in _EXTRA[code][2]:
+        if re.search(r, t): return n
+    return "Other"
 _ap = A / "eassembly/laq_all_summaries.json"
 if _ap.exists():
     _sy = {}
@@ -823,12 +830,12 @@ if _ap.exists():
         for _i in json.load(open(A / f"eassembly/laq_owner_{_o}.json", encoding="utf8"))["items"]:
             _sy.setdefault(_i["detail"]["SittingId"], []).append(int(_i["inward"][:4]))
     _sy = {k: round(_st.median(v)) for k, v in _sy.items()}
-    _raw = json.load(open(_ap, encoding="utf8")); _stat = {19: [_cl.Counter(), _cl.Counter(), []], 17: [_cl.Counter(), _cl.Counter(), []], 26: [_cl.Counter(), _cl.Counter(), []]}
+    _raw = json.load(open(_ap, encoding="utf8")); _stat = {19: [_cl.Counter(), _cl.Counter(), []], 17: [_cl.Counter(), _cl.Counter(), []], 26: [_cl.Counter(), _cl.Counter(), []], **{_c: [_cl.Counter(), _cl.Counter(), []] for _c in _EXTRA}}
     for _s, _rows in _raw["sittings"].items():
         for _r in _rows:
             _m = _r["AppSummary"]; _q = _m.get("QuestionToMember")
             if _q not in _stat: continue
-            _t = (_m.get("Title") or "").strip().title(); _stat[_q][0][str(_sy.get(int(_s), "unknown"))] += 1; _stat[_q][1][(_topic26 if _q == 26 else _topic19)(_t)] += 1
+            _t = (_m.get("Title") or "").strip().title(); _stat[_q][0][str(_sy.get(int(_s), "unknown"))] += 1; _stat[_q][1][(_topicx(_q, _t) if _q in _EXTRA else _topic26(_t) if _q == 26 else _topic19(_t))] += 1
             if not re.search(r"taleigao|taleigaon|ponda", _t, re.I): _stat[_q][2].append((int(_s), str(_m.get("QuestionNo")), _t))
     _byy, _byt, _rec = _stat[19]; _rec.sort(reverse=True); _tot = sum(_byy.values())
     src("SRC-EAS-LAQ-ALL", title="eAssembly archive search: question titles of the 8th Assembly (all sittings harvested)", publisher="Goa Legislative Assembly (eAssembly public archive)",
@@ -850,6 +857,12 @@ if _ap.exists():
           desc="Count of archive question records whose addressed minister code is 26", note="These are questions put to his departments by members; he did not table them. " + src_note26 + " Treat the count as approximate.")
     CLAIMS[-1].update(origin="researcher_pipeline")
     DEPTQ[26] = dict(total=sum(_b26.values()), by_year=dict(sorted(_b26.items())), topics=dict(_t26.most_common()), recent=[dict(sitting=a, no=b, title=t) for a, b, t in _r26[:15]], claim_id="CLM-26-laq-addressed", source="SRC-EAS-LAQ-ALL")
+    for _c, (_acx, _dep, _tp) in _EXTRA.items():
+        _bx, _tx, _rx = _stat[_c]; _rx.sort(reverse=True)
+        claim(f"CLM-{_acx}-laq-addressed", _acx, "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)", sum(_bx.values()), ["SRC-EAS-LAQ-ALL"], "Single-source reported", "2026-12-22",
+              desc=f"Count of archive question records whose addressed minister code is {_c}", note=f"These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code {_c}; matched because the titles fall in his departments ({_dep}), not from a published key. Treat the count as approximate.")
+        CLAIMS[-1].update(origin="researcher_pipeline")
+        DEPTQ[_acx] = dict(total=sum(_bx.values()), by_year=dict(sorted(_bx.items())), topics=dict(_tx.most_common()), recent=[dict(sitting=a, no=b, title=t) for a, b, t in _rx[:15]], claim_id=f"CLM-{_acx}-laq-addressed", source="SRC-EAS-LAQ-ALL")
 AFF_ONLY[19]["earlier"] = [dict(year=a["year"], party=a["party"], assets=a["total_assets"], liabilities=a["total_liabilities"], cases=a["declared_cases"], case_detail=a.get("case_detail"), source=a["source"]) for a in sorted((x for x in AFF if AC_OF[x["candidate_id"]] == 19), key=lambda x: x["year"])]
 _rane = AFF_ONLY[19]
 _rane["party_history"] = dict(changed=True, events=[

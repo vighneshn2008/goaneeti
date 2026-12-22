@@ -3744,6 +3744,38 @@ window.GN_DATA = {
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-DHAVALIKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Marcaim, 2022 (portal id 3018; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T14:23:25Z",
+   "published": "2022-01-28",
+   "content_hash": "2d89cfd580b81133b0b61f3d0bb73761749a93cf1682c36a857298480811e91e",
+   "archive": "archive/eci_affidavits/dhavalikar_2022_a3018.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-DHAVALIKAR": {
+   "title": "Sudin Dhavalikar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sudin_Dhavalikar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T14:24:28Z",
+   "published": null,
+   "content_hash": "7304198f125cb834c0cd2bfa2917df5a61dc237bf619080609e4d6eb28b5f112",
+   "archive": "archive/corp/wiki_dhavalikar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox, career and ministry portfolios",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -25107,6 +25139,515 @@ window.GN_DATA = {
     ]
    ],
    "registry_note": "Company-registry check: the affidavit declares investments in Automotives De Cristel LLP, Crystal Tradelinks, Gao Properties LLP, Food Way and a sundry receivable from Royal Aqua Global Pvt Ltd. None of these was searched in the company registry in this pass."
+  },
+  "23": {
+   "ac": 23,
+   "candidate": "Ramkrishna Alias Sudin Dhavalikar",
+   "source": "SRC-ECI-AFF-DHAVALIKAR",
+   "uploaded": "2022-01-28",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared: \"NOT APPLICABLE\" in the pending-cases tables; the abstract shows NIL",
+     "claim_id": "CLM-23-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None: abstract item 6 shows NIL",
+     "claim_id": "CLM-23-aff-cases-convicted",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: business; spouse: business. Sources of income: interest, investment and real estate (both)",
+     "claim_id": "CLM-23-aff-profession",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21: Rs 31,21,652",
+     "claim_id": "CLM-23-aff-income-self",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21: Rs 29,32,852",
+     "claim_id": "CLM-23-aff-income-spouse",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 6,19,24,930 in total: cash Rs 1,56,048; bank and co-operative deposits (Annexure I-A) Rs 2,71,25,526; bonds, shares and mutual funds (Annexure II-A) Rs 56,85,752; NSS, postal savings and insurance (Annexure III-A) Rs 1,51,54,804; personal loans or advances given to two named relatives Rs 1,03,25,000; three vehicles Rs 34,77,800; no jewellery",
+     "claim_id": "CLM-23-aff-movable-self",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 8,05,31,322 in total, including deposits, shares, insurance, loans and advances given, one vehicle and jewellery (1,000 g, Rs 45,84,000 at the current market price)",
+     "claim_id": "CLM-23-aff-movable-spouse",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Self-acquired property: purchase price Rs 1,78,79,068 plus Rs 25,74,903 spent on construction or development; approximate current market value Rs 2,19,10,970. Nothing inherited",
+     "claim_id": "CLM-23-aff-immovable-self",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Purchase price Rs 21,64,000; current market value Rs 34,00,000 (self-acquired) plus Rs 13,00,000 (inherited)",
+     "claim_id": "CLM-23-aff-immovable-spouse",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Loans from banks, financial institutions and others Rs 45,22,832; government dues Rs 5,40,000 (a vehicle loan from the Legislative Assembly)",
+     "claim_id": "CLM-23-aff-liab-self",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "NIL",
+     "claim_id": "CLM-23-aff-liab-spouse",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank and other loans declared",
+     "value": "A Bank of Maharashtra house-construction loan of Rs 8,21,666; the rest of the Rs 45,22,832 is loans from private individuals (not named here). Government dues: a Rs 5,40,000 vehicle loan from the Legislative Assembly",
+     "claim_id": "CLM-23-aff-bank-loan",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from companies and other lenders (candidate)",
+     "value": "No company lender is named; the loans are from a bank and from private individuals (not named)",
+     "claim_id": "CLM-23-aff-loans-self",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from companies and other lenders (spouse)",
+     "value": "NIL",
+     "claim_id": "CLM-23-aff-loans-spouse",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities (candidate)",
+     "value": "None declared in dispute (NIL)",
+     "claim_id": "CLM-23-aff-other-liab",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets",
+     "value": "No shareholding or interest in a named company is listed in the abstract; investments in bonds, shares and mutual funds are in Annexure II-A (candidate) and II-B (spouse)",
+     "claim_id": "CLM-23-aff-other-assets",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Personal loans or advances given: candidate Rs 1,03,25,000 (to two named relatives); spouse Rs 1,08,85,000 (to two named relatives), as stated in the affidavit",
+     "claim_id": "CLM-23-aff-debtors",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-23-aff-contracts",
+     "page": 12,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 83835900,
+    "spouse_assets": 85231322,
+    "self_liab": 5062832,
+    "spouse_liab": 0,
+    "movable_self": 61924930,
+    "immovable_self": 21910970
+   },
+   "income": {
+    "self": {
+     "2020-21": 3121652
+    },
+    "spouse": {
+     "2020-21": 2932852
+    }
+   },
+   "notes": [
+    "Sworn January 2022; MGP candidate. Values as stated in the affidavit (as on or near 31 Dec 2021).",
+    "No pending case or conviction is declared.",
+    "Spouse assets are shown as declared; the spouse is not named here because she is not a public representative.",
+    "The affidavit lists personal loans and advances given to relatives, and loans taken from private individuals: individuals are not named. The Rs 5,40,000 government dues are a vehicle loan from the Legislative Assembly.",
+    "The jewellery figure is at the current market price stated in the affidavit. Vehicle registrations, address and PAN are omitted.",
+    "Page numbers are PDF page numbers; the printed page numbers are one higher."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Bank of Maharashtra (house construction loan)": 821666
+    },
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case is declared (items 5(i), 5(ii) of the abstract show NIL) and no conviction (item 6).",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (pages 10 and 11)",
+   "case_types": [],
+   "extra_entities": [],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "Early 1990s",
+      "party": "MGP",
+      "event": "Joined the Maharashtrawadi Gomantak Party in the early 1990s and has been a senior leader of it since (Wikipedia)",
+      "claim_id": "CLM-23-party-mgp90",
+      "sources": [
+       "SRC-WIKI-DHAVALIKAR"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "1999-06-08",
+      "party": "MGP",
+      "event": "Has represented Marcaim since 8 June 1999 (Wikipedia: a six-term member)",
+      "claim_id": "CLM-23-party-mla99",
+      "sources": [
+       "SRC-WIKI-DHAVALIKAR"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2019-03",
+      "party": "MGP",
+      "event": "Was Deputy Chief Minister from 19 to 27 March 2019 and was dropped from the Cabinet when two MGP MLAs left to join the BJP; he remained in the MGP (Wikipedia)",
+      "claim_id": "CLM-23-party-dcm19",
+      "sources": [
+       "SRC-WIKI-DHAVALIKAR"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "MGP",
+      "event": "Won Marcaim on an MGP ticket in the 2022 election",
+      "claim_id": "CLM-23-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-DHAVALIKAR"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-04-09",
+      "party": "MGP",
+      "event": "Sworn in as a Cabinet Minister on 9 April 2022 (Power, New and Renewable Energy and other portfolios); the MGP and the BJP said their alliance had been restored",
+      "claim_id": "CLM-23-party-min22",
+      "sources": [
+       "SRC-GLA-43",
+       "SRC-WIKI-DHAVALIKAR"
+      ],
+      "note": "The Council of Ministers entry and Wikipedia; the portfolios differ slightly between them."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate (as stated)",
+    "detail": "S.S.C. 1973-74, A. J. de Almeida High School; B.Sc. (Subsidiary) 1977-78, Smt. Parvatibai Chowgule College, Margao, University of Bombay",
+    "claim_id": "CLM-23-education",
+    "source": "SRC-ECI-AFF-DHAVALIKAR",
+    "page": 12
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Ramkrishna Alias Sudin Dhavalikar",
+      "party": "MAG",
+      "votes": 13963,
+      "pct": 58.86,
+      "electors": 28275,
+      "claim_id": "CLM-23-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Sudesh Bhingi",
+      "party": "BJP",
+      "votes": 4000,
+      "pct": 16.86,
+      "electors": 28275,
+      "claim_id": "CLM-23-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Premanand Gaude",
+      "party": "RVLTGONP",
+      "votes": 3488,
+      "pct": 14.7,
+      "electors": 28275,
+      "claim_id": "CLM-23-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Lavoo Mamledar",
+      "party": "INC",
+      "votes": 1090,
+      "pct": 4.59,
+      "electors": 28275,
+      "claim_id": "CLM-23-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Umesh Tendolkar",
+      "party": "AAAP",
+      "votes": 419,
+      "pct": 1.77,
+      "electors": 28275,
+      "claim_id": "CLM-23-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 373,
+      "pct": 1.57,
+      "electors": 28275,
+      "claim_id": "CLM-23-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Santosh Tari",
+      "party": "GSB",
+      "votes": 190,
+      "pct": 0.8,
+      "electors": 28275,
+      "claim_id": "CLM-23-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Ravindra Talaulikar",
+      "party": "NCP",
+      "votes": 140,
+      "pct": 0.59,
+      "electors": 28275,
+      "claim_id": "CLM-23-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Harishchandra Naik",
+      "party": "JMBP",
+      "votes": 59,
+      "pct": 0.25,
+      "electors": 28275,
+      "claim_id": "CLM-23-cand-9"
+     }
+    ],
+    "margin": 9963,
+    "margin_claim": "CLM-23-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 28275
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Researched",
+     "No questions are recorded under this member in the 8th Assembly archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "No private company is named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Education claim",
+     "Reported, not checked",
+     "Wikipedia reports a 2015 complaint by two AAP members alleging an earlier affidavit overstated a B.Sc. degree. It is an allegation; its outcome was not checked here."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative is listed: the affidavit names the spouse (not a public representative); Wikipedia names a brother with a Wikipedia article, whose office was not checked."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names no private company or firm in which he or his spouse holds an interest; his declared assets are deposits, shares and mutual funds (Annexure II), insurance and loans given, and his sources of income are interest, investment and real estate. No director search was run on his name in this pass.",
+   "questions_note": "No question is recorded under him as a member: he has been a Cabinet Minister since April 2022, and ministers answer rather than table questions (he held ministerial office in earlier terms too, per Wikipedia). Questions put to his departments are shown on the Ministry tab.",
+   "dept_questions": {
+    "total": 847,
+    "by_year": {
+     "2022": 106,
+     "2023": 179,
+     "2024": 204,
+     "2025": 215,
+     "2026": 143
+    },
+    "topics": {
+     "Power: supply, cabling, meters and staff": 477,
+     "Other": 159,
+     "New and renewable energy, solar and EVs": 132,
+     "Housing and the Housing Board": 67,
+     "Museum, archives and historical records": 12
+    },
+    "recent": [
+     {
+      "sitting": 296,
+      "no": "086",
+      "title": "Substation At Honda"
+     },
+     {
+      "sitting": 296,
+      "no": "072",
+      "title": "Status Of Work In Velim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "030",
+      "title": "Electrical Projects In Cortalim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "008",
+      "title": "Electrical Works In Curtorim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "006A",
+      "title": "Release Of New Electricity Connection To Ehn House Number"
+     },
+     {
+      "sitting": 296,
+      "no": "005B",
+      "title": "Historic Photos Of Opinion Poll"
+     },
+     {
+      "sitting": 296,
+      "no": "005A",
+      "title": "Solar Panels For Houses In St. Cruz Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "004B",
+      "title": "Large-Scale Solar And Bess Project – Policy And Land Feasibility"
+     },
+     {
+      "sitting": 295,
+      "no": "174",
+      "title": "Electricity Tariff In The State"
+     },
+     {
+      "sitting": 295,
+      "no": "173",
+      "title": "Compulsory Installation Of Smart Meters"
+     },
+     {
+      "sitting": 295,
+      "no": "172",
+      "title": "Renewable Energy Schemes By Geda"
+     },
+     {
+      "sitting": 295,
+      "no": "169",
+      "title": "Power Infrastructure In St. Cruz And Cumbarjua Constituency"
+     },
+     {
+      "sitting": 295,
+      "no": "168",
+      "title": "Power Infrastructure In Siolim And Calangute Constituency"
+     },
+     {
+      "sitting": 295,
+      "no": "167",
+      "title": "Power Outages, Reliability And Consumer Compensation"
+     },
+     {
+      "sitting": 295,
+      "no": "166",
+      "title": "Power Fluctuation And Voltage Regulation"
+     }
+    ],
+    "claim_id": "CLM-23-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   }
  },
  "dept_questions": {
@@ -25410,6 +25951,102 @@ window.GN_DATA = {
     }
    ],
    "claim_id": "CLM-26-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "23": {
+   "total": 847,
+   "by_year": {
+    "2022": 106,
+    "2023": 179,
+    "2024": 204,
+    "2025": 215,
+    "2026": 143
+   },
+   "topics": {
+    "Power: supply, cabling, meters and staff": 477,
+    "Other": 159,
+    "New and renewable energy, solar and EVs": 132,
+    "Housing and the Housing Board": 67,
+    "Museum, archives and historical records": 12
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "086",
+     "title": "Substation At Honda"
+    },
+    {
+     "sitting": 296,
+     "no": "072",
+     "title": "Status Of Work In Velim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "030",
+     "title": "Electrical Projects In Cortalim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "008",
+     "title": "Electrical Works In Curtorim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "006A",
+     "title": "Release Of New Electricity Connection To Ehn House Number"
+    },
+    {
+     "sitting": 296,
+     "no": "005B",
+     "title": "Historic Photos Of Opinion Poll"
+    },
+    {
+     "sitting": 296,
+     "no": "005A",
+     "title": "Solar Panels For Houses In St. Cruz Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "004B",
+     "title": "Large-Scale Solar And Bess Project – Policy And Land Feasibility"
+    },
+    {
+     "sitting": 295,
+     "no": "174",
+     "title": "Electricity Tariff In The State"
+    },
+    {
+     "sitting": 295,
+     "no": "173",
+     "title": "Compulsory Installation Of Smart Meters"
+    },
+    {
+     "sitting": 295,
+     "no": "172",
+     "title": "Renewable Energy Schemes By Geda"
+    },
+    {
+     "sitting": 295,
+     "no": "169",
+     "title": "Power Infrastructure In St. Cruz And Cumbarjua Constituency"
+    },
+    {
+     "sitting": 295,
+     "no": "168",
+     "title": "Power Infrastructure In Siolim And Calangute Constituency"
+    },
+    {
+     "sitting": 295,
+     "no": "167",
+     "title": "Power Outages, Reliability And Consumer Compensation"
+    },
+    {
+     "sitting": 295,
+     "no": "166",
+     "title": "Power Fluctuation And Voltage Regulation"
+    }
+   ],
+   "claim_id": "CLM-23-laq-addressed",
    "source": "SRC-EAS-LAQ-ALL"
   }
  }

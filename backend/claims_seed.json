@@ -2427,6 +2427,38 @@
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-DHAVALIKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Marcaim, 2022 (portal id 3018; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T14:23:25Z",
+   "published": "2022-01-28",
+   "content_hash": "2d89cfd580b81133b0b61f3d0bb73761749a93cf1682c36a857298480811e91e",
+   "archive": "archive/eci_affidavits/dhavalikar_2022_a3018.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-DHAVALIKAR": {
+   "title": "Sudin Dhavalikar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sudin_Dhavalikar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T14:24:28Z",
+   "published": null,
+   "content_hash": "7304198f125cb834c0cd2bfa2917df5a61dc237bf619080609e4d6eb28b5f112",
+   "archive": "archive/corp/wiki_dhavalikar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox, career and ministry portfolios",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -8679,6 +8711,22 @@
    "alternatives": null,
    "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 26; matched because the titles fall in his departments (transport, industries, panchayats), not from a published key. Treat the count as approximate.",
    "claim_description": "Count of archive question records whose addressed minister code is 26",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-laq-addressed",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)",
+   "original_value": 847,
+   "sources": [
+    "SRC-EAS-LAQ-ALL"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 23; matched because the titles fall in his departments (power, housing, new and renewable energy), not from a published key. Treat the count as approximate.",
+   "claim_description": "Count of archive question records whose addressed minister code is 23",
    "origin": "researcher_pipeline"
   },
   {
@@ -16742,6 +16790,606 @@
    "alternatives": null,
    "note": "Wikipedia only. Named because the relative held public office; he is no longer living.",
    "claim_description": "A publicly stated family relationship",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "None declared: \"NOT APPLICABLE\" in the pending-cases tables; the abstract shows NIL",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(ii) The following criminal cases are pending against me: NOT APPLICABLE; abstract items 5(i) and 5(ii): NIL",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None: abstract item 6 shows NIL",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total number of cases in which convicted and sentenced to imprisonment for one year or more: NIL",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: business; spouse: business. Sources of income: interest, investment and real estate (both)",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: Business; Spouse: Business; (9A) Self: Interest, Investment, Real Estate",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21: Rs 31,21,652",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)(a) Candidate: last income tax return filed 2020-2021; total income shown Rs. 31,21,652/-",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "FY 2020-21: Rs 29,32,852",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)(b) Spouse: 2020-2021; total income shown Rs. 29,32,852/-",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 6,19,24,930 in total: cash Rs 1,56,048; bank and co-operative deposits (Annexure I-A) Rs 2,71,25,526; bonds, shares and mutual funds (Annexure II-A) Rs 56,85,752; NSS, postal savings and insurance (Annexure III-A) Rs 1,51,54,804; personal loans or advances given to two named relatives Rs 1,03,25,000; three vehicles Rs 34,77,800; no jewellery",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Gross total value, Self: Rs. 6,19,24,930.20",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 8,05,31,322 in total, including deposits, shares, insurance, loans and advances given, one vehicle and jewellery (1,000 g, Rs 45,84,000 at the current market price)",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Gross total value, Spouse: Rs. 8,05,31,322.5",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Self-acquired property: purchase price Rs 1,78,79,068 plus Rs 25,74,903 spent on construction or development; approximate current market value Rs 2,19,10,970. Nothing inherited",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Abstract: self-acquired immovable property purchase price Rs. 1,78,79,067.67; current market price Rs. 2,19,10,970.45; inherited NIL",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Purchase price Rs 21,64,000; current market value Rs 34,00,000 (self-acquired) plus Rs 13,00,000 (inherited)",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Abstract: spouse self-acquired Rs. 21,64,000; current market Rs. 34,00,000; inherited Rs. 13,00,000",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Loans from banks, financial institutions and others Rs 45,22,832; government dues Rs 5,40,000 (a vehicle loan from the Legislative Assembly)",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "9. Liabilities (i) Governments dues Rs. 5,40,000/-; (ii) Loans from Bank, Financial institutions and others Rs. 45,22,832/-",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "NIL",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse: NIL",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Bank and other loans declared",
+   "original_value": "A Bank of Maharashtra house-construction loan of Rs 8,21,666; the rest of the Rs 45,22,832 is loans from private individuals (not named here). Government dues: a Rs 5,40,000 vehicle loan from the Legislative Assembly",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "8. Details of liabilities: Bank of Maharashtra Rs. 8,21,666/- House Construction Loan; individuals; Government dues: vehicles loan from Legislative Assembly Govt. of Goa Rs. 5,40,000/-",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Loans from companies and other lenders (candidate)",
+   "original_value": "No company lender is named; the loans are from a bank and from private individuals (not named)",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loans table: Bank of Maharashtra; individuals",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Loans from companies and other lenders (spouse)",
+   "original_value": "NIL",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse: NIL",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Other liabilities (candidate)",
+   "original_value": "None declared in dispute (NIL)",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(ix) Whether any other liabilities are in dispute: NIL",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Other declared assets",
+   "original_value": "No shareholding or interest in a named company is listed in the abstract; investments in bonds, shares and mutual funds are in Annexure II-A (candidate) and II-B (spouse)",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure II-A Rs. 56,85,752.15; II-B Rs. 14,98,089.90",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "Personal loans or advances given: candidate Rs 1,03,25,000 (to two named relatives); spouse Rs 1,08,85,000 (to two named relatives), as stated in the affidavit",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(v) Personal loans/advance given to any person or entity: candidate Rs 23,25,000 and Rs 80,00,000; spouse Rs 70,85,000 and Rs 38,00,000",
+   "page": "6",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-DHAVALIKAR"
+  },
+  {
+   "claim_id": "CLM-23-party-mgp90",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Party history: Joined the Maharashtrawadi Gomantak Party in the early 1990s",
+   "original_value": "Joined the Maharashtrawadi Gomantak Party in the early 1990s and has been a senior leader of it since (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-party-mla99",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Party history: Has represented Marcaim since 8 June 1999 (Wikipedia: a six-",
+   "original_value": "Has represented Marcaim since 8 June 1999 (Wikipedia: a six-term member)",
+   "sources": [
+    "SRC-WIKI-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "1999-06-08",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-party-dcm19",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Party history: Was Deputy Chief Minister from 19 to 27 March 2019 and was d",
+   "original_value": "Was Deputy Chief Minister from 19 to 27 March 2019 and was dropped from the Cabinet when two MGP MLAs left to join the BJP; he remained in the MGP (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Party history: Won Marcaim on an MGP ticket in the 2022 election",
+   "original_value": "Won Marcaim on an MGP ticket in the 2022 election",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-party-min22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Party history: Sworn in as a Cabinet Minister on 9 April 2022 (Power, New a",
+   "original_value": "Sworn in as a Cabinet Minister on 9 April 2022 (Power, New and Renewable Energy and other portfolios); the MGP and the BJP said their alliance had been restored",
+   "sources": [
+    "SRC-GLA-43",
+    "SRC-WIKI-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-04-09",
+   "alternatives": null,
+   "note": "The Council of Ministers entry and Wikipedia; the portfolios differ slightly between them.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate (as stated): S.S.C. 1973-74, A. J. de Almeida High School; B.Sc. (Subsidiary) 1977-78, Smt. Parvatibai Chowgule College, Margao, University of Bombay",
+   "sources": [
+    "SRC-ECI-AFF-DHAVALIKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Ramkrishna Alias Sudin Dhavalikar (MAG): 13963 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sudesh Bhingi (BJP): 4000 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Premanand Gaude (RVLTGONP): 3488 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Lavoo Mamledar (INC): 1090 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Umesh Tendolkar (AAAP): 419 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 373 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Santosh Tari (GSB): 190 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Ravindra Talaulikar (NCP): 140 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-cand-9",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Harishchandra Naik (JMBP): 59 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-23-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC23",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "9963 votes (13963 minus 4000)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
    "origin": "researcher_pipeline"
   }
  ]
