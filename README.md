@@ -2,9 +2,18 @@
 
 **An evidence-first public record of Goa's elected representatives.** Every figure on the site links to the document it came from. Where something is not yet researched, the site says so.
 
-Coverage today: Goa's 2022–27 Legislative Assembly (38 of 40 constituencies in the directory), with full profiles for **Bicholim, Maem and Sanquelim**: election results, declared assets and liabilities, questions asked in the Assembly, development works, local issues, declared business interests, party history and a map.
+**Live site: https://vighneshn2008.github.io/goaneeti/**
 
-Live site: served from GitHub Pages (see the repository's *Environments* tab for the address).
+## What it covers
+Goa's 2022–27 Legislative Assembly: 38 of the 40 constituencies are in the directory, and research profiles are being added one constituency at a time (alphabetical order after the first three).
+
+| Tier | Constituencies | What the profile holds |
+|---|---|---|
+| **Full** | Bicholim, Maem, Sanquelim | Election result, sworn affidavits (assets, liabilities, income, criminal cases), questions asked and the government's replies, development works, local issues, declared business interests checked against the company registry, relatives who are themselves public representatives, party history, map |
+| **Light** | Valpoi, Calangute, Aldona, Benaulim, Canacona, Cortalim, Cumbarjua, Cuncolim, Curchorem, Curtorim, Dabolim, Fatorda | The 2022 affidavit, result, party history, education, titles and counts of Assembly questions, dated news headlines grouped into works, problems and criticism, a map, and a registry check of any private company declared |
+| **Not yet researched** | the rest | Directory entry and Assembly-record summaries only; the site says so on the page |
+
+Every profile has the same tabs: Overview, Development, Legislative, Finances, Corporate, Issues, Opposition and Evidence. The Development page's map pins projects at named facilities, and shows one pin per named place for questions about actual projects. News headlines are balanced across 2022 to 2026 and are headlines only; articles are not summarised, and an announcement is not treated as a completion.
 
 ## Principles
 1. **No fabrication.** Nothing is invented or inferred. A fact without a traceable source is not published.
@@ -29,7 +38,7 @@ python -m pytest backend/test_backend.py -q
 `web/` is a plain static site (no build step); open `web/index.html` through any static server.
 
 ## Deploy on GitHub Pages
-Settings → Pages → Source: **GitHub Actions**. The workflow in `.github/workflows/pages.yml` publishes `web/` on every push to `main`. All paths are relative, so it works under `https://<user>.github.io/<repo>/`.
+Already enabled (Settings → Pages → Source: **GitHub Actions**). The workflow in `.github/workflows/pages.yml` publishes `web/` on every push to `main`. All paths are relative, so it works under `https://<user>.github.io/<repo>/`.
 
 ## Repository layout
 `pipeline/` research harvesters and the data builder · `backend/` validator, SQLite store, API, QA · `db/schema.sql` PostgreSQL schema · `web/` the site and its static API · `archive/` local copies of source documents (not committed: third-party material, large; the scripts re-create it).
