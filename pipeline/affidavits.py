@@ -68,7 +68,8 @@ def parse(path, year, cid):
 
 if __name__ == "__main__":
     SPEC = [("goa2022_cand227", 2022, 227), ("goa2022_cand44", 2022, 44), ("goa2022_cand157", 2022, 157),
-            ("goa2017_cand35", 2017, 35), ("goa2012_cand22", 2012, 22)]
+            ("goa2017_cand35", 2017, 35), ("goa2012_cand22", 2012, 22),
+            ("goa2022_cand177", 2022, 177), ("goa2017_cand170", 2017, 170), ("goa2012_cand73", 2012, 73)]
     res = [parse(RAW / f"{n}.html", y, c) for n, y, c in SPEC]
     json.dump(res, open(ROOT / "archive/myneta/parsed.json", "w"), indent=1)
     for r in res:
