@@ -240,24 +240,15 @@
     return `<div class="phist"><h3 style="margin:0 0 4px">Relatives in politics</h3><p class="sub" style="margin:0 0 10px">Relationships stated in a public source; no shared interest is implied.</p><div class="plist">${rel.map((r) => `<div class="proj"><b>${esc(r.name)}</b> · ${esc(r.relation)}${cb(r.claim_id, r.name, r.sources)}<br><small>${esc(r.role)}</small></div>`).join("")}</div></div>`;
   }
   function summaryCard(p, d) {
-    const ac = p.ac_no, w = p.candidates[0], lg = LEG[ac], pr = D.prs[ac], A = [...p.affidavits].sort((x, y) => x.year - y.year), l = A[A.length - 1], L = [];
-    const add = (h, t) => L.push(`<li><b>${h}</b> ${t}</li>`);
-    add("Elected", `${esc(strip(w.name))} won in 2022 for ${esc(w.party)} with ${w.pct}% of votes, by ${fmt(p.margin)} votes.`);
-    if (l) { const f = A[0]; add("Wealth", `Declared assets ${crore(l.total_assets)} in ${l.year}${A.length > 1 ? ` (${crore(f.total_assets)} in ${f.year})` : ""}; declared liabilities ${crore(l.liabilities && l.liabilities.total)}.`);
-      const s = incomeSeries(l, "self"); if (s.length > 1) add("Income", `Income in tax returns went from ${crore(s[0][1])} (${s[0][0]}) to ${crore(s[s.length - 1][1])} (${s[s.length - 1][0]}), as declared.`);
-      add("Cases", l.declared_cases === 0 ? "No criminal cases declared in the 2022 affidavit." : `${l.declared_cases} declared case(s); accusations only, not findings.`); }
-    const fd = p.finance_detail; if (fd) { const big = fd.loans.slice().sort((x, y) => y.amount - x.amount)[0]; add("Loans", `${fd.loans.length} liabilities itemised; the largest is ${crore(big.amount)} (${esc(big.nature)}, ${esc(big.lender)}). EMI is not declared.`); }
-    const k = p.corporate; if (k) { const sec = {}; k.entries.forEach((e) => (sec[e.sector] = (sec[e.sector] || 0) + 1));
-      const flag = ["Real estate", "Healthcare services", "Construction & equipment"].filter((s) => sec[s]);
-      add("Business", k.entries.length ? `${k.entries.length} interests declared (${Object.entries(sec).map(([s, n]) => n + " " + esc(s.toLowerCase())).join(", ")}).${flag.length ? ` Sectors worth a closer look: ${flag.map((s) => esc(s.toLowerCase())).join(", ")}. This is a sector overlap, not a finding of conflict.` : ""} No government contracts declared.` : "No business interests declared.");
-      if ((k.registry || []).length) add("Company check", `${k.registry.length} declared companies searched in public MCA-sourced data; no matching record found, so no directors could be listed.`); }
-    const h = p.party_history; if (h && h.changed) add("Party", `Changed party: ${h.events.map((e) => esc(e.party || e.what || "")).filter((x, i, ar) => x && x !== ar[i - 1]).join(" → ")}.`);
-    if ((p.corporate && p.corporate.relatives || []).length) add("Relatives in politics", p.corporate.relatives.map((r) => `${esc(r.name)} (${esc(r.relation)})`).join(", ") + ".");
-    if (lg && ac !== 17) { const tp = {}; GM.items.forEach((x) => { if (x.k === "laq" && x.ac === ac) tp[x.tp] = (tp[x.tp] || 0) + 1; }); const top = Object.entries(tp).sort((x, y) => y[1] - x[1]).filter((x) => x[0] !== "Other").slice(0, 3);
-      add("Assembly", `${fmt(lg.total)} questions tabled${pr ? `, attendance ${esc(pr.attendance)}` : ""}. Most asked about: ${top.map(([t, n]) => esc(t.toLowerCase()) + " (" + n + ")").join(", ")}.`); }
-    else if (ac === 17) add("Assembly", "As Chief Minister he answers questions rather than tabling them.");
-    const pj = (p.projects || []).length; add("In the news", pj ? `${pj} project report(s), each from one news article and not independently verified.` : "No project reports researched yet.");
-    return `<div class="phist sumcard"><h3 style="margin:0 0 6px">At a glance</h3><p class="sub" style="margin:0 0 8px">Everything below is computed from the cited records on the other tabs. It describes; it does not judge.</p><ul class="plain sum">${L.join("")}</ul></div>`;
+    const ac = p.ac_no, lg = LEG[ac], pr = D.prs[ac], L = [], add = (h, t) => L.push(`<li><b>${h}</b> ${t}</li>`);
+    const pj = p.projects || [], iss = p.issues || [], an = p.answers || [];
+    add("Work", pj.length ? `${pj.length} project${pj.length > 1 ? "s" : ""} found in the news: ${pj.slice(0, 3).map((x) => esc(x.name || x.title)).join("; ")}${pj.length > 3 ? "…" : ""}. ${iss.length ? iss.length + " public issue(s) also recorded." : ""} Each rests on a single news report, not independently verified.` : "No development work researched yet.");
+    if (ac === 17) add("Assembly", "As Chief Minister he answers questions rather than tabling them." + (pr && pr.attendance ? ` Attendance ${esc(pr.attendance)} (PRS).` : ""));
+    else if (lg) { const tp = {}; GM.items.forEach((x) => { if (x.k === "laq" && x.ac === ac) tp[x.tp] = (tp[x.tp] || 0) + 1; }); const top = Object.entries(tp).sort((x, y) => y[1] - x[1]).filter((x) => x[0] !== "Other").slice(0, 3);
+      add("Assembly", `${fmt(lg.total)} questions tabled (${lg.starred} starred)${pr ? `, attendance ${esc(pr.attendance)}` : ""}. Most asked about: ${top.map(([t, n]) => esc(t.toLowerCase()) + " (" + n + ")").join(", ")}.`); }
+    const nw = GM.items.filter((x) => x.ac === ac && (x.k === "work" || x.k === "issue")).length;
+    add("News", `${pj.length + iss.length} news-based record${pj.length + iss.length === 1 ? "" : "s"} so far${nw ? `, ${nw} placed on the map` : ""}. Headline-level only.`);
+    return `<div class="phist sumcard"><h3 style="margin:0 0 6px">At a glance</h3><ul class="plain sum">${L.join("")}</ul></div>`;
   }
   function overview(p, d, myEv) {
     const ac = p.ac_no, w = p.candidates[0], r = p.candidates[1], tot = p.candidates.reduce((s, x) => s + x.votes, 0), lg = LEG[ac], pr = D.prs[ac], a = p.affidavits[0], A = [...p.affidavits].sort((x, y) => x.year - y.year);
@@ -341,15 +332,16 @@
         it._i = idx; if (it.f && it.f.length) { nPin++; it.f.forEach((f) => (fb[f] = fb[f] || []).push(it)); } else if (it.ac && it.k !== "assembly") { nZone++; (zb[it.ac] = zb[it.ac] || []).push(it); }
       });
       const list = (its) => `<ul class="pp">${its.slice().sort((x, y) => String(y.d).localeCompare(String(x.d))).slice(0, 8).map((x) => `<li><button data-it="${x._i}"><span style="color:${KINDS[x.k][1]}">●</span> ${esc(x.t.slice(0, 90))}</button><small>${x.d ? " · " + esc(fdate(x.d)) : ""}</small></li>`).join("")}</ul>${its.length > 8 ? `<small>+ ${its.length - 8} more</small>` : ""}`;
+      const zmax = Math.max(1, ...Object.values(zb).map((x) => x.length));
       if (showZones) Object.entries(zb).forEach(([ac, its]) => {
         const g = geo[ac]; if (!g) return; const nm = (dirBy[ac] || {}).ac || "AC " + ac;
-        (g.rings || [g.ring]).forEach((r) => L.polygon(r.map((q) => [q[1], q[0]]), { color: "#F28C28", weight: 2, dashArray: "6 4", fillColor: "#F28C28", fillOpacity: Math.min(0.32, 0.08 + its.length / 600) }).bindPopup(`<b>${esc(nm)} constituency</b><br><small>${its.length} items name no exact site, so they are shown for the whole constituency</small>${list(its)}`, { maxWidth: 330 }).addTo(zones));
+        (g.rings || [g.ring]).forEach((r) => L.polygon(r.map((q) => [q[1], q[0]]), { color: "#1d4ed8", weight: 2, dashArray: "6 4", fillColor: "#1d4ed8", fillOpacity: 0.08 + 0.72 * (its.length / zmax) }).bindPopup(`<b>${esc(nm)} constituency</b><br><small>${its.length} items name no exact site, so they are shown for the whole constituency</small>${list(its)}`, { maxWidth: 330 }).addTo(zones));
       });
       if (showPins) Object.entries(fb).forEach(([f, its]) => {
         const fc = GM.facilities[f]; if (!fc) return;
         L.marker([fc.lat, fc.lon], { icon: L.divIcon({ className: "", html: `<div class="pin">${ICO[fc.kind] || "📍"}</div>`, iconSize: [34, 34], iconAnchor: [17, 17] }) }).bindPopup(`<b>${esc(fc.n)}</b><br><small>${its.length} item${its.length > 1 ? "s" : ""} · location from OpenStreetMap</small>${list(its)}`, { maxWidth: 330 }).addTo(layer);
       });
-      note.textContent = `${nPin} items are pinned at a named facility (OpenStreetMap). ${nZone} more name no exact site and are shown only as the shaded constituency boundary; nothing is placed at a village centre.`;
+      note.textContent = `${nPin} items are pinned at a named facility (OpenStreetMap). ${nZone} more name no exact site and are shown only as the shaded constituency boundary (darker blue = more items); nothing is placed at a village centre.`;
     };
     box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
   }
@@ -363,7 +355,7 @@
       if (!e) h = `<h4>${esc(it.t)}</h4><p class="sub">Question text not available.</p>`;
       else {
         const rep = e.s ? `<h4>Reply, summarised</h4><ul class="plain">${e.s.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p class="sub">Summary written by us from the published reply PDF.</p>`
-          : e.a ? `<h4>What the Government replied</h4><p class="ans">${esc(e.x || e.a.slice(0, 600))}</p><details><summary>Longer extract of the reply</summary><p class="ans">${esc(e.a)}</p></details><p class="sub">An extract of the reply's own text, not a rewrite.</p>`
+          : e.a ? `<h4>Reply in brief</h4><p class="ans">${esc(e.x || e.a.slice(0, 400))}</p><p class="sub">The opening of the Government's published reply, shortened; not a rewrite.</p>`
           : e.sc ? `<h4>Reply</h4><p class="sub">The published reply is a scanned image, so its text could not be read automatically.</p>` : `<h4>Reply</h4><p class="sub">The reply document has not been retrieved yet.</p>`;
         h = `<h4 style="margin-top:0">${esc(e.ti)}</h4><p class="sub">${esc(e.st)} question ${esc(e.no)} · tabled ${esc(dayFmt(e.d))} by ${esc(OWN[+it.i.split("-")[0]] || "")}${it.i ? "" : ""}</p><h4>The question</h4><p class="ans">${esc(e.q)}</p>${rep}`;
       }
@@ -536,12 +528,11 @@
   const stub = (title, intro, body) => `<div class="pagehead"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › ${esc(title)}</div><h1>${esc(title)}</h1><p>${intro}</p></div></div><section class="s"><div class="wrap">${body}</div></section>`;
   pages.development = () => stub("Development tracker", "Projects appear only with a source, and a photograph only if it genuinely shows that project.", `
     <div class="ins">${insCard(String(allProjects().length), "projects documented in 3 constituencies, each from a single news report.", "")}${insCard("0", "verified project photographs. A neutral placeholder is shown instead; no stock or AI images are used.", "")}${insCard(String(allProjects().filter((x) => /inaugurated|Completed/i.test(x.status)).length), "reported as inaugurated or completed (as of the report's date).", "")}</div>
-    <h3 style="margin:6px 0 10px">Works and development questions across Goa</h3>${mapPanel("mapdev", { kinds: ["work", "answer", "laq", "assembly"], on: ["work", "answer", "laq"], zoom: 10 })}
+    <h3 style="margin:6px 0 10px">Map of works, issues and questions</h3>${mapPanel("mapdev", { kinds: ["work", "issue", "answer", "laq", "assembly"], on: ["work", "issue", "answer", "laq"], zoom: 10 })}<p class="sub" style="margin-top:8px">Place names and coordinates come from OpenStreetMap contributors. Question titles of all MLAs are available as a layer; the three researched constituencies also have full question text and answers.</p>
     ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)}</h3>${projList(c.projects)}`).join("")}
     
     <details class="more"><summary>How a project gets published</summary><table class="t"><tr><th style="width:36px">1</th><td>Source collected (work order, tender, department release or credible report)</td></tr><tr><th>2</th><td>MLA's role classified: initiated, proposed, facilitated, supported, or government-implemented</td></tr><tr><th>3</th><td>Status backed by a dated document</td></tr><tr><th>4</th><td>Photograph checked: original publication, name, location, date, reverse-image check</td></tr></table><p>Being present at an inauguration is not ownership: each project records the MLA's <i>documented</i> involvement separately.</p></details>`);
-  pages.map = () => stub("Map of works and questions", "Works, issues, government answers and Assembly questions placed on a real map of Goa, only where the text names a village or town.", `${mapPanel("mapall", { kinds: ["work", "issue", "answer", "laq", "assembly"], on: ["work", "issue", "answer", "laq"], zoom: 10 })}
-    <p class="sub" style="margin-top:10px">Place names and coordinates come from OpenStreetMap contributors. Question titles of all MLAs are available as a layer; the three researched constituencies also have full question text and answers.</p>`);
+  pages.map = () => { location.replace("#/development"); return ""; };
   pages.issues = () => stub("Constituency issues", "Public issues as described in news reports, with the MLA's response where one was reported.", `
     <div class="ins">${insCard(String(allIssues().length), "issues documented across 3 constituencies, each from a single news report.", "")}${insCard(String(new Set(allIssues().map((x) => x.theme)).size), "themes: " + [...new Set(allIssues().map((x) => x.theme))].join(", ") + ".", "")}</div>
     ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)}</h3>${issueList(c.issues) || ""}`).join("")}
@@ -549,11 +540,21 @@
   pages.corporate = () => stub("Corporate interests", "Firms, companies and shareholdings that the three researched MLAs declared in their 2022 election affidavits. Company-registry (MCA) data is not included.", `
     <div class="ins">${insCard(String(D.constituencies.reduce((s, c) => s + ((c.corporate || { entries: [] }).entries.length), 0)), "declared business interests across the three MLAs.", "")}${insCard("0", "government contracts declared by any of the three.", "")}</div>
     ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)} · ${esc(strip(c.mla))}</h3>${corpBlock(c)}`).join("")}`);
+  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
+  function newsIndex() {
+    AFTER.push(async () => { const box = document.getElementById("nfx"); if (!box) return; const F = await newsFeed(), it = F.items, inp = box.querySelector("input"), ac = box.querySelector("[data-ac]"), yr = box.querySelector("[data-yr]"), list = box.querySelector(".nlist"), cnt = box.querySelector(".ncount"), more = box.querySelector("button.more"); let shown = 50;
+      const draw = () => { const t = inp.value.toLowerCase(), m = it.filter((x) => (!ac.value || x.acs.includes(+ac.value)) && (!yr.value || x.d.startsWith(yr.value)) && (!t || (x.t + " " + x.s).toLowerCase().includes(t))); cnt.textContent = m.length + " of " + it.length + " headlines";
+        list.innerHTML = m.slice(0, shown).map((x) => `<div class="proj"><a href="${esc(x.u)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.t)}</b></a><br><small>${esc(x.s)} · ${esc(fdate(x.d))} · ${x.acs.map((a) => esc((dirBy[a] || {}).ac || a)).join(", ")}</small></div>`).join(""); more.style.display = m.length > shown ? "" : "none"; };
+      inp.oninput = ac.onchange = yr.onchange = () => { shown = 50; draw(); }; more.onclick = () => { shown += 100; draw(); }; draw(); });
+    return `<div class="phist" id="nfx"><h3 style="margin:0 0 4px">Headline index</h3><p class="sub" style="margin:0 0 10px">News whose headline or search snippet names an MLA or constituency, collected from public news-search feeds. Headlines and links only: these are not verified claims and the articles are not summarised. <span class="ncount"></span></p>
+      <div class="lfilters"><input type="search" placeholder="Search headlines or outlets…" style="flex:1;min-width:180px;padding:8px 10px;border:1px solid var(--line);border-radius:8px"><select data-ac><option value="">All constituencies</option><option value="3">Bicholim</option><option value="16">Maem</option><option value="17">Sanquelim</option></select><select data-yr><option value="">All years</option>${[2026, 2025, 2024, 2023, 2022].map((y) => `<option>${y}</option>`).join("")}</select></div><div class="nlist plist"></div><button class="btn ghost sm more" style="margin-top:8px">Show more</button></div>`;
+  }
   pages.news = () => {
     const tag = {}; D.constituencies.forEach((c) => [...(c.projects || []).map((x) => x.src), ...(c.issues || []).map((x) => x.src)].forEach((s) => ((tag[s] = tag[s] || new Set()).add(c.name)))); 
     const items = Object.entries(S).map(([id, s]) => ({ ...s, source_id: id })).filter((s) => s.category === "Credible media").sort((x, y) => (y.published || "").localeCompare(x.published || ""));
     return stub("News archive", "Headlines, publishers and original links only. Articles are archived for verification but never republished.", `
     <div class="ins">${insCard(String(items.length), "news reports archived so far, used as sources for projects and issues in the three researched constituencies.", "")}</div>
+    ${newsIndex()}<h3 style="margin:26px 0 8px">Sources used for projects and issues</h3>
     <div class="plist">${items.map((s) => `<div class="proj"><div><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(s.title)}</b></a><br><small>${esc(s.publisher)} · ${esc(fdate(s.published))}${tag[s.source_id] ? " · " + [...tag[s.source_id]].map(esc).join(", ") : ""}</small></div></div>`).join("")}</div>
     `);
   };
