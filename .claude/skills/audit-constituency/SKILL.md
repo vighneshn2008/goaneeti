@@ -60,6 +60,34 @@ Run `python pipeline/check_constituency.py <ac>` — it must print PASS. Then do
 - Always compare the abstract with the detailed pages and with MyNeta totals; record the reconciliation in `notes`.
 - The user's standing instructions override the old habit of asking: do not end a turn with "shall I continue?" while constituencies remain.
 
+
+## Extras the first three full profiles (Bicholim, Maem, Sanquelim) have: every new constituency must match or state why not
+- **Original ECI affidavit block with alternatives**: where two sources disagree on a figure, show both side by side ("Conflicting evidence"), never pick one silently.
+- **Committee memberships** (Assembly member page) on the Legislative tab; "not researched" if not collected.
+- **Previous elections** (prior MLA, 2017/2012 results, wealth/liability/case trend across elections).
+- **All candidates** of the 2022 result with party and votes, and the margin claim.
+- **Curated reply summaries** (AI-written, labelled as AI, source PDF named, "can contain errors") for a sample of the most important replies, plus the department the reply names; start from the extract in `laq_detail.json`.
+- **"What he asks about, in brief"** summary (volume, subjects, departments asked, years) via `askSummary`; the question browser with search and topic filter; the question map layer.
+- **Sourced projects** (`projects` with source, status, MLA role, photo only if verified) — if none, state "none documented yet".
+- **Issues recorded with sources** plus the year-by-year issue timeline and "where each issue stands".
+- **Credit and opposition** columns on the Overview "at a glance" (equal counts shown; the rest under "more").
+- **Corporate**: sectors worth a closer look (neutral wording), network graph, relatives and co-directors, registry row (status shown honestly as not done).
+- **X (Twitter) accounts** panel from `web/x_accounts.json` (handles only when confirmed; otherwise "Handle not confirmed").
+- **Ministry tab** for ministers/CM (portfolios, replies, threads per portfolio).
+- **Evidence tab**: every claim row opens its source; research completeness list.
+Compare a new profile against Bicholim (`#/rep/3`) tab by tab; any heading that exists there and not on the new profile must be either added or listed under completeness with a reason.
+
+## After EVERY constituency: go through the overall pages and update them (mandatory last step, do it every time)
+Open each of these and fix every number, list, chart, map layer and sentence that should now include the new constituency, then rebuild and re-check in the browser:
+- **Home**: blurb counts (full profiles / affidavit-and-news profiles), tiles, glance, Council of Ministers cards (profile chip + photo), explorer list.
+- **Explore** map and list; **Representatives** table (party, photo, links, columns).
+- **Legislature**: questions tabled totals, "who asked how much" table, charts, map layer.
+- **Development** (tabs: Map, Works in the news, Assembly questions, Sourced projects): add the AC to the `names` map in `devNews` and to `devQuestions`' `own` list; the map and counts come from `map_data.py`.
+- **Problems**: filters and counts come from `issues_timeline.json`; check the new constituency appears under the filter and its threads read correctly.
+- **Opposition and Issues** pages / tabs: criticism threads, "still reported open" lists, credit/opposition balance.
+- **Corporate** (global): counts and entries; **News**: headline index filter list and counts (years, constituency dropdown); **Evidence**: global completeness and claims counts; footer/nav links.
+- Then: `?v=` bump, `pytest`, static export, browser check for stale text, `undefined`, overflow, Taleigao/Ponda, photo placeholders.
+
 ## Steps (reference)
 1. **Baseline** – confirm the AC in `web/data.js` directory; winner, party, margin from ECI results (`pipeline/build_data.py` source `SRC-ECI-*`). Check the MLA photo exists in `web/assets/mla/<ac>.jpg`.
 2. **Affidavit** – ECI affidavit portal listing for the winner (pattern in `pipeline/affidavits.py`). *Ask permission to download the PDF.* Read the text layer (pymupdf); if scanned, view the page images. Extract: total assets, liabilities, income series, cases, profession, loans (lender, nature, amount outstanding; EMI is not declared: say so), immovable property totals, business/company interests. Put them in `CORP`, `FIN` (see AC 3/16/17 in `pipeline/build_data.py`) with page numbers and excerpt text.
