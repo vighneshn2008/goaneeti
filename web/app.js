@@ -360,6 +360,14 @@
         ${sec("Works and positions reported", "work", "Headlines of work, announcements or positions linked to the MLA or the constituency. Announcements are not completions.")}${sec("Criticism reported", "critic", "Headlines of opponents, residents or rivals criticising the government or the MLA. Allegations and statements, not findings.")}`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading the issue timeline…</p></div>`;
   }
+  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json").then((r) => r.json()).catch(() => null));
+  function xPanel(filterAc) {
+    const id = "xp" + (filterAc || "all"); AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const X = await xAcc(); if (!X) { box.innerHTML = ""; return; }
+      const row = (n, sub, h, src, url) => `<div class="proj"><b>${esc(n)}</b>${sub ? " · " + esc(sub) : ""}<br>${h ? `<a href="https://x.com/${esc(h)}" target="_blank" rel="noopener noreferrer">@${esc(h)} on X ↗</a>` : `<span class="chip">Handle not confirmed</span>`} <small>· ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(src)}</a>` : esc(src)}</small></div>`;
+      const ppl = X.people.filter((p) => !filterAc || p.ac === filterAc || !p.ac);
+      box.innerHTML = `<h3 style="margin:0 0 4px">Follow on X</h3><p class="sub" style="margin:0 0 10px">${esc(X.note)} Checked ${esc(fdate(X.checked))}.</p><h4 style="margin:10px 0 6px">People</h4><div class="plist">${ppl.map((p) => row(p.name, p.role, p.handle, p.src, p.url)).join("")}</div>${filterAc ? "" : `<h4 style="margin:14px 0 6px">News outlets</h4><div class="plist">${X.outlets.map((o) => row(o.name, "", o.handle, o.src, o.url)).join("")}</div>`}`; });
+    return `<div class="phist" id="${id}"></div>`;
+  }
   let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json").then((r) => r.json()).catch(() => ({})));
   const dayFmt = (d) => (d ? fdate(d) : "date not stated");
   async function openItem(it) {
@@ -489,7 +497,7 @@
       ${attendanceTile(ac) ? `<div class="tiles" style="margin-bottom:20px">${attendanceTile(ac)}</div>` : ""}${questionBrowser(ac)}${repMap(ac, { title: "Where his questions point", kinds: ["laq", "answer"], on: ["laq", "answer"], tag: "q" })}<div class="two" style="margin-top:22px"><div class="card"><h3>Questions per year ${cb(lg.claims.total, "Questions tabled (archive search)", [lg.source])}</h3>${stackBars(Object.keys(lg.by_year), [{ l: "Questions by year submitted", c: "#F28C28", data: lg.by_year }])}</div><div><h3 style="margin-bottom:8px">Recent questions</h3>${lg.recent.map((r) => `<div style="padding:10px 0;border-bottom:1px solid var(--line)"><b>${r.starred ? "★ " : ""}${esc(r.title)}</b><br><small style="color:#747D82">No. ${esc(r.no)} · submitted ${esc(r.submitted)} · ${esc(r.text.slice(0, 160))}…</small></div>`).join("")}<p class="sub" style="margin-top:10px">Government answers are published as PDFs in the Assembly's archive; a sample is summarised above. ${cb(lg.claims.total, "Archive search", [lg.source])}</p></div></div>` : (p ? empty("Question harvest pending", "Legislative question records for this MLA are still being collected; nothing is shown until they are verified.") + (p.committees.length ? `<h3 style="margin:24px 0 8px">Committee memberships</h3><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)} ${cb(m.claim_id, "Committee")}</td></tr>`).join("")}</table>` : "") : nr("Legislative records"));
     else if (tab === "finances") body = p ? finances(p) + finDetail(p) : nr("Election affidavits");
     else if (tab === "corporate") body = (p && p.corporate ? corpBlock(p) : nr("Corporate (MCA) records"));
-    else if (tab === "issues") body = issueTimeline(ac) + (issueList(p && p.issues) ? `<h3 style="margin:26px 0 8px">Issues recorded with sources</h3>` + issueList(p && p.issues) : "");
+    else if (tab === "issues") body = issueTimeline(ac) + xPanel(ac) + (issueList(p && p.issues) ? `<h3 style="margin:26px 0 8px">Issues recorded with sources</h3>` + issueList(p && p.issues) : "");
     else body = `<div id="evlist">Loading claims…</div>`;
     return `<div class="pagehead dark"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › <a href="#/reps">Representatives</a> › ${esc(d.ac)}</div>
       <div class="profhead">${mlaPhoto(d.ac_no, ini)}<div><h1>${esc(d.mla)}</h1><p style="margin:6px 0 10px"><a href="#/reps" title="Open the directory of all representatives">Directory</a> · ${esc(d.ac)} (AC ${d.ac_no})${p ? " · " + esc(p.taluka) + " taluka · " + esc(p.district) : ""}</p>
@@ -569,7 +577,7 @@
     const items = Object.entries(S).map(([id, s]) => ({ ...s, source_id: id })).filter((s) => s.category === "Credible media").sort((x, y) => (y.published || "").localeCompare(x.published || ""));
     return stub("News archive", "Headlines, publishers and original links only. Articles are archived for verification but never republished.", `
     <div class="ins">${insCard(String(items.length), "news reports archived so far, used as sources for projects and issues in the three researched constituencies.", "")}</div>
-    ${newsIndex()}<h3 style="margin:26px 0 8px">Sources used for projects and issues</h3>
+    ${xPanel()}${newsIndex()}<h3 style="margin:26px 0 8px">Sources used for projects and issues</h3>
     <div class="plist">${items.map((s) => `<div class="proj"><div><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(s.title)}</b></a><br><small>${esc(s.publisher)} · ${esc(fdate(s.published))}${tag[s.source_id] ? " · " + [...tag[s.source_id]].map(esc).join(", ") : ""}</small></div></div>`).join("")}</div>
     `);
   };
