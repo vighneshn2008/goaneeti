@@ -3143,9 +3143,9 @@ window.GN_DATA = {
    "url": "https://www.zaubacorp.com/companysearchresults/BIENVENUE-BEACH-VILLA-HOSPITALITY",
    "tier": 3,
    "category": "Aggregator",
-   "retrieved": "2026-12-22T09:18:54Z",
+   "retrieved": "2026-12-22T09:21:42Z",
    "published": null,
-   "content_hash": "791ee6366c41c98903be8c973949bf220cce618234ba74db54c7cf5fd3054370",
+   "content_hash": "1ed810159bfadde92ee9c6fb39dd795452ed7166f15e4286b1783b4785e53730",
    "archive": "archive/corp/zauba_valpoi_calangute.txt",
    "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
    "locator": "Search results and company pages",
@@ -3861,7 +3861,8 @@ window.GN_DATA = {
       "source": "SRC-ZAUBA-SEARCH-VIVID"
      }
     ],
-    "relatives": []
+    "relatives": [],
+    "registry_note": "A director search under the name Chandrakant Shetye (ZaubaCorp, 22 Dec 2026) returned 25 near-name records and none with exactly that name, so nothing is attributed to him."
    },
    "finance_detail": {
     "loans": [
@@ -16979,11 +16980,11 @@ window.GN_DATA = {
      },
      {
       "t": "Hawk Agro Pvt. Ltd.",
-      "s": "Listed · found by director search",
+      "s": "Strike Off · Goa registrar",
       "k": "co",
       "info": [
        "Found by the full-name director search; not named in the affidavit rows read for this profile.",
-       "Company page not read (bot check)."
+       "Private company, registrar of companies Goa, incorporated 14 Aug 2006, registry status: Strike Off. Activity: agricultural and animal husbandry services."
       ],
       "kids": [
        {
@@ -16995,9 +16996,124 @@ window.GN_DATA = {
         ],
         "kids": [],
         "cap": 4
+       },
+       {
+        "t": "Hemant Sharma",
+        "s": "Director from 2006",
+        "k": "pe",
+        "info": [
+         "Listed as a director from 14 Aug 2006."
+        ],
+        "kids": [
+         {
+          "t": "Hyperbola Realty Management Pvt. Ltd.",
+          "s": "Director from 2009",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Brocolli Realty (Goa) Pvt. Ltd.",
+          "s": "Director from 2009",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Brotu Designs Pvt. Ltd.",
+          "s": "Director from 2011",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Karapur Agro Pvt. Ltd.",
+          "s": "Director, ceased 2016",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Fit Agro India Pvt. Ltd.",
+          "s": "Director, ceased 2016",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Brat Agro Pvt. Ltd.",
+          "s": "Director, ceased 2017",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Hexven Iron Trading Pvt. Ltd.",
+          "s": "Director, ceased 2018",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Haizelnut Sweet Caterers and Ice Cream Pvt. Ltd.",
+          "s": "Director, ceased 2021",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Goa Organics Pvt. Ltd.",
+          "s": "Director, ceased 2013",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Handsel (Goa) Pvt. Ltd.",
+          "s": "Director, ceased 2013",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Adroit Wealth Advisory Pvt. Ltd.",
+          "s": "Director, ceased 2012",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Parabola Land and Holdings Pvt. Ltd.",
+          "s": "Director, ceased 2013",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Parabola Land Management Pvt. Ltd.",
+          "s": "Director, ceased 2013",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 4
        }
       ],
-      "cap": 4
+      "cap": 3
      },
      {
       "t": "Meridian Estates Pvt. Ltd.",
