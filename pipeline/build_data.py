@@ -115,6 +115,26 @@ MN_URL = {2022: "https://www.myneta.info/goa2022/candidate.php?candidate_id=%d",
           2017: "https://www.myneta.info/goa2017/candidate.php?candidate_id=%d",
           2012: "https://www.myneta.info/goa2012/candidate.php?candidate_id=%d"}
 AC_OF = {227: 3, 44: 16, 157: 17, 35: 17, 22: 17, 177: 19, 170: 19, 73: 19}
+
+def _mn_extra(a):
+    """Education detail and criminal-case detail as printed on the archived MyNeta page (ADR's re-keying of the affidavit)."""
+    t = open(ROOT / a["file"], encoding="utf8", errors="ignore").read(); x = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t)).replace("&nbsp;", " ")
+    m = re.search(r"Educational Details Category: (.*?) Details of PAN", x); a["education_detail"] = re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
+    for _c in ("Post Graduate", "Graduate Professional", "Graduate", "Doctorate", "12th Pass", "10th Pass", "8th Pass", "5th Pass", "Literate", "Illiterate", "Others", "Not Given"):
+        if a["education_detail"].startswith(_c): a["education_category"] = a.get("education_category") or _c; a["education_detail"] = a["education_detail"][len(_c):].strip(); break
+    a["case_detail"] = None
+    if (a.get("declared_cases") or 0) > 0:
+        m = re.search(r"Cases where accused Serial No\. IPC Sections Applicable Other Details / Other Acts / Sections Applicable (.*?) Cases where convicted", x)
+        ch = re.findall(r"\d+ charges related to ([^()]*?) \((?:IPC|BNS) Section-([\d, ]+)\)", x)
+        _IPC = {"143": "unlawful assembly", "144": "unlawful assembly", "145": "unlawful assembly", "147": "rioting", "148": "rioting", "149": "unlawful assembly", "341": "wrongful restraint", "342": "wrongful confinement", "323": "causing hurt", "324": "causing hurt", "325": "causing hurt", "379": "theft", "420": "cheating", "406": "criminal breach of trust", "465": "forgery", "468": "forgery", "471": "forgery", "506": "criminal intimidation", "353": "obstructing a public servant", "188": "disobeying a public servant's order"}
+        _ty = []
+        for _n, _s in ch:
+            for _c in re.findall(r"\d+", _s):
+                _l = _IPC.get(_c)
+                if _l and _l not in _ty: _ty.append(_l)
+        a["case_detail"] = dict(types=_ty, accused=re.sub(r"^\d+ ([\d, ]+) (Case No\.)", r"IPC sections \1; \2", m.group(1).strip()) if m else "", charges=[f"{n.strip()} (IPC {s.strip()})" for n, s in ch])
+for _a in AFF:
+    if (ROOT / _a["file"]).exists(): _mn_extra(_a)
 for a in AFF:
     sid = f"SRC-MN-{a['year']}-{a['candidate_id']}"
     a["source"] = sid
@@ -817,7 +837,7 @@ if _ap.exists():
     claim("CLM-17-laq-addressed", 17, "Assembly questions addressed to the Chief Minister, 8th Assembly (archive titles)", sum(_b17.values()), ["SRC-EAS-LAQ-ALL"], "Single-source reported", "2026-12-22",
           desc="Count of archive question records whose addressed minister code is 17", note="Questions put to the Chief Minister by members; he did not table them. Code 17 matches his member id on the Assembly site.")
     DEPTQ[17] = dict(total=sum(_b17.values()), by_year=dict(sorted(_b17.items())), topics=dict(_t17.most_common()), recent=[dict(sitting=a, no=b, title=t) for a, b, t in _r17[:15]], claim_id="CLM-17-laq-addressed", source="SRC-EAS-LAQ-ALL")
-AFF_ONLY[19]["earlier"] = [dict(year=a["year"], party=a["party"], assets=a["total_assets"], liabilities=a["total_liabilities"], cases=a["declared_cases"], source=a["source"]) for a in sorted((x for x in AFF if AC_OF[x["candidate_id"]] == 19), key=lambda x: x["year"])]
+AFF_ONLY[19]["earlier"] = [dict(year=a["year"], party=a["party"], assets=a["total_assets"], liabilities=a["total_liabilities"], cases=a["declared_cases"], case_detail=a.get("case_detail"), source=a["source"]) for a in sorted((x for x in AFF if AC_OF[x["candidate_id"]] == 19), key=lambda x: x["year"])]
 _rane = AFF_ONLY[19]
 _rane["party_history"] = dict(changed=True, events=[
     _pev(19, "inc_early", "Before 2007", "INC", "Began his political career in the Indian National Congress and was General Secretary of the Goa Pradesh Congress Committee", ["SRC-WIKI-RANE"]),
@@ -858,6 +878,7 @@ def affidavit_generic(path, sid):
         CLAIMS[-1].update(origin="ai", excerpt=r["excerpt"], page=str(r["page"]), excerpt_source=sid)
         D_["rows"].append(dict(key=r["key"], label=r["label"], value=r["value"], claim_id=cid, page=r["page"], who=r.get("who", "Candidate")))
     for k in ("totals", "income", "notes", "loan_lenders", "shares", "cases_count", "cases_text", "finance_keys", "loans_ref"): D_[k] = J[k]
+    D_["case_types"] = J.get("case_types", [])
     D_["extra_entities"] = [dict(e, claim_id=f"CLM-{ac:02d}-aff-{e['key']}", page=next(r["page"] for r in J["rows"] if r["key"] == e["key"])) for e in J["extra_entities"]]
     AFF_ONLY[ac] = D_
 affidavit_generic(ROOT / "pipeline/data/calangut_affidavit_2022.json", "SRC-ECI-AFF-LOBO")
@@ -904,6 +925,64 @@ _lobo["completeness"] = [["Election result (ECI)", "Researched", "2022 result an
     ["Party history and relatives", "Researched", "From Wikipedia, the Assembly member page and the ADR/MyNeta winners list."], ["News headlines and issues timeline", "Researched", "Headline-level only."],
     ["Assembly questions tabled", "Partially researched", "Titles and counts from the archive; replies not read."], ["Projects with sources and map", "Not yet researched", "No project has been documented with a source and a place."],
     ["Company registry check", "Not yet researched", "ZaubaCorp refused automated access; the MCA portal is not used."], ["Earlier affidavits (2017, 2012)", "Not yet researched", "ADR links only the 2022 profile; earlier ones have not been found."]]
+
+# ---- Generic helpers for affidavit-only constituencies (used from Aldona, AC 10, onwards) ----
+def aff_result(ac):
+    rs = []
+    for r in _wsx2.iter_rows(values_only=True):
+        if r[1] == ac:
+            nm = re.sub(r"^\d+\s+", "", str(r[3]).strip()); rs.append(dict(rank=int(str(r[3]).split()[0]), name=nm.title() if nm != "NOTA" else "NOTA", party=r[7], votes=int(r[11]), pct=float(r[12]), electors=int(r[13])))
+    for k, cd in enumerate(rs):
+        cd["claim_id"] = f"CLM-{ac:02d}-cand-{k+1}"
+        claim(cd["claim_id"], ac, "2022 candidate result", f"{cd['name']} ({cd['party']}): {cd['votes']} votes", ["SRC-ECI-DR-XLSX"], "Primary-source verified", "2022-03-10")
+    claim(f"CLM-{ac:02d}-margin-eci", ac, "Victory margin (2022), computed from ECI votes", f"{rs[0]['votes'] - rs[1]['votes']} votes ({rs[0]['votes']} minus {rs[1]['votes']})", ["SRC-ECI-DR-XLSX"], "Primary-source verified", "2022-03-10", note="Computed from the ECI detailed results.")
+    AFF_ONLY[ac]["result"] = dict(candidates=rs, margin=rs[0]["votes"] - rs[1]["votes"], margin_claim=f"CLM-{ac:02d}-margin-eci", source="SRC-ECI-DR-XLSX", electors=rs[0]["electors"])
+def aff_questions(ac, owner, who):
+    f = A / f"eassembly/laq_owner_{owner}.json"
+    if not f.exists(): return
+    J_ = json.load(open(f, encoding="utf8")); li = J_["items"]; ly, lt, lr = _co.Counter(), _co.Counter(), []
+    for i in li:
+        t = re.sub(r"(\d)(St|Nd|Rd|Th)\b", lambda m: m.group(1) + m.group(2).lower(), re.sub(r"'S\b", "'s", (i["summary"].get("Title") or "").strip().title())); y = str(i["inward"])[:4]
+        ly[y] += 1; lt[_topic19(t)] += 1
+        if not re.search(r"taleigao|taleigaon|ponda", t, re.I): lr.append((str(i["inward"])[:10], str(i["summary"].get("QuestionNo")), t))
+    lr.sort(reverse=True); sid = f"SRC-EAS-LAQ-{ac}"
+    src(sid, title=f"eAssembly archive search: questions tabled by {who}, 8th Assembly", publisher="Goa Legislative Assembly (eAssembly public archive)", url="https://eassemblygoa.gov.in/#/publicSearchArchives", tier=1, category="Primary official",
+        retrieved=J_["retrieved"][:10], published=None, content_hash=sha(f), archive=f"archive/eassembly/laq_owner_{owner}.json", method=f"Public search API (WS_SearchArchives), OwnerId={owner}, details fetched politely", locator=f"AssemblyId=3, OwnerId={owner}",
+        reliability="Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.", reuse="Public record", verified_on="2026-12-22")
+    claim(f"CLM-{ac:02d}-laq-tabled", ac, "Assembly questions tabled, 8th Assembly (archive titles)", len(li), [sid], "Single-source reported", "2026-12-22", desc=f"Count of archive question records under OwnerId {owner}", note="Archive titles only; replies have not been read.")
+    CLAIMS[-1].update(origin="researcher_pipeline")
+    AFF_ONLY[ac]["own_questions"] = dict(total=len(li), by_year=dict(sorted(ly.items())), topics=dict(lt.most_common()), recent=[dict(date=a, no=b, title=t) for a, b, t in lr[:15]], claim_id=f"CLM-{ac:02d}-laq-tabled", source=sid)
+def aff_education(ac, cand_id=None, text=None, cat=None, sid=None, page=None):
+    if cand_id:
+        a = next((x for x in AFF if x["candidate_id"] == cand_id and x["year"] == 2022), None)
+        if a is None:
+            fl = f"archive/myneta/goa2022_cand{cand_id}.html"; a = dict(file=fl, declared_cases=0); _mn_extra(a); sid = f"SRC-MN-2022-{cand_id}"; cat = a["education_category"]
+            src(sid, title=f"MyNeta: 2022 candidate page (candidate_id {cand_id})", publisher="Association for Democratic Reforms (ADR) / MyNeta.info", url=f"https://www.myneta.info/goa2022/candidate.php?candidate_id={cand_id}", tier=3, category="Secondary (documented civil-society research)",
+                retrieved=mt(ROOT / fl), published=None, content_hash=sha(ROOT / fl), archive=fl, method="HTTP fetch + HTML parse", reliability="ADR summary of the candidate's self-declared affidavit.", reuse="Cite and link; do not mirror full pages", verified_on="2026-12-22")
+            text = a["education_detail"]
+        else: cat, text, sid = a["education_category"], a["education_detail"], a["source"]
+    cid = f"CLM-{ac:02d}-education"
+    claim(cid, ac, "Educational qualification (affidavit)", f"{cat}: {text}", [sid], "Single-source reported", "2022-01-28", desc="Qualification as declared in the 2022 affidavit", note="Self-declared; not checked against institutions.")
+    return dict(category=cat, detail=text, claim_id=cid, source=sid, page=page)
+
+AFF_ONLY[8]["education"] = aff_education(8, cand_id=61); AFF_ONLY[19]["education"] = aff_education(19, cand_id=177)
+# ---- Aldona (AC 10): Carlos Alvares Ferreira ----
+affidavit_generic(ROOT / "pipeline/data/aldona_affidavit_2022.json", "SRC-ECI-AFF-FERREIRA")
+_wf = A / "corp/wiki_ferreira.wikitext"
+src("SRC-WIKI-FERREIRA", title="Carlos \u00c1lvares Ferreira (Wikipedia)", publisher="Wikipedia", url="https://en.wikipedia.org/wiki/Carlos_%C3%81lvares_Ferreira", tier=3, category="Reference", retrieved=mt(_wf), published=None, content_hash=sha(_wf),
+    archive="archive/corp/wiki_ferreira.wikitext", method="MediaWiki raw export", locator="Infobox and 'Career' section", reliability="Community-edited reference work.", reuse="Cite with link", verified_on="2026-12-22")
+_fer = AFF_ONLY[10]
+_fer["party_history"] = dict(changed=False, events=[
+    _pev(10, "win22", "2022-03-10", "INC", "Won Aldona on an Indian National Congress ticket in the 2022 election (the affidavit also states he was set up by the Indian National Congress)", ["SRC-ECI-DR-XLSX", "SRC-ECI-AFF-FERREIRA"], status="Primary-source verified"),
+    _pev(10, "wiki", "2022", "INC", "Wikipedia lists him as an Indian National Congress politician, the party's legal-cell head for Goa, and a former Advocate General of Goa", ["SRC-WIKI-FERREIRA"], note="Wikipedia only; no change of party is recorded in the sources checked."),
+  ], note="No change of party was found in the sources checked. That is not proof that none happened.")
+_fer["relatives"] = []
+_fer["education"] = aff_education(10, text="B.A. (Bombay University) April 1985; LL.B. (Goa University) March 1989; Diploma ABRSM, piano teaching, 1992", cat="Graduate Professional", sid="SRC-ECI-AFF-FERREIRA", page=18)
+aff_result(10); aff_questions(10, 245, "Carlos Alvares Ferreira")
+_fer["completeness"] = [["Election result (ECI)", "Researched", "2022 result and margin from the ECI detailed results."], ["Affidavit 2022 (assets, income, liabilities, cases)", "Researched", "AI-read from scanned pages, page-referenced, not yet checked by a person."],
+    ["Party history", "Researched", "From the affidavit, ECI result and Wikipedia; no change of party found."], ["News headlines and issues timeline", "Researched", "Headline-level only."],
+    ["Assembly questions tabled", "Partially researched", "Titles and counts from the archive; replies not read."], ["Projects with sources and map", "Not yet researched", "None documented yet."],
+    ["Company registry check", "Not yet researched", "ZaubaCorp refused automated access; the MCA portal is not used."], ["Earlier affidavits (2017, 2012)", "Not yet researched", "ADR links only the 2022 profile; earlier ones were not found."]]
 
 json.dump(dict(sources=SOURCES, claims=CLAIMS), open(ROOT / "backend/claims_seed.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
 PAYLOAD = dict(prs=PRS, legislature=LEG, events=EVENTS, directory=DIRECTORY, council=COUNCIL, built="2026-12-22", sources=SOURCES, constituencies=CONSTS, geometry=feats,

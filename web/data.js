@@ -3009,6 +3009,69 @@ window.GN_DATA = {
    "reliability": "Official archive. OwnerId 8 was matched to him because one tabling text names him and the titles concern Calangute; the year is the application's inward date, which can differ from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2022-61": {
+   "title": "MyNeta: 2022 candidate page (candidate_id 61)",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=61",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T07:10:57Z",
+   "published": null,
+   "content_hash": "411f1270e55ef512950f7fb31c3efccfd18f425d864caadf23c08dd8e9a65ee6",
+   "archive": "archive/myneta/goa2022_cand61.html",
+   "method": "HTTP fetch + HTML parse",
+   "reliability": "ADR summary of the candidate's self-declared affidavit.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-FERREIRA": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Aldona, 2022 (portal id 3669; uploaded 28 Jan 2022)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T07:46:13Z",
+   "published": "2022-01-28",
+   "content_hash": "25f177710496b848a663b3b387f8d7fc90f943a0fbbe3f6e8dcbebe4da5ca85d",
+   "archive": "archive/eci_affidavits/ferreira_2022_a3669.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-FERREIRA": {
+   "title": "Carlos Álvares Ferreira (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carlos_%C3%81lvares_Ferreira",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T07:47:40Z",
+   "published": null,
+   "content_hash": "5a6d13a63250a9e7247d152e1f635550cbdcffe37fe5f70360e918be7ea63fae",
+   "archive": "archive/corp/wiki_ferreira.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and 'Career' section",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-10": {
+   "title": "eAssembly archive search: questions tabled by Carlos Alvares Ferreira, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "6dc49285bc92e3f3040c7d010d663dcab1e1f78ddb2cd36224f724acaf38c424",
+   "archive": "archive/eassembly/laq_owner_245.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=245, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=245",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -3251,6 +3314,8 @@ window.GN_DATA = {
        "2016 - 2017": 27184640
       }
      },
+     "education_detail": "M. S. Ophthalmology, 1999 Goa Medical College Bambolim Goa & Goa University",
+     "case_detail": null,
      "source": "SRC-MN-2022-227",
      "claims": {
       "assets": "CLM-03-aff2022-assets",
@@ -4031,6 +4096,8 @@ window.GN_DATA = {
        "2017 - 2018": 424570
       }
      },
+     "education_detail": "B.Sc From Govt College of Arts,Science & Commerce Sanquelim Goa in 1995 Goa University Goa",
+     "case_detail": null,
      "source": "SRC-MN-2022-44",
      "claims": {
       "assets": "CLM-16-aff2022-assets",
@@ -4933,6 +5000,8 @@ window.GN_DATA = {
        "2016 - 2017": 909680
       }
      },
+     "education_detail": "Master in Social Work from Tilak Maharashtra Vidyapeeth Pune in 2010",
+     "case_detail": null,
      "source": "SRC-MN-2022-157",
      "claims": {
       "assets": "CLM-17-aff2022-assets",
@@ -4984,6 +5053,8 @@ window.GN_DATA = {
      "itr_income": {
       "self": {}
      },
+     "education_detail": "B.A M.S (Becholer in Ayurvedic Medicine) Ganga Aruvedic Medical College, Gangaveshh 1966 , M.S.W (Master In Social Work) Tilak Maharashtra Vidyapeeth. Pune 2010",
+     "case_detail": null,
      "source": "SRC-MN-2017-35",
      "claims": {
       "assets": "CLM-17-aff2017-assets",
@@ -5032,6 +5103,20 @@ window.GN_DATA = {
      },
      "itr_income": {
       "self": {}
+     },
+     "education_detail": "MSW from Tilak Maharashtra Vidyapeeth ,Pune in 2010",
+     "case_detail": {
+      "types": [
+       "unlawful assembly",
+       "wrongful restraint"
+      ],
+      "accused": "IPC sections 143,145,341,149; Case No. C.C.255/S/2011/E, Court Name-Judicial Magistrate First Class, Date-29/8/2011",
+      "charges": [
+       "Punishment (IPC 143)",
+       "Joining or continuing in unlawful assembly, knowing it has been commanded to disperse (IPC 145)",
+       "wrongful restraint (IPC 341)",
+       "Every member of unlawful assembly guilty of offence committed in prosecution of common object (IPC 149)"
+      ]
      },
      "source": "SRC-MN-2012-22",
      "claims": {
@@ -15793,6 +15878,7 @@ window.GN_DATA = {
      "assets": 156920001,
      "liabilities": 60045001,
      "cases": 0,
+     "case_detail": null,
      "source": "SRC-MN-2012-73"
     },
     {
@@ -15801,6 +15887,13 @@ window.GN_DATA = {
      "assets": 213105484,
      "liabilities": 112994840,
      "cases": 2,
+     "case_detail": {
+      "types": [],
+      "accused": "",
+      "charges": [
+       "Punishment for extortion (IPC 384)"
+      ]
+     },
      "source": "SRC-MN-2017-170"
     },
     {
@@ -15809,6 +15902,7 @@ window.GN_DATA = {
      "assets": 231810596,
      "liabilities": 116298925,
      "cases": 0,
+     "case_detail": null,
      "source": "SRC-MN-2022-177"
     }
    ],
@@ -15987,7 +16081,14 @@ window.GN_DATA = {
     "source": "SRC-ECI-DR-XLSX",
     "electors": 31958
    },
-   "registry_note": "Company-registry (ZaubaCorp) searches for the companies named in the affidavit were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Use the search links below to check by hand."
+   "registry_note": "Company-registry (ZaubaCorp) searches for the companies named in the affidavit were not completed: the aggregator refused automated access (HTTP 403) and the official MCA portal needs a login or CAPTCHA, which are not used. Use the search links below to check by hand.",
+   "education": {
+    "category": "Graduate",
+    "detail": "B.Com. From Goa University, Year-1992 & PGDM From T.A. PAI Manipal Institute, Year-1994",
+    "claim_id": "CLM-19-education",
+    "source": "SRC-MN-2022-177",
+    "page": null
+   }
   },
   "8": {
    "ac": 8,
@@ -16194,6 +16295,11 @@ window.GN_DATA = {
     "debtors"
    ],
    "loans_ref": "Annexure I (p. 33)",
+   "case_types": [
+    "Forged document (FIR 2010, no charges framed)",
+    "Unlawful assembly, trespass and theft (FIR 2015, charges framed 2019)",
+    "Disobeying an order and a negligent act likely to spread infection (FIR 2022, no charges framed)"
+   ],
    "extra_entities": [
     {
      "name": "Elite Builders",
@@ -16527,6 +16633,477 @@ window.GN_DATA = {
      "Earlier affidavits (2017, 2012)",
      "Not yet researched",
      "ADR links only the 2022 profile; earlier ones have not been found."
+    ]
+   ],
+   "education": {
+    "category": "12th Pass",
+    "detail": "HSSC From DM HSSC Assagao Mapusa Goa ,Goa Board in March 1993",
+    "claim_id": "CLM-08-education",
+    "source": "SRC-MN-2022-61",
+    "page": null
+   }
+  },
+  "10": {
+   "ac": 10,
+   "candidate": "Carlos Alvares Ferreira",
+   "source": "SRC-ECI-AFF-FERREIRA",
+   "uploaded": "2022-01-28",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-10-aff-cases-pending",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-10-aff-cases-convicted",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession (self; spouse)",
+     "value": "Advocate; Social Worker",
+     "claim_id": "CLM-10-aff-profession",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax returns (candidate)",
+     "value": "2015-16: Rs 16,87,656; 2016-17: Rs 15,13,721; 2017-18: Rs 18,62,987; 2018-19: Rs 27,53,349; 2019-20: Rs 25,25,920",
+     "claim_id": "CLM-10-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax returns (spouse)",
+     "value": "2019-20: Rs 25,25,920 (the later years are printed with the same figures as the candidate's)",
+     "claim_id": "CLM-10-aff-income-spouse",
+     "page": 2,
+     "who": "Spouse"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets, gross total (candidate)",
+     "value": "Rs 86,80,121.58",
+     "claim_id": "CLM-10-aff-movable-self",
+     "page": 25,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets, gross total (spouse)",
+     "value": "Rs 4,55,97,678.50",
+     "claim_id": "CLM-10-aff-movable-spouse",
+     "page": 25,
+     "who": "Spouse"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets, current market value (candidate)",
+     "value": "Rs 3,00,00,000 self-acquired; Rs 13,00,00,000 inherited (Part B abstract; held as 50% share with spouse)",
+     "claim_id": "CLM-10-aff-immovable-self",
+     "page": 18,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets, current market value (spouse)",
+     "value": "50% share of the same properties; no separate value stated",
+     "claim_id": "CLM-10-aff-immovable-spouse",
+     "page": 18,
+     "who": "Spouse"
+    },
+    {
+     "key": "liab-self",
+     "label": "Grand total of liabilities (candidate)",
+     "value": "Rs 12,44,176.56 (credit-card dues)",
+     "claim_id": "CLM-10-aff-liab-self",
+     "page": 18,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Grand total of liabilities (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-10-aff-liab-spouse",
+     "page": 18,
+     "who": "Spouse"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans (candidate; spouse)",
+     "value": "None declared; only credit-card dues (SBI, ICICI, HDFC cards)",
+     "claim_id": "CLM-10-aff-bank-loan",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Unsecured loans (candidate)",
+     "value": "Nil",
+     "claim_id": "CLM-10-aff-loans-self",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Unsecured loans (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-10-aff-loans-spouse",
+     "page": 13,
+     "who": "Spouse"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liability (candidate)",
+     "value": "Credit-card dues Rs 12,44,176.56",
+     "claim_id": "CLM-10-aff-other-liab",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other assets: shares and funds (candidate; spouse)",
+     "value": "Shares in Cipla Ltd (spouse) Rs 4,34,82,973; shares in village communidades (Aquem, Davorlim, Curtorim, Macasana, Guirdolim, Raia, Neura-Grande, Margao, Ambelim, Varca, Dramapur, Davorlim and others); mutual funds and a PPF account",
+     "claim_id": "CLM-10-aff-other-assets",
+     "page": 22,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Loans or advances given to others (debtors)",
+     "value": "Nil / not applicable",
+     "claim_id": "CLM-10-aff-debtors",
+     "page": 24,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Contracts with government or public companies",
+     "value": "NIL for candidate, spouse and dependents",
+     "claim_id": "CLM-10-aff-contracts",
+     "page": 15,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 168680122,
+    "spouse_assets": 45597679,
+    "self_liab": 1244176,
+    "spouse_liab": 0,
+    "movable_self": 8680122,
+    "immovable_self": 160000000
+   },
+   "income": {
+    "self": {
+     "2015-16": 1687656,
+     "2016-17": 1513721,
+     "2017-18": 1862987,
+     "2018-19": 2753349,
+     "2019-20": 2525920
+    },
+    "spouse": {
+     "2019-20": 2525920
+    }
+   },
+   "notes": [
+    "Declared assets are as at 31 March 2021 and are the candidate's own statement; they are not checked against any registry.",
+    "Immovable property is held as a 50% share with the spouse; the abstract values are as printed.",
+    "MyNeta (ADR) shows total assets Rs 21.43 crore and liabilities Rs 12.44 lakh, which agrees with this affidavit."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared (item 5 and 6, pages 4 and 17). Three other portal records for the same candidate were marked Rejected; the Accepted one is used.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Part A item 8 (p. 13)",
+   "case_types": [],
+   "extra_entities": [
+    {
+     "name": "Cipla Ltd",
+     "kind": "Listed-company shares held by the spouse (Annexure B)",
+     "who": "Spouse",
+     "key": "other-assets",
+     "val": "Rs 4.35 crore",
+     "claim_id": "CLM-10-aff-other-assets",
+     "page": 22
+    }
+   ],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2022-03-10",
+      "party": "INC",
+      "event": "Won Aldona on an Indian National Congress ticket in the 2022 election (the affidavit also states he was set up by the Indian National Congress)",
+      "claim_id": "CLM-10-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-FERREIRA"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022",
+      "party": "INC",
+      "event": "Wikipedia lists him as an Indian National Congress politician, the party's legal-cell head for Goa, and a former Advocate General of Goa",
+      "claim_id": "CLM-10-party-wiki",
+      "sources": [
+       "SRC-WIKI-FERREIRA"
+      ],
+      "note": "Wikipedia only; no change of party is recorded in the sources checked."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate Professional",
+    "detail": "B.A. (Bombay University) April 1985; LL.B. (Goa University) March 1989; Diploma ABRSM, piano teaching, 1992",
+    "claim_id": "CLM-10-education",
+    "source": "SRC-ECI-AFF-FERREIRA",
+    "page": 18
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Carlos Alvares Ferreira",
+      "party": "INC",
+      "votes": 9320,
+      "pct": 41.43,
+      "electors": 28994,
+      "claim_id": "CLM-10-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Glenn John Vijay Ambrose E Souza Ticlo",
+      "party": "BJP",
+      "votes": 7497,
+      "pct": 33.33,
+      "electors": 28994,
+      "claim_id": "CLM-10-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Kiran Kandolkar",
+      "party": "AITC",
+      "votes": 3647,
+      "pct": 16.21,
+      "electors": 28994,
+      "claim_id": "CLM-10-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Mahesh Satelkar",
+      "party": "AAAP",
+      "votes": 1306,
+      "pct": 5.81,
+      "electors": 28994,
+      "claim_id": "CLM-10-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Govind Govenkar",
+      "party": "SHS",
+      "votes": 350,
+      "pct": 1.56,
+      "electors": 28994,
+      "claim_id": "CLM-10-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 260,
+      "pct": 1.16,
+      "electors": 28994,
+      "claim_id": "CLM-10-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Pooja Mayekar",
+      "party": "IND",
+      "votes": 116,
+      "pct": 0.52,
+      "electors": 28994,
+      "claim_id": "CLM-10-cand-7"
+     }
+    ],
+    "margin": 1823,
+    "margin_claim": "CLM-10-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 28994
+   },
+   "own_questions": {
+    "total": 1151,
+    "by_year": {
+     "2022": 121,
+     "2023": 280,
+     "2024": 266,
+     "2025": 340,
+     "2026": 144
+    },
+    "topics": {
+     "Other": 480,
+     "Jobs & welfare": 107,
+     "Tourism, sports & culture": 104,
+     "Education & skills": 104,
+     "Mining & environment": 72,
+     "Land & housing": 63,
+     "Roads & transport": 51,
+     "Law, police & courts": 51,
+     "Water & sanitation": 49,
+     "Health": 28,
+     "Power & energy": 23,
+     "Agriculture & fisheries": 19
+    },
+    "recent": [
+     {
+      "date": "2026",
+      "no": "060",
+      "title": "Sanctioned Strength In Government Departments/Government Corporations/Autonomous Bodies"
+     },
+     {
+      "date": "2026",
+      "no": "059",
+      "title": "Scheme For Temporary Status"
+     },
+     {
+      "date": "2026",
+      "no": "058",
+      "title": "Goa Industrial Development Corporation"
+     },
+     {
+      "date": "2026",
+      "no": "057",
+      "title": "Deposit Refund Scheme"
+     },
+     {
+      "date": "2026",
+      "no": "056",
+      "title": "Sponsorship Granted By Information And Publicity Department"
+     },
+     {
+      "date": "2026",
+      "no": "055",
+      "title": "Funds Allocated For The Department Of Information And Publicity Department"
+     },
+     {
+      "date": "2026",
+      "no": "054",
+      "title": "Waste Management Machines And Equipment Procured For The Various Village Panchayats"
+     },
+     {
+      "date": "2026",
+      "no": "054",
+      "title": "Financial Position Of Funds Available For Development"
+     },
+     {
+      "date": "2026",
+      "no": "053",
+      "title": "Formula 4 Event At Mopa, Pernem"
+     },
+     {
+      "date": "2026",
+      "no": "053",
+      "title": "Fees Paid For Lawyers And Legal Expenses For Mhadei Case"
+     },
+     {
+      "date": "2026",
+      "no": "052",
+      "title": "Transportation Or Sale Or Import/Export Of Liquor/Alcohol"
+     },
+     {
+      "date": "2026",
+      "no": "052",
+      "title": "Post Facto Approvals By Finance Department"
+     },
+     {
+      "date": "2026",
+      "no": "052",
+      "title": "1919 Sportz Cricket Stadium"
+     },
+     {
+      "date": "2026",
+      "no": "051",
+      "title": "Pr Agencies Appointed By The Tourism Department"
+     },
+     {
+      "date": "2026",
+      "no": "051",
+      "title": "Number Of Vacancies Reserved For The Scheduled Tribe (St) Community"
+     }
+    ],
+    "claim_id": "CLM-10-laq-tabled",
+    "source": "SRC-EAS-LAQ-10"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "AI-read from scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history",
+     "Researched",
+     "From the affidavit, ECI result and Wikipedia; no change of party found."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "ZaubaCorp refused automated access; the MCA portal is not used."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "ADR links only the 2022 profile; earlier ones were not found."
     ]
    ]
   }

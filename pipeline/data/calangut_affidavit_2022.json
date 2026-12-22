@@ -222,5 +222,10 @@
   "other-assets",
   "debtors"
  ],
- "loans_ref": "Annexure I (p. 33)"
+ "loans_ref": "Annexure I (p. 33)",
+ "case_types": [
+  "Forged document (FIR 2010, no charges framed)",
+  "Unlawful assembly, trespass and theft (FIR 2015, charges framed 2019)",
+  "Disobeying an order and a negligent act likely to spread infection (FIR 2022, no charges framed)"
+ ]
 }

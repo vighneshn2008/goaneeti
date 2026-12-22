@@ -1692,6 +1692,69 @@
    "reliability": "Official archive. OwnerId 8 was matched to him because one tabling text names him and the titles concern Calangute; the year is the application's inward date, which can differ from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2022-61": {
+   "title": "MyNeta: 2022 candidate page (candidate_id 61)",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=61",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T07:10:57Z",
+   "published": null,
+   "content_hash": "411f1270e55ef512950f7fb31c3efccfd18f425d864caadf23c08dd8e9a65ee6",
+   "archive": "archive/myneta/goa2022_cand61.html",
+   "method": "HTTP fetch + HTML parse",
+   "reliability": "ADR summary of the candidate's self-declared affidavit.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-FERREIRA": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Aldona, 2022 (portal id 3669; uploaded 28 Jan 2022)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T07:46:13Z",
+   "published": "2022-01-28",
+   "content_hash": "25f177710496b848a663b3b387f8d7fc90f943a0fbbe3f6e8dcbebe4da5ca85d",
+   "archive": "archive/eci_affidavits/ferreira_2022_a3669.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-FERREIRA": {
+   "title": "Carlos Álvares Ferreira (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carlos_%C3%81lvares_Ferreira",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T07:47:40Z",
+   "published": null,
+   "content_hash": "5a6d13a63250a9e7247d152e1f635550cbdcffe37fe5f70360e918be7ea63fae",
+   "archive": "archive/corp/wiki_ferreira.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and 'Career' section",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-10": {
+   "title": "eAssembly archive search: questions tabled by Carlos Alvares Ferreira, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "6dc49285bc92e3f3040c7d010d663dcab1e1f78ddb2cd36224f724acaf38c424",
+   "archive": "archive/eassembly/laq_owner_245.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=245, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=245",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -8835,6 +8898,573 @@
    "alternatives": null,
    "note": "Archive titles only; replies have not been read.",
    "claim_description": "Count of archive question records under OwnerId 8",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-08-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC08",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "12th Pass: HSSC From DM HSSC Assagao Mapusa Goa ,Goa Board in March 1993",
+   "sources": [
+    "SRC-MN-2022-61"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate: B.Com. From Goa University, Year-1992 & PGDM From T.A. PAI Manipal Institute, Year-1994",
+   "sources": [
+    "SRC-MN-2022-177"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total number of pending criminal cases: NIL; (5)(i)/(ii) NOT APPLICABLE",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total Number of cases in which convicted: NIL",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Profession (self; spouse)",
+   "original_value": "Advocate; Social Worker",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Details of profession or occupation: (a) Self: Advocate (b) Spouse: Social Worker",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Income shown in tax returns (candidate)",
+   "original_value": "2015-16: Rs 16,87,656; 2016-17: Rs 15,13,721; 2017-18: Rs 18,62,987; 2018-19: Rs 27,53,349; 2019-20: Rs 25,25,920",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Self: 2019-20 2525920; 2018-19 2753349; 2017-18 1862987; 2016-17 1513721; 2015-16 1687656",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Income shown in tax returns (spouse)",
+   "original_value": "2019-20: Rs 25,25,920 (the later years are printed with the same figures as the candidate's)",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse: 2019-20 2525920; years continue on page 3 with the same values as the candidate",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Movable assets, gross total (candidate)",
+   "original_value": "Rs 86,80,121.58",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure G gross total value 86,80,121.58; Part B abstract Moveable Assets Rs. 86,80,121.58",
+   "page": "25",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Movable assets, gross total (spouse)",
+   "original_value": "Rs 4,55,97,678.50",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure G gross total value, spouse column 4,55,97,678.50",
+   "page": "25",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Immovable assets, current market value (candidate)",
+   "original_value": "Rs 3,00,00,000 self-acquired; Rs 13,00,00,000 inherited (Part B abstract; held as 50% share with spouse)",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Part B item 8: Approximate current market price (a) self-acquired Rs 3,00,00,000; (b) inherited Rs 13,00,00,000; 50% share with spouse",
+   "page": "18",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Immovable assets, current market value (spouse)",
+   "original_value": "50% share of the same properties; no separate value stated",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse column: 50% SHARE",
+   "page": "18",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Grand total of liabilities (candidate)",
+   "original_value": "Rs 12,44,176.56 (credit-card dues)",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loans from Bank, Financial Institutions and others (Total): Credit card dues Rs 12,44,176.56",
+   "page": "18",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Grand total of liabilities (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Liabilities: spouse NIL",
+   "page": "18",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Bank loans (candidate; spouse)",
+   "original_value": "None declared; only credit-card dues (SBI, ICICI, HDFC cards)",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan or dues to bank/financial institutions: NIL; Any other liability: SBI Credit Card 4,92,019; ICICI Credit Card 5,20,000; HDFC Credit Card 2,32,157.56",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Unsecured loans (candidate)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan or dues to other individuals/entity: NIL",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Unsecured loans (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan or dues to other individuals/entity: NIL",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Other liability (candidate)",
+   "original_value": "Credit-card dues Rs 12,44,176.56",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Any other liability: credit cards; grand total of liabilities Rs 12,44,176.56",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Other assets: shares and funds (candidate; spouse)",
+   "original_value": "Shares in Cipla Ltd (spouse) Rs 4,34,82,973; shares in village communidades (Aquem, Davorlim, Curtorim, Macasana, Guirdolim, Raia, Neura-Grande, Margao, Ambelim, Varca, Dramapur, Davorlim and others); mutual funds and a PPF account",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure B: Cipla Ltd shares 4,34,82,973 (spouse column); Shares in Comunidades list; Annexure C: PPF-SBI, ICICI Prudential",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Loans or advances given to others (debtors)",
+   "original_value": "Nil / not applicable",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure D: Personal loans/advances given: NIL",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Contracts with government or public companies",
+   "original_value": "NIL for candidate, spouse and dependents",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B) Contracts with appropriate Government and any public company or companies: NIL",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-FERREIRA"
+  },
+  {
+   "claim_id": "CLM-10-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Party history: Won Aldona on an Indian National Congress ticket in the 2022",
+   "original_value": "Won Aldona on an Indian National Congress ticket in the 2022 election (the affidavit also states he was set up by the Indian National Congress)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-party-wiki",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Party history: Wikipedia lists him as an Indian National Congress politicia",
+   "original_value": "Wikipedia lists him as an Indian National Congress politician, the party's legal-cell head for Goa, and a former Advocate General of Goa",
+   "sources": [
+    "SRC-WIKI-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia only; no change of party is recorded in the sources checked.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate Professional: B.A. (Bombay University) April 1985; LL.B. (Goa University) March 1989; Diploma ABRSM, piano teaching, 1992",
+   "sources": [
+    "SRC-ECI-AFF-FERREIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Carlos Alvares Ferreira (INC): 9320 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Glenn John Vijay Ambrose E Souza Ticlo (BJP): 7497 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Kiran Kandolkar (AITC): 3647 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Mahesh Satelkar (AAAP): 1306 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Govind Govenkar (SHS): 350 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 260 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Pooja Mayekar (IND): 116 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "1823 votes (9320 minus 7497)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-10-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC10",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 1151,
+   "sources": [
+    "SRC-EAS-LAQ-10"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 245",
    "origin": "researcher_pipeline"
   }
  ]

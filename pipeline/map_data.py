@@ -97,7 +97,7 @@ for c in d["constituencies"]:
 
 # ---- headline threads for constituencies researched from the affidavit and news only (no project cards) ----
 _tl = json.load(open(ROOT / "web/issues_timeline.json", encoding="utf8"))
-for _ac in ("19", "8"):
+for _ac in ("19", "8", "10"):
     for t in _tl.get(_ac, []):
         if t["kind"] not in ("work", "issue") or not t["items"]: continue
         add(t["kind"], int(_ac), None, max(x["d"] for x in t["items"])[:10], "", t["topic"], t["topic"] + " " + t["basis"], dict(cat=topic(t["topic"]), st=t["status"], b=t["basis"]))

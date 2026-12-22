@@ -1,7 +1,7 @@
 import sys, json, time, hashlib, datetime, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import eassembly as e
 OUT = e.OUT
-for owner in (249, 242, 17):
+for owner in tuple(int(a) for a in sys.argv[1:]) or (249, 242, 17):
     rows = e.post(AssemblyId=3, OwnerId=owner, MaxRecords="true").get("ResponseJson") or []
     print(owner, len(rows), flush=True); out = []
     for r in rows:
