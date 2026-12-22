@@ -2868,6 +2868,22 @@ window.GN_DATA = {
    "reliability": "Reported by a news outlet or reference work; single report.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-RANE": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Valpoi, 2022 (portal id 2866; uploaded 28 Jan 2022)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T05:35:59Z",
+   "published": "2022-01-28",
+   "content_hash": "0502816574cf07566b8d6ccc4f2a3f54c07bb279dd5764b0864e60ea9422d474",
+   "archive": "archive/eci_affidavits/rane_2022_a2866.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, spouse's and minors' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -15347,5 +15363,201 @@ window.GN_DATA = {
    "Ingestion pipeline not built"
   ]
  ],
- "map_source": "SRC-GEO-MARMA"
+ "map_source": "SRC-GEO-MARMA",
+ "affidavit_only": {
+  "19": {
+   "ac": 19,
+   "candidate": "Vishwajit Pratapsingh Rane",
+   "source": "SRC-ECI-AFF-RANE",
+   "uploaded": "2022-01-28",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-19-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-19-aff-cases-convicted",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession (self; spouse)",
+     "value": "Business; Doctor",
+     "claim_id": "CLM-19-aff-profession",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax returns (candidate)",
+     "value": "2016-17: Rs 66,42,560; 2017-18: Rs 67,04,840; 2018-19: Rs 62,86,100; 2019-20: Rs 70,41,757; 2020-21: Rs 54,78,717",
+     "claim_id": "CLM-19-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax returns (spouse)",
+     "value": "2016-17: Rs 42,03,303; 2017-18: Rs 33,20,186; 2018-19: Rs 30,88,580; 2019-20: Rs 43,74,696; 2020-21: Rs 11,13,349",
+     "claim_id": "CLM-19-aff-income-spouse",
+     "page": 2,
+     "who": "Spouse"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets, gross total (candidate)",
+     "value": "Rs 2,18,11,887",
+     "claim_id": "CLM-19-aff-movable-self",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets, gross total (spouse)",
+     "value": "Rs 4,03,55,221",
+     "claim_id": "CLM-19-aff-movable-spouse",
+     "page": 5,
+     "who": "Spouse"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets, current market value (candidate)",
+     "value": "Rs 14,18,50,200",
+     "claim_id": "CLM-19-aff-immovable-self",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets, current market value (spouse)",
+     "value": "Rs 2,73,76,288",
+     "claim_id": "CLM-19-aff-immovable-spouse",
+     "page": 7,
+     "who": "Spouse"
+    },
+    {
+     "key": "liab-self",
+     "label": "Grand total of liabilities (candidate)",
+     "value": "Rs 3,59,44,735",
+     "claim_id": "CLM-19-aff-liab-self",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Grand total of liabilities (spouse)",
+     "value": "Rs 8,03,54,190",
+     "claim_id": "CLM-19-aff-liab-spouse",
+     "page": 8,
+     "who": "Spouse"
+    },
+    {
+     "key": "loans-self",
+     "label": "Unsecured loans from companies (candidate)",
+     "value": "Palmyra Realtors Pvt Ltd: Rs 1,08,12,826; Meridian Estates Pvt Ltd: Rs 92,56,867; Vedas Realtors Pvt Ltd: Rs 25,07,529; Devyang Realty Holdings Pvt Ltd: Rs 11,20,100",
+     "claim_id": "CLM-19-aff-loans-self",
+     "page": 16,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Unsecured loans from companies (spouse)",
+     "value": "Palmyra Realtors Pvt Ltd: Rs 7,01,66,343; Meridian Estate Pvt Ltd: Rs 78,59,639; Vedas Realtors Pvt Ltd: Rs 37,946",
+     "claim_id": "CLM-19-aff-loans-spouse",
+     "page": 16,
+     "who": "Spouse"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loan (candidate)",
+     "value": "State Bank of India vehicle loan, Rs 1,87,413 outstanding",
+     "claim_id": "CLM-19-aff-bank-loan",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liability (candidate)",
+     "value": "Advance received towards a flat in Mumbai from Devyang Realty Holdings Pvt Ltd: Rs 1,07,60,000",
+     "claim_id": "CLM-19-aff-other-liab",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "shares-self",
+     "label": "Shares in companies (candidate)",
+     "value": "Karapur Agro Pvt Ltd: Rs 48,52,000; Karapur Estates Pvt Ltd: Rs 50,000; Meridian Estates Pvt Ltd: Rs 5,70,000; Sterling Resorts: Rs 1,10,000; Goa Peoples Co-operative Bank Ltd: Rs 5,010 (total Rs 55,87,010)",
+     "claim_id": "CLM-19-aff-shares-self",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Contracts with government or public companies",
+     "value": "NIL for candidate, spouse and dependents",
+     "claim_id": "CLM-19-aff-contracts",
+     "page": 9,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 163662087,
+    "spouse_assets": 67731509,
+    "self_liab": 35944735,
+    "spouse_liab": 80354190,
+    "movable_self": 21811887,
+    "immovable_self": 141850200
+   },
+   "income": {
+    "page": 2,
+    "self": {
+     "2016-17": 6642560,
+     "2017-18": 6704840,
+     "2018-19": 6286100,
+     "2019-20": 7041757,
+     "2020-21": 5478717
+    },
+    "spouse": {
+     "2016-17": 4203303,
+     "2017-18": 3320186,
+     "2018-19": 3088580,
+     "2019-20": 4374696,
+     "2020-21": 1113349
+    }
+   },
+   "notes": [
+    "The loan lenders and the flat advance are companies whose names suggest real estate. That is a sector worth a closer look; the affidavit gives no further detail and no wrongdoing is implied.",
+    "EMI is not declared in affidavits."
+   ],
+   "spouse_in_politics": "The candidate's spouse is also an elected MLA (Poriem, 2022), per the ADR/MyNeta winners list. Her name is not republished here.",
+   "loan_lenders": {
+    "self": {
+     "Palmyra Realtors Pvt Ltd": 10812826,
+     "Meridian Estates Pvt Ltd": 9256867,
+     "Vedas Realtors Pvt Ltd": 2507529,
+     "Devyang Realty Holdings Pvt Ltd": 1120100
+    },
+    "spouse": {
+     "Palmyra Realtors Pvt Ltd": 70166343,
+     "Meridian Estate Pvt Ltd": 7859639,
+     "Vedas Realtors Pvt Ltd": 37946
+    }
+   },
+   "shares": {
+    "Karapur Agro Pvt Ltd": 4852000,
+    "Karapur Estates Pvt Ltd": 50000,
+    "Meridian Estates Pvt Ltd": 570000,
+    "Sterling Resorts": 110000,
+    "Goa Peoples Co-operative Bank Ltd": 5010
+   }
+  }
+ }
 };

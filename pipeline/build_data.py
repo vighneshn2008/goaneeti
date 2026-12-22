@@ -713,11 +713,67 @@ claim("CLM-GOA-constituencies", 0, "Assembly constituencies shown in this editio
 claim("CLM-GOA-council", 0, "Members of the Council of Ministers (incl. Chief Minister)", len(COUNCIL), ["SRC-GLA-COM"], "Primary-source verified", "2026-11-08")
 for k, d in enumerate(DIRECTORY): pass
 CLAIMS[:] = [dict(c, entity_id="GOA") if c["claim_id"].startswith("CLM-GOA") else c for c in CLAIMS]
-json.dump(dict(sources=SOURCES, claims=CLAIMS), open(ROOT / "backend/claims_seed.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
 
 PRS = {16: dict(attendance="100%", questions=622, window="10 Mar 2022 to 2 Sep 2026", source="SRC-PRS-SHET", claims=dict(attendance="CLM-16-prs-attendance", questions="CLM-16-prs-questions")), 3: dict(attendance="97.9%", questions=796, window="10 Mar 2022 to 2 Sep 2026", source="SRC-PRS-SHETYE", claims=dict(attendance="CLM-03-prs-attendance", questions="CLM-03-prs-questions")), 17: dict(note="PRS does not report legislative activity for the Chief Minister: ministers do not sign the attendance register, ask questions or introduce private member bills.", source="SRC-PRS-SAWANT", claims=dict(note="CLM-17-prs-note"))}
+
+# ---------------- Affidavit-only profiles (constituencies without a full profile yet) ----------------
+def _in(n):
+    n = int(n); s = str(abs(n)); head, tail = s[:-3], s[-3:]
+    if head:
+        parts = []
+        while len(head) > 2: parts.insert(0, head[-2:]); head = head[:-2]
+        if head: parts.insert(0, head)
+        tail = ",".join(parts) + "," + tail
+    return ("-" if n < 0 else "") + tail
+def _cr(n): return "Rs {:,.2f} crore".format(n / 1e7) if n >= 1e7 else "Rs {:,.2f} lakh".format(n / 1e5)
+AFF_ONLY = {}
+def affidavit_only(path, sid, fname):
+    J = json.load(open(path, encoding="utf8")); ac = J["ac_no"]; S = J["source"]
+    src(sid, title=S["title"], publisher="Election Commission of India", url="https://affidavit.eci.gov.in/candidate-affidavit", tier=1, category="Primary official",
+        retrieved=mt(ROOT / S["archive"]), published="2022-01-28", content_hash=S["sha256"], archive=S["archive"], method=S["method"] + "; figures read from the scanned page images",
+        locator="Form 26 (page numbers given per claim)",
+        reliability="Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, spouse's and minors' names) are not republished.",
+        reuse="Public record", verified_on="2026-12-22")
+    D_ = {"ac": ac, "candidate": J["candidate"], "source": sid, "uploaded": "2022-01-28", "rows": []}
+    def add(key, label, value, ex, page, who="Candidate"):
+        cid = f"CLM-{ac:02d}-aff-{key}"
+        claim(cid, ac, f"{label}", value, [sid], "Single-source reported", "2022-01-28", desc="Declared in the 2022 ECI affidavit", note="Value as at 31 Mar 2021 as declared; not independently checked.")
+        CLAIMS[-1].update(origin="ai", excerpt=ex, page=str(page), excerpt_source=sid)
+        D_["rows"].append(dict(key=key, label=label, value=value, claim_id=cid, page=page, who=who))
+        return cid
+    cs = J["criminal_cases"]
+    add("cases-pending", "Pending criminal cases (affidavit)", "None declared", "I declare that there is no pending criminal case against me.", 3)
+    add("cases-convicted", "Convictions (affidavit)", "None declared", "I declare that I have NOT been convicted for any criminal offence.", 4)
+    add("profession", "Profession (self; spouse)", f"{J['profession']['self']}; {J['profession']['spouse']}", "Details of profession or occupation: Self - Business. Spouse - Doctor", 9)
+    it = J["income_tax_returns_rs"]
+    add("income-self", "Income shown in tax returns (candidate)", "; ".join(f"{k}: Rs {_in(v)}" for k, v in it["self"].items()), "Total income shown in Income-tax return, Self: " + "; ".join(f"{k} Rs {_in(v)}" for k, v in it["self"].items()), 2)
+    add("income-spouse", "Income shown in tax returns (spouse)", "; ".join(f"{k}: Rs {_in(v)}" for k, v in it["spouse"].items()), "Total income shown in Income-tax return, Spouse: " + "; ".join(f"{k} Rs {_in(v)}" for k, v in it["spouse"].items()), 2, "Spouse")
+    add("movable-self", "Movable assets, gross total (candidate)", f"Rs {_in(J['movable_assets_rs']['self'])}", "Gross Total value Rs. 2,18,11,887/-", 5)
+    add("movable-spouse", "Movable assets, gross total (spouse)", f"Rs {_in(J['movable_assets_rs']['spouse'])}", "Gross Total value Rs. 4,03,55,221/-", 5, "Spouse")
+    add("immovable-self", "Immovable assets, current market value (candidate)", f"Rs {_in(J['immovable_assets_current_market_value_rs']['self'])}", "Total of Current Market Value of (i) to (v) above Rs. 14,18,50,200/-", 7)
+    add("immovable-spouse", "Immovable assets, current market value (spouse)", f"Rs {_in(J['immovable_assets_current_market_value_rs']['spouse'])}", "Total of Current Market Value of (i) to (v) above Rs. 2,73,76,288/-", 7, "Spouse")
+    add("liab-self", "Grand total of liabilities (candidate)", f"Rs {_in(J['liabilities_rs']['self_total'])}", "Grand total of liabilities Rs. 3,59,44,735/-", 8)
+    add("liab-spouse", "Grand total of liabilities (spouse)", f"Rs {_in(J['liabilities_rs']['spouse_total'])}", "Grand total of liabilities Rs. 8,03,54,190/-", 8, "Spouse")
+    ls = J["unsecured_loans_self_rs"]["from_companies"]
+    add("loans-self", "Unsecured loans from companies (candidate)", "; ".join(f"{k}: Rs {_in(v)}" for k, v in ls.items()), "Annexure E, Details of unsecured loans: " + "; ".join(f"{k} {v}" for k, v in ls.items()), 16)
+    lp = J["unsecured_loans_spouse_rs"]["from_companies"]
+    add("loans-spouse", "Unsecured loans from companies (spouse)", "; ".join(f"{k}: Rs {_in(v)}" for k, v in lp.items()), "Annexure E, Details of unsecured loans: " + "; ".join(f"{k} {v}" for k, v in lp.items()), 16, "Spouse")
+    add("bank-loan", "Bank loan (candidate)", "State Bank of India vehicle loan, Rs 1,87,413 outstanding", "Loan or dues to Bank/Financial Institution(s): State Bank of India, Miramar Goa, Vehicle Loans Rs. 1,87,413/-", 8)
+    add("other-liab", "Other liability (candidate)", f"{J['other_liability_self']['text']}: Rs {_in(J['other_liability_self']['amount_rs'])}", "Annexure F, Other Liabilities: Advance received towards flat in Mumbai from Devyang Realty Holdings, 10760000.00", 17)
+    sh = J["shares_in_companies_self_rs"]
+    add("shares-self", "Shares in companies (candidate)", "; ".join(f"{k}: Rs {_in(v)}" for k, v in sh.items() if k not in ("page", "total")) + f" (total Rs {_in(sh['total'])})", "Annexure B, Particulars of Shares: Karapur Agro Pvt. Ltd. 4852000; Karapur Estates Pvt. Ltd. 50000; Meridian Estates Pvt. Ltd. 570000; Sterling Resorts 110000; Goa Peoples Co-operative Bank Ltd. 5010; Total 5587010", 13)
+    add("contracts", "Contracts with government or public companies", "NIL for candidate, spouse and dependents", "Details of contracts entered by the candidate .. NIL. Details of contracts entered into by spouse .. NIL.", 9)
+    D_["totals"] = dict(self_assets=J["declared_total_assets_rs"]["self"], spouse_assets=J["declared_total_assets_rs"]["spouse"], self_liab=J["liabilities_rs"]["self_total"], spouse_liab=J["liabilities_rs"]["spouse_total"],
+                        movable_self=J["movable_assets_rs"]["self"], immovable_self=J["immovable_assets_current_market_value_rs"]["self"])
+    D_["income"] = it; D_["notes"] = J["neutral_notes"]
+    D_["spouse_in_politics"] = "The candidate's spouse is also an elected MLA (Poriem, 2022), per the ADR/MyNeta winners list. Her name is not republished here."
+    D_["loan_lenders"] = dict(self=ls, spouse=lp); D_["shares"] = {k: v for k, v in sh.items() if k not in ("page", "total")}
+    AFF_ONLY[ac] = D_
+affidavit_only(ROOT / "pipeline/data/valpoi_affidavit_2022.json", "SRC-ECI-AFF-RANE", "rane_2022_a2866.pdf")
+
+json.dump(dict(sources=SOURCES, claims=CLAIMS), open(ROOT / "backend/claims_seed.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
 PAYLOAD = dict(prs=PRS, legislature=LEG, events=EVENTS, directory=DIRECTORY, council=COUNCIL, built="2026-12-22", sources=SOURCES, constituencies=CONSTS, geometry=feats,
-               completeness=COMPLETENESS, map_source="SRC-GEO-MARMA")
+               completeness=COMPLETENESS, map_source="SRC-GEO-MARMA", affidavit_only=AFF_ONLY)
 (ROOT / "web/data.js").write_text("window.GN_DATA = " + json.dumps(PAYLOAD, indent=1, ensure_ascii=False) + ";", encoding="utf8")
 for c in CONSTS:
     print(c["ac_no"], c["name"], c["mla"], c["party"], c["recv"], c["margin"], [f["status"] for f in c["facts"]][5], len(c["committees"]))

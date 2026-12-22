@@ -1551,6 +1551,22 @@
    "reliability": "Reported by a news outlet or reference work; single report.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-RANE": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Valpoi, 2022 (portal id 2866; uploaded 28 Jan 2022)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T05:35:59Z",
+   "published": "2022-01-28",
+   "content_hash": "0502816574cf07566b8d6ccc4f2a3f54c07bb279dd5764b0864e60ea9422d474",
+   "archive": "archive/eci_affidavits/rane_2022_a2866.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, spouse's and minors' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -7433,6 +7449,329 @@
    "note": null,
    "claim_description": "Members of the Council of Ministers (incl. Chief Minister)",
    "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "I declare that there is no pending criminal case against me.",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "I declare that I have NOT been convicted for any criminal offence.",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Profession (self; spouse)",
+   "original_value": "Business; Doctor",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Details of profession or occupation: Self - Business. Spouse - Doctor",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Income shown in tax returns (candidate)",
+   "original_value": "2016-17: Rs 66,42,560; 2017-18: Rs 67,04,840; 2018-19: Rs 62,86,100; 2019-20: Rs 70,41,757; 2020-21: Rs 54,78,717",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total income shown in Income-tax return, Self: 2016-17 Rs 66,42,560; 2017-18 Rs 67,04,840; 2018-19 Rs 62,86,100; 2019-20 Rs 70,41,757; 2020-21 Rs 54,78,717",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Income shown in tax returns (spouse)",
+   "original_value": "2016-17: Rs 42,03,303; 2017-18: Rs 33,20,186; 2018-19: Rs 30,88,580; 2019-20: Rs 43,74,696; 2020-21: Rs 11,13,349",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total income shown in Income-tax return, Spouse: 2016-17 Rs 42,03,303; 2017-18 Rs 33,20,186; 2018-19 Rs 30,88,580; 2019-20 Rs 43,74,696; 2020-21 Rs 11,13,349",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Movable assets, gross total (candidate)",
+   "original_value": "Rs 2,18,11,887",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Gross Total value Rs. 2,18,11,887/-",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Movable assets, gross total (spouse)",
+   "original_value": "Rs 4,03,55,221",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Gross Total value Rs. 4,03,55,221/-",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Immovable assets, current market value (candidate)",
+   "original_value": "Rs 14,18,50,200",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total of Current Market Value of (i) to (v) above Rs. 14,18,50,200/-",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Immovable assets, current market value (spouse)",
+   "original_value": "Rs 2,73,76,288",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total of Current Market Value of (i) to (v) above Rs. 2,73,76,288/-",
+   "page": "7",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Grand total of liabilities (candidate)",
+   "original_value": "Rs 3,59,44,735",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Grand total of liabilities Rs. 3,59,44,735/-",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Grand total of liabilities (spouse)",
+   "original_value": "Rs 8,03,54,190",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Grand total of liabilities Rs. 8,03,54,190/-",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Unsecured loans from companies (candidate)",
+   "original_value": "Palmyra Realtors Pvt Ltd: Rs 1,08,12,826; Meridian Estates Pvt Ltd: Rs 92,56,867; Vedas Realtors Pvt Ltd: Rs 25,07,529; Devyang Realty Holdings Pvt Ltd: Rs 11,20,100",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure E, Details of unsecured loans: Palmyra Realtors Pvt Ltd 10812826; Meridian Estates Pvt Ltd 9256867; Vedas Realtors Pvt Ltd 2507529; Devyang Realty Holdings Pvt Ltd 1120100",
+   "page": "16",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Unsecured loans from companies (spouse)",
+   "original_value": "Palmyra Realtors Pvt Ltd: Rs 7,01,66,343; Meridian Estate Pvt Ltd: Rs 78,59,639; Vedas Realtors Pvt Ltd: Rs 37,946",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure E, Details of unsecured loans: Palmyra Realtors Pvt Ltd 70166343; Meridian Estate Pvt Ltd 7859639; Vedas Realtors Pvt Ltd 37946",
+   "page": "16",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Bank loan (candidate)",
+   "original_value": "State Bank of India vehicle loan, Rs 1,87,413 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan or dues to Bank/Financial Institution(s): State Bank of India, Miramar Goa, Vehicle Loans Rs. 1,87,413/-",
+   "page": "8",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Other liability (candidate)",
+   "original_value": "Advance received towards a flat in Mumbai from Devyang Realty Holdings Pvt Ltd: Rs 1,07,60,000",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure F, Other Liabilities: Advance received towards flat in Mumbai from Devyang Realty Holdings, 10760000.00",
+   "page": "17",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-shares-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Shares in companies (candidate)",
+   "original_value": "Karapur Agro Pvt Ltd: Rs 48,52,000; Karapur Estates Pvt Ltd: Rs 50,000; Meridian Estates Pvt Ltd: Rs 5,70,000; Sterling Resorts: Rs 1,10,000; Goa Peoples Co-operative Bank Ltd: Rs 5,010 (total Rs 55,87,010)",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure B, Particulars of Shares: Karapur Agro Pvt. Ltd. 4852000; Karapur Estates Pvt. Ltd. 50000; Meridian Estates Pvt. Ltd. 570000; Sterling Resorts 110000; Goa Peoples Co-operative Bank Ltd. 5010; Total 5587010",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
+  },
+  {
+   "claim_id": "CLM-19-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Contracts with government or public companies",
+   "original_value": "NIL for candidate, spouse and dependents",
+   "sources": [
+    "SRC-ECI-AFF-RANE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Details of contracts entered by the candidate .. NIL. Details of contracts entered into by spouse .. NIL.",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-RANE"
   }
  ]
 }
