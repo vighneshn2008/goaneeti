@@ -2587,6 +2587,38 @@
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-SEQUEIRA": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Nuvem, 2022 (portal id 2739; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T15:33:04Z",
+   "published": "2022-01-27",
+   "content_hash": "a0c41e0f7fd83a229ca728fb2833be8d97153f8bbce0650cc8a357590a4bee9c",
+   "archive": "archive/eci_affidavits/sequeira_2022_a2739.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-SEQUEIRA": {
+   "title": "Aleixo Sequeira (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aleixo_Sequeira",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T15:32:24Z",
+   "published": null,
+   "content_hash": "7f76d7feb6e575837a6741b9f50aaf427abc624f9db5a121d0029fa946dc05e7",
+   "archive": "archive/corp/wiki_sequeira.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -19303,6 +19335,590 @@
    "alternatives": null,
    "note": "Archive titles only; replies have not been read.",
    "claim_description": "Count of archive question records under OwnerId 256",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me; Abstract item 5: NIL",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence; Abstract item 6: NIL",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: businessman; spouse: retired teacher (voluntary retirement). Sources: business income, salary, interest, ex-MLA pension and other sources (candidate); business, pension, salary, agricultural produce and other sources (spouse)",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: Businessman; Spouse: Retired from service, Teacher (VRS); (9A) Self: Business Income, Salary Income, Interest, Pension (Ex MLA)",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2019-20 Rs 43,75,950; 2018-19 Rs 47,04,730; 2017-18 Rs 42,29,340; 2016-17 Rs 84,76,930; 2015-16 Rs 37,15,510",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: 2019-2020 43,75,950; 2018-2019 47,04,730; 2017-2018 42,29,340; 2016-2017 84,76,930; 2015-2016 37,15,510",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "FY 2019-20 Rs 24,31,860; 2018-19 Rs 31,89,240; 2017-18 Rs 23,95,990; 2016-17 Rs 63,97,410; 2015-16 Rs 15,92,580",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: 2019-2020 24,31,860; 2018-2019 31,89,240; 2017-2018 23,95,990; 2016-2017 63,97,410; 2015-2016 15,92,580",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 6,86,16,064 in total: cash Rs 3,75,800; bank deposits Rs 25,25,136; shares and mutual funds Rs 1,93,14,076 (including shares in two private companies); insurance and pension Rs 7,42,200; advances and capital in business concerns Rs 3,87,86,614; three cars; gold and jewellery",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A: Abstract Movable Assets (Total value) Self INR 6,86,16,064",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 54,88,505 in total: cash, bank deposits (Rs 6,50,761), shares and mutual funds (Rs 21,55,489), insurance and pension (about Rs 5,26,915), advances and capital in business concerns (Rs 1,05,000) and gold",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A: Abstract Movable Assets (Total value) Spouse INR 54,88,505",
+   "page": "6",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Agricultural land (Rs 2,57,71,292 market value), non-agricultural land (Rs 35,09,471), commercial buildings (Rs 2,55,75,714) and residential buildings (Rs 29,78,887) listed in annexures, at Chicalim, Raia, Nuvem and elsewhere in Salcete; self-acquired market value Rs 5,03,09,088 (purchase price Rs 89,10,744) and inherited Rs 40,16,805. The affidavit prints the same property totals for the spouse",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Abstract: self-acquired market value INR 5,03,09,088; inherited INR 40,16,805; purchase price INR 89,10,744",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Same property totals are printed for the spouse: self-acquired market value Rs 5,03,09,088 and inherited Rs 40,16,805 (the properties appear to be held jointly; the figures are not additive)",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Abstract: Spouse INR 5,03,09,088 and INR 40,16,805",
+   "page": "6",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 5,97,000 (a government house-building advance); no loans from banks or individuals; no government dues",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Any other liability: Govt Loan, House Building Advance 5,97,000; Annexure X Grand total of liabilities 5,97,000",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Spouse: NIL",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Bank loans declared",
+   "original_value": "None from banks or financial institutions; the only liability is a Rs 5,97,000 house-building advance",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution: NIL",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Loans from companies and other lenders (candidate)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(i) Loans from individuals/entities: NIL",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Loans from companies and other lenders (spouse)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Spouse: NIL",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Other liabilities (candidate)",
+   "original_value": "House-building advance, Rs 5,97,000 (government loan); no liabilities in dispute",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Any other liability; Annexure X",
+   "page": "16",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Other declared assets (business concerns)",
+   "original_value": "Money advanced to Tonia Estates and Resorts Pvt Ltd for land (Rs 1,47,60,000); shares in Tonia Estates and Resorts Pvt Ltd (Rs 78,20,000), Ermelinda Resorts Pvt Ltd (Rs 12,00,000) and a bank; capital in Tonia Liquor Industries (Rs 1,67,21,463) and Springfield Distilleries (Rs 72,60,151); small holdings in A & G Sequeira Enterprises LLP and Genoveva Enterprise LLP",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexures II and IV: shares (book value) and personal loans/advances",
+   "page": "10",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "Advances and capital in business concerns totalling Rs 3,87,86,614 (candidate) and Rs 1,05,000 (spouse), as in Annexure IV",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Annexure IV total 3,87,86,614 / 1,05,000",
+   "page": "10",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "Candidate: nil. Spouse: an agreement dated 30 Sep 2021 with the Electricity Department to feed excess solar power to the department (Government of Goa). No other contract declared",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B)(b) contract entered by the spouse: Agreement dated 30/09/2021 with Electricity Dept to feed excess solar power",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-SEQUEIRA"
+  },
+  {
+   "claim_id": "CLM-28-party-inc07",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Party history: Member of the Goa Legislative Assembly from Loutolim for the",
+   "original_value": "Member of the Goa Legislative Assembly from Loutolim for the Indian National Congress, 2007 to 2012 (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2007-06-01",
+   "alternatives": null,
+   "note": "Wikipedia only; the month is not given and June is used as a placeholder for sorting.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Party history: Won Nuvem on an Indian National Congress ticket in the 2022 ",
+   "original_value": "Won Nuvem on an Indian National Congress ticket in the 2022 election, defeating Arvind D'Costa of the Revolutionary Goans Party by 4,397 votes (Wikipedia)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-SEQUEIRA",
+    "SRC-WIKI-SEQUEIRA"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-party-bjp22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Party history: Moved from the Indian National Congress to the BJP in Septem",
+   "original_value": "Moved from the Indian National Congress to the BJP in September 2022 (Wikipedia infobox: Congress till September 2022); headlines of 15 to 21 September 2022 report the protests that followed",
+   "sources": [
+    "SRC-WIKI-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-09-14",
+   "alternatives": null,
+   "note": "Wikipedia and headlines; the exact joining date was not checked against a primary record.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-party-min23",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Party history: Sworn in as a Cabinet Minister on 19 November 2023, replacin",
+   "original_value": "Sworn in as a Cabinet Minister on 19 November 2023, replacing Nilesh Cabral; portfolios: Environment, Captain of Ports, Law and Judiciary, Legislative Affairs (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2023-11-19",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-party-exit25",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Party history: Resigned as minister on 20 August 2025, citing personal reas",
+   "original_value": "Resigned as minister on 20 August 2025, citing personal reasons (Wikipedia); Digambar Kamat was inducted in his place",
+   "sources": [
+    "SRC-WIKI-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2025-08-20",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate: Bachelor of Commerce, 1979, Bombay University (Shree Damodar College of Commerce and Economics, Margao)",
+   "sources": [
+    "SRC-ECI-AFF-SEQUEIRA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Aleixo Sequeira (INC): 8745 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Arvind D'Costa (RVLTGONP): 4348 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Wilfred D'Sa (IND): 2961 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Pacheco Francisco Xavier (NCP): 2073 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Jose R Cabral (Raju) (AITC): 1718 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Dr. Mariano Godinho (AAAP): 1222 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Datta Borkar (BJP): 569 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 175 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-28-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC28",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "4397 votes (8745 minus 4348)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
    "origin": "researcher_pipeline"
   }
  ]

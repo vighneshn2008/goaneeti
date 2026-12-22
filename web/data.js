@@ -3904,6 +3904,38 @@ window.GN_DATA = {
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-SEQUEIRA": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Nuvem, 2022 (portal id 2739; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T15:33:04Z",
+   "published": "2022-01-27",
+   "content_hash": "a0c41e0f7fd83a229ca728fb2833be8d97153f8bbce0650cc8a357590a4bee9c",
+   "archive": "archive/eci_affidavits/sequeira_2022_a2739.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-SEQUEIRA": {
+   "title": "Aleixo Sequeira (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aleixo_Sequeira",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T15:32:24Z",
+   "published": null,
+   "content_hash": "7f76d7feb6e575837a6741b9f50aaf427abc624f9db5a121d0029fa946dc05e7",
+   "archive": "archive/corp/wiki_sequeira.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -27429,6 +27461,467 @@ window.GN_DATA = {
     ]
    ],
    "registry_note": "Company-registry check: the affidavit names no private company or firm in which he or his spouse holds an interest; his declared income is salary, allowances and rent, and the spouse's is bank interest. No director search was run on his name in this pass."
+  },
+  "28": {
+   "ac": 28,
+   "candidate": "Aleixo Sequeira",
+   "source": "SRC-ECI-AFF-SEQUEIRA",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-28-aff-cases-pending",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-28-aff-cases-convicted",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: businessman; spouse: retired teacher (voluntary retirement). Sources: business income, salary, interest, ex-MLA pension and other sources (candidate); business, pension, salary, agricultural produce and other sources (spouse)",
+     "claim_id": "CLM-28-aff-profession",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2019-20 Rs 43,75,950; 2018-19 Rs 47,04,730; 2017-18 Rs 42,29,340; 2016-17 Rs 84,76,930; 2015-16 Rs 37,15,510",
+     "claim_id": "CLM-28-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2019-20 Rs 24,31,860; 2018-19 Rs 31,89,240; 2017-18 Rs 23,95,990; 2016-17 Rs 63,97,410; 2015-16 Rs 15,92,580",
+     "claim_id": "CLM-28-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 6,86,16,064 in total: cash Rs 3,75,800; bank deposits Rs 25,25,136; shares and mutual funds Rs 1,93,14,076 (including shares in two private companies); insurance and pension Rs 7,42,200; advances and capital in business concerns Rs 3,87,86,614; three cars; gold and jewellery",
+     "claim_id": "CLM-28-aff-movable-self",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 54,88,505 in total: cash, bank deposits (Rs 6,50,761), shares and mutual funds (Rs 21,55,489), insurance and pension (about Rs 5,26,915), advances and capital in business concerns (Rs 1,05,000) and gold",
+     "claim_id": "CLM-28-aff-movable-spouse",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Agricultural land (Rs 2,57,71,292 market value), non-agricultural land (Rs 35,09,471), commercial buildings (Rs 2,55,75,714) and residential buildings (Rs 29,78,887) listed in annexures, at Chicalim, Raia, Nuvem and elsewhere in Salcete; self-acquired market value Rs 5,03,09,088 (purchase price Rs 89,10,744) and inherited Rs 40,16,805. The affidavit prints the same property totals for the spouse",
+     "claim_id": "CLM-28-aff-immovable-self",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Same property totals are printed for the spouse: self-acquired market value Rs 5,03,09,088 and inherited Rs 40,16,805 (the properties appear to be held jointly; the figures are not additive)",
+     "claim_id": "CLM-28-aff-immovable-spouse",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 5,97,000 (a government house-building advance); no loans from banks or individuals; no government dues",
+     "claim_id": "CLM-28-aff-liab-self",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-28-aff-liab-spouse",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "None from banks or financial institutions; the only liability is a Rs 5,97,000 house-building advance",
+     "claim_id": "CLM-28-aff-bank-loan",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from companies and other lenders (candidate)",
+     "value": "None declared",
+     "claim_id": "CLM-28-aff-loans-self",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from companies and other lenders (spouse)",
+     "value": "None declared",
+     "claim_id": "CLM-28-aff-loans-spouse",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities (candidate)",
+     "value": "House-building advance, Rs 5,97,000 (government loan); no liabilities in dispute",
+     "claim_id": "CLM-28-aff-other-liab",
+     "page": 16,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Money advanced to Tonia Estates and Resorts Pvt Ltd for land (Rs 1,47,60,000); shares in Tonia Estates and Resorts Pvt Ltd (Rs 78,20,000), Ermelinda Resorts Pvt Ltd (Rs 12,00,000) and a bank; capital in Tonia Liquor Industries (Rs 1,67,21,463) and Springfield Distilleries (Rs 72,60,151); small holdings in A & G Sequeira Enterprises LLP and Genoveva Enterprise LLP",
+     "claim_id": "CLM-28-aff-other-assets",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Advances and capital in business concerns totalling Rs 3,87,86,614 (candidate) and Rs 1,05,000 (spouse), as in Annexure IV",
+     "claim_id": "CLM-28-aff-debtors",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "Candidate: nil. Spouse: an agreement dated 30 Sep 2021 with the Electricity Department to feed excess solar power to the department (Government of Goa). No other contract declared",
+     "claim_id": "CLM-28-aff-contracts",
+     "page": 5,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 122941957,
+    "spouse_assets": 59814398,
+    "self_liab": 597000,
+    "spouse_liab": 0,
+    "movable_self": 68616064,
+    "immovable_self": 54325893
+   },
+   "income": {
+    "self": {
+     "2015-16": 3715510,
+     "2016-17": 8476930,
+     "2017-18": 4229340,
+     "2018-19": 4704730,
+     "2019-20": 4375950
+    },
+    "spouse": {
+     "2015-16": 1592580,
+     "2016-17": 6397410,
+     "2017-18": 2395990,
+     "2018-19": 3189240,
+     "2019-20": 2431860
+    }
+   },
+   "notes": [
+    "Sworn 26-27 Jan 2022 (INC candidate); values as at 31 Oct to 31 Dec 2021 or 31 Mar 2021 as stated in the annexures.",
+    "Three filings by this candidate appear on the portal (ids 2712, 2729, 2739); the highest-numbered (2739) was used and the others were not compared.",
+    "The affidavit text layer is imperfect; figures were checked against the page images where it mattered. The same property totals are printed for self and spouse, so they are not additive.",
+    "The home address, telephone, e-mail, PAN, account and policy numbers and vehicle registrations are omitted; the spouse is not named.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Government house-building advance": 597000
+    },
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "The candidate declares no pending criminal case (item 5) and no conviction (item 6).",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 5) and Annexure X (page 16)",
+   "case_types": [],
+   "extra_entities": [
+    {
+     "name": "Tonia Estates and Resorts Pvt Ltd",
+     "kind": "Private company: shares Rs 78,20,000 and an advance of Rs 1,47,60,000 towards land (candidate)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 2,25,80,000",
+     "claim_id": "CLM-28-aff-other-assets",
+     "page": 10
+    },
+    {
+     "name": "Ermelinda Resorts Pvt Ltd",
+     "kind": "Private company: shares, Rs 12,00,000 (candidate)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 12,00,000",
+     "claim_id": "CLM-28-aff-other-assets",
+     "page": 10
+    },
+    {
+     "name": "Tonia Liquor Industries",
+     "kind": "Business concern: capital Rs 1,67,21,463 (candidate)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 1,67,21,463",
+     "claim_id": "CLM-28-aff-other-assets",
+     "page": 10
+    },
+    {
+     "name": "Springfield Distilleries",
+     "kind": "Business concern: capital Rs 72,60,151 (candidate)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 72,60,151",
+     "claim_id": "CLM-28-aff-other-assets",
+     "page": 10
+    },
+    {
+     "name": "A & G Sequeira Enterprises LLP",
+     "kind": "Limited liability partnership: Rs 5,000 (candidate) and Rs 5,000 (spouse)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 5,000",
+     "claim_id": "CLM-28-aff-other-assets",
+     "page": 10
+    },
+    {
+     "name": "Genoveva Enterprise LLP",
+     "kind": "Limited liability partnership: Rs 40,000 (candidate) and Rs 1,00,000 (spouse)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 40,000",
+     "claim_id": "CLM-28-aff-other-assets",
+     "page": 10
+    }
+   ],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2007-06-01",
+      "party": "INC",
+      "event": "Member of the Goa Legislative Assembly from Loutolim for the Indian National Congress, 2007 to 2012 (Wikipedia)",
+      "claim_id": "CLM-28-party-inc07",
+      "sources": [
+       "SRC-WIKI-SEQUEIRA"
+      ],
+      "note": "Wikipedia only; the month is not given and June is used as a placeholder for sorting."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "INC",
+      "event": "Won Nuvem on an Indian National Congress ticket in the 2022 election, defeating Arvind D'Costa of the Revolutionary Goans Party by 4,397 votes (Wikipedia)",
+      "claim_id": "CLM-28-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-SEQUEIRA",
+       "SRC-WIKI-SEQUEIRA"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-09-14",
+      "party": "BJP",
+      "event": "Moved from the Indian National Congress to the BJP in September 2022 (Wikipedia infobox: Congress till September 2022); headlines of 15 to 21 September 2022 report the protests that followed",
+      "claim_id": "CLM-28-party-bjp22",
+      "sources": [
+       "SRC-WIKI-SEQUEIRA"
+      ],
+      "note": "Wikipedia and headlines; the exact joining date was not checked against a primary record."
+     },
+     {
+      "date": "2023-11-19",
+      "party": "BJP",
+      "event": "Sworn in as a Cabinet Minister on 19 November 2023, replacing Nilesh Cabral; portfolios: Environment, Captain of Ports, Law and Judiciary, Legislative Affairs (Wikipedia)",
+      "claim_id": "CLM-28-party-min23",
+      "sources": [
+       "SRC-WIKI-SEQUEIRA"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2025-08-20",
+      "party": "BJP",
+      "event": "Resigned as minister on 20 August 2025, citing personal reasons (Wikipedia); Digambar Kamat was inducted in his place",
+      "claim_id": "CLM-28-party-exit25",
+      "sources": [
+       "SRC-WIKI-SEQUEIRA"
+      ],
+      "note": "Wikipedia only."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate",
+    "detail": "Bachelor of Commerce, 1979, Bombay University (Shree Damodar College of Commerce and Economics, Margao)",
+    "claim_id": "CLM-28-education",
+    "source": "SRC-ECI-AFF-SEQUEIRA",
+    "page": 6
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Aleixo Sequeira",
+      "party": "INC",
+      "votes": 8745,
+      "pct": 40.09,
+      "electors": 28427,
+      "claim_id": "CLM-28-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Arvind D'Costa",
+      "party": "RVLTGONP",
+      "votes": 4348,
+      "pct": 19.93,
+      "electors": 28427,
+      "claim_id": "CLM-28-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Wilfred D'Sa",
+      "party": "IND",
+      "votes": 2961,
+      "pct": 13.58,
+      "electors": 28427,
+      "claim_id": "CLM-28-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Pacheco Francisco Xavier",
+      "party": "NCP",
+      "votes": 2073,
+      "pct": 9.5,
+      "electors": 28427,
+      "claim_id": "CLM-28-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Jose R Cabral (Raju)",
+      "party": "AITC",
+      "votes": 1718,
+      "pct": 7.88,
+      "electors": 28427,
+      "claim_id": "CLM-28-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Dr. Mariano Godinho",
+      "party": "AAAP",
+      "votes": 1222,
+      "pct": 5.6,
+      "electors": 28427,
+      "claim_id": "CLM-28-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Datta Borkar",
+      "party": "BJP",
+      "votes": 569,
+      "pct": 2.61,
+      "electors": 28427,
+      "claim_id": "CLM-28-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 175,
+      "pct": 0.8,
+      "electors": 28427,
+      "claim_id": "CLM-28-cand-8"
+     }
+    ],
+    "margin": 4397,
+    "margin_claim": "CLM-28-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 28427
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Researched",
+     "No questions are recorded under this member in the 8th Assembly archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "The affidavit names private companies and firms; a quick registry search returned no usable results and no director search was completed in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative is listed: the affidavit names the spouse, a retired teacher who is not a public representative; she is not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names private companies and business concerns in which he holds shares or capital or to which he advanced money (Tonia Estates and Resorts Pvt Ltd, Ermelinda Resorts Pvt Ltd, Tonia Liquor Industries, Springfield Distilleries and two LLPs). A quick public search of a company-registry aggregator returned no usable results and no director search was completed. Being named in an affidavit is not evidence of wrongdoing.",
+   "questions_note": "Questions he tabled as a member (before he became a minister in November 2023 and after he resigned in August 2025) were not attributed to him in this pass: his member id could not be matched from question titles alone. Nothing is shown rather than a guess."
   }
  },
  "dept_questions": {
