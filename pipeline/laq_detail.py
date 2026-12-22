@@ -17,6 +17,42 @@ def gist(t):
     body = re.sub(r"^By\s+(?:Shri\.?|Dr\.?|Smt\.?|Adv\.?)[^()]{0,140}?(?:Minister|Ministers)[^()]{0,90}?(?=\()", "", body, flags=re.I)
     cut = body[:520]; k = max(cut.rfind(". "), cut.rfind("; "))
     return (cut[: k + 1] if k > 200 else cut).strip()
+import difflib
+def toks(t): return re.findall(r"[a-z0-9]+", t.lower())
+def split_parts(t):
+    """Split text on (a) (b) ... markers -> [(label, text)]."""
+    m = list(re.finditer(r"(?:(?<=\s)|^)\(([a-z]|[ivx]{1,4})\)\s", t))
+    return [(m[i].group(1), t[m[i].end(): m[i + 1].start() if i + 1 < len(m) else len(t)].strip()) for i in range(len(m))]
+def parts_of(reply, question):
+    """Per sub-question: drop the words that repeat the question, keep what follows (the Government's own words)."""
+    m = re.search(r"\bBy\s+(?:Shri\.?|Dr\.?|Smt\.?|Adv\.?|Shrimati)[^:]{0,200}?:\s*", reply)
+    body = reply[m.end():] if m else reply
+    qp = dict(split_parts(question)); out = []
+    for lab, txt in split_parts(body):
+        qt = toks(qp.get(lab, "")); rt = toks(txt)
+        if not qt or not rt: out.append((lab, txt)); continue
+        sm = difflib.SequenceMatcher(None, rt, qt, autojunk=False); mm = sm.find_longest_match(0, len(rt), 0, len(qt))
+        if mm.size >= max(3, 0.5 * len(qt)):
+            words = txt.split(); end_tok = mm.a + mm.size; seen = 0; cut = 0
+            for i, w in enumerate(words):
+                seen += len(toks(w))
+                if seen >= end_tok: cut = i + 1; break
+            ans = " ".join(words[cut:])
+        else: ans = txt
+        ans = re.sub(r"^[\s;:,.\-]*(?:Sir\s*,?\s*)?", "", ans).strip()
+        out.append((lab, ans))
+    return out
+def annex(doc):
+    res = []
+    for i, pg in enumerate(doc):
+        if i == 0: continue
+        t = re.sub(r"\s+", " ", pg.get_text()).strip()
+        if len(t) < 40: res.append(f"Page {i + 1}: scanned or image-only, text not readable"); continue
+        head = re.split(r"(?i)tabled by|to be answered|to be replied", t)[0].strip()[:90]
+        kind = "Note for supplementary" if re.match(r"(?i)note for supp", t) else ("Annexure" if re.search(r"(?i)annexure", t[:60]) else "Attachment")
+        rows = len(re.findall(r"(?m)(?:^|\s)(\d{1,4})[\.)]?\s+[A-Z]", pg.get_text()))
+        res.append(f"Page {i + 1}: {kind} - {head}" + (f"; about {rows} numbered entries" if rows > 4 else ""))
+    return res[:6]
 out = {}
 for o, ac in ((249, 16), (242, 3)):
     for i in json.load(open(A / f"laq_owner_{o}.json", encoding="utf8"))["items"]:
@@ -31,6 +67,10 @@ for o, ac in ((249, 16), (242, 3)):
                     j = t.find("ANSWER"); body = t[j + 6:] if 0 <= j < 700 else t
                     e["a"] = body.strip()[:1100]
                     e["x"] = gist(t)
+                    pg1 = re.sub(r"\s+", " ", pymupdf.open(p)[0].get_text()); ps = parts_of(pg1, e["q"])
+                    if ps: e["ps"] = [[l, a[:420]] for l, a in ps]
+                    an = annex(pymupdf.open(p))
+                    if an: e["an"] = an; e["np"] = len(pymupdf.open(p))
                 e["f"] = fn
                 if fn in curated: e["s"] = curated[fn]
         out[f"{o}-{i['application_id']}"] = e

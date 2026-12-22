@@ -345,7 +345,7 @@
     };
     box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
   }
-  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json").then((r) => r.json()).catch(() => ({})));
+  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=50").then((r) => r.json()).catch(() => ({})));
   function issueTimeline(ac) {
     const id = "itl" + ac; AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const T = (await issuesTL())[ac] || [];
       if (!T.length) { box.innerHTML = ""; return; }
@@ -360,7 +360,7 @@
         ${sec("Works and positions reported", "work", "Headlines of work, announcements or positions linked to the MLA or the constituency. Announcements are not completions.")}${sec("Criticism reported", "critic", "Headlines of opponents, residents or rivals criticising the government or the MLA. Allegations and statements, not findings.")}`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading the issue timeline…</p></div>`;
   }
-  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json").then((r) => r.json()).catch(() => null));
+  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=50").then((r) => r.json()).catch(() => null));
   function xPanel(filterAc) {
     const id = "xp" + (filterAc || "all"); AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const X = await xAcc(); if (!X) { box.innerHTML = ""; return; }
       const row = (n, sub, h, src, url) => `<div class="proj"><b>${esc(n)}</b>${sub ? " · " + esc(sub) : ""}<br>${h ? `<a href="https://x.com/${esc(h)}" target="_blank" rel="noopener noreferrer">@${esc(h)} on X ↗</a>` : `<span class="chip">Handle not confirmed</span>`} <small>· ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(src)}</a>` : esc(src)}</small></div>`;
@@ -378,7 +378,7 @@
           return `<h4 style="margin:16px 0 6px">${nm}</h4><div class="plist">${l.sort((x, y) => order(x) - order(y)).map((t) => `<div class="proj"><b>${esc(t.topic)}</b> <span class="chip">${esc(t.status)}</span><br><small>${esc(t.basis)}</small><details class="more" style="margin-top:4px"><summary>Headlines (${t.items.length})</summary><ul class="plain">${t.items.map(hl).join("")}</ul></details></div>`).join("")}</div>`; }).join(""); });
     return `<div class="phist" id="devnews"><p class="sub">Loading…</p></div>`;
   }
-  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json").then((r) => r.json()).catch(() => ({})));
+  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=50").then((r) => r.json()).catch(() => ({})));
   const dayFmt = (d) => (d ? fdate(d) : "date not stated");
   async function openItem(it) {
     const L = $("#layer"); L.innerHTML = `<div class="scrim"></div><aside class="drawer" role="dialog" aria-label="Details"><div style="display:flex;justify-content:space-between;align-items:center"><h3>${esc(KINDS[it.k] ? KINDS[it.k][0].replace(/ \(.*/, "") : "Item")}</h3><button class="btn ghost sm" id="dx">Close ✕</button></div><div id="db">Loading…</div></aside>`;
@@ -388,6 +388,8 @@
       if (!e) h = `<h4>${esc(it.t)}</h4><p class="sub">Question text not available.</p>`;
       else {
         const rep = e.s ? `<h4>Reply, summarised</h4><ul class="plain">${e.s.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p class="sub">Summary written by us from the published reply PDF.</p>`
+          : (e.ps || e.an) ? (() => { const m = []; (e.ps || []).forEach(([l, t]) => { t = t.replace(/\*{2,}/g, "").trim(); if (m.length && m[m.length - 1][0] === l) m[m.length - 1][1] += " " + t; else m.push([l, t]); });
+            const refs = m.some(([, t]) => /annexure/i.test(t)); return `<h4>Reply in brief</h4>${m.length ? `<ul class="plain">${m.map(([l, t]) => `<li><b>(${esc(l)})</b> ${t ? esc(t) : "<i>no separate answer text in the PDF (it may be covered by the neighbouring part or an annexure)</i>"}</li>`).join("")}</ul>` : `<p class="ans">${esc(e.x || "")}</p>`}${e.an ? `<h4>Attachments in the PDF</h4><ul class="plain">${e.an.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : refs && !e.np ? `<p class="sub">The reply refers to an annexure, but the published PDF has no annexure pages.</p>` : ""}<p class="sub">Taken automatically from the published PDF: the Government's own words with the repeated question removed. Annexure tables are described, not reproduced.</p>`; })()
           : e.a ? `<h4>Reply in brief</h4><p class="ans">${esc(e.x || e.a.slice(0, 400))}</p><p class="sub">The opening of the Government's published reply, shortened; not a rewrite.</p>`
           : e.sc ? `<h4>Reply</h4><p class="sub">The published reply is a scanned image, so its text could not be read automatically.</p>` : `<h4>Reply</h4><p class="sub">The reply document has not been retrieved yet.</p>`;
         h = `<h4 style="margin-top:0">${esc(e.ti)}</h4><p class="sub">${esc(e.st)} question ${esc(e.no)} · tabled ${esc(dayFmt(e.d))} by ${esc(OWN[+it.i.split("-")[0]] || "")}${it.i ? "" : ""}</p><h4>The question</h4><p class="ans">${esc(e.q)}</p>${rep}`;
@@ -573,7 +575,7 @@
   pages.corporate = () => stub("Corporate interests", "Firms, companies and shareholdings that the three researched MLAs declared in their 2022 election affidavits. Company-registry (MCA) data is not included.", `
     <div class="ins">${insCard(String(D.constituencies.reduce((s, c) => s + ((c.corporate || { entries: [] }).entries.length), 0)), "declared business interests across the three MLAs.", "")}${insCard("0", "government contracts declared by any of the three.", "")}</div>
     ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)} · ${esc(strip(c.mla))}</h3>${corpBlock(c)}`).join("")}`);
-  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
+  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=50").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
   function newsIndex() {
     AFTER.push(async () => { const box = document.getElementById("nfx"); if (!box) return; const F = await newsFeed(), it = F.items, inp = box.querySelector("input"), ac = box.querySelector("[data-ac]"), yr = box.querySelector("[data-yr]"), list = box.querySelector(".nlist"), cnt = box.querySelector(".ncount"), more = box.querySelector("button.more"); let shown = 50;
       const draw = () => { const t = inp.value.toLowerCase(), m = it.filter((x) => (!ac.value || x.acs.includes(+ac.value)) && (!yr.value || x.d.startsWith(yr.value)) && (!t || (x.t + " " + x.s).toLowerCase().includes(t))); cnt.textContent = m.length + " of " + it.length + " headlines";
