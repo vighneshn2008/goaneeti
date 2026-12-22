@@ -235,9 +235,9 @@
   const partySym = (n, size) => { const s = PSYM[n]; return s ? `<img class="psym" src="assets/party/${s[0]}" alt="${esc(s[1])} election symbol" title="Election symbol: ${esc(s[1])}" height="${size || 28}">` : ""; };
   function relativesBlock(p) {
     const k = p.corporate; if (!k) return "";
-    const rel = (k.relatives || []), sp = k.entries.filter((e) => /spouse/i.test(e.who));
-    if (!rel.length && !sp.length) return "";
-    return `<div class="phist"><h3 style="margin:0 0 4px">Relatives involved</h3><p class="sub" style="margin:0 0 10px">Only relationships stated in a public source. The spouse's name is not republished.</p><div class="plist">${rel.map((r) => `<div class="proj"><b>${esc(r.name)}</b> · ${esc(r.relation)}${cb(r.claim_id, r.name, r.sources)}<br><small>${esc(r.role)}</small></div>`).join("")}${sp.map((e) => `<div class="proj"><b>Spouse</b> · ${esc(e.kind)}: ${esc(e.name)}${cb(e.claim_id, e.name, [k.source])}<br><small>Declared in the 2022 affidavit, p. ${e.page}${e.sector && SECT_RANK[e.sector] ? " · sector: " + esc(e.sector) : ""}</small></div>`).join("")}</div><p class="sub" style="margin:8px 0 0"><a href="#/rep/${p.ac_no}/corporate">Full corporate interests →</a></p></div>`;
+    const rel = (k.relatives || []);
+    if (!rel.length) return "";
+    return `<div class="phist"><h3 style="margin:0 0 4px">Relatives in politics</h3><p class="sub" style="margin:0 0 10px">Relationships stated in a public source; no shared interest is implied.</p><div class="plist">${rel.map((r) => `<div class="proj"><b>${esc(r.name)}</b> · ${esc(r.relation)}${cb(r.claim_id, r.name, r.sources)}<br><small>${esc(r.role)}</small></div>`).join("")}</div></div>`;
   }
   function overview(p, d, myEv) {
     const ac = p.ac_no, w = p.candidates[0], r = p.candidates[1], tot = p.candidates.reduce((s, x) => s + x.votes, 0), lg = LEG[ac], pr = D.prs[ac], a = p.affidavits[0], A = [...p.affidavits].sort((x, y) => x.year - y.year);
@@ -328,6 +328,38 @@
     };
     box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
   }
+  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json").then((r) => r.json()).catch(() => ({})));
+  const dayFmt = (d) => (d ? fdate(d) : "date not stated");
+  async function openItem(it) {
+    const L = $("#layer"); L.innerHTML = `<div class="scrim"></div><aside class="drawer" role="dialog" aria-label="Details"><div style="display:flex;justify-content:space-between;align-items:center"><h3>${esc(KINDS[it.k] ? KINDS[it.k][0].replace(/ \(.*/, "") : "Item")}</h3><button class="btn ghost sm" id="dx">Close ✕</button></div><div id="db">Loading…</div></aside>`;
+    const close = () => (L.innerHTML = ""); $(".scrim").onclick = close; $("#dx").onclick = close; let h = "";
+    if (it.k === "laq" && it.i) {
+      const e = (await laqDetail())[it.i];
+      if (!e) h = `<h4>${esc(it.t)}</h4><p class="sub">Question text not available.</p>`;
+      else {
+        const rep = e.s ? `<h4>Reply, summarised</h4><ul class="plain">${e.s.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p class="sub">Summary written by us from the published reply PDF.</p>`
+          : e.a ? `<h4>What the Government replied</h4><p class="ans">${esc(e.x || e.a.slice(0, 600))}</p><details><summary>Longer extract of the reply</summary><p class="ans">${esc(e.a)}</p></details><p class="sub">An extract of the reply's own text, not a rewrite.</p>`
+          : e.sc ? `<h4>Reply</h4><p class="sub">The published reply is a scanned image, so its text could not be read automatically.</p>` : `<h4>Reply</h4><p class="sub">The reply document has not been retrieved yet.</p>`;
+        h = `<h4 style="margin-top:0">${esc(e.ti)}</h4><p class="sub">${esc(e.st)} question ${esc(e.no)} · tabled ${esc(dayFmt(e.d))} by ${esc(OWN[+it.i.split("-")[0]] || "")}${it.i ? "" : ""}</p><h4>The question</h4><p class="ans">${esc(e.q)}</p>${rep}`;
+      }
+    } else if (it.k === "assembly") h = `<h4 style="margin-top:0">${esc(it.t)}</h4><p class="sub">An Assembly question title (reference ${esc(it.r || "")}). Only the title was collected for questions by other MLAs.</p>`;
+    else {
+      let rec = null; D.constituencies.forEach((c) => [...(c.projects || []), ...(c.issues || []), ...(c.answers || [])].forEach((x) => { if (x.claim_id === it.r) rec = x; }));
+      if (rec) h = `<h4 style="margin-top:0">${esc(rec.name || rec.title || rec.subject)}</h4><p class="sub">${esc(it.d ? dayFmt(it.d) : "")} ${rec.status ? "· " + esc(rec.status) : ""}${rec.theme ? " · " + esc(rec.theme) : ""}</p>${rec.summary ? `<p class="ans">${esc(rec.summary)}</p>` : ""}${rec.note ? `<p class="ans">${esc(rec.note)}</p>` : ""}${rec.points ? `<ul class="plain">${rec.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${openBtn(it.r, it.t, it.src ? [it.src] : [])}`;
+      else h = `<h4 style="margin-top:0">${esc(it.t)}</h4>`;
+    }
+    if (it.f && it.f.length) h += `<p class="sub">Location: ${it.f.map((f) => esc((GM.facilities[f] || {}).n || f)).join(", ")} (OpenStreetMap)</p>`;
+    $("#db").innerHTML = h;
+  }
+  document.addEventListener("click", (e) => { const b = e.target.closest("[data-it]"); if (b) { e.preventDefault(); openItem(GM.items[+b.dataset.it]); } });
+  function questionBrowser(ac) {
+    const idx = []; GM.items.forEach((x, i) => { if (x.k === "laq" && x.ac === ac) idx.push(i); }); idx.sort((a, b) => String(GM.items[b].d).localeCompare(String(GM.items[a].d)));
+    const id = "qb" + ac; AFTER.push(() => { const box = document.getElementById(id); if (!box) return; const inp = box.querySelector("input"), sel = box.querySelector("select"), list = box.querySelector(".qlist"), more = box.querySelector("button.more"), cnt = box.querySelector(".qcount"); let shown = 40;
+      const draw = () => { const t = inp.value.toLowerCase(), tp = sel.value, m = idx.filter((i) => (!tp || GM.items[i].tp === tp) && (!t || GM.items[i].t.toLowerCase().includes(t))); cnt.textContent = m.length + " of " + idx.length + " questions"; list.innerHTML = m.slice(0, shown).map((i) => { const x = GM.items[i]; return `<button class="qrow" data-it="${i}"><b>${esc(x.t)}</b><small>${esc(x.r)} · ${esc(dayFmt(x.d))} · ${esc(x.tp)}</small></button>`; }).join(""); more.style.display = m.length > shown ? "" : "none"; };
+      inp.oninput = sel.onchange = () => { shown = 40; draw(); }; more.onclick = () => { shown += 60; draw(); }; draw(); });
+    const tps = [...new Set(idx.map((i) => GM.items[i].tp))].sort();
+    return `<div class="phist" id="${id}"><h3 style="margin:0 0 4px">Every question he has asked</h3><p class="sub" style="margin:0 0 10px">Tap a question to read it and the Government's reply. <span class="qcount"></span></p><div class="lfilters"><input type="search" placeholder="Search questions…" style="flex:1;min-width:180px;padding:8px 10px;border:1px solid var(--line);border-radius:8px"><select><option value="">All topics</option>${tps.map((t) => `<option>${esc(t)}</option>`).join("")}</select></div><div class="qlist"></div><button class="btn ghost sm more" style="margin-top:8px">Show more</button></div>`;
+  }
   const hbars = (rows, color) => { const mx = Math.max(...rows.map((r) => r[1]), 1); return `<div class="bars">${rows.map(([n, v]) => `<div class="b"><span>${esc(n)}</span><div class="t"><i style="width:${(100 * v) / mx}%;background:${color}"></i></div><span>${fmt(v)}</span></div>`).join("")}</div>`; };
   const topRows = (obj, n) => Object.entries(obj || {}).sort((a, b) => b[1] - a[1]).slice(0, n);
   function doesPanel(ac, p, d) {
@@ -363,7 +395,8 @@
   function netGraph(c) {
     const k = c.corporate; if (!k) return "";
     const L = [], R = [];
-    k.entries.forEach((e) => ((/spouse/i.test(e.who) ? R : L).push({ t: e.name, s: e.sector, kind: e.kind, c: e.claim_id, src: [k.source] })));
+    const rg = Object.fromEntries((k.registry || []).map((r) => [r.entity, r]));
+    k.entries.forEach((e) => ((/spouse/i.test(e.who) ? R : L).push({ t: e.name, s: e.sector, kind: e.kind, c: e.claim_id, src: [k.source], rg: rg[e.name] })));
     (k.appointments || []).forEach((p) => L.unshift({ t: p.post, s: p.sector, kind: "Appointment", c: p.claim_id, src: p.sources, sq: 1 }));
     const rel = k.relatives || [], rows = Math.max(L.length, R.length, 2), H = 70 + rows * 46 + (rel.length ? 90 : 0), W = 900, cx = W / 2, cy = (H - (rel.length ? 90 : 0)) / 2;
     const clip = (s, n) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
@@ -372,12 +405,12 @@
       const ex = side < 0 ? 270 : W - 270, tx = side < 0 ? x + 14 : x - 14, an = side < 0 ? "start" : "end", mx = (cx + ex) / 2;
       return `<path d="M${cx - side * -0 + (side < 0 ? -62 : 62)} ${cy} C ${mx} ${cy}, ${mx} ${y}, ${side < 0 ? ex + 0 : ex} ${y}" fill="none" stroke="${col}" stroke-width="${hl}" ${side > 0 ? 'stroke-dasharray="5 4"' : ""} opacity=".75"/>
         <line x1="${ex}" y1="${y}" x2="${x}" y2="${y}" stroke="${col}" stroke-width="${hl}" ${side > 0 ? 'stroke-dasharray="5 4"' : ""} opacity=".75"/>
-        <g class="gn" data-c="${esc(n.c)}" style="cursor:pointer">${n.sq ? `<rect x="${x - 7}" y="${y - 7}" width="14" height="14" fill="${col}"/>` : `<circle cx="${x}" cy="${y}" r="7" fill="${col}"/>`}
+        <g class="gn" data-c="${esc(n.c)}" style="cursor:pointer">${n.rg ? `<circle cx="${x}" cy="${y}" r="12" fill="none" stroke="#747D82" stroke-width="2" stroke-dasharray="3 3"/>` : ""}${n.sq ? `<rect x="${x - 7}" y="${y - 7}" width="14" height="14" fill="${col}"/>` : `<circle cx="${x}" cy="${y}" r="7" fill="${col}"/>`}
         <text x="${tx + (side < 0 ? 0 : 0)}" y="${y - 6}" text-anchor="${an}" font-size="12.5" font-weight="600" fill="#10283A">${esc(clip(n.t, 34))}</text>
-        <text x="${tx}" y="${y + 9}" text-anchor="${an}" font-size="11" fill="#5b6870">${esc(clip(n.kind + (n.s ? " · " + n.s : ""), 44))}</text></g>`;
+        <text x="${tx}" y="${y + 9}" text-anchor="${an}" font-size="11" fill="#5b6870">${esc(clip(n.kind + (n.s ? " · " + n.s : "") + (n.rg ? " · MCA data: no match" : ""), 52))}</text></g>`;
     };
-    const legend = Object.entries(SECT_COL).map(([s, col]) => `<span><i style="background:${col}"></i>${esc(s)}</span>`).join("") + `<span><i style="background:#747D82"></i>Other</span><span><i style="background:#3b7ea1"></i>Relative (public source)</span><span>Solid line = declared by the candidate · dashed = declared for the spouse</span>`;
-    return `<div class="netg"><h3 style="margin:0 0 4px">Network of declared interests</h3><p class="sub" style="margin:0 0 8px">Every line is something the candidate's own 2022 affidavit declares. No link between firms, and no director or partner outside the affidavit, is inferred.${(k.registry || []).length ? " Registry searches found no further links." : ""}</p>
+    const legend = Object.entries(SECT_COL).map(([s, col]) => `<span><i style="background:${col}"></i>${esc(s)}</span>`).join("") + `<span><i style="background:#747D82"></i>Other</span><span><i style="background:#3b7ea1"></i>Relative (public source)</span><span><i style="background:#fff;border:2px dashed #747D82;box-sizing:border-box"></i>Checked against MCA-sourced company data</span><span>Solid line = declared by the candidate · dashed = declared for the spouse</span>`;
+    return `<div class="netg"><h3 style="margin:0 0 4px">Network of declared interests</h3><p class="sub" style="margin:0 0 8px">Every line is something the candidate's own 2022 affidavit declares. Dashed grey rings mark entities checked against public company data that republishes Ministry of Corporate Affairs records (ZaubaCorp); where a record is found its directors are added here, with that source. No link between firms, and no director or partner outside a cited record, is inferred.${(k.registry || []).length ? " Checked so far: no matching company record was found, so no directors could be added." : ""}</p>
       <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Network of declared interests for ${esc(c.mla)}" style="width:100%;height:auto;max-height:640px">
       ${L.map((n, i) => node(n, i, L.length, -1)).join("")}${R.map((n, i) => node(n, i, R.length, 1)).join("")}
       <circle cx="${cx}" cy="${cy}" r="62" fill="#10283A"/>${(() => { const w = strip(c.mla).split(" "), l2 = w.pop(), l1 = w.join(" "); return `<text x="${cx}" y="${cy - 10}" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">${esc(l1)}</text><text x="${cx}" y="${cy + 5}" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">${esc(l2)}</text><text x="${cx}" y="${cy + 22}" text-anchor="middle" fill="#cfd6db" font-size="10.5">MLA, ${esc(c.name)}</text>`; })()}
@@ -420,7 +453,7 @@
     } else if (tab === "development") body = (projList(p ? p.projects : []) || nr("Development projects")) + (p ? repMap(ac, { title: "Works, issues and questions on the map", kinds: ["work", "issue", "answer", "laq"], on: ["work", "issue", "answer", "laq"], tag: "d" }) : "");
     else if (tab === "legislative") body = ac === 17 ? `${empty("Questions not applicable", esc(D.prs[17].note) + " " + cb(D.prs[17].claims.note, "PRS note", [D.prs[17].source]))}${p.committees.length ? `<h3 style="margin:24px 0 8px">Committee memberships</h3><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)} ${cb(m.claim_id, "Committee")}</td></tr>`).join("")}</table>` : ""}` : lg ? `<div class="stats"><div class="stat"><b>${fmt(lg.total)}</b><span>Questions tabled</span></div><div class="stat"><b>${lg.starred}</b><span>Starred</span></div><div class="stat"><b>${lg.unstarred}</b><span>Unstarred</span></div><div class="stat"><b>${p ? p.committees.length : "—"}</b><span>Committee entries</span></div></div>
       ${D.prs[ac] ? `<div class="hint" style="margin-bottom:16px"><b>Independent cross-check (PRS MLA Track, ${esc(D.prs[ac].window)}):</b> attendance ${esc(D.prs[ac].attendance)} ${cb(D.prs[ac].claims.attendance, "PRS attendance", [D.prs[ac].source])}; questions ${D.prs[ac].questions} ${cb(D.prs[ac].claims.questions, "PRS questions")}. The two counts differ because of cut-off dates and counting rules; both are shown rather than reconciled.</div>` : ""}
-      ${attendanceTile(ac) ? `<div class="tiles" style="margin-bottom:20px">${attendanceTile(ac)}</div>` : ""}${answerList(p && p.answers)}${repMap(ac, { title: "Where his questions point", kinds: ["laq", "answer"], on: ["laq", "answer"], tag: "q" })}<div class="two" style="margin-top:22px"><div class="card"><h3>Questions per year ${cb(lg.claims.total, "Questions tabled (archive search)", [lg.source])}</h3>${stackBars(Object.keys(lg.by_year), [{ l: "Questions by year submitted", c: "#F28C28", data: lg.by_year }])}</div><div><h3 style="margin-bottom:8px">Recent questions</h3>${lg.recent.map((r) => `<div style="padding:10px 0;border-bottom:1px solid var(--line)"><b>${r.starred ? "★ " : ""}${esc(r.title)}</b><br><small style="color:#747D82">No. ${esc(r.no)} · submitted ${esc(r.submitted)} · ${esc(r.text.slice(0, 160))}…</small></div>`).join("")}<p class="sub" style="margin-top:10px">Government answers are published as PDFs in the Assembly's archive; a sample is summarised above. ${cb(lg.claims.total, "Archive search", [lg.source])}</p></div></div>` : (p ? empty("Question harvest pending", "Legislative question records for this MLA are still being collected; nothing is shown until they are verified.") + (p.committees.length ? `<h3 style="margin:24px 0 8px">Committee memberships</h3><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)} ${cb(m.claim_id, "Committee")}</td></tr>`).join("")}</table>` : "") : nr("Legislative records"));
+      ${attendanceTile(ac) ? `<div class="tiles" style="margin-bottom:20px">${attendanceTile(ac)}</div>` : ""}${questionBrowser(ac)}${repMap(ac, { title: "Where his questions point", kinds: ["laq", "answer"], on: ["laq", "answer"], tag: "q" })}<div class="two" style="margin-top:22px"><div class="card"><h3>Questions per year ${cb(lg.claims.total, "Questions tabled (archive search)", [lg.source])}</h3>${stackBars(Object.keys(lg.by_year), [{ l: "Questions by year submitted", c: "#F28C28", data: lg.by_year }])}</div><div><h3 style="margin-bottom:8px">Recent questions</h3>${lg.recent.map((r) => `<div style="padding:10px 0;border-bottom:1px solid var(--line)"><b>${r.starred ? "★ " : ""}${esc(r.title)}</b><br><small style="color:#747D82">No. ${esc(r.no)} · submitted ${esc(r.submitted)} · ${esc(r.text.slice(0, 160))}…</small></div>`).join("")}<p class="sub" style="margin-top:10px">Government answers are published as PDFs in the Assembly's archive; a sample is summarised above. ${cb(lg.claims.total, "Archive search", [lg.source])}</p></div></div>` : (p ? empty("Question harvest pending", "Legislative question records for this MLA are still being collected; nothing is shown until they are verified.") + (p.committees.length ? `<h3 style="margin:24px 0 8px">Committee memberships</h3><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)} ${cb(m.claim_id, "Committee")}</td></tr>`).join("")}</table>` : "") : nr("Legislative records"));
     else if (tab === "finances") body = p ? finances(p) + finDetail(p) : nr("Election affidavits");
     else if (tab === "corporate") body = (p && p.corporate ? corpBlock(p) : nr("Corporate (MCA) records"));
     else if (tab === "issues") body = issueList(p && p.issues) || nr("Public issues");
