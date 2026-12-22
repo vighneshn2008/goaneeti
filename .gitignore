@@ -1,0 +1,8 @@
+# raw downloaded material (re-create with the scripts in pipeline/); third-party copies are not redistributed
+archive/
+scratch/
+scratch_pages/
+__pycache__/
+*.pyc
+backend/goaneeti.db
+.claude/
