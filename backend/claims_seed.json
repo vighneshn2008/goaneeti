@@ -2315,6 +2315,70 @@
    "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; may lag the registry.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-AROLKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Mandrem, 2022 (portal id 1772; uploaded 2022-01-25)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T12:26:15Z",
+   "published": "2022-01-25",
+   "content_hash": "40d4f147834a38c5c7a24ce71276b868490ceb1d69d958529d0bc28669fe4c8f",
+   "archive": "archive/eci_affidavits/arolkar_2022_a1772.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-AROLKAR": {
+   "title": "Jit Arolkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jit_Arolkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T12:30:47Z",
+   "published": null,
+   "content_hash": "882667927e3006fa327645d21f30b9871b1efea335dcaf30ceacd4eb1f3fb66a",
+   "archive": "archive/corp/wiki_arolkar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and article text",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-1": {
+   "title": "eAssembly archive search: questions tabled by Jit Arolkar, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "86c3ba2985606546be6c7dc0efa9734b98dbede61db34b7d95ec77fe07e9a129",
+   "archive": "archive/eassembly/laq_owner_240.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=240, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=240",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-AROLKAR": {
+   "title": "ZaubaCorp: Dereck Developers Private Limited",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/DERECK-DEVELOPERS-PRIVATE-LIMITED-U70200GA2012PTC007057",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T13:56:32Z",
+   "published": null,
+   "content_hash": "7023595ce7dcad85338367dc13a1efd84b5d6f8bb146e05de221e995d7c34d86",
+   "archive": "archive/corp/zauba_mandrem.txt",
+   "method": "Public company page opened in the browser pane (no login, no CAPTCHA); key facts saved, address and e-mail not copied",
+   "locator": "Company information and directors",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; may lag the registry.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -15517,6 +15581,533 @@
    ],
    "verification_status": "Single-source reported",
    "valid_from": null,
+   "alternatives": null,
+   "note": "Name match only; no inference is drawn.",
+   "claim_description": "Result of a public company-data lookup",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "2 pending cases: FIR No. 22/2022, Pernem Police Station (IPC 188 and 269; alleged violation of COVID-19 norms) and FIR No. 177/2020, Pernem Police Station (IPC 420; alleged cheating in a property dispute). Charges have not been framed in either",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(ii) FIR 22/2022 Pernem PS, Sections 188, 269 IPC, allegation of violation of COVID-19 norms; FIR 177/2020 Pernem PS, Section 420 IPC, allegation of cheating in respect of property dispute; charges framed NO, NO",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Profession (self; spouse)",
+   "original_value": "Business and social work (self); salaried and housewife (spouse)",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9)(a) Self - Business and Social Work (b) Spouse - Salaried and Housewife",
+   "page": "15",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Income shown in tax returns (candidate)",
+   "original_value": "FY 2020-21 Rs 60,64,030; 2019-20 Rs 3,33,490; 2018-19 Rs 5,43,670; 2017-18 Rs 75,75,980; 2016-17 Rs 25,96,900",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Self: 2020-21 60,64,030; 2019-20 3,33,490; 2018-19 5,43,670; 2017-18 75,75,980; 2016-17 25,96,900",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Income shown in tax returns (spouse)",
+   "original_value": "FY 2019-20 Rs 4,30,370; 2018-19 Rs 6,12,380; 2017-18 Rs 75,75,980; 2016-17 Rs 25,96,900; 2015-16 Rs 86,46,040",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Spouse: 2019-20 4,30,370; 2018-19 6,12,380; 2017-18 75,75,980; 2016-17 25,96,900; 2015-16 86,46,040",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 1,68,28,172.75 in total (gross total value): bank deposits, shares in Dereck Developers Pvt. Ltd. (book value Rs 26,45,950), insurance policies, a car, gold jewellery (80 g), claims and advances of a proprietary concern (Rs 25,78,750 advances for plots, Rs 3,68,778 trade receivables), Rs 23,00,000 advance for a plot at Dhargal",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(ix) Gross Total Value Self Rs. 1,68,28,172.75",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 19,27,721 in total (bank deposits, a scooter, gold jewellery)",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A(ix) Gross Total Value Spouse Rs. 19,27,721.00",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Rs 6,97,59,500 current market value in total: agricultural and non-agricultural land and houses and flats in Dhargalim, Margao, Taleigao and Siolim; the affidavit notes all assets are held 50% jointly with the spouse under the Portuguese Civil Code",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B(vi) Total of current market value of (i) to (v) above, Self Rs. 6,97,59,500.00; note: All assets held are 50% joint ownership with spouse by virtue of Portuguese Civil Code, 1867",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Not separately valued: shown as 'see note' because held 50% jointly with the candidate",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(*) See Note below",
+   "page": "13",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 2,88,67,489.41 in total: Axis Bank housing loan Rs 25,26,992 and business loan Rs 19,52,493; HDFC Bank car loan Rs 7,49,752; unsecured Rs 47,062 (Dereck Developers Pvt. Ltd.) and Rs 26,06,000 from two individuals; trade creditors of the proprietary concern Rs 1,91,10,190; advance of Rs 18,75,000 received from Avon Shire Developments",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Grand total of liabilities Self Rs. 2,88,67,489.41",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Rs 18,75,000: advance received from Avon Shire Developments for the sale of a plot",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Grand total of liabilities Spouse Rs. 18,75,000.00",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Bank loans (candidate)",
+   "original_value": "Axis Bank housing loan Rs 25,26,992; Axis Bank business loan Rs 19,52,493; HDFC Bank car loan Rs 7,49,752.41",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(i) Axis Bank Ltd, Mapusa Housing Loan Rs.25,26,992.00; Business Loan Rs.19,52,493.00; HDFC Bank Term Loan (Car) Rs.7,49,752.41",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None by the candidate, spouse or dependants. Three work orders (2017-18) are declared for Dereck Developers Pvt. Ltd., a private company in which the candidate holds shares; they were placed by two private infrastructure firms, not a government body",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B)(f) Contracts entered into by private companies in which candidate or spouse or dependents have share: DERECK DEVELOPERS PVT. LTD.; work orders dated 19/04/2017, 21/03/2018 and 03/03/2018 by Dilip Buildcon Limited and M. Venkata Rao Infra Projects Pvt. Ltd.",
+   "page": "16",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Other declared assets (company shares, proprietary concern)",
+   "original_value": "Shares in Dereck Developers Pvt. Ltd. (book value Rs 26,45,950) and the self proprietary concern (advances for plots Rs 25,78,750; trade receivables Rs 3,68,778), as read from the movable-assets pages",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Pointer, not a quotation: see Movable assets, page 9 (shares in companies; claims and advances of the proprietary concern).",
+   "page": "9",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Advance received for sale of a plot",
+   "original_value": "Rs 18,75,000 advance from Avon Shire Developments (self and spouse), as read from the liabilities page",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Pointer, not a quotation: see Liabilities, page 14 (advance received against a plot).",
+   "page": "14",
+   "excerpt_source": "SRC-ECI-AFF-AROLKAR"
+  },
+  {
+   "claim_id": "CLM-01-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Party history: Won Mandrem on a Maharashtrawadi Gomantak Party ticket in th",
+   "original_value": "Won Mandrem on a Maharashtrawadi Gomantak Party ticket in the 2022 election, defeating Dayanand Sopte (BJP) by 715 votes (Wikipedia; ECI result)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-WIKI-AROLKAR"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Earlier party history is not described in the sources read; news reports in 2025 and 2026 describe speculation about a move to the BJP, but no change of party is reported.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "10th Pass: S.S.C., Goa Board, March 1999, Manguirish Vidyalaya English High School",
+   "sources": [
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Jit Vinayak Arolkar (MAG): 10387 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Dayanand Raghunath Sopte (BJP): 9672 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Laxmikant Parsekar (IND): 5811 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Deepak Bhalchandra Kalangutkar (GFP): 1676 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Sunayana Rajanikant Gawde (RVLTGONP): 1219 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Prasad K. Shahapurkar (AAAP): 268 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 261 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-cand-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Satish Sitaram Shetgaonkar (IND): 184 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-cand-9",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Babli Bhaskar Naik (SHS): 119 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-cand-10",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "2022 candidate result",
+   "original_value": "D'Costa Maria (SBBGP): 46 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "715 votes (10387 minus 9672)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-01-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 386,
+   "sources": [
+    "SRC-EAS-LAQ-1"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 240",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-1-corp-registry",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC01",
+   "attribute_name": "Company-registry check: Dereck Developers Pvt. Ltd. (shares declared in the affidavit)",
+   "original_value": "The affidavit declares 990 shares of Rs 100 each in Dereck Developers Pvt. Ltd. (book value Rs 26,45,950). ZaubaCorp lists a private company of that name (CIN U70200GA2012PTC007057, incorporated 26 Sep 2012, ROC Goa, active, paid-up capital Rs 1,00,000, last balance sheet filed for 31 Mar 2022) with two directors, neither of whom bears the MLA's name; the page does not list shareholders. This is a name match only; the page does not confirm or contradict the declared holding.",
+   "sources": [
+    "SRC-ZAUBA-AROLKAR",
+    "SRC-ECI-AFF-AROLKAR"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
    "alternatives": null,
    "note": "Name match only; no inference is drawn.",
    "claim_description": "Result of a public company-data lookup",

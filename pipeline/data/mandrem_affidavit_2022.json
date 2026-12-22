@@ -175,6 +175,20 @@
    "value": "None by the candidate, spouse or dependants. Three work orders (2017-18) are declared for Dereck Developers Pvt. Ltd., a private company in which the candidate holds shares; they were placed by two private infrastructure firms, not a government body",
    "excerpt": "(9B)(f) Contracts entered into by private companies in which candidate or spouse or dependents have share: DERECK DEVELOPERS PVT. LTD.; work orders dated 19/04/2017, 21/03/2018 and 03/03/2018 by Dilip Buildcon Limited and M. Venkata Rao Infra Projects Pvt. Ltd.",
    "page": 16
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (company shares, proprietary concern)",
+   "value": "Shares in Dereck Developers Pvt. Ltd. (book value Rs 26,45,950) and the self proprietary concern (advances for plots Rs 25,78,750; trade receivables Rs 3,68,778), as read from the movable-assets pages",
+   "excerpt": "Pointer, not a quotation: see Movable assets, page 9 (shares in companies; claims and advances of the proprietary concern).",
+   "page": 9
+  },
+  {
+   "key": "other-liab",
+   "label": "Advance received for sale of a plot",
+   "value": "Rs 18,75,000 advance from Avon Shire Developments (self and spouse), as read from the liabilities page",
+   "excerpt": "Pointer, not a quotation: see Liabilities, page 14 (advance received against a plot).",
+   "page": 14
   }
  ],
  "finance_keys": [

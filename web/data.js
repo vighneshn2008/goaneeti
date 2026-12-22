@@ -3632,6 +3632,70 @@ window.GN_DATA = {
    "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; may lag the registry.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-AROLKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Mandrem, 2022 (portal id 1772; uploaded 2022-01-25)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T12:26:15Z",
+   "published": "2022-01-25",
+   "content_hash": "40d4f147834a38c5c7a24ce71276b868490ceb1d69d958529d0bc28669fe4c8f",
+   "archive": "archive/eci_affidavits/arolkar_2022_a1772.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-AROLKAR": {
+   "title": "Jit Arolkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jit_Arolkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T12:30:47Z",
+   "published": null,
+   "content_hash": "882667927e3006fa327645d21f30b9871b1efea335dcaf30ceacd4eb1f3fb66a",
+   "archive": "archive/corp/wiki_arolkar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and article text",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-1": {
+   "title": "eAssembly archive search: questions tabled by Jit Arolkar, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "86c3ba2985606546be6c7dc0efa9734b98dbede61db34b7d95ec77fe07e9a129",
+   "archive": "archive/eassembly/laq_owner_240.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=240, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=240",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-AROLKAR": {
+   "title": "ZaubaCorp: Dereck Developers Private Limited",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/DERECK-DEVELOPERS-PRIVATE-LIMITED-U70200GA2012PTC007057",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T13:56:32Z",
+   "published": null,
+   "content_hash": "7023595ce7dcad85338367dc13a1efd84b5d6f8bb146e05de221e995d7c34d86",
+   "archive": "archive/corp/zauba_mandrem.txt",
+   "method": "Public company page opened in the browser pane (no login, no CAPTCHA); key facts saved, address and e-mail not copied",
+   "locator": "Company information and directors",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; may lag the registry.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -23984,6 +24048,505 @@ window.GN_DATA = {
     }
    ],
    "registry_note": "Company-registry check (ZaubaCorp page in the browser pane; MCA portal not used): only Konkan Coast Recipes Pvt. Ltd. was checked. Matrix Beach Resort LLP, the partnerships and other concerns declared in the affidavit have not been searched in this pass."
+  },
+  "1": {
+   "ac": 1,
+   "candidate": "Jit Vinayak Arolkar",
+   "source": "SRC-ECI-AFF-AROLKAR",
+   "uploaded": "2022-01-25",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "2 pending cases: FIR No. 22/2022, Pernem Police Station (IPC 188 and 269; alleged violation of COVID-19 norms) and FIR No. 177/2020, Pernem Police Station (IPC 420; alleged cheating in a property dispute). Charges have not been framed in either",
+     "claim_id": "CLM-01-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-01-aff-cases-convicted",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession (self; spouse)",
+     "value": "Business and social work (self); salaried and housewife (spouse)",
+     "claim_id": "CLM-01-aff-profession",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax returns (candidate)",
+     "value": "FY 2020-21 Rs 60,64,030; 2019-20 Rs 3,33,490; 2018-19 Rs 5,43,670; 2017-18 Rs 75,75,980; 2016-17 Rs 25,96,900",
+     "claim_id": "CLM-01-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax returns (spouse)",
+     "value": "FY 2019-20 Rs 4,30,370; 2018-19 Rs 6,12,380; 2017-18 Rs 75,75,980; 2016-17 Rs 25,96,900; 2015-16 Rs 86,46,040",
+     "claim_id": "CLM-01-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 1,68,28,172.75 in total (gross total value): bank deposits, shares in Dereck Developers Pvt. Ltd. (book value Rs 26,45,950), insurance policies, a car, gold jewellery (80 g), claims and advances of a proprietary concern (Rs 25,78,750 advances for plots, Rs 3,68,778 trade receivables), Rs 23,00,000 advance for a plot at Dhargal",
+     "claim_id": "CLM-01-aff-movable-self",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 19,27,721 in total (bank deposits, a scooter, gold jewellery)",
+     "claim_id": "CLM-01-aff-movable-spouse",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Rs 6,97,59,500 current market value in total: agricultural and non-agricultural land and houses and flats in Dhargalim, Margao, Taleigao and Siolim; the affidavit notes all assets are held 50% jointly with the spouse under the Portuguese Civil Code",
+     "claim_id": "CLM-01-aff-immovable-self",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Not separately valued: shown as 'see note' because held 50% jointly with the candidate",
+     "claim_id": "CLM-01-aff-immovable-spouse",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 2,88,67,489.41 in total: Axis Bank housing loan Rs 25,26,992 and business loan Rs 19,52,493; HDFC Bank car loan Rs 7,49,752; unsecured Rs 47,062 (Dereck Developers Pvt. Ltd.) and Rs 26,06,000 from two individuals; trade creditors of the proprietary concern Rs 1,91,10,190; advance of Rs 18,75,000 received from Avon Shire Developments",
+     "claim_id": "CLM-01-aff-liab-self",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 18,75,000: advance received from Avon Shire Developments for the sale of a plot",
+     "claim_id": "CLM-01-aff-liab-spouse",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans (candidate)",
+     "value": "Axis Bank housing loan Rs 25,26,992; Axis Bank business loan Rs 19,52,493; HDFC Bank car loan Rs 7,49,752.41",
+     "claim_id": "CLM-01-aff-bank-loan",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse or dependants. Three work orders (2017-18) are declared for Dereck Developers Pvt. Ltd., a private company in which the candidate holds shares; they were placed by two private infrastructure firms, not a government body",
+     "claim_id": "CLM-01-aff-contracts",
+     "page": 16,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (company shares, proprietary concern)",
+     "value": "Shares in Dereck Developers Pvt. Ltd. (book value Rs 26,45,950) and the self proprietary concern (advances for plots Rs 25,78,750; trade receivables Rs 3,68,778), as read from the movable-assets pages",
+     "claim_id": "CLM-01-aff-other-assets",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Advance received for sale of a plot",
+     "value": "Rs 18,75,000 advance from Avon Shire Developments (self and spouse), as read from the liabilities page",
+     "claim_id": "CLM-01-aff-other-liab",
+     "page": 14,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 86587673,
+    "spouse_assets": 1927721,
+    "self_liab": 28867489,
+    "spouse_liab": 1875000,
+    "movable_self": 16828173,
+    "immovable_self": 69759500
+   },
+   "income": {
+    "self": {
+     "2016-17": 2596900,
+     "2017-18": 7575980,
+     "2018-19": 543670,
+     "2019-20": 333490,
+     "2020-21": 6064030
+    },
+    "spouse": {
+     "2015-16": 8646040,
+     "2016-17": 2596900,
+     "2017-18": 7575980,
+     "2018-19": 612380,
+     "2019-20": 430370
+    }
+   },
+   "notes": [
+    "Sworn 25 Jan 2022 (Maharashtrawadi Gomantak Party candidate); values mostly as on 31 Dec 2021 or 31 Mar 2021.",
+    "Two pending cases are FIRs; an FIR is not a finding of guilt and no charges have been framed.",
+    "The affidavit states that all assets are held 50% jointly with the spouse under the Portuguese Civil Code; the immovable total is shown under the candidate and not separately for the spouse.",
+    "The spouse, parents and children are not named because they are not public representatives. Two individual lenders (Rs 26,06,000 together) are not named. Account, policy and vehicle numbers are omitted."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Dereck Developers Pvt Ltd (company)": 47062,
+     "Avon Shire Developments (advance received)": 1875000
+    },
+    "spouse": {
+     "Avon Shire Developments (advance received)": 1875000
+    }
+   },
+   "shares": {
+    "Dereck Developers Pvt Ltd": 2645950
+   },
+   "cases_count": 2,
+   "cases_text": "Two pending cases are declared (item 5, page 3): FIR No. 22/2022 (alleged violation of COVID-19 norms) and FIR No. 177/2020 (alleged cheating in a property dispute), both at Pernem Police Station; no charges framed in either. No conviction is declared.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 14)",
+   "case_types": [
+    "Alleged violation of COVID-19 norms (IPC 188, 269); FIR, no charges framed",
+    "Alleged cheating in a property dispute (IPC 420); FIR, no charges framed"
+   ],
+   "extra_entities": [
+    {
+     "name": "Dereck Developers Pvt Ltd",
+     "kind": "Private company: 990 shares of Rs 100 (book value Rs 26,45,950); Rs 47,062 owed to it; three work orders by private infrastructure firms declared for it",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 26,45,950",
+     "claim_id": "CLM-01-aff-other-assets",
+     "page": 9
+    },
+    {
+     "name": "Avon Shire Developments",
+     "kind": "Advance of Rs 18,75,000 received for sale of a plot (self and spouse)",
+     "who": "Self",
+     "key": "other-liab",
+     "val": "Rs 18,75,000",
+     "claim_id": "CLM-01-aff-other-liab",
+     "page": 14
+    },
+    {
+     "name": "Proprietary concern (name not read)",
+     "kind": "Self's proprietary concern: advances for plots Rs 25,78,750, trade receivables Rs 3,68,778 and trade creditors Rs 1,91,10,190 as on 31 Mar 2021",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 29,47,528",
+     "claim_id": "CLM-01-aff-other-assets",
+     "page": 9
+    }
+   ],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2022-03-10",
+      "party": "MAG",
+      "event": "Won Mandrem on a Maharashtrawadi Gomantak Party ticket in the 2022 election, defeating Dayanand Sopte (BJP) by 715 votes (Wikipedia; ECI result)",
+      "claim_id": "CLM-01-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-WIKI-AROLKAR"
+      ],
+      "note": "Earlier party history is not described in the sources read; news reports in 2025 and 2026 describe speculation about a move to the BJP, but no change of party is reported."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "10th Pass",
+    "detail": "S.S.C., Goa Board, March 1999, Manguirish Vidyalaya English High School",
+    "claim_id": "CLM-01-education",
+    "source": "SRC-ECI-AFF-AROLKAR",
+    "page": 16
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Jit Vinayak Arolkar",
+      "party": "MAG",
+      "votes": 10387,
+      "pct": 35.04,
+      "electors": 32732,
+      "claim_id": "CLM-01-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Dayanand Raghunath Sopte",
+      "party": "BJP",
+      "votes": 9672,
+      "pct": 32.63,
+      "electors": 32732,
+      "claim_id": "CLM-01-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Laxmikant Parsekar",
+      "party": "IND",
+      "votes": 5811,
+      "pct": 19.6,
+      "electors": 32732,
+      "claim_id": "CLM-01-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Deepak Bhalchandra Kalangutkar",
+      "party": "GFP",
+      "votes": 1676,
+      "pct": 5.65,
+      "electors": 32732,
+      "claim_id": "CLM-01-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Sunayana Rajanikant Gawde",
+      "party": "RVLTGONP",
+      "votes": 1219,
+      "pct": 4.11,
+      "electors": 32732,
+      "claim_id": "CLM-01-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Prasad K. Shahapurkar",
+      "party": "AAAP",
+      "votes": 268,
+      "pct": 0.9,
+      "electors": 32732,
+      "claim_id": "CLM-01-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 261,
+      "pct": 0.88,
+      "electors": 32732,
+      "claim_id": "CLM-01-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Satish Sitaram Shetgaonkar",
+      "party": "IND",
+      "votes": 184,
+      "pct": 0.62,
+      "electors": 32732,
+      "claim_id": "CLM-01-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Babli Bhaskar Naik",
+      "party": "SHS",
+      "votes": 119,
+      "pct": 0.4,
+      "electors": 32732,
+      "claim_id": "CLM-01-cand-9"
+     },
+     {
+      "rank": 10,
+      "name": "D'Costa Maria",
+      "party": "SBBGP",
+      "votes": 46,
+      "pct": 0.16,
+      "electors": 32732,
+      "claim_id": "CLM-01-cand-10"
+     }
+    ],
+    "margin": 715,
+    "margin_claim": "CLM-01-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 32732
+   },
+   "own_questions": {
+    "total": 386,
+    "by_year": {
+     "2022": 31,
+     "2023": 34,
+     "2024": 170,
+     "2025": 132,
+     "2026": 19
+    },
+    "topics": {
+     "Other": 147,
+     "Jobs & welfare": 44,
+     "Education & skills": 37,
+     "Tourism, sports & culture": 33,
+     "Water & sanitation": 24,
+     "Mining & environment": 20,
+     "Land & housing": 19,
+     "Roads & transport": 17,
+     "Law, police & courts": 12,
+     "Power & energy": 12,
+     "Agriculture & fisheries": 11,
+     "Health": 10
+    },
+    "recent": [
+     {
+      "date": "2026-02-15",
+      "no": "071",
+      "title": "Unsafe Government Structures"
+     },
+     {
+      "date": "2026-02-12",
+      "no": "018B",
+      "title": "Data On 'C' Forms Collected Across Goa"
+     },
+     {
+      "date": "2026-02-12",
+      "no": "018A",
+      "title": "Registration Of Commercial Vehicles On Leave And License Agreement"
+     },
+     {
+      "date": "2026-02-12",
+      "no": "017B",
+      "title": "Land Conversion Under Section 39A"
+     },
+     {
+      "date": "2026-02-11",
+      "no": "067",
+      "title": "Surveillance Cameras Installed At Government Hospital Tuem"
+     },
+     {
+      "date": "2026-02-11",
+      "no": "017A",
+      "title": "Government Hospital And Research Centre At Tuem"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "081",
+      "title": "Grievance Redressal Mechanism"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "077",
+      "title": "Implementation Of 8th Pay Commission"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "076",
+      "title": "Promotions In Commercial Tax Department"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "018C",
+      "title": "Data On Pendency Of Judicial Cases"
+     },
+     {
+      "date": "2026-02-10",
+      "no": "004C",
+      "title": "Campus Placement For Newly Passed Out Students"
+     },
+     {
+      "date": "2026-02-09",
+      "no": "164",
+      "title": "Staff To Be Deployed For Census 2027"
+     },
+     {
+      "date": "2026-02-09",
+      "no": "080",
+      "title": "Competent Authority"
+     },
+     {
+      "date": "2026-02-09",
+      "no": "079",
+      "title": "Data On Apprentice Enrolled In Government Department And Private Firms"
+     },
+     {
+      "date": "2026-02-09",
+      "no": "078",
+      "title": "Data On Education Loan Availed By Students"
+     }
+    ],
+    "claim_id": "CLM-01-laq-tabled",
+    "source": "SRC-EAS-LAQ-1"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Partially researched",
+     "One private company declared in the affidavit (Dereck Developers Pvt. Ltd.) was checked on ZaubaCorp; the proprietary concern and other holdings declared were not searched in this pass."
+    ]
+   ],
+   "registry": [
+    {
+     "entity": "Dereck Developers Pvt. Ltd. (990 shares declared)",
+     "result": "Found on ZaubaCorp: active private company, ROC Goa, incorporated 2012; two directors listed, neither bearing the MLA's name; shareholders not listed (name match only)",
+     "claim_id": "CLM-1-corp-registry",
+     "source": "SRC-ZAUBA-AROLKAR"
+    }
+   ],
+   "registry_note": "Company-registry check (ZaubaCorp page in the browser pane; MCA portal not used): only Dereck Developers Pvt. Ltd. was checked. The proprietary concern and other holdings declared in the affidavit have not been searched in this pass."
   }
  },
  "dept_questions": {
