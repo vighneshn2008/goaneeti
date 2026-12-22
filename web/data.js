@@ -2676,6 +2676,86 @@ window.GN_DATA = {
    "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a search by name is not proof that a company does or does not exist, and the official MCA portal was not used.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-SVH-2": {
+   "title": "ZaubaCorp public company search: SHETYE VISION",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/companysearchresults/SHETYE-VISION",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T03:23:44Z",
+   "published": null,
+   "content_hash": "a2d8baff1cd165102798bf64a837deb45bec3a5395ab1234698ec0d895e75313",
+   "archive": "archive/corp/z_SHETYE-VISION.html",
+   "method": "HTTP fetch of the public search-results page (no login)",
+   "locator": "Search results",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a search by name is not proof that a company does or does not exist, and the official MCA portal was not used.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-SVH-3": {
+   "title": "ZaubaCorp public company search: SHETYE HOSPITAL",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/companysearchresults/SHETYE-HOSPITAL",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T03:23:44Z",
+   "published": null,
+   "content_hash": "276ce7efd7af8ca62cdcedcb9fc23d1d908ad05cb213aac066264fc4532ebbae",
+   "archive": "archive/corp/z_SHETYE-HOSPITAL.html",
+   "method": "HTTP fetch of the public search-results page (no login)",
+   "locator": "Search results",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a search by name is not proof that a company does or does not exist, and the official MCA portal was not used.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-SVH-4": {
+   "title": "ZaubaCorp public company search: VISION HOSPITAL GOA",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/companysearchresults/VISION-HOSPITAL-GOA",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T03:23:44Z",
+   "published": null,
+   "content_hash": "a5006add83cf8e3c5d03f9e416fb6e9c169999d23d111858d3b05f64ca8c697f",
+   "archive": "archive/corp/z_VISION-HOSPITAL-GOA.html",
+   "method": "HTTP fetch of the public search-results page (no login)",
+   "locator": "Search results",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a search by name is not proof that a company does or does not exist, and the official MCA portal was not used.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ZAUBA-VIVID-2": {
+   "title": "ZaubaCorp public company search: VIVID REALTY GROUP",
+   "publisher": "ZaubaCorp (company-data aggregator of MCA records)",
+   "url": "https://www.zaubacorp.com/companysearchresults/VIVID-REALTY-GROUP",
+   "tier": 3,
+   "category": "Aggregator",
+   "retrieved": "2026-12-22T03:23:45Z",
+   "published": null,
+   "content_hash": "b787964acaf8027c66dac46439d4edb6aee27ef54a3091c5b789f09158062b31",
+   "archive": "archive/corp/z_VIVID-REALTY-GROUP.html",
+   "method": "HTTP fetch of the public search-results page (no login)",
+   "locator": "Search results",
+   "reliability": "Third-party aggregator of Ministry of Corporate Affairs data; a search by name is not proof that a company does or does not exist, and the official MCA portal was not used.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-SHET": {
+   "title": "Premendra Shet (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Premendra_Shet",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T03:22:48Z",
+   "published": null,
+   "content_hash": "79b876a67885b504c4d29be6f5dc1a73e893361b3647ba2c13e77afa4988ce24",
+   "archive": "archive/corp/wiki_shet.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Infobox 'Relatives' and article text",
+   "reliability": "Community-edited reference work; the relationship is stated but not independently confirmed here.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -3356,7 +3436,7 @@ window.GN_DATA = {
     "registry": [
      {
       "entity": "Shetye Vision Hospital Pvt. Ltd.",
-      "result": "No record found (0 results)",
+      "result": "No matching record in 4 name searches",
       "claim_id": "CLM-03-corp-registry-svh",
       "source": "SRC-ZAUBA-SEARCH-SVH"
      },
@@ -3366,7 +3446,8 @@ window.GN_DATA = {
       "claim_id": "CLM-03-corp-registry-vivid",
       "source": "SRC-ZAUBA-SEARCH-VIVID"
      }
-    ]
+    ],
+    "relatives": []
    }
   },
   {
@@ -4028,6 +4109,18 @@ window.GN_DATA = {
       ],
       "note": "A state-owned corporation. Listed in the official directory; appointment date not stated.",
       "sector": "Public-sector appointment"
+     }
+    ],
+    "relatives": [
+     {
+      "name": "Anant Shet",
+      "relation": "Brother",
+      "role": "Former Speaker, Goa Legislative Assembly (public office)",
+      "claim_id": "CLM-16-rel-anant-shet",
+      "sources": [
+       "SRC-WIKI-SHET"
+      ],
+      "note": "Stated by Wikipedia only. No business link between them is documented in the sources checked."
      }
     ]
    }
@@ -4746,7 +4839,8 @@ window.GN_DATA = {
     "contracts": {
      "claim_id": "CLM-17-corp-contracts",
      "page": 10
-    }
+    },
+    "relatives": []
    }
   }
  ],
