@@ -1,0 +1,215 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 3053; uploaded 2022-01-28). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 7,
+ "ac": "Saligao",
+ "candidate": "Kedar Jayprakash Naik",
+ "party": "Indian National Congress",
+ "uploaded": "2022-01-28",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Saligao, 2022 (portal id 3053; uploaded 2022-01-28)",
+  "archive": "archive/eci_affidavits/knaik_2022_a3053.pdf",
+  "sha256": "8fcc39ba83868e12a83eb15a0762b293fc19623b16f418f304936464277bf539",
+  "pages": 25,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 1,
+ "cases_text": "One pending case is declared: FIR no. 03/2017 of the Crime Branch police station, concerning the allotment of plots of a communidade, under IPC sections 468, 471, 403, 409 and 120-B and sections 7 and 13(1)(a)(b)(c) and (2) of the Prevention of Corruption Act. The affidavit states charges have not been framed and the chargesheet has not been filed; no conviction. An FIR is an allegation, not a finding.",
+ "case_types": [
+  "Allotment of plots of a communidade: forgery, criminal breach of trust, conspiracy and Prevention of Corruption Act sections (FIR 2017; chargesheet not filed; charges not framed)"
+ ],
+ "income": {
+  "self": {
+   "2016-17": 543520,
+   "2017-18": 904610,
+   "2018-19": 1097690,
+   "2019-20": 933300,
+   "2020-21": 1127600
+  },
+  "spouse": {
+   "2016-17": 483520,
+   "2017-18": 844610,
+   "2018-19": 1035340,
+   "2019-20": 923300,
+   "2020-21": 1179410
+  }
+ },
+ "totals": {
+  "self_assets": 27183326,
+  "spouse_assets": 1702970,
+  "self_liab": 11270014,
+  "spouse_liab": 8466237,
+  "movable_self": 16309174,
+  "immovable_self": 10874152
+ },
+ "loan_lenders": {
+  "self": {},
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [
+  {
+   "name": "Unique Fisheries",
+   "kind": "Proprietary business of the candidate (investment in fixed assets)",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Rs 62,67,483.57"
+  }
+ ],
+ "notes": [
+  "Sworn in January 2022 (INC candidate); the filing has a partial text layer and was read from the page images.",
+  "Two filings by this candidate appear on the portal (ids 3046 and 3053); the later, 3053, was used.",
+  "The home address, telephone, e-mail, PAN, vehicle registrations, bank account and policy numbers and the names of the minor dependant and private lenders and borrowers are omitted.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "1 pending: FIR no. 03/2017, Crime Branch police station, Goa; allotment of plots of a communidade; IPC sections 468, 471, 403, 409 and 120-B read with sections 7 and 13(1)(a)(b)(c) and (2) of the Prevention of Corruption Act 1988; charges not framed; chargesheet not filed; no conviction",
+   "excerpt": "(5)(ii) F.I.R. No. 03/2017, Crime Branch P.S.; brief description: allotment of plots of Communidade; charges framed: NO; Part B item 5: 01 [F.I.R. lodged, chargesheet not filed, no conviction]",
+   "page": 4
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared (Nil)",
+   "excerpt": "(6) I declare that I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": 5
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: business; spouse: physiotherapist. Sources of income: business (candidate) and profession (spouse)",
+   "excerpt": "(9) Self: Business; Spouse: Physiotherapist; (9A) Self: Business; Spouse: Physiotherapist",
+   "page": 20
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 11,27,600; 2019-20 Rs 9,33,300; 2018-19 Rs 10,97,690; 2017-18 Rs 9,04,610; 2016-17 Rs 5,43,520",
+   "excerpt": "(4) Self: 2020-2021 Rs. 11,27,600/-; 2019-2020 Rs. 9,33,300/-; 2018-2019 Rs.10,97,690/-; 2017-2018 Rs. 9,04,610/-; 2016-2017 Rs.5,43,520/-",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "FY 2020-21 Rs 11,79,410; 2019-20 Rs 9,23,300; 2018-19 Rs 10,35,340; 2017-18 Rs 8,44,610; 2016-17 Rs 4,83,520",
+   "excerpt": "(4) Spouse: 2020-2021 Rs. 11,79,410/-; 2019-2020 Rs. 9,23,300/-; 2018-2019 Rs.10,35,340/-; 2017-2018 Rs. 8,44,610/-; 2016-2017 Rs.4,83,520/-",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 1,63,09,173.90: bank deposits about Rs 37.1 lakh (savings, current and two fixed deposits); shares of a co-operative bank Rs 50,000; insurance surrender values Rs 1,80,024 and Rs 61,641; loans and advances given to five individuals (not named here) Rs 30,68,361; a car bought in 2021 (Rs 23,88,685); gold 72 g (Rs 3,50,000); investment in fixed assets of the proprietary business \"Unique Fisheries\" Rs 62,67,483.57",
+   "excerpt": "(7)A Gross Total value: Self Rs.1,63,09,173.90",
+   "page": 22
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 17,02,969.56: bank deposits, shares of a co-operative bank Rs 50,000, a car bought in 2018 (Rs 8,35,000) and gold 135 g (Rs 6,50,000)",
+   "excerpt": "(7)A Gross Total value: Spouse Rs.17,02,969.56",
+   "page": 22
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Purchase price Rs 37,04,102 and development cost Rs 71,70,050 (total Rs 1,08,74,152); current market value Rs 2,44,50,000, all self-acquired: two commercial shops (Bardez and Tiswadi talukas), a residential house at Porvorim and a flat at Betim",
+   "excerpt": "(7)B Immovable Assets Self Rs.1,08,74,152/-; III(a) self-acquired Rs.2,44,50,000/-; inherited Rs. NIL",
+   "page": 23
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Nil",
+   "excerpt": "(7)B Immovable Assets Spouse: NIL",
+   "page": 22
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 1,12,70,013.96 in total: seven loans from a co-operative bank (housing loan Rs 0, business loans, personal loan, business overdraft and a car loan) plus two loans from private individuals (not named here) totalling Rs 15,00,000",
+   "excerpt": "(9) Liabilities Self Rs.1,12,70,013.96/-",
+   "page": 23
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Rs 84,66,237.22 in total: loans from a co-operative bank and Canara Bank (personal, business, loan against property and car loan) and a private loan of Rs 20,00,000 (lender not named here)",
+   "excerpt": "(9) Liabilities Spouse Rs.84,66,237.22/-",
+   "page": 23
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "Candidate: Saraswat Co-operative Bank Ltd. (housing Rs 0; business Rs 17,03,276, Rs 24,23,405 and Rs 22,53,410; business overdraft Rs 15,65,732; personal Rs 3,14,955; car loan Rs 15,09,236). Spouse: Saraswat Co-operative Bank Ltd. (personal Rs 3,14,081, business Rs 6,81,087, loan against property Rs 51,08,316) and Canara Bank (car loan Rs 3,62,753)",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s): items 1 to 7 (Self); items 1 to 4 (Spouse)",
+   "page": 17
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from individuals (candidate)",
+   "value": "Two private individuals (not named here): Rs 15,00,000 and Rs 20,00,000 are listed in the row for loans from individuals; the Rs 15,00,000 line is the candidate's and the Rs 20,00,000 line is the spouse's",
+   "excerpt": "(8) Loan or dues to any individuals/entity: Rs. 15,00,000/- (Self); Rs. 20,00,000/- (Spouse)",
+   "page": 18
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from individuals (spouse)",
+   "value": "Rs 20,00,000 from one private individual (not named here)",
+   "excerpt": "(8) Spouse: Rs. 20,00,000/-",
+   "page": 18
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "None; no government dues and none in dispute; no government accommodation was occupied in the last ten years",
+   "excerpt": "(8) Any other liability: NIL; Government Dues: NIL",
+   "page": 19
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "Investment in the fixed assets of the proprietary business \"Unique Fisheries\": Rs 62,67,483.57",
+   "excerpt": "(7)A(viii) Any other assets: Investment in Fixed Assets of Proprietary Business - \"UNIQUE FISHERIES\" Rs. 62,67,483.57",
+   "page": 11
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Personal loans and advances given to five private individuals (not named here): total Rs 30,68,361",
+   "excerpt": "(7)A(v) Personal loans/advance given to any person or entity: Total Rs. 30,68,361/-",
+   "page": 10
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": 20
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (pages 17 and 18)",
+ "education": {
+  "category": "Graduate",
+  "detail": "Bachelor of Commerce, Madurai Kamaraj University, Madurai, November 2006",
+  "page": 24
+ }
+}

@@ -4144,6 +4144,102 @@ window.GN_DATA = {
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-DCOSTA": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Quepem, 2022 (portal id 2037; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T16:33:27Z",
+   "published": "2022-01-27",
+   "content_hash": "043a336b32d211f9813c2803368261a3e5f3f0040f04805c8a59c21b8e96de2d",
+   "archive": "archive/eci_affidavits/dcosta_2022_a2037.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-DCOSTA": {
+   "title": "Altone D'Costa (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Altone_D%27Costa",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T16:32:30Z",
+   "published": null,
+   "content_hash": "112ce983513e24542b784376ca04bf85d553ab1ab2973fe14be3a4a3de8e0f5e",
+   "archive": "archive/corp/wiki_dcosta.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-36": {
+   "title": "eAssembly archive search: questions tabled by Altone D'Costa, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "8d4c9661d6f48518da683268b3aef6f8a86d295e6e6d60f9a8f87a267391b741",
+   "archive": "archive/eassembly/laq_owner_259.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=259, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=259",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-KNAIK": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Saligao, 2022 (portal id 3053; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T16:40:23Z",
+   "published": "2022-01-28",
+   "content_hash": "8fcc39ba83868e12a83eb15a0762b293fc19623b16f418f304936464277bf539",
+   "archive": "archive/eci_affidavits/knaik_2022_a3053.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-KNAIK": {
+   "title": "Kedar Naik (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kedar_Naik",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T16:39:37Z",
+   "published": null,
+   "content_hash": "cec2abdcd3f6e90585c9366b8dad0f56de0fb385f8049b7aaee14dc3e7fe9542",
+   "archive": "archive/corp/wiki_knaik.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-7": {
+   "title": "eAssembly archive search: questions tabled by Kedar Naik, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "c74c8bf500315f64bfb7619d72274e0bcef2d6b04378f635028a804d29427bc7",
+   "archive": "archive/eassembly/laq_owner_244.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=244, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=244",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -30821,6 +30917,984 @@ window.GN_DATA = {
    ],
    "registry_note": "Company-registry check: the affidavit names no private company or firm in which he or his spouse holds an interest; his declared income is from business and his loans are from co-operative credit societies and the legislature secretariat. No director search was run on his name in this pass.",
    "questions_note": "No question is recorded under him as a member in this pass: he was a Cabinet Minister from March 2022 to June 2025, and ministers answer rather than table questions; questions put to him after June 2025 were not attributed to an eAssembly owner id."
+  },
+  "36": {
+   "ac": 36,
+   "candidate": "Altone D'Costa",
+   "source": "SRC-ECI-AFF-DCOSTA",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-36-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-36-aff-cases-convicted",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: businessman; spouse: businesswoman. Sources of income: business and interest (both)",
+     "claim_id": "CLM-36-aff-profession",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 37,12,530; 2019-20 Rs 4,35,530; 2018-19 Rs 32,05,773; 2017-18 Rs 39,19,616; 2016-17 Rs 36,55,302",
+     "claim_id": "CLM-36-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "The same figures are printed for the spouse (FY 2020-21 Rs 37,12,530; 2019-20 Rs 4,35,530; 2018-19 Rs 32,05,774; 2017-18 Rs 39,19,616; 2016-17 Rs 36,55,300), consistent with joint income",
+     "claim_id": "CLM-36-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 6,31,56,967: cash Rs 25,000; deposits Rs 68,94,497; shares and mutual funds (Rs 2,005 and Rs 11,000); insurance and similar policies Rs 4,15,60,855; loans and advances given to private concerns (see other assets); vehicles Rs 12,91,962; gold 236 g (Rs 11,15,100); other assets including a licensed pistol and a 50% share in a partnership firm",
+     "claim_id": "CLM-36-aff-movable-self",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 3,16,69,318: cash Rs 30,000; deposits Rs 8,11,953; insurance and similar policies Rs 2,80,08,030; vehicles Rs 18,31,810; gold 209 g (Rs 9,87,525). Dependants: Rs 17,52,552 and Rs 55,74,737 (not named here)",
+     "claim_id": "CLM-36-aff-movable-spouse",
+     "page": 15,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Current market value Rs 5,32,87,378 (self-acquired Rs 5,14,96,250, inherited Rs 17,91,129): agricultural land, non-agricultural land, a commercial hotel building and residential buildings, mostly under 50:50 co-ownership with the spouse; purchase price Rs 55,64,000 and development cost Rs 78,50,000",
+     "claim_id": "CLM-36-aff-immovable-self",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "The same Rs 5,32,87,378 is printed for the spouse (the properties are co-owned 50:50; not additive)",
+     "claim_id": "CLM-36-aff-immovable-spouse",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 30,66,500 in total: loans or dues to six individuals and a firm; no bank loan and no government dues",
+     "claim_id": "CLM-36-aff-liab-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-36-aff-liab-spouse",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "None: loans or dues to banks and financial institutions are Nil",
+     "claim_id": "CLM-36-aff-bank-loan",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals and a firm (candidate)",
+     "value": "Rs 30,66,500 as on 31 March 2021: M/s Grace Constructions (a partnership firm in which he holds a share) Rs 6,95,533 and five private individuals (not named here) Rs 23,70,967",
+     "claim_id": "CLM-36-aff-loans-self",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-36-aff-loans-spouse",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None; no government dues and none in dispute; no government accommodation was occupied in the last ten years",
+     "claim_id": "CLM-36-aff-other-liab",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Loans and advances to M/s Grace Hospitalities (La Grace Resort Rs 61,57,018 and an advance Rs 6,25,030; Grace Majestic Rs 8,53,000) and a 50% share in the partnership firm M/s Grace Constructions; a licensed pistol (purchase value Rs 22,500)",
+     "claim_id": "CLM-36-aff-other-assets",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Loans and advances given: Rs 8,53,000, Rs 61,57,018 and an advance of Rs 6,25,030 to the hospitality concerns, and a personal loan of Rs 29,000 to an individual (not named here), as on 31 March 2021",
+     "claim_id": "CLM-36-aff-debtors",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-36-aff-contracts",
+     "page": 13,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 116444345,
+    "spouse_assets": 84956696,
+    "self_liab": 3066500,
+    "spouse_liab": 0,
+    "movable_self": 63156967,
+    "immovable_self": 53287378
+   },
+   "income": {
+    "self": {
+     "2016-17": 3655302,
+     "2017-18": 3919616,
+     "2018-19": 3205773,
+     "2019-20": 435530,
+     "2020-21": 3712530
+    },
+    "spouse": {
+     "2016-17": 3655300,
+     "2017-18": 3919616,
+     "2018-19": 3205774,
+     "2019-20": 435530,
+     "2020-21": 3712530
+    }
+   },
+   "notes": [
+    "Sworn on 27 Jan 2022 at Margao (INC candidate); the filing is a scan, read from the page images. Two filings by this candidate appear on the portal (ids 2027 and 2037); the later, 2037, was used.",
+    "Properties are co-owned 50:50 with the spouse, so the spouse column repeats the candidate market value; the figures are not additive.",
+    "The home address, telephone, e-mail, PAN, vehicle registrations and the names of the spouse, minor dependants and private lenders are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {
+     "M/s Grace Constructions (firm)": 695533
+    },
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared: items 5 and 6 read \"Nil\".",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (pages 11 and 12)",
+   "case_types": [],
+   "extra_entities": [
+    {
+     "name": "Grace Hospitalities (La Grace Resort, Grace Majestic)",
+     "kind": "Hospitality concern: loans and advances given by the candidate",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 61,57,018 loan, Rs 6,25,030 advance and Rs 8,53,000 (Grace Majestic)",
+     "claim_id": "CLM-36-aff-other-assets",
+     "page": 7
+    },
+    {
+     "name": "Grace Constructions",
+     "kind": "Partnership firm: the candidate holds a 50% share; dues of Rs 6,95,533 are owed to it",
+     "who": "Self",
+     "key": "loans-self",
+     "val": "Rs 6,95,533",
+     "claim_id": "CLM-36-aff-loans-self",
+     "page": 11
+    }
+   ],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2022-03-10",
+      "party": "INC",
+      "event": "Won Quepem on an Indian National Congress ticket in the 2022 election, defeating the four-term BJP MLA and former Deputy Chief Minister Chandrakant Kavlekar by 3,601 votes (Wikipedia)",
+      "claim_id": "CLM-36-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-DCOSTA",
+       "SRC-WIKI-DCOSTA"
+      ],
+      "note": null
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "10th Pass",
+    "detail": "Std X, Perpetual Succour Convent High School, Navelim, 1992; fitter course, Agnel Industrial Training Institute, Verna, 1994; electric and welding course, Agnel Trade School, Verna, 1995",
+    "claim_id": "CLM-36-education",
+    "source": "SRC-ECI-AFF-DCOSTA",
+    "page": 16
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Altone D'Costa",
+      "party": "INC",
+      "votes": 14994,
+      "pct": 52.51,
+      "electors": 33080,
+      "claim_id": "CLM-36-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Chandrakant Kavlekar",
+      "party": "BJP",
+      "votes": 11393,
+      "pct": 39.9,
+      "electors": 33080,
+      "claim_id": "CLM-36-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Vishal Gauns Dessai",
+      "party": "RVLTGONP",
+      "votes": 1144,
+      "pct": 4.01,
+      "electors": 33080,
+      "claim_id": "CLM-36-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Raul Pereira",
+      "party": "AAAP",
+      "votes": 315,
+      "pct": 1.1,
+      "electors": 33080,
+      "claim_id": "CLM-36-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 246,
+      "pct": 0.86,
+      "electors": 33080,
+      "claim_id": "CLM-36-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Aloysious D'Silva",
+      "party": "NCP",
+      "votes": 237,
+      "pct": 0.83,
+      "electors": 33080,
+      "claim_id": "CLM-36-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Kanta Gaude",
+      "party": "AITC",
+      "votes": 161,
+      "pct": 0.56,
+      "electors": 33080,
+      "claim_id": "CLM-36-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Alexy Fernandes",
+      "party": "SHS",
+      "votes": 66,
+      "pct": 0.23,
+      "electors": 33080,
+      "claim_id": "CLM-36-cand-8"
+     }
+    ],
+    "margin": 3601,
+    "margin_claim": "CLM-36-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 33080
+   },
+   "own_questions": {
+    "total": 1000,
+    "by_year": {
+     "2022": 85,
+     "2023": 246,
+     "2024": 361,
+     "2025": 308
+    },
+    "topics": {
+     "Other": 482,
+     "Jobs & welfare": 102,
+     "Education & skills": 83,
+     "Tourism, sports & culture": 61,
+     "Mining & environment": 49,
+     "Agriculture & fisheries": 43,
+     "Roads & transport": 41,
+     "Land & housing": 38,
+     "Water & sanitation": 35,
+     "Health": 26,
+     "Law, police & courts": 22,
+     "Power & energy": 18
+    },
+    "recent": [
+     {
+      "date": "2025-07-14",
+      "no": "030",
+      "title": "Organic Farming"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "030",
+      "title": "Major Cases Reported"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "029",
+      "title": "Quepem Municipal Council"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "028",
+      "title": "Vacant Posts In Forests"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "027",
+      "title": "Agriculture Fields Damaged By Wild Animals"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "026",
+      "title": "Vacant Posts In Town And Country Planning."
+     },
+     {
+      "date": "2025-07-14",
+      "no": "025",
+      "title": "Griha Aadhar And Ladli Laxmi"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "024",
+      "title": "Bondla Zoo"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "023",
+      "title": "Illegalities To The Felling Of Trees"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "022",
+      "title": "Trees Posing Danger To Life"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "021",
+      "title": "Beaches Under The Jurisdiction Of Quepem Constituency"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "020",
+      "title": "Vacant Posts In Tourism"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "019",
+      "title": "Vacant Post"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "018",
+      "title": "Vacant Posts"
+     },
+     {
+      "date": "2025-07-14",
+      "no": "017",
+      "title": "Diarrhea Cases"
+     }
+    ],
+    "claim_id": "CLM-36-laq-tabled",
+    "source": "SRC-EAS-LAQ-36"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "The affidavit names hospitality and construction concerns; whether any is a registered company was not checked in this pass."
+    ],
+    [
+     "Party history before 2022",
+     "Researched",
+     "Wikipedia gives only the Congress ticket in 2022; no earlier party membership was found in the sources checked. That is not proof there was none."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative holding public office is listed: the affidavit names the spouse and minor dependants, who are not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names M/s Grace Hospitalities (La Grace Resort, Grace Majestic) and M/s Grace Constructions (a partnership firm in which he holds a share) as concerns to which he lent or from which he owes money. Whether any is a registered company was not checked in this pass. Being named in an affidavit is not evidence of wrongdoing."
+  },
+  "7": {
+   "ac": 7,
+   "candidate": "Kedar Jayprakash Naik",
+   "source": "SRC-ECI-AFF-KNAIK",
+   "uploaded": "2022-01-28",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "1 pending: FIR no. 03/2017, Crime Branch police station, Goa; allotment of plots of a communidade; IPC sections 468, 471, 403, 409 and 120-B read with sections 7 and 13(1)(a)(b)(c) and (2) of the Prevention of Corruption Act 1988; charges not framed; chargesheet not filed; no conviction",
+     "claim_id": "CLM-07-aff-cases-pending",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-07-aff-cases-convicted",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: business; spouse: physiotherapist. Sources of income: business (candidate) and profession (spouse)",
+     "claim_id": "CLM-07-aff-profession",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 11,27,600; 2019-20 Rs 9,33,300; 2018-19 Rs 10,97,690; 2017-18 Rs 9,04,610; 2016-17 Rs 5,43,520",
+     "claim_id": "CLM-07-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21 Rs 11,79,410; 2019-20 Rs 9,23,300; 2018-19 Rs 10,35,340; 2017-18 Rs 8,44,610; 2016-17 Rs 4,83,520",
+     "claim_id": "CLM-07-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 1,63,09,173.90: bank deposits about Rs 37.1 lakh (savings, current and two fixed deposits); shares of a co-operative bank Rs 50,000; insurance surrender values Rs 1,80,024 and Rs 61,641; loans and advances given to five individuals (not named here) Rs 30,68,361; a car bought in 2021 (Rs 23,88,685); gold 72 g (Rs 3,50,000); investment in fixed assets of the proprietary business \"Unique Fisheries\" Rs 62,67,483.57",
+     "claim_id": "CLM-07-aff-movable-self",
+     "page": 22,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 17,02,969.56: bank deposits, shares of a co-operative bank Rs 50,000, a car bought in 2018 (Rs 8,35,000) and gold 135 g (Rs 6,50,000)",
+     "claim_id": "CLM-07-aff-movable-spouse",
+     "page": 22,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Purchase price Rs 37,04,102 and development cost Rs 71,70,050 (total Rs 1,08,74,152); current market value Rs 2,44,50,000, all self-acquired: two commercial shops (Bardez and Tiswadi talukas), a residential house at Porvorim and a flat at Betim",
+     "claim_id": "CLM-07-aff-immovable-self",
+     "page": 23,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-07-aff-immovable-spouse",
+     "page": 22,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 1,12,70,013.96 in total: seven loans from a co-operative bank (housing loan Rs 0, business loans, personal loan, business overdraft and a car loan) plus two loans from private individuals (not named here) totalling Rs 15,00,000",
+     "claim_id": "CLM-07-aff-liab-self",
+     "page": 23,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 84,66,237.22 in total: loans from a co-operative bank and Canara Bank (personal, business, loan against property and car loan) and a private loan of Rs 20,00,000 (lender not named here)",
+     "claim_id": "CLM-07-aff-liab-spouse",
+     "page": 23,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "Candidate: Saraswat Co-operative Bank Ltd. (housing Rs 0; business Rs 17,03,276, Rs 24,23,405 and Rs 22,53,410; business overdraft Rs 15,65,732; personal Rs 3,14,955; car loan Rs 15,09,236). Spouse: Saraswat Co-operative Bank Ltd. (personal Rs 3,14,081, business Rs 6,81,087, loan against property Rs 51,08,316) and Canara Bank (car loan Rs 3,62,753)",
+     "claim_id": "CLM-07-aff-bank-loan",
+     "page": 17,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals (candidate)",
+     "value": "Two private individuals (not named here): Rs 15,00,000 and Rs 20,00,000 are listed in the row for loans from individuals; the Rs 15,00,000 line is the candidate's and the Rs 20,00,000 line is the spouse's",
+     "claim_id": "CLM-07-aff-loans-self",
+     "page": 18,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals (spouse)",
+     "value": "Rs 20,00,000 from one private individual (not named here)",
+     "claim_id": "CLM-07-aff-loans-spouse",
+     "page": 18,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None; no government dues and none in dispute; no government accommodation was occupied in the last ten years",
+     "claim_id": "CLM-07-aff-other-liab",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Investment in the fixed assets of the proprietary business \"Unique Fisheries\": Rs 62,67,483.57",
+     "claim_id": "CLM-07-aff-other-assets",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Personal loans and advances given to five private individuals (not named here): total Rs 30,68,361",
+     "claim_id": "CLM-07-aff-debtors",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-07-aff-contracts",
+     "page": 20,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 27183326,
+    "spouse_assets": 1702970,
+    "self_liab": 11270014,
+    "spouse_liab": 8466237,
+    "movable_self": 16309174,
+    "immovable_self": 10874152
+   },
+   "income": {
+    "self": {
+     "2016-17": 543520,
+     "2017-18": 904610,
+     "2018-19": 1097690,
+     "2019-20": 933300,
+     "2020-21": 1127600
+    },
+    "spouse": {
+     "2016-17": 483520,
+     "2017-18": 844610,
+     "2018-19": 1035340,
+     "2019-20": 923300,
+     "2020-21": 1179410
+    }
+   },
+   "notes": [
+    "Sworn in January 2022 (INC candidate); the filing has a partial text layer and was read from the page images.",
+    "Two filings by this candidate appear on the portal (ids 3046 and 3053); the later, 3053, was used.",
+    "The home address, telephone, e-mail, PAN, vehicle registrations, bank account and policy numbers and the names of the minor dependant and private lenders and borrowers are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 1,
+   "cases_text": "One pending case is declared: FIR no. 03/2017 of the Crime Branch police station, concerning the allotment of plots of a communidade, under IPC sections 468, 471, 403, 409 and 120-B and sections 7 and 13(1)(a)(b)(c) and (2) of the Prevention of Corruption Act. The affidavit states charges have not been framed and the chargesheet has not been filed; no conviction. An FIR is an allegation, not a finding.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (pages 17 and 18)",
+   "case_types": [
+    "Allotment of plots of a communidade: forgery, criminal breach of trust, conspiracy and Prevention of Corruption Act sections (FIR 2017; chargesheet not filed; charges not framed)"
+   ],
+   "extra_entities": [
+    {
+     "name": "Unique Fisheries",
+     "kind": "Proprietary business of the candidate (investment in fixed assets)",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Rs 62,67,483.57",
+     "claim_id": "CLM-07-aff-other-assets",
+     "page": 11
+    }
+   ],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2021-11-09",
+      "party": "INC",
+      "event": "Sarpanch of the Reis Magos panchayat before winning the Saligao seat in 2022 (Wikipedia, citing a November 2021 report)",
+      "claim_id": "CLM-07-party-sarp",
+      "sources": [
+       "SRC-WIKI-KNAIK"
+      ],
+      "note": "Wikipedia only; the date is that of the cited report, not of his term."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "INC",
+      "event": "Won Saligao on an Indian National Congress ticket in the 2022 election, defeating the former BJP MLA Jayesh Salgaonkar by 1,899 votes (Wikipedia)",
+      "claim_id": "CLM-07-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-KNAIK",
+       "SRC-WIKI-KNAIK"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-09-14",
+      "party": "BJP",
+      "event": "Moved from the Indian National Congress to the BJP in September 2022 (Wikipedia infobox: Congress till 2022, BJP 2022 to present); the exact joining date was not checked against a primary record",
+      "claim_id": "CLM-07-party-bjp22",
+      "sources": [
+       "SRC-WIKI-KNAIK"
+      ],
+      "note": "Wikipedia only; the date is a placeholder for sorting, as the 2022 Congress legislators' move is reported for 14 September 2022 in other profiles."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate",
+    "detail": "Bachelor of Commerce, Madurai Kamaraj University, Madurai, November 2006",
+    "claim_id": "CLM-07-education",
+    "source": "SRC-ECI-AFF-KNAIK",
+    "page": 24
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Kedar Jayprakash Naik",
+      "party": "INC",
+      "votes": 10045,
+      "pct": 44.97,
+      "electors": 27576,
+      "claim_id": "CLM-07-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Jayesh Salgaonkar",
+      "party": "BJP",
+      "votes": 8146,
+      "pct": 36.47,
+      "electors": 27576,
+      "claim_id": "CLM-07-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Rohan Kalangutkar",
+      "party": "RVLTGONP",
+      "votes": 1928,
+      "pct": 8.63,
+      "electors": 27576,
+      "claim_id": "CLM-07-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Mario Venancio Cordeiro",
+      "party": "AAAP",
+      "votes": 847,
+      "pct": 3.79,
+      "electors": 27576,
+      "claim_id": "CLM-07-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Rupesh Damodar Naik",
+      "party": "IND",
+      "votes": 805,
+      "pct": 3.6,
+      "electors": 27576,
+      "claim_id": "CLM-07-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Bholanath Ghadi Sakhalkar",
+      "party": "AITC",
+      "votes": 352,
+      "pct": 1.58,
+      "electors": 27576,
+      "claim_id": "CLM-07-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 212,
+      "pct": 0.95,
+      "electors": 27576,
+      "claim_id": "CLM-07-cand-7"
+     }
+    ],
+    "margin": 1899,
+    "margin_claim": "CLM-07-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 27576
+   },
+   "own_questions": {
+    "total": 365,
+    "by_year": {
+     "2022": 40,
+     "2023": 55,
+     "2024": 105,
+     "2025": 119,
+     "2026": 46
+    },
+    "topics": {
+     "Other": 146,
+     "Jobs & welfare": 54,
+     "Water & sanitation": 26,
+     "Tourism, sports & culture": 24,
+     "Roads & transport": 21,
+     "Education & skills": 19,
+     "Land & housing": 18,
+     "Health": 14,
+     "Power & energy": 14,
+     "Mining & environment": 11,
+     "Law, police & courts": 11,
+     "Agriculture & fisheries": 7
+    },
+    "recent": [
+     {
+      "date": "2026-08-07",
+      "no": "119",
+      "title": "Status Of Developmental Works Under Wrd In Saligao Constituency"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "118",
+      "title": "Status Of Developmental Works Under Pwd In Saligao Constituency"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "117",
+      "title": "Status Of Various Developmental Work Under Water Resources Department"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "116",
+      "title": "Status Of Various Developmental Works Under Pwd"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "113",
+      "title": "Deletion Of Voters From Electoral Roll Of Saligao Constituency During Sir 2026"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "093",
+      "title": "Developmental Works Under Power Department In Saligao Constituency"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "118",
+      "title": "Status Of Conversion Of Land To Settlement Zone At Saligao Constituency"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "117",
+      "title": "Details Of Technical Clearance Pertaining To Conversion Of Land To Settlement Zone"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "116",
+      "title": "Details Of Land Conversion Sanad"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "115",
+      "title": "Details Of Residential House Number Towards New Construction At Saligao Constituency"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "115",
+      "title": "Delayed Execution Of Reconstruction Work Of Sluice Gate And Bund At Nerul"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "114",
+      "title": "Sanctioning Phase Ii Of New Panchayat Ghar At V.P Sangolda"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "114",
+      "title": "Details Of Applications Pertaining To Occupancy Certificates"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "113",
+      "title": "Details Of Bifurcation House Numbers"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "112",
+      "title": "Temporary Shutdown Of New Domestic Lpg Gas Connections"
+     }
+    ],
+    "claim_id": "CLM-07-laq-tabled",
+    "source": "SRC-EAS-LAQ-7"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "The affidavit names only a proprietary business, Unique Fisheries; no registry check was run."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative holding public office is listed: the spouse is a physiotherapist and the father was a journalist; neither is named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names one business concern, the proprietary business Unique Fisheries (investment in fixed assets Rs 62.7 lakh), which is not a company. No registered company is named in it. Being named in an affidavit is not evidence of wrongdoing."
   }
  },
  "dept_questions": {
