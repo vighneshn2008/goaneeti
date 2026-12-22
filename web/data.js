@@ -1,0 +1,14615 @@
+window.GN_DATA = {
+ "prs": {
+  "16": {
+   "attendance": "100%",
+   "questions": 622,
+   "window": "10 Mar 2022 to 2 Sep 2026",
+   "source": "SRC-PRS-SHET",
+   "claims": {
+    "attendance": "CLM-16-prs-attendance",
+    "questions": "CLM-16-prs-questions"
+   }
+  },
+  "3": {
+   "attendance": "97.9%",
+   "questions": 796,
+   "window": "10 Mar 2022 to 2 Sep 2026",
+   "source": "SRC-PRS-SHETYE",
+   "claims": {
+    "attendance": "CLM-03-prs-attendance",
+    "questions": "CLM-03-prs-questions"
+   }
+  },
+  "17": {
+   "note": "PRS does not report legislative activity for the Chief Minister: ministers do not sign the attendance register, ask questions or introduce private member bills.",
+   "source": "SRC-PRS-SAWANT",
+   "claims": {
+    "note": "CLM-17-prs-note"
+   }
+  }
+ },
+ "legislature": {
+  "16": {
+   "owner": 249,
+   "total": 625,
+   "starred": 199,
+   "unstarred": 426,
+   "by_year": {
+    "2022": 24,
+    "2023": 70,
+    "2024": 175,
+    "2025": 216,
+    "2026": 140
+   },
+   "source": "SRC-EAS-LAQ-249",
+   "constituency_named": 193,
+   "recent": [
+    {
+     "no": "090",
+     "title": "Atal Asra Yojana Under Tribal Welfare",
+     "submitted": "2026-11-25",
+     "starred": false,
+     "app_id": 60014,
+     "text": "WILL the Minister for Tribal Welfare be please to state: whether the Government is aware that the tribal community are beneficiaries under Atal Asra Yojana if so, furnish details thereof; the number of applications of Tribal Community received from Mayem Constituency from the year 2022 till date, give details with names, address and contact number; the number of such applications sanctioned from Mayem Constituency fr",
+     "answer_pdf": "UNSTARREDLAQ090.pdf"
+    },
+    {
+     "no": "091",
+     "title": "Illumination And Beautification Projects Under Gtdc",
+     "submitted": "2026-11-25",
+     "starred": false,
+     "app_id": 60013,
+     "text": "WILL the Minister for Tourism be please to state: whether the Government is aware that GTDC takes up various project for illumination and beatification if so, furnish details thereof; the details of the criteria required to get the proposal approved for beautification and illumination; the number of such projects undertaken in Mayem Constituency, give details project wise and Village Panchayat wise with the estimated",
+     "answer_pdf": "Reply91.pdf"
+    },
+    {
+     "no": "092",
+     "title": "Availability Of Korgut Paddy Seeds",
+     "submitted": "2026-11-25",
+     "starred": false,
+     "app_id": 60011,
+     "text": "WILL the Minister for Agriculture be please to state: whether the Government is aware that most of the Khazan fields in Goa are cultivated with Korgut paddy seeds and the farmers were enjoying healthy production; if so, whether the Government is aware that recently such Korgut paddy seeds are not available at North District as well as South District which was the main crop of the Goan Khazan field; if so, the reasons",
+     "answer_pdf": "092.pdf"
+    },
+    {
+     "no": "093",
+     "title": "Financial Assistance Under Provedoria",
+     "submitted": "2026-11-25",
+     "starred": false,
+     "app_id": 60010,
+     "text": "WILL the Minister for Provedoria be pleased to state: whether the Government is aware that Provedoria provides financial assistance under various category to the needy and poor people, if so, give details thereof; and whether the Dayanand Social Security Scheme beneficiary is also eligible to get the benefit of financial assistance from Provedoria; if so, give details thereof and if not, the reasons therefor?",
+     "answer_pdf": "Unstarred LAQ No 093.pdf"
+    },
+    {
+     "no": "094",
+     "title": "Mhaje Ghar Yojana",
+     "submitted": "2026-11-25",
+     "starred": false,
+     "app_id": 60009,
+     "text": "WILL the Minister for Revenue be please to state: the copy of the circular  issued by the Government under the Mhaje Ghar Scheme for the regularisation of dwelling houses with details thereof; the Mhaje Ghar Yojana the Government decided to regularize various structures i.e. regularization of existing structure, regularization of unauthorized structure, regularization of grant/allotment encroached Communidade land, r",
+     "answer_pdf": "094_Comp_Annexure_A.pdf"
+    },
+    {
+     "no": "006C",
+     "title": "Release Of New Water Connection To Ehn House Number",
+     "submitted": "2026-11-25",
+     "starred": true,
+     "app_id": 60007,
+     "text": "*WILL the Minister for Drinking Water be pleased to state: whether Government is aware that a Circular dated 11/09/2026 was issued clarifying that the requirement of production of Construction License and Technical Clearance certificate for release of water Connection shall not be applicable to residential structures which are already in existence as on 22/04/2025 and therefore EHN number issued by Village Panchayat ",
+     "answer_pdf": "MAINPAGE 006C.pdf"
+    },
+    {
+     "no": "006B",
+     "title": "Online Process Of Accepting Atal Asra Yojana Applications",
+     "submitted": "2026-11-25",
+     "starred": true,
+     "app_id": 60006,
+     "text": "*WILL the Minister for Social Welfare be please to state: whether the Government is aware that acceptance of Atal Asra Yojana Scheme has been revised and boarded through online mode and portal having link atalasra.com which has been launched on 16/02/2026 and functional to avail the benefits of scheme to the public, furnish details thereof; the total number of Atal Asra Yojana applications received from Mayem Constit",
+     "answer_pdf": "Annexure A.pdf"
+    },
+    {
+     "no": "006A",
+     "title": "Release Of New Electricity Connection To Ehn House Number",
+     "submitted": "2026-11-24",
+     "starred": true,
+     "app_id": 59978,
+     "text": "*WILL the Minister for Power be pleased to state: whether the Government is aware that the Electricity Department has issued circular dated 05/10/2026 clarifying that the requirement of production of Construction License and Technical Clearance certificate for release of Electricity Connection shall not be applicable to residential structures which are already in existence as on 22/04/2025 and therefore EHN number is",
+     "answer_pdf": "starred_LAQ_006A.pdf"
+    },
+    {
+     "no": "105",
+     "title": "Subsidies For Solar Installation",
+     "submitted": "2026-08-08",
+     "starred": false,
+     "app_id": 59559,
+     "text": "Will the Minister for New and Renewable Energy be pleased to state: a) the number of rooftop solar installation  subsidies under Goem Vinamulya Veej Yovjan 2024 and the PM Surya Ghar Muft Bijli Yojana, furnish details Taluka-wise; b) the criteria applied for subsidizing solar installation, furnish details Taluka-wise, along with notification/order copy; c) the time frame for rooftop solar mandatory on all Government ",
+     "answer_pdf": "Answer 105.pdf"
+    },
+    {
+     "no": "106",
+     "title": "Water Reservoir In Mayem Constituency",
+     "submitted": "2026-08-08",
+     "starred": false,
+     "app_id": 59558,
+     "text": "Will the Minister for Drinking Water be please to state: a) whether the Government is aware that a proposal was sent to the Government for renovation and repair of reservoir near Polytechnic College Mayem and construction of a new reservoir in Chorao Village respectively, if so, furnish details thereof; b) whether work of the reservoir at Mayem near Polytechnic Mayem has been commenced or is pending, if so, furnish r",
+     "answer_pdf": "MAINPAGE UNST 106.pdf"
+    },
+    {
+     "no": "107",
+     "title": "Release Of New Water Connections",
+     "submitted": "2026-08-08",
+     "starred": false,
+     "app_id": 59555,
+     "text": "WILL the Minister for Drinking Water  be pleased to state: a) whether the Department released individual water connection to single unit/flats of a building with more than one unit/flat; if so, the reasons thereof and Notification/Circular if any, to this effect; b) whether the Department has stopped issuing new water connections to the house dwelling for want of occupancy certificate, inspite of having valid house t",
+     "answer_pdf": "MAINPAGE 107.pdf"
+    },
+    {
+     "no": "001C",
+     "title": "Facilities Provided",
+     "submitted": "2026-08-08",
+     "starred": true,
+     "app_id": 59554,
+     "text": "*WILL the Minister for Empowerment of Person with Disabilities be pleased to state: a)  whether the Government provides dedicated spaces for persons with disabilities to set up stalls and generate a livelihood at fairs, exhibition etc. throughout the year as on date; b) if so, furnish details regarding the schemes, policy or special initiative in place to facilitate such participation including the number of events a",
+     "answer_pdf": "Starred LAQ No 001C.pdf"
+    }
+   ],
+   "claims": {
+    "total": "CLM-16-laq-total",
+    "starred": "CLM-16-laq-starred",
+    "unstarred": "CLM-16-laq-unstarred"
+   }
+  },
+  "3": {
+   "owner": 242,
+   "total": 821,
+   "starred": 255,
+   "unstarred": 566,
+   "by_year": {
+    "2022": 82,
+    "2023": 112,
+    "2024": 232,
+    "2025": 235,
+    "2026": 160
+   },
+   "source": "SRC-EAS-LAQ-242",
+   "constituency_named": 444,
+   "recent": [
+    {
+     "no": "055",
+     "title": "Eligible Beneficiaries In Bicholim Constituency",
+     "submitted": "2026-11-25",
+     "starred": false,
+     "app_id": 60098,
+     "text": "Will the Minister for Women &amp; Child Development be pleased to state: the details of the various schemes implemented by the Department during the period from April 2022 till date in Bicholim Constituency; the scheme-wise details of beneficiaries who have been sanctioned and availing benefits under the various schemes in Bicholim Constituency during the above period, along with their names, full residential address",
+     "answer_pdf": "ANNEXURE A.pdf"
+    },
+    {
+     "no": "056",
+     "title": "Schemes Implemented By The Department Of Social Welfare In Bicholim Constituency",
+     "submitted": "2026-11-25",
+     "starred": false,
+     "app_id": 60096,
+     "text": "Will the Minister for Social Welfare be pleased to state: the details of various schemes implemented by the Department during the period from April 2022 till date in Bicholim Constituency; the scheme-wise details of beneficiaries who have been sanctioned and are availing benefits under the various schemes in Bicholim Constituency during the above period, along with their names, full residential addresses and contact ",
+     "answer_pdf": "Annexure I.pdf"
+    },
+    {
+     "no": "002A",
+     "title": "Sports Complex Faciity In Bicholim Constituency",
+     "submitted": "2026-11-25",
+     "starred": true,
+     "app_id": 60078,
+     "text": "*WILL the Minister for Sports and Youth Affairs be pleased to state: whether the Sports Department has succeeded in identifying a suitable plot of approximately 40,000 square metres for the construction of a Sports Complex in the Bicholim Constituency; if so, furnish the complete details of the identified land, including its survey number, location, area, ownership status, and present stage of acquisition or transfer",
+     "answer_pdf": "Starred Laq No 002A.pdf"
+    },
+    {
+     "no": "002B",
+     "title": "Works Under Gsidc",
+     "submitted": "2026-11-25",
+     "starred": true,
+     "app_id": 60076,
+     "text": "*WILL the Minister for Finance be pleased to state: the details of works tendered and undertaken by the Goa State Infrastructure Development Corporation (GSIDC) in the Bicholim Constituency during the last five years, including (i) the Modern Fire Station at Bicholim near the Industrial Estate, and (ii) the Administrative Office Complex at Bicholim; whether it is a fact that the works for construction of the Fire Sta",
+     "answer_pdf": "Reply.pdf"
+    },
+    {
+     "no": "002C",
+     "title": "Enhancement Of Pension Under Dayanand Social Security Scheme (Dsss)",
+     "submitted": "2026-11-24",
+     "starred": true,
+     "app_id": 59958,
+     "text": "* WILL the Minister for Social Welfare be pleased to state: whether the Government is aware that the Hon’ble Chief Minister has recently announced an enhancement in the monthly pension payable to beneficiaries under the Dayanand Social Security Scheme (DSSS); if so, furnish the details of the proposed enhancement; whether the Government has issued any official Notification, Government Order or Circular for implementa",
+     "answer_pdf": "Annexure - A.pdf"
+    },
+    {
+     "no": "057",
+     "title": "Renovation/Reconstruction Of Old Municipal Market Complex",
+     "submitted": "2026-11-24",
+     "starred": false,
+     "app_id": 59957,
+     "text": "WILL the Minister for Urban Development be pleased to state: whether the Government is aware that the existing old Municipal Market Complex at Bicholim is in a completely dilapidated condition and requires urgent repairs, renovation and upgradation for the safety and convenience of traders and the general public; whether the Bicholim Municipal Council has submitted any proposal to the Government for undertaking urgen",
+     "answer_pdf": null
+    },
+    {
+     "no": "058",
+     "title": "Chatrapati Shivaji Maharaj Ground In Bicholim",
+     "submitted": "2026-11-24",
+     "starred": false,
+     "app_id": 59956,
+     "text": "WILL the Minister for Urban Development be pleased to state: whether the Government is aware that the only sports ground available in the heart of Bicholim City is presently in a completely dilapidated condition and requires urgent renovation and upgradation; whether the Government has received any representation or proposal for the renovation, repair and upgradation of the said sports ground; if so, furnish the deta",
+     "answer_pdf": null
+    },
+    {
+     "no": "059",
+     "title": "Cases Of Narcotics/Drugs Registered In Bicholim Constituency",
+     "submitted": "2026-11-24",
+     "starred": false,
+     "app_id": 59941,
+     "text": "Will the Minister for Home be pleased to state:- the number of cases of narcotics/drugs registered in the years 2022–23, 2023–24, 2024–25, 2025–26, and 2026–27 (till date) in Bicholim Constituency and Bicholim Taluka specifically, along with the comparative figures for North Goa and South Goa separately; the number of cases convicted in the years 2022–23, 2023–24, 2024–25, 2025–26, and 2026–27 (till date) in Bicholim",
+     "answer_pdf": "Reply-Unstarred LAQ-059.pdf"
+    },
+    {
+     "no": "060",
+     "title": "Developmental Works In Bicholim Constituency",
+     "submitted": "2026-11-24",
+     "starred": false,
+     "app_id": 59939,
+     "text": "Will the Minister for Water Resources be pleased to state: the details of all developmental works undertaken, sanctioned and completed in Bicholim Constituency from April 2022 till date; furnish the details of each completed work, indicating the name and location of the work, administrative approval and sanctioned amount, actual expenditure incurred, date of commencement and date of completion; the details of all ong",
+     "answer_pdf": "Unstr_060.pdf"
+    },
+    {
+     "no": "061",
+     "title": "Developmental Works Undertaken In Bicholim Constituency",
+     "submitted": "2026-11-24",
+     "starred": false,
+     "app_id": 59938,
+     "text": "Will the Minister for Public Works be pleased to state: the details of all developmental works undertaken, sanctioned and completed in Bicholim Constituency from April 2022 till date; furnish the details of each completed work, indicating the name and location of the work, administrative approval and sanctioned amount, actual expenditure incurred, date of commencement and date of completion; the details of all ongoin",
+     "answer_pdf": "Unst 61 Main Reply.pdf"
+    },
+    {
+     "no": "062",
+     "title": "Developmental Works Undertaken In Bicholim Constituency By Drinking Water Dept.",
+     "submitted": "2026-11-24",
+     "starred": false,
+     "app_id": 59936,
+     "text": "Will the  Minister for Drinking Water be pleased to state: the details of all developmental works undertaken, sanctioned and completed in Bicholim Constituency from April 2022 till date; furnish the details of each completed work, indicating the name and location of the work, administrative approval and sanctioned amount, actual expenditure incurred, date of commencement and date of completion; the details of all ong",
+     "answer_pdf": "MAINPAGE UN062.pdf"
+    },
+    {
+     "no": "063",
+     "title": "Developmental Works Undertaken In Bicholim Constituency By Industries Dept.",
+     "submitted": "2026-11-24",
+     "starred": false,
+     "app_id": 59935,
+     "text": "Will the Minister for Industries, Trade and Commerce be pleased to state: the details of all developmental works undertaken, sanctioned and completed in Bicholim Constituency from April 2022 till date. furnish the details of each completed work, indicating the name and location of the work, administrative approval and sanctioned amount, actual expenditure incurred, date of commencement and date of completion; the det",
+     "answer_pdf": "reply unstarred LAQ 063.pdf"
+    }
+   ],
+   "claims": {
+    "total": "CLM-03-laq-total",
+    "starred": "CLM-03-laq-starred",
+    "unstarred": "CLM-03-laq-unstarred"
+   }
+  },
+  "17": {
+   "owner": 17,
+   "total": 0,
+   "starred": 0,
+   "unstarred": 0,
+   "by_year": {},
+   "source": "SRC-EAS-LAQ-17",
+   "constituency_named": 0,
+   "recent": [],
+   "claims": {
+    "total": "CLM-17-laq-total",
+    "starred": "CLM-17-laq-starred",
+    "unstarred": "CLM-17-laq-unstarred"
+   }
+  }
+ },
+ "events": [
+  {
+   "date": "2022-03-23",
+   "ac_no": 38,
+   "who": "Dr. Ganesh Gaunker",
+   "text": "Pro Term Speaker (started)",
+   "role": "Pro Term Speaker",
+   "kind": "start",
+   "source": "SRC-GLA-36",
+   "claim_id": "CLM-EVT-001"
+  },
+  {
+   "date": "2022-03-28",
+   "ac_no": 9,
+   "who": "Shri. Rohan Khaunte",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-38",
+   "claim_id": "CLM-EVT-002"
+  },
+  {
+   "date": "2022-03-28",
+   "ac_no": 11,
+   "who": "Shri. Atanasio Monserrate",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-29",
+   "claim_id": "CLM-EVT-003"
+  },
+  {
+   "date": "2022-03-28",
+   "ac_no": 17,
+   "who": "Shri. Pramod Sawant",
+   "text": "Chief Minister (started)",
+   "role": "Chief Minister",
+   "kind": "start",
+   "source": "SRC-GLA-54",
+   "claim_id": "CLM-EVT-004"
+  },
+  {
+   "date": "2022-03-28",
+   "ac_no": 19,
+   "who": "Shri. Vishwajit Rane",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-32",
+   "claim_id": "CLM-EVT-005"
+  },
+  {
+   "date": "2022-03-28",
+   "ac_no": 20,
+   "who": "Shri. Govind Gaude",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-243",
+   "claim_id": "CLM-EVT-006"
+  },
+  {
+   "date": "2022-03-28",
+   "ac_no": 22,
+   "who": "Shri. Subhash Shirodkar",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-94",
+   "claim_id": "CLM-EVT-007"
+  },
+  {
+   "date": "2022-03-28",
+   "ac_no": 26,
+   "who": "Shri. Mauvin Godinho",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-26",
+   "claim_id": "CLM-EVT-008"
+  },
+  {
+   "date": "2022-03-28",
+   "ac_no": 37,
+   "who": "Shri. Nilesh Cabral",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-56",
+   "claim_id": "CLM-EVT-009"
+  },
+  {
+   "date": "2022-03-29",
+   "ac_no": 38,
+   "who": "Dr. Ganesh Gaunker",
+   "text": "Pro Term Speaker (ended)",
+   "role": "Pro Term Speaker",
+   "kind": "end",
+   "source": "SRC-GLA-36",
+   "claim_id": "CLM-EVT-010"
+  },
+  {
+   "date": "2022-03-29",
+   "ac_no": 40,
+   "who": "Shri. Ramesh Tawadkar",
+   "text": "Speaker (started)",
+   "role": "Speaker",
+   "kind": "start",
+   "source": "SRC-GLA-34",
+   "claim_id": "CLM-EVT-011"
+  },
+  {
+   "date": "2022-03-30",
+   "ac_no": 39,
+   "who": "Shri. Subhash Phal Dessai",
+   "text": "Deputy Speaker (started)",
+   "role": "Deputy Speaker",
+   "kind": "start",
+   "source": "SRC-GLA-40",
+   "claim_id": "CLM-EVT-012"
+  },
+  {
+   "date": "2022-04-04",
+   "ac_no": 8,
+   "who": "Shri. Michael Lobo",
+   "text": "Leader of Opposition (started)",
+   "role": "Leader of Opposition",
+   "kind": "start",
+   "source": "SRC-GLA-51",
+   "claim_id": "CLM-EVT-013"
+  },
+  {
+   "date": "2022-04-08",
+   "ac_no": 39,
+   "who": "Shri. Subhash Phal Dessai",
+   "text": "Deputy Speaker (ended)",
+   "role": "Deputy Speaker",
+   "kind": "end",
+   "source": "SRC-GLA-40",
+   "claim_id": "CLM-EVT-014"
+  },
+  {
+   "date": "2022-04-09",
+   "ac_no": 4,
+   "who": "Shri. Nilkanth Halarnkar",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-70",
+   "claim_id": "CLM-EVT-015"
+  },
+  {
+   "date": "2022-04-09",
+   "ac_no": 23,
+   "who": "Shri. Ramkrishna alias Sudin Dhavalikar",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-43",
+   "claim_id": "CLM-EVT-016"
+  },
+  {
+   "date": "2022-04-09",
+   "ac_no": 39,
+   "who": "Shri. Subhash Phal Dessai",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-40",
+   "claim_id": "CLM-EVT-017"
+  },
+  {
+   "date": "2022-07-22",
+   "ac_no": 5,
+   "who": "Shri. Joshua De Souza",
+   "text": "Deputy Speaker (started)",
+   "role": "Deputy Speaker",
+   "kind": "start",
+   "source": "SRC-GLA-249",
+   "claim_id": "CLM-EVT-018"
+  },
+  {
+   "date": "2022-09-13",
+   "ac_no": 8,
+   "who": "Shri. Michael Lobo",
+   "text": "Leader of Opposition (ended)",
+   "role": "Leader of Opposition",
+   "kind": "end",
+   "source": "SRC-GLA-51",
+   "claim_id": "CLM-EVT-019"
+  },
+  {
+   "date": "2022-09-30",
+   "ac_no": 34,
+   "who": "Shri. Yuri Alemao",
+   "text": "Leader of Opposition (started)",
+   "role": "Leader of Opposition",
+   "kind": "start",
+   "source": "SRC-GLA-266",
+   "claim_id": "CLM-EVT-020"
+  },
+  {
+   "date": "2023-11-19",
+   "ac_no": 28,
+   "who": "Shri. Aleixo Sequeira",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-68",
+   "claim_id": "CLM-EVT-021"
+  },
+  {
+   "date": "2023-11-19",
+   "ac_no": 37,
+   "who": "Shri. Nilesh Cabral",
+   "text": "Cabinet Minister (ended)",
+   "role": "Cabinet Minister",
+   "kind": "end",
+   "source": "SRC-GLA-56",
+   "claim_id": "CLM-EVT-022"
+  },
+  {
+   "date": "2025-06-18",
+   "ac_no": 20,
+   "who": "Shri. Govind Gaude",
+   "text": "Cabinet Minister (ended)",
+   "role": "Cabinet Minister",
+   "kind": "end",
+   "source": "SRC-GLA-243",
+   "claim_id": "CLM-EVT-023"
+  },
+  {
+   "date": "2025-08-19",
+   "ac_no": 40,
+   "who": "Shri. Ramesh Tawadkar",
+   "text": "Speaker (ended)",
+   "role": "Speaker",
+   "kind": "end",
+   "source": "SRC-GLA-34",
+   "claim_id": "CLM-EVT-024"
+  },
+  {
+   "date": "2025-08-20",
+   "ac_no": 28,
+   "who": "Shri. Aleixo Sequeira",
+   "text": "Cabinet Minister (ended)",
+   "role": "Cabinet Minister",
+   "kind": "end",
+   "source": "SRC-GLA-68",
+   "claim_id": "CLM-EVT-025"
+  },
+  {
+   "date": "2025-08-27",
+   "ac_no": 31,
+   "who": "Shri. Digambar Kamat",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-25",
+   "claim_id": "CLM-EVT-026"
+  },
+  {
+   "date": "2025-08-27",
+   "ac_no": 40,
+   "who": "Shri. Ramesh Tawadkar",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-34",
+   "claim_id": "CLM-EVT-027"
+  },
+  {
+   "date": "2025-09-25",
+   "ac_no": 38,
+   "who": "Dr. Ganesh Gaunker",
+   "text": "Speaker (started)",
+   "role": "Speaker",
+   "kind": "start",
+   "source": "SRC-GLA-36",
+   "claim_id": "CLM-EVT-028"
+  },
+  {
+   "date": "2026-11-07",
+   "ac_no": 24,
+   "who": "Shri. Sankalp Amonkar",
+   "text": "Cabinet Minister (started)",
+   "role": "Cabinet Minister",
+   "kind": "start",
+   "source": "SRC-GLA-261",
+   "claim_id": "CLM-EVT-029"
+  }
+ ],
+ "directory": [
+  {
+   "ac_no": 1,
+   "ac": "Mandrem",
+   "mla": "Shri. Jit Arolkar",
+   "mem_id": "250",
+   "recv": 10387,
+   "won": 715,
+   "polled": 29382,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-250",
+   "mla_claim": "CLM-01-dir-mla"
+  },
+  {
+   "ac_no": 2,
+   "ac": "Pernem",
+   "mla": "Shri. Pravin Arlekar",
+   "mem_id": "251",
+   "recv": 13063,
+   "won": 3418,
+   "polled": 29375,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-251",
+   "mla_claim": "CLM-02-dir-mla"
+  },
+  {
+   "ac_no": 3,
+   "ac": "Bicholim",
+   "mla": "Shri. Chandrakant Shetye",
+   "mem_id": "252",
+   "recv": 9608,
+   "won": 318,
+   "polled": 25936,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": true,
+   "source": "SRC-GLA-252",
+   "mla_claim": "CLM-03-mla"
+  },
+  {
+   "ac_no": 4,
+   "ac": "Tivim",
+   "mla": "Shri. Nilkanth Halarnkar",
+   "mem_id": "70",
+   "recv": 9414,
+   "won": 2051,
+   "polled": 23727,
+   "office": "Cabinet Minister (Since 9 Apr 2022) Fifth Legislative Assembly 2007 Cabinet Minister",
+   "notice": null,
+   "council": {
+    "name": "Shri. Nilkanth Halarnkar",
+    "ac": "Tivim",
+    "party": "Bharatiya Janata Party",
+    "portfolios_text": "Fisheries Animal Husbandry and Veterinary Services Factories and Boilers"
+   },
+   "pilot": false,
+   "source": "SRC-GLA-70",
+   "council_claim": "CLM-04-dir-council",
+   "mla_claim": "CLM-04-dir-mla"
+  },
+  {
+   "ac_no": 5,
+   "ac": "Mapusa",
+   "mla": "Shri. Joshua De Souza",
+   "mem_id": "249",
+   "recv": 10195,
+   "won": 1647,
+   "polled": 23240,
+   "office": "Deputy Speaker (Since 22 Jul 2022)",
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-249",
+   "mla_claim": "CLM-05-dir-mla"
+  },
+  {
+   "ac_no": 6,
+   "ac": "Siolim",
+   "mla": "Smt. Delilah Lobo",
+   "mem_id": "253",
+   "recv": 9699,
+   "won": 1727,
+   "polled": 24734,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-253",
+   "mla_claim": "CLM-06-dir-mla"
+  },
+  {
+   "ac_no": 7,
+   "ac": "Saligao",
+   "mla": "Shri. Kedar Naik",
+   "mem_id": "254",
+   "recv": 10045,
+   "won": 1899,
+   "polled": 22123,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-254",
+   "mla_claim": "CLM-07-dir-mla"
+  },
+  {
+   "ac_no": 8,
+   "ac": "Calangute",
+   "mla": "Shri. Michael Lobo",
+   "mem_id": "51",
+   "recv": 9285,
+   "won": 4979,
+   "polled": 20417,
+   "office": "Leader of Opposition (4 Apr 2022 to 13 Sep 2022)",
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-51",
+   "mla_claim": "CLM-08-dir-mla"
+  },
+  {
+   "ac_no": 9,
+   "ac": "Porvorim",
+   "mla": "Shri. Rohan Khaunte",
+   "mem_id": "38",
+   "recv": 11714,
+   "won": 7950,
+   "polled": 20764,
+   "office": "Cabinet Minister (Since 28 Mar 2022)",
+   "notice": null,
+   "council": {
+    "name": "Shri. Rohan Khaunte",
+    "ac": "Porvorim",
+    "party": "Bharatiya Janata Party",
+    "portfolios_text": "Tourism Information Technology Printing & Stationery"
+   },
+   "pilot": false,
+   "source": "SRC-GLA-38",
+   "council_claim": "CLM-09-dir-council",
+   "mla_claim": "CLM-09-dir-mla"
+  },
+  {
+   "ac_no": 10,
+   "ac": "Aldona",
+   "mla": "Shri. Carlos Ferreira",
+   "mem_id": "255",
+   "recv": 9320,
+   "won": 1823,
+   "polled": 22236,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-255",
+   "mla_claim": "CLM-10-dir-mla"
+  },
+  {
+   "ac_no": 11,
+   "ac": "Panaji",
+   "mla": "Shri. Atanasio Monserrate",
+   "mem_id": "29",
+   "recv": 6787,
+   "won": 716,
+   "polled": 17246,
+   "office": "Cabinet Minister (Since 28 Mar 2022) Fifth Legislative Assembly 2007 Cabinet Minister (7 Aug 2008 to 7 Mar 2012) Fourth Legislative Assembly",
+   "notice": null,
+   "council": {
+    "name": "Shri. Atanasio Monserrate",
+    "ac": "Panaji",
+    "party": "Bharatiya Janata Party",
+    "portfolios_text": "Revenue Labour and Employment Waste Management"
+   },
+   "pilot": false,
+   "source": "SRC-GLA-29",
+   "council_claim": "CLM-11-dir-council",
+   "mla_claim": "CLM-11-dir-mla"
+  },
+  {
+   "ac_no": 13,
+   "ac": "St. Cruz",
+   "mla": "Shri. Rodolfo Fernandes",
+   "mem_id": "256",
+   "recv": 8605,
+   "won": 2406,
+   "polled": 22138,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-256",
+   "mla_claim": "CLM-13-dir-mla"
+  },
+  {
+   "ac_no": 14,
+   "ac": "St. Andre",
+   "mla": "Shri. Viresh Borkar",
+   "mem_id": "257",
+   "recv": 5292,
+   "won": 183,
+   "polled": 15682,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-257",
+   "mla_claim": "CLM-14-dir-mla"
+  },
+  {
+   "ac_no": 15,
+   "ac": "Cumbarjua",
+   "mla": "Shri. Rajesh Faldessai",
+   "mem_id": "258",
+   "recv": 6776,
+   "won": 2827,
+   "polled": 21222,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-258",
+   "mla_claim": "CLM-15-dir-mla"
+  },
+  {
+   "ac_no": 16,
+   "ac": "Maem",
+   "mla": "Shri. Premendra Shet",
+   "mem_id": "259",
+   "recv": 7874,
+   "won": 3134,
+   "polled": 25156,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": true,
+   "source": "SRC-GLA-259",
+   "mla_claim": "CLM-16-mla"
+  },
+  {
+   "ac_no": 17,
+   "ac": "Sanquelim",
+   "mla": "Shri. Pramod Sawant",
+   "mem_id": "54",
+   "recv": 12250,
+   "won": 666,
+   "polled": 25380,
+   "office": "Chief Minister (Since 28 Mar 2022)",
+   "notice": null,
+   "council": {
+    "name": "Shri. Pramod Sawant",
+    "ac": "Sanquelim",
+    "party": "Bharatiya Janata Party",
+    "portfolios_text": "Home Finance Personnel Vigilance Official Language"
+   },
+   "pilot": true,
+   "source": "SRC-GLA-54",
+   "council_claim": "CLM-17-dir-council",
+   "mla_claim": "CLM-17-mla"
+  },
+  {
+   "ac_no": 18,
+   "ac": "Poriem",
+   "mla": "Smt. Deviya Rane",
+   "mem_id": "260",
+   "recv": 17816,
+   "won": 13943,
+   "polled": 28703,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-260",
+   "mla_claim": "CLM-18-dir-mla"
+  },
+  {
+   "ac_no": 19,
+   "ac": "Valpoi",
+   "mla": "Shri. Vishwajit Rane",
+   "mem_id": "32",
+   "recv": 14462,
+   "won": 8085,
+   "polled": 26559,
+   "office": "Cabinet Minister (Since 28 Mar 2022)",
+   "notice": null,
+   "council": {
+    "name": "Shri. Vishwajit Rane",
+    "ac": "Valpoi",
+    "party": "Bharatiya Janata Party",
+    "portfolios_text": "Public Health Urban Development Town & Country Planning Women & Child Development Forest Ayush"
+   },
+   "pilot": false,
+   "source": "SRC-GLA-32",
+   "council_claim": "CLM-19-dir-council",
+   "mla_claim": "CLM-19-dir-mla"
+  },
+  {
+   "ac_no": 20,
+   "ac": "Priol",
+   "mla": "Shri. Govind Gaude",
+   "mem_id": "243",
+   "recv": 11019,
+   "won": 213,
+   "polled": 27821,
+   "office": "Cabinet Minister (28 Mar 2022 to 18 Jun 2025)",
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-243",
+   "mla_claim": "CLM-20-dir-mla"
+  },
+  {
+   "ac_no": 22,
+   "ac": "Shiroda",
+   "mla": "Shri. Subhash Shirodkar",
+   "mem_id": "94",
+   "recv": 8307,
+   "won": 2174,
+   "polled": 24799,
+   "office": "Cabinet Minister (Since 28 Mar 2022) Third Legislative Assembly 1999 Cabinet Minister First Legislative Assembly 1990 Cabinet Minister",
+   "notice": null,
+   "council": {
+    "name": "Shri. Subhash Shirodkar",
+    "ac": "Shiroda",
+    "party": "Bharatiya Janata Party",
+    "portfolios_text": "Water Resources Co-operation Institute of Public Assistance (Provedoria)"
+   },
+   "pilot": false,
+   "source": "SRC-GLA-94",
+   "council_claim": "CLM-22-dir-council",
+   "mla_claim": "CLM-22-dir-mla"
+  },
+  {
+   "ac_no": 23,
+   "ac": "Marcaim",
+   "mla": "Shri. Ramkrishna alias Sudin Dhavalikar",
+   "mem_id": "43",
+   "recv": 13963,
+   "won": 9963,
+   "polled": 23349,
+   "office": "Cabinet Minister (Since 9 Apr 2022)",
+   "notice": null,
+   "council": {
+    "name": "Shri. Ramkrishna alias Sudin Dhavalikar",
+    "ac": "Marcaim",
+    "party": "Maharashtrawadi Gomantak Party",
+    "portfolios_text": "Power New and Renewable Energy Museum Goa Gazetteer Historical Records"
+   },
+   "pilot": false,
+   "source": "SRC-GLA-43",
+   "council_claim": "CLM-23-dir-council",
+   "mla_claim": "CLM-23-dir-mla"
+  },
+  {
+   "ac_no": 24,
+   "ac": "Mormugao",
+   "mla": "Shri. Sankalp Amonkar",
+   "mem_id": "261",
+   "recv": 9067,
+   "won": 1941,
+   "polled": 16785,
+   "office": "Cabinet Minister (Since 7 Nov 2026)",
+   "notice": null,
+   "council": {
+    "name": "Shri. Sankalp Amonkar",
+    "ac": "Mormugao",
+    "party": "Bharatiya Janata Party",
+    "portfolios_text": "Agriculture Civil Supplies and Consumer Affairs Handicrafts Textile and Coir"
+   },
+   "pilot": false,
+   "source": "SRC-GLA-261",
+   "council_claim": "CLM-24-dir-council",
+   "mla_claim": "CLM-24-dir-mla"
+  },
+  {
+   "ac_no": 25,
+   "ac": "Vasco Da Gama",
+   "mla": "Shri. Krishna Salkar",
+   "mem_id": "262",
+   "recv": 13118,
+   "won": 3567,
+   "polled": 25262,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-262",
+   "mla_claim": "CLM-25-dir-mla"
+  },
+  {
+   "ac_no": 26,
+   "ac": "Dabolim",
+   "mla": "Shri. Mauvin Godinho",
+   "mem_id": "26",
+   "recv": 7594,
+   "won": 1570,
+   "polled": 18457,
+   "office": "Cabinet Minister (Since 28 Mar 2022)",
+   "notice": null,
+   "council": {
+    "name": "Shri. Mauvin Godinho",
+    "ac": "Dabolim",
+    "party": "Bharatiya Janata Party",
+    "portfolios_text": "Transport Industries, Trade and Commerce Panchayati Raj Protocol Legislative Affairs"
+   },
+   "pilot": false,
+   "source": "SRC-GLA-26",
+   "council_claim": "CLM-26-dir-council",
+   "mla_claim": "CLM-26-dir-mla"
+  },
+  {
+   "ac_no": 27,
+   "ac": "Cortalim",
+   "mla": "Shri. Antonio Vas",
+   "mem_id": "263",
+   "recv": 5522,
+   "won": 1178,
+   "polled": 23711,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-263",
+   "mla_claim": "CLM-27-dir-mla"
+  },
+  {
+   "ac_no": 28,
+   "ac": "Nuvem",
+   "mla": "Shri. Aleixo Sequeira",
+   "mem_id": "68",
+   "recv": 8745,
+   "won": 4397,
+   "polled": 21636,
+   "office": "Cabinet Minister (19 Nov 2023 to 20 Aug 2025) Fifth Legislative Assembly 2007 Cabinet Minister Fifth Legislative Assembly 2007 Pro Term Spea",
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-68",
+   "mla_claim": "CLM-28-dir-mla"
+  },
+  {
+   "ac_no": 29,
+   "ac": "Curtorim",
+   "mla": "Shri. Aleixo Lourenco",
+   "mem_id": "39",
+   "recv": 8960,
+   "won": 5055,
+   "polled": 22409,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-39",
+   "mla_claim": "CLM-29-dir-mla"
+  },
+  {
+   "ac_no": 30,
+   "ac": "Fatorda",
+   "mla": "Shri. Vijai Sardesai",
+   "mem_id": "33",
+   "recv": 11063,
+   "won": 1527,
+   "polled": 23896,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-33",
+   "mla_claim": "CLM-30-dir-mla"
+  },
+  {
+   "ac_no": 31,
+   "ac": "Margao",
+   "mla": "Shri. Digambar Kamat",
+   "mem_id": "25",
+   "recv": 13674,
+   "won": 7794,
+   "polled": 22372,
+   "office": "Cabinet Minister (Since 27 Aug 2025)",
+   "notice": null,
+   "council": {
+    "name": "Shri. Digambar Kamat",
+    "ac": "Margao",
+    "party": "Bharatiya Janata Party",
+    "portfolios_text": "Public Works Captain of Ports Legal Metrology"
+   },
+   "pilot": false,
+   "source": "SRC-GLA-25",
+   "council_claim": "CLM-31-dir-council",
+   "mla_claim": "CLM-31-dir-mla"
+  },
+  {
+   "ac_no": 32,
+   "ac": "Benaulim",
+   "mla": "Shri. Venzy Viegas",
+   "mem_id": "264",
+   "recv": 6411,
+   "won": 1271,
+   "polled": 20953,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-264",
+   "mla_claim": "CLM-32-dir-mla"
+  },
+  {
+   "ac_no": 33,
+   "ac": "Navelim",
+   "mla": "Shri. Ulhas Tuenkar",
+   "mem_id": "265",
+   "recv": 5168,
+   "won": 430,
+   "polled": 21164,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-265",
+   "mla_claim": "CLM-33-dir-mla"
+  },
+  {
+   "ac_no": 34,
+   "ac": "Cuncolim",
+   "mla": "Shri. Yuri Alemao",
+   "mem_id": "266",
+   "recv": 9866,
+   "won": 3234,
+   "polled": 22917,
+   "office": "Leader of Opposition (Since 30 Sep 2022)",
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-266",
+   "mla_claim": "CLM-34-dir-mla"
+  },
+  {
+   "ac_no": 35,
+   "ac": "Velim",
+   "mla": "Shri. Cruz Silva",
+   "mem_id": "267",
+   "recv": 5390,
+   "won": 169,
+   "polled": 23149,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-267",
+   "mla_claim": "CLM-35-dir-mla"
+  },
+  {
+   "ac_no": 36,
+   "ac": "Quepem",
+   "mla": "Shri. Altone D’Costa",
+   "mem_id": "268",
+   "recv": 14994,
+   "won": 3601,
+   "polled": 28310,
+   "office": null,
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-268",
+   "mla_claim": "CLM-36-dir-mla"
+  },
+  {
+   "ac_no": 37,
+   "ac": "Curchorem",
+   "mla": "Shri. Nilesh Cabral",
+   "mem_id": "56",
+   "recv": 9973,
+   "won": 672,
+   "polled": 22571,
+   "office": "Cabinet Minister (28 Mar 2022 to 19 Nov 2023)",
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-56",
+   "mla_claim": "CLM-37-dir-mla"
+  },
+  {
+   "ac_no": 38,
+   "ac": "Sanvordem",
+   "mla": "Dr. Ganesh Gaunker",
+   "mem_id": "36",
+   "recv": 11877,
+   "won": 5190,
+   "polled": 26530,
+   "office": "Pro Term Speaker (23 Mar 2022 to 29 Mar 2022) Eighth Legislative Assembly 2022 Speaker (Since 25 Sep 2025)",
+   "notice": null,
+   "council": null,
+   "pilot": false,
+   "source": "SRC-GLA-36",
+   "mla_claim": "CLM-38-dir-mla"
+  },
+  {
+   "ac_no": 39,
+   "ac": "Sanguem",
+   "mla": "Shri. Subhash Phal Dessai",
+   "mem_id": "40",
+   "recv": 8724,
+   "won": 1429,
+   "polled": 23510,
+   "office": "Deputy Speaker (30 Mar 2022 to 8 Apr 2022) Eighth Legislative Assembly 2022 Cabinet Minister (Since 9 Apr 2022)",
+   "notice": null,
+   "council": {
+    "name": "Shri. Subhash Phal Dessai",
+    "ac": "Sanguem",
+    "party": "Bharatiya Janata Party",
+    "portfolios_text": "Social Welfare Drinking Water Empowerment of Persons with Disabilities River Navigation"
+   },
+   "pilot": false,
+   "source": "SRC-GLA-40",
+   "council_claim": "CLM-39-dir-council",
+   "mla_claim": "CLM-39-dir-mla"
+  },
+  {
+   "ac_no": 40,
+   "ac": "Canacona",
+   "mla": "Shri. Ramesh Tawadkar",
+   "mem_id": "34",
+   "recv": 9063,
+   "won": 3051,
+   "polled": 28836,
+   "office": "Speaker (29 Mar 2022 to 19 Aug 2025) Eighth Legislative Assembly 2022 Cabinet Minister (Since 27 Aug 2025) Sixth Legislative Assembly 2012 C",
+   "notice": null,
+   "council": {
+    "name": "Shri. Ramesh Tawadkar",
+    "ac": "Canacona",
+    "party": "Bharatiya Janata Party",
+    "portfolios_text": "Art and Culture Tribal Welfare Sports"
+   },
+   "pilot": false,
+   "source": "SRC-GLA-34",
+   "council_claim": "CLM-40-dir-council",
+   "mla_claim": "CLM-40-dir-mla"
+  }
+ ],
+ "council": [
+  {
+   "name": "Shri. Pramod Sawant",
+   "ac": "Sanquelim",
+   "party": "Bharatiya Janata Party",
+   "portfolios_text": "Home Finance Personnel Vigilance Official Language"
+  },
+  {
+   "name": "Shri. Vishwajit Rane",
+   "ac": "Valpoi",
+   "party": "Bharatiya Janata Party",
+   "portfolios_text": "Public Health Urban Development Town & Country Planning Women & Child Development Forest Ayush"
+  },
+  {
+   "name": "Shri. Mauvin Godinho",
+   "ac": "Dabolim",
+   "party": "Bharatiya Janata Party",
+   "portfolios_text": "Transport Industries, Trade and Commerce Panchayati Raj Protocol Legislative Affairs"
+  },
+  {
+   "name": "Shri. Subhash Shirodkar",
+   "ac": "Shiroda",
+   "party": "Bharatiya Janata Party",
+   "portfolios_text": "Water Resources Co-operation Institute of Public Assistance (Provedoria)"
+  },
+  {
+   "name": "Shri. Rohan Khaunte",
+   "ac": "Porvorim",
+   "party": "Bharatiya Janata Party",
+   "portfolios_text": "Tourism Information Technology Printing & Stationery"
+  },
+  {
+   "name": "Shri. Atanasio Monserrate",
+   "ac": "Panaji",
+   "party": "Bharatiya Janata Party",
+   "portfolios_text": "Revenue Labour and Employment Waste Management"
+  },
+  {
+   "name": "Shri. Ramkrishna alias Sudin Dhavalikar",
+   "ac": "Marcaim",
+   "party": "Maharashtrawadi Gomantak Party",
+   "portfolios_text": "Power New and Renewable Energy Museum Goa Gazetteer Historical Records"
+  },
+  {
+   "name": "Shri. Nilkanth Halarnkar",
+   "ac": "Tivim",
+   "party": "Bharatiya Janata Party",
+   "portfolios_text": "Fisheries Animal Husbandry and Veterinary Services Factories and Boilers"
+  },
+  {
+   "name": "Shri. Subhash Phal Dessai",
+   "ac": "Sanguem",
+   "party": "Bharatiya Janata Party",
+   "portfolios_text": "Social Welfare Drinking Water Empowerment of Persons with Disabilities River Navigation"
+  },
+  {
+   "name": "Shri. Digambar Kamat",
+   "ac": "Margao",
+   "party": "Bharatiya Janata Party",
+   "portfolios_text": "Public Works Captain of Ports Legal Metrology"
+  },
+  {
+   "name": "Shri. Ramesh Tawadkar",
+   "ac": "Canacona",
+   "party": "Bharatiya Janata Party",
+   "portfolios_text": "Art and Culture Tribal Welfare Sports"
+  },
+  {
+   "name": "Shri. Sankalp Amonkar",
+   "ac": "Mormugao",
+   "party": "Bharatiya Janata Party",
+   "portfolios_text": "Agriculture Civil Supplies and Consumer Affairs Handicrafts Textile and Coir"
+  }
+ ],
+ "built": "2026-12-22",
+ "sources": {
+  "SRC-GLA-252": {
+   "title": "Member detail: Shri. Chandrakant Shetye (Bicholim, mem_id 252)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=252",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T01:46:03.614952Z",
+   "published": null,
+   "content_hash": "f9a9b36c4f36c71d4065d9e68e0432c745eead98cf257fdb82a761b16bc0b3d4",
+   "archive": "archive/assembly/member_252.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-259": {
+   "title": "Member detail: Shri. Premendra Shet (Maem, mem_id 259)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=259",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T01:46:17.107303Z",
+   "published": null,
+   "content_hash": "584cb6419a1af80158d3ebbc1568801475b986b3953c64c48a17552e0a9d6ab7",
+   "archive": "archive/assembly/member_259.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-54": {
+   "title": "Member detail: Shri. Pramod Sawant (Sanquelim, mem_id 54)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=54",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T01:45:44.076390Z",
+   "published": null,
+   "content_hash": "5f523db073930899826802fba3c27461b721228b95559438d6fdd33dc64a4b81",
+   "archive": "archive/assembly/member_54.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WP-BICHOLIM": {
+   "title": "Bicholim Assembly constituency (wikitext)",
+   "publisher": "Wikipedia (community-edited)",
+   "url": "https://en.wikipedia.org/wiki/Bicholim_Assembly_constituency",
+   "tier": 3,
+   "category": "Supplementary (tertiary)",
+   "retrieved": "2026-12-22T01:47:12.913928Z",
+   "published": null,
+   "content_hash": "c91623e19b4097f5db508ffdc91e1f732363ab07f848addb878c277e81c7fc75",
+   "archive": "archive/wikipedia/Bicholim_Assembly_constituency.wikitext",
+   "method": "MediaWiki raw export",
+   "reliability": "Tertiary compilation; cites ECI but not itself an official record",
+   "reuse": "CC BY-SA 4.0 - used for party label and runner-up figures only",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WP-MAEM": {
+   "title": "Maem Assembly constituency (wikitext)",
+   "publisher": "Wikipedia (community-edited)",
+   "url": "https://en.wikipedia.org/wiki/Maem_Assembly_constituency",
+   "tier": 3,
+   "category": "Supplementary (tertiary)",
+   "retrieved": "2026-12-22T01:47:13.236558Z",
+   "published": null,
+   "content_hash": "1c154a8588bb23cf020826f27344584062b3fd1060667f52ab06506847a8a3f6",
+   "archive": "archive/wikipedia/Maem_Assembly_constituency.wikitext",
+   "method": "MediaWiki raw export",
+   "reliability": "Tertiary compilation; cites ECI but not itself an official record",
+   "reuse": "CC BY-SA 4.0 - used for party label and runner-up figures only",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WP-SANQUELIM": {
+   "title": "Sanquelim Assembly constituency (wikitext)",
+   "publisher": "Wikipedia (community-edited)",
+   "url": "https://en.wikipedia.org/wiki/Sanquelim_Assembly_constituency",
+   "tier": 3,
+   "category": "Supplementary (tertiary)",
+   "retrieved": "2026-12-22T01:47:13.485480Z",
+   "published": null,
+   "content_hash": "6e01607e1018772e95c213582074c232b19e98b08f9e74ff2fbf652be362c146",
+   "archive": "archive/wikipedia/Sanquelim_Assembly_constituency.wikitext",
+   "method": "MediaWiki raw export",
+   "reliability": "Tertiary compilation; cites ECI but not itself an official record",
+   "reuse": "CC BY-SA 4.0 - used for party label and runner-up figures only",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GEO-MARMA": {
+   "title": "india-electoral-boundaries: Goa assembly constituency polygons (Goa ACs shown)",
+   "publisher": "Marma-Fintech-Organization / Whistling Citizen (aggregating DataMeet / ECI / LGD derived data)",
+   "url": "https://github.com/Marma-Fintech-Organization/india-electoral-boundaries/tree/main/data/states/ga/ac",
+   "tier": 3,
+   "category": "Supplementary (geospatial)",
+   "retrieved": "2026-12-22T01:47:00Z",
+   "published": null,
+   "content_hash": "ac1=8e9a957860f5ac94; ac2=a50a44bb7cc77a1a; ac3=dc28adcce70d9442; ac4=e7d99334610375a7; ac5=e6ff1b9a6a4d97f0; ac6=873f164686761f64; ac7=3ed16719cec1902d; ac8=a50295d68c439403; ac9=4d61ee20bc9e251e; ac10=36a771e4c7d518c9; ac11=c8cfbb01744da016; ac13=a40f3c64a99693bb; ac14=87b81711e2014808; ac15=4797057552ac559e; ac16=7f1357b379f1f835; ac17=200e3b33bd07be36; ac18=1690de2cee482494; ac19=df96aa8849b24717; ac20=0cbdb84ddac91679; ac22=d88b91232444ad6b; ac23=67f146e2b806cf57; ac24=699f3aa5e74ed056; ac25=19873453fe5973c6; ac26=ef68a49d3efdd8f9; ac27=20ace4405ef099af; ac28=546a2c5089dfa78a; ac29=16b68ecbb0787977; ac30=e9c03e1a1420728f; ac31=c28b180f5defa4fa; ac32=30c77f2d1d21d8ce; ac33=38d3b7d66075f4a8; ac34=2df026e01361f0dd; ac35=da46081c6eed9031; ac36=0e92645c8a39d66b; ac37=7ebbd705ccd46e83; ac38=2f6e923121b36a9f; ac39=b831fde265e8540a; ac40=c074e7a9b18d2f65",
+   "archive": "archive/geo/",
+   "method": "HTTP fetch of GeoJSON",
+   "reliability": "Upstream marked quality='unverified', sources='TBD'. Simplified polygons (58-106 vertices). Not the official ECI delimitation shapefile.",
+   "reuse": "CC BY-SA 4.0 (dataset licence)",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2022-227": {
+   "title": "MyNeta: Dr. Chandrakant Shetye - affidavit information, Goa 2022",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=227",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:55:00Z",
+   "published": null,
+   "content_hash": "88aad64df965da33861abc733a21c49fb3cb5bdbb7f5e31b0cc60e3407459689",
+   "archive": "archive/myneta/goa2022_cand227.html",
+   "method": "HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2022-44": {
+   "title": "MyNeta: Premendra Vishnu Shet - affidavit information, Goa 2022",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=44",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:55:00Z",
+   "published": null,
+   "content_hash": "afea078c7bdcc95e8a3f0a04f275aab526160e5791455f534bdcc88c4f612adb",
+   "archive": "archive/myneta/goa2022_cand44.html",
+   "method": "HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2022-157": {
+   "title": "MyNeta: Dr. Pramod Sawant - affidavit information, Goa 2022",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2022/candidate.php?candidate_id=157",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:55:00Z",
+   "published": null,
+   "content_hash": "4fec72963f3be52df3e0f356bb42bcf009b84edc65f04168d6da4ba5a254afc1",
+   "archive": "archive/myneta/goa2022_cand157.html",
+   "method": "HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2017-35": {
+   "title": "MyNeta: Pramod Pandurang Sawant - affidavit information, Goa 2017",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2017/candidate.php?candidate_id=35",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:55:00Z",
+   "published": null,
+   "content_hash": "2e4a60372b254f005571de3985cf806c64b0223f96c8edc13429a198cf010da8",
+   "archive": "archive/myneta/goa2017_cand35.html",
+   "method": "HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2012-22": {
+   "title": "MyNeta: Pramod P Sawant - affidavit information, Goa 2012",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2012/candidate.php?candidate_id=22",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:55:00Z",
+   "published": null,
+   "content_hash": "787726a7f736a6977d40f06dc71fde5443b297a38fa61b07e79c0bb590c68db1",
+   "archive": "archive/myneta/goa2012_cand22.html",
+   "method": "HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2022-WINNERS": {
+   "title": "MyNeta: Goa 2022 winners list (party, assets, liabilities)",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2022/index.php?action=show_winners&sort=default",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-22T01:50:00Z",
+   "published": null,
+   "content_hash": "477f3e454f732a78cd7bbfe17bb84496a9ca5f4cc9115b2547773084a321ee97",
+   "archive": "archive/myneta/goa2022_winners_list.html",
+   "method": "HTTP fetch + HTML parse",
+   "reliability": "ADR compilation; party label as listed by ADR",
+   "reuse": "Cite and link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-DR-XLSX": {
+   "title": "Goa General Legislative Election 2022 - Statistical Report: 10. Detailed Results (xlsx)",
+   "publisher": "Election Commission of India",
+   "url": "https://old.eci.gov.in/files/file/14168-goa-general-legislative-election-2022/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T01:54:09Z",
+   "published": "2022-05-11",
+   "content_hash": "6537f57c6e71c6d608ad2a03b118270b6f438f6a994466cffe9668b5833f7533",
+   "archive": "archive/eci/raw/10_Detailed_Results.xlsx",
+   "method": "Authorised download from ECI archive page + openpyxl parse",
+   "locator": "Sheet 'Worksheet', rows for AC 3, 16, 17",
+   "reliability": "Official ECI statistical report built from Returning Officers' index-card data (ECI disclaimer: statutory forms prevail in a dispute)",
+   "reuse": "Public government record; link to ECI page",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-DR-PDF": {
+   "title": "Goa General Legislative Election 2022 - Statistical Report: 10. Detailed Results (pdf)",
+   "publisher": "Election Commission of India",
+   "url": "https://old.eci.gov.in/files/file/14168-goa-general-legislative-election-2022/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T01:54:09Z",
+   "published": "2022-05-11",
+   "content_hash": "3896eb9553da7df1d596aca0fbf0001fcf9834a4d5677b83df4c588cef4adf9c",
+   "archive": "archive/eci/raw/10_Detailed_Results.pdf",
+   "method": "Authorised download from ECI archive page + openpyxl parse",
+   "locator": "PDF, per-constituency tables (page refs not yet extracted)",
+   "reliability": "Official ECI statistical report built from Returning Officers' index-card data (ECI disclaimer: statutory forms prevail in a dispute)",
+   "reuse": "Public government record; link to ECI page",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-SUCC": {
+   "title": "Goa General Legislative Election 2022 - Statistical Report: 2. List of Successful Candidates (xlsx)",
+   "publisher": "Election Commission of India",
+   "url": "https://old.eci.gov.in/files/file/14168-goa-general-legislative-election-2022/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T01:54:09Z",
+   "published": "2022-05-11",
+   "content_hash": "9ac9e87e3b1d4051bae5b9b88ff996b62618273524324ed11de9022654381ab9",
+   "archive": "archive/eci/raw/02_List_of_Successful_Candidates.xlsx",
+   "method": "Authorised download from ECI archive page + openpyxl parse",
+   "locator": "Rows: Bicholim, Maem, Sanquelim",
+   "reliability": "Official ECI statistical report built from Returning Officers' index-card data (ECI disclaimer: statutory forms prevail in a dispute)",
+   "reuse": "Public government record; link to ECI page",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-DIR": {
+   "title": "Goa Legislative Assembly: M.L.A's directory (mlas.php) - 40 members",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/mlas.php",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "70a6fbb130c0cd00bcdd90b025448c4cc9d2366f310e2b64ce3d17278d270d88",
+   "archive": "archive/assembly/mlas_directory.html",
+   "method": "HTTP fetch + link extraction (40 distinct member pages, constituency numbers 1-40)",
+   "locator": "Member listing",
+   "reliability": "Official legislature directory",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-COM": {
+   "title": "Goa Legislative Assembly: Council of Ministers (notification dated 08-Nov-2026 as stated on page)",
+   "publisher": "Goa Legislative Assembly / Government of Goa",
+   "url": "https://goavidhansabha.gov.in/council-of-ministers.php",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05Z",
+   "published": "2026-11-08",
+   "content_hash": "916de3d77b394e25684f38a3e2b4c410cc5ef1861de78b95a12c6635bb1cfb54",
+   "archive": "archive/assembly/council_of_ministers.html",
+   "method": "HTTP fetch + text parse",
+   "locator": "Council of Ministers table",
+   "reliability": "Official listing of ministers, parties and portfolios",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-250": {
+   "title": "Member detail: Shri. Jit Arolkar (Mandrem, mem_id 250)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=250",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "c5864da2b9c226d75d094f488e0ce8527901a8e8a6b41bdf22d715105154b678",
+   "archive": "archive/assembly/member_250.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-251": {
+   "title": "Member detail: Shri. Pravin Arlekar (Pernem, mem_id 251)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=251",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "f740f7e04fb293b78b677f867b0b0d7289c2cb4e97405dddb63cf9d5bc441a5c",
+   "archive": "archive/assembly/member_251.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-70": {
+   "title": "Member detail: Shri. Nilkanth Halarnkar (Tivim, mem_id 70)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=70",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "2a0547aaccda74f30028af8a4da08e088ea1a15bfd0ab01090a9ce0a55661184",
+   "archive": "archive/assembly/member_70.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-249": {
+   "title": "Member detail: Shri. Joshua De Souza (Mapusa, mem_id 249)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=249",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "8b64fd970f49b01fd301ed3c7c602ea2d1f8db9124eef6c55ecd02c1da2ebc05",
+   "archive": "archive/assembly/member_249.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-253": {
+   "title": "Member detail: Smt. Delilah Lobo (Siolim, mem_id 253)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=253",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "ae78ba7b04c109c8d751f9f16ccf51f1200382b34ebc555dc9b83fd88761833c",
+   "archive": "archive/assembly/member_253.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-254": {
+   "title": "Member detail: Shri. Kedar Naik (Saligao, mem_id 254)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=254",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "038420f73e00939241d38ba2e3bcfb9d66d749a3e834457ef55265af345f1045",
+   "archive": "archive/assembly/member_254.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-51": {
+   "title": "Member detail: Shri. Michael Lobo (Calangute, mem_id 51)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=51",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "0912adcd9fb62dc61ebd1f668af74a90212303a7233e74533d00781cf4496bb3",
+   "archive": "archive/assembly/member_51.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-38": {
+   "title": "Member detail: Shri. Rohan Khaunte (Porvorim, mem_id 38)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=38",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "6a2519d1973f72c530c50e473a72e46052e8feb6b05406f48e463376d44556a3",
+   "archive": "archive/assembly/member_38.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-255": {
+   "title": "Member detail: Shri. Carlos Ferreira (Aldona, mem_id 255)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=255",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "7d1dc239223b61e33127e27e6004d7ed0f0fff56828cb02de155fd3f17cb6ed8",
+   "archive": "archive/assembly/member_255.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-29": {
+   "title": "Member detail: Shri. Atanasio Monserrate (Panaji, mem_id 29)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=29",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "890dc6c280829cf3bb4c4a9b9b029a693f62e5c1682768c817470d6facf36459",
+   "archive": "archive/assembly/member_29.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-256": {
+   "title": "Member detail: Shri. Rodolfo Fernandes (St. Cruz, mem_id 256)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=256",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "4e8b4e4e328d2a3bfa3168f644e4af837850b5ae4431f144f84a7bd3e8b91c7b",
+   "archive": "archive/assembly/member_256.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-257": {
+   "title": "Member detail: Shri. Viresh Borkar (St. Andre, mem_id 257)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=257",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "94f71e67a69e53fee274d0ba1753a735d534e1de649218165ec64392efdea243",
+   "archive": "archive/assembly/member_257.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-258": {
+   "title": "Member detail: Shri. Rajesh Faldessai (Cumbarjua, mem_id 258)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=258",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "c5d39a000ca42b4ae182c1f385253375ca1e01cb6e991b598cc8e1d8d2ee1a75",
+   "archive": "archive/assembly/member_258.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-260": {
+   "title": "Member detail: Smt. Deviya Rane (Poriem, mem_id 260)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=260",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "1215959d4f1db4d4fb888e85b8e7dbcfdb70b1f34b6365038d606719e12a382c",
+   "archive": "archive/assembly/member_260.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-32": {
+   "title": "Member detail: Shri. Vishwajit Rane (Valpoi, mem_id 32)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=32",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "c32dc0aa8ab7b30dab966052fed716a8e0f2e2a44452e9a269b62924bcda28ee",
+   "archive": "archive/assembly/member_32.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-243": {
+   "title": "Member detail: Shri. Govind Gaude (Priol, mem_id 243)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=243",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "d595195ea3ba4aeaa70b7ffc8b752a9443f606d61a03888e14781191bc37efb4",
+   "archive": "archive/assembly/member_243.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-94": {
+   "title": "Member detail: Shri. Subhash Shirodkar (Shiroda, mem_id 94)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=94",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "cdc26f5f43f6e763babaf780d3c81e5d712d2519ebba8eb86e34d563d0afbd44",
+   "archive": "archive/assembly/member_94.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-43": {
+   "title": "Member detail: Shri. Ramkrishna alias Sudin Dhavalikar (Marcaim, mem_id 43)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=43",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "93c5b5505c980998ce5b26cf36c62de6923447dbc419c31b32cb271b7f847f83",
+   "archive": "archive/assembly/member_43.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-261": {
+   "title": "Member detail: Shri. Sankalp Amonkar (Mormugao, mem_id 261)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=261",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "dcefc01743ea2455d1613f37989307f94a5722bd0ae6292eb2bb214fd35ab858",
+   "archive": "archive/assembly/member_261.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-262": {
+   "title": "Member detail: Shri. Krishna Salkar (Vasco Da Gama, mem_id 262)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=262",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "a7cda75c7f176995e811286fba0e438269cba0c24ad845e5d89a55ff1032fced",
+   "archive": "archive/assembly/member_262.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-26": {
+   "title": "Member detail: Shri. Mauvin Godinho (Dabolim, mem_id 26)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=26",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "50a1566913d1c2c1a3a6823df6ff9b90d2f112546fc0d9186de533baa04b7636",
+   "archive": "archive/assembly/member_26.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-263": {
+   "title": "Member detail: Shri. Antonio Vas (Cortalim, mem_id 263)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=263",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "42a8d573b6f8e65410ae12978f7e85a92f4b7c2f892fc9ac5c0a99c2a27d238a",
+   "archive": "archive/assembly/member_263.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-68": {
+   "title": "Member detail: Shri. Aleixo Sequeira (Nuvem, mem_id 68)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=68",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "008d49f892f71ef94e6ecba33d13e2b172825e9c7027f5c0e5406028904410b6",
+   "archive": "archive/assembly/member_68.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-39": {
+   "title": "Member detail: Shri. Aleixo Lourenco (Curtorim, mem_id 39)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=39",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "03b0a89c890ff82d7c8dbd910c470b03fc3066b487f3ab05d0e1938c0395bc59",
+   "archive": "archive/assembly/member_39.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-33": {
+   "title": "Member detail: Shri. Vijai Sardesai (Fatorda, mem_id 33)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=33",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "7e0bbf3d185c23d28fdb025c03a985db97cdcb036e5ffcaafd9c537a821622ad",
+   "archive": "archive/assembly/member_33.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-25": {
+   "title": "Member detail: Shri. Digambar Kamat (Margao, mem_id 25)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=25",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "acf7101eef29fc9190e1d90453b5a5d691fa520fa60b503d949ef4bc319807cf",
+   "archive": "archive/assembly/member_25.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-264": {
+   "title": "Member detail: Shri. Venzy Viegas (Benaulim, mem_id 264)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=264",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "0f09e6fd7221ba35c9449e59ef14a48cc7c0b2aa698816ac5affb145a04e712b",
+   "archive": "archive/assembly/member_264.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-265": {
+   "title": "Member detail: Shri. Ulhas Tuenkar (Navelim, mem_id 265)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=265",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "1c00b7fa1dff783a1c708a5436ca6863d32f456c600eb05b5f7e8f57b4835cb6",
+   "archive": "archive/assembly/member_265.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-266": {
+   "title": "Member detail: Shri. Yuri Alemao (Cuncolim, mem_id 266)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=266",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "3a1437b61679a392f36e74bcf8c82db1786ed64b80b2bd933a3ea01c645cba9c",
+   "archive": "archive/assembly/member_266.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-267": {
+   "title": "Member detail: Shri. Cruz Silva (Velim, mem_id 267)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=267",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "40308626c3a880d408ca90a65e82152b9395bcde39468d978e0c9f20c52dd4eb",
+   "archive": "archive/assembly/member_267.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-268": {
+   "title": "Member detail: Shri. Altone D’Costa (Quepem, mem_id 268)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=268",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "ed40ccb3902b2b8c5c3b8f8364e12182a4eb806473ef0eed85a8ed4a1284cb83",
+   "archive": "archive/assembly/member_268.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-56": {
+   "title": "Member detail: Shri. Nilesh Cabral (Curchorem, mem_id 56)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=56",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "572b9fa24820ce49488200de901bb307f2e5a2c76a482efbad8c9d8e8ae3797e",
+   "archive": "archive/assembly/member_56.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-36": {
+   "title": "Member detail: Dr. Ganesh Gaunker (Sanvordem, mem_id 36)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=36",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "4d369c0936c4ea3eb37595990da4f22a23b68114e47067a5a3a3ab329a67d50c",
+   "archive": "archive/assembly/member_36.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-40": {
+   "title": "Member detail: Shri. Subhash Phal Dessai (Sanguem, mem_id 40)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=40",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "e2757a8b4ddf84d95ff16a53c8b7635dd8d03b3b4b3ec38db297f8883c333120",
+   "archive": "archive/assembly/member_40.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-GLA-34": {
+   "title": "Member detail: Shri. Ramesh Tawadkar (Canacona, mem_id 34)",
+   "publisher": "Goa Legislative Assembly",
+   "url": "https://goavidhansabha.gov.in/member_detail.php?mem_id=34",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:12:05.294050Z",
+   "published": null,
+   "content_hash": "15df2a4f0d381d73863b73be02d3b2e06d1340b94d2a0abcb315e14c753d1f57",
+   "archive": "archive/assembly/member_34.html",
+   "method": "HTTP fetch + HTML text extraction",
+   "reliability": "Official legislature record",
+   "reuse": "Public government website; link, do not mirror",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-249": {
+   "title": "eAssembly archive search: Legislative Assembly Questions tabled by owner 249 (8th Assembly)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:16:35.403593Z",
+   "published": null,
+   "content_hash": "fd3d4c18d11b06e9f32fa9899328570f6c64fbbb7e2ed9f244a47f51b4549c06",
+   "archive": "archive/eassembly/laq_owner_249.json",
+   "method": "Public search API (WS_SearchArchives + WS_PublicGetApplicationDetail), harvested politely",
+   "locator": "OwnerId=249, AssemblyId=3",
+   "reliability": "Official archive. Owner-to-MLA mapping rests on the archive's OwnerId; as a plausibility check, 193 of 625 question texts name the constituency (most questions do not, so this is a weak check).",
+   "reuse": "Public government record; link to archive",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-242": {
+   "title": "eAssembly archive search: Legislative Assembly Questions tabled by owner 242 (8th Assembly)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:25:38.757236Z",
+   "published": null,
+   "content_hash": "8c951e08d39c5994a865fbcdd713b67febcfed9a623cd4590658bfa4177c4e04",
+   "archive": "archive/eassembly/laq_owner_242.json",
+   "method": "Public search API (WS_SearchArchives + WS_PublicGetApplicationDetail), harvested politely",
+   "locator": "OwnerId=242, AssemblyId=3",
+   "reliability": "Official archive. Owner-to-MLA mapping rests on the archive's OwnerId; as a plausibility check, 444 of 821 question texts name the constituency (most questions do not, so this is a weak check).",
+   "reuse": "Public government record; link to archive",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-17": {
+   "title": "eAssembly archive search: Legislative Assembly Questions tabled by owner 17 (8th Assembly)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:25:39.383713Z",
+   "published": null,
+   "content_hash": "7b42de0936011e89a38baeab812b48cae690b790f7c2904967aa66fb2127a8a0",
+   "archive": "archive/eassembly/laq_owner_17.json",
+   "method": "Public search API (WS_SearchArchives + WS_PublicGetApplicationDetail), harvested politely",
+   "locator": "OwnerId=17, AssemblyId=3",
+   "reliability": "Official archive. Owner-to-MLA mapping rests on the archive's OwnerId; as a plausibility check, 0 of 0 question texts name the constituency (most questions do not, so this is a weak check).",
+   "reuse": "Public government record; link to archive",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-HOTMIX": {
+   "title": "Hot mixing road works launched in Bicholim",
+   "publisher": "The Goan",
+   "url": "https://www.thegoan.net/goa-news/hot-mixing-road-works-launched-in-bicholim/146163.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:28:22Z",
+   "published": "2026-04-06",
+   "content_hash": "63d059bffc3838a068585e317bdfae94932f1213c7fe9b16f28581a9d4e5d4d9",
+   "archive": "archive/news/hotmix.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-ADVALPAL": {
+   "title": "Rs 10 crore mega sports ground to come up at Latambarcem under Khelo India: Shetye",
+   "publisher": "The Goan",
+   "url": "https://new.thegoan.net/sports/10-crore-mega-dports-ground-to-come-up-at-latambarase-under-khelo-india-shetye/148787.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:28:23Z",
+   "published": "2026-05-27",
+   "content_hash": "9149c8bf9a246cb07d40fb300297e0f9557a0d87fe6adf3c6fb62cb7143f383b",
+   "archive": "archive/news/dports.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-BICHBDAY": {
+   "title": "CM praises Bicholim MLA as a leader in development",
+   "publisher": "The Goan",
+   "url": "https://www.thegoan.net/goa-news/cm-praises-bicholim-mla-as-a-leader-in-development/133625.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:28:26Z",
+   "published": "2025-07-23",
+   "content_hash": "d59fbe2faa9bc294c25354842fbc0d72e50f42ed9ef48a994369b182e4e61837",
+   "archive": "archive/news/cmpraise.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-SQFORT": {
+   "title": "Sanquelim fort to emerge as cultural, tourism hub: CM",
+   "publisher": "The Goan",
+   "url": "https://www.thegoan.net/goa-news/sanquelim-fort-to-emerge-as-cultural-tourism-hub-cm/149156.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:28:24Z",
+   "published": "2026-06-04",
+   "content_hash": "6b8f3c1ed00e43681495adc91cfd6fa84af502f3b59fef1889a0e3f14cf9138d",
+   "archive": "archive/news/fort.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-SQROAD": {
+   "title": "CM reviews road widening work in Sanquelim",
+   "publisher": "The Goan",
+   "url": "https://www.thegoan.net/goa-news/cm-reviews-road-widening-work-in-sanquelim/149709.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:28:25Z",
+   "published": "2026-06-16",
+   "content_hash": "637635584b775096d2365314002427fc83fab6f5c704e297eefceca602651709",
+   "archive": "archive/news/roadsq.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-SQMASTER": {
+   "title": "Four-lane roads in Sanquelim master plan, says Sawant",
+   "publisher": "The Goan",
+   "url": "https://thegoan.net/goa-news/fourlane-roads-in-sanquelim-master-plan-says-sawant/129001.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:28:26Z",
+   "published": "2025-04-16",
+   "content_hash": "8bd0a836e36bab4b2199e9b96337ee6a180fa844110e3f88d3a6ef8e247b9873",
+   "archive": "archive/news/fourlane.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-MAYEMLAKE": {
+   "title": "Mayem Lake gets tourism booster; new kayaking facility inaugurated",
+   "publisher": "The Goan",
+   "url": "https://www.thegoan.net/goa-news/mayem-lake-gets-tourism-booster-new-kayaking-facility-inaugurated/149694.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:29:09Z",
+   "published": "2026-06-16",
+   "content_hash": "994d3819502a39fa0e6fb079b2eda5d6003754882e701ee131aba6b39ab07ad7",
+   "archive": "archive/news/mayemlake.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-ORE22": {
+   "title": "Mayem BJP MLA Premendra Shet backs panchayat resolution against ore transportation",
+   "publisher": "Prudent Media",
+   "url": "https://www.prudentmedia.in/politics/mayem-bjp-mla-premendra-shet-backs-panchayat-resolution-against-ore-transportation/20968.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:54:11Z",
+   "published": "2022-03-19",
+   "content_hash": "7973b8b04e41df83185a9829fbb3ee5ed1875207bab41ce4e798885f49aac14a",
+   "archive": "archive/news/mayem_ore22.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-VISL": {
+   "title": "Maem MLA stops mining transportation at Pilgao-Sarmanas over agricultural damage",
+   "publisher": "Prudent Media",
+   "url": "https://prudentmedia.in/politics/maem-mla-stops-mining-transportation-at-pilgaosarmanas-over-agricultural-damage/37874.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:54:12Z",
+   "published": "2026-08-22",
+   "content_hash": "dea160aa801bbc170171d4727124b4540d91eb1986a4a8f6283ba0a838ec4da8",
+   "archive": "archive/news/mayem_vedanta.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-GRIEV23": {
+   "title": "Goa: Sanitation, water, power issues raised in Bicholim",
+   "publisher": "Free Press Journal (The Goan Network)",
+   "url": "https://www.freepressjournal.in/goa/goa-sanitation-water-power-issues-raised-in-bicholim",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:54:15Z",
+   "published": "2023-03-18",
+   "content_hash": "471ceda36949f068e7f12762d06d1676e45a45cdb0590b30686f6eff03a3e146",
+   "archive": "archive/news/bic_fpj.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-DELIM": {
+   "title": "Residents oppose delimitation changes ahead of Bicholim municipal polls",
+   "publisher": "Goemkarponn",
+   "url": "https://goemkarponn.com/residents-oppose-delimitation-changes-ahead-of-bicholim-municipal-polls",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:54:14Z",
+   "published": "2026-04-06",
+   "content_hash": "2916109287a5d4483bfa5b42f5486918f43d744b3b804d400d4b3ce7ab652c90",
+   "archive": "archive/news/bic_delim.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-SQMINING": {
+   "title": "Mining restart, need of the hour for unemployed Sanquelim locals",
+   "publisher": "O Heraldo (Herald Goa)",
+   "url": "https://www.heraldgoa.in/goa/mining-restart-need-of-the-hour-for-unemployed-sanquelim-locals/420598",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:54:10Z",
+   "published": "2022-01-29",
+   "content_hash": "56fbf12c24703dbe13a6c4e1684438e64a229b3a9884740c522fcc7269b2d89b",
+   "archive": "archive/news/sq_mining.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-MAYEMSKILL": {
+   "title": "Tailoring, computer training centres open at Mayem",
+   "publisher": "The Goan",
+   "url": "https://www.thegoan.net/goa-news/tailoring-computer-training-centres-open-at-mayem/138499.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T02:29:09Z",
+   "published": "2025-11-04",
+   "content_hash": "0adf6e04ba246de494f709e2f0bbf6b57e232264efc628c8fb2142e085657585",
+   "archive": "archive/news/tailoring.html",
+   "method": "HTTP fetch; article text read from archived HTML",
+   "locator": "Article body",
+   "reliability": "Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+   "reuse": "Headline and link only; article text not republished",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-PRS-SHETYE": {
+   "title": "PRS Legislative Research MLA Track: Chandrakant Shetye (data 10-03-2022 to 02-09-2026)",
+   "publisher": "PRS Legislative Research",
+   "url": "https://prsindia.org/mlatrack/chandrakant-shetye",
+   "tier": 2,
+   "category": "Independent research institution",
+   "retrieved": "2026-12-22T02:28:36Z",
+   "published": "2026-09-02",
+   "content_hash": "521412a6bf13be21a17f2a7193c09e9c45e4d9b16dfe0905979447febc396ec5",
+   "archive": "archive/news/prs_chandrakant-shetye.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Legislative Assembly Activity panel",
+   "reliability": "Independent non-profit; counting rules and cut-off date differ from the Assembly archive, so figures may not match exactly.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-PRS-SAWANT": {
+   "title": "PRS Legislative Research MLA Track: Pramod Sawant (data 10-03-2022 to 02-09-2026)",
+   "publisher": "PRS Legislative Research",
+   "url": "https://prsindia.org/mlatrack/pramod-sawant-1",
+   "tier": 2,
+   "category": "Independent research institution",
+   "retrieved": "2026-12-22T02:28:27Z",
+   "published": "2026-09-02",
+   "content_hash": "e8443883b644840fbc787fe222d27691501e89926307899970d271905796ef64",
+   "archive": "archive/news/prs_sawant.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Legislative Assembly Activity panel",
+   "reliability": "Independent non-profit; counting rules and cut-off date differ from the Assembly archive, so figures may not match exactly.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-PRS-SHET": {
+   "title": "PRS Legislative Research MLA Track: Premendra Vishnu Shet (data 10-03-2022 to 02-09-2026)",
+   "publisher": "PRS Legislative Research",
+   "url": "https://prsindia.org/mlatrack/premendra-vishnu-shet",
+   "tier": 2,
+   "category": "Independent research institution",
+   "retrieved": "2026-12-22T02:54:09Z",
+   "published": "2026-09-02",
+   "content_hash": "7b6767271dcfba5d36585e5089f033deab961ec1f45d383f9da735962bbb9dbb",
+   "archive": "archive/news/prs_shet.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Legislative Assembly Activity panel",
+   "reliability": "Independent non-profit; counting rules and cut-off date differ from the Assembly archive, so figures may not match exactly.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-ANS-SHET-2022-12-28-002A": {
+   "title": "Assembly question Starred 002A: Resumption of mining activities in Goa (answer PDF)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:57:53Z",
+   "published": "2023-01-18",
+   "content_hash": "dce080d32e4cb91c347cb98399a1cbc87e5c6715a884852175e442f6e07acf15",
+   "archive": "archive/eassembly/answers/shet_2022-12-28_002A.pdf",
+   "method": "Public archive download of the answer file (one of a 10-file sample)",
+   "locator": "Question and answer table",
+   "reliability": "The Government's own written reply. It is the Government's statement, not an independently checked fact.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-ANS-SHET-2024-01-07-168": {
+   "title": "Assembly question Unstarred 168: Re-construction of the primary school at Ona, Mayem constituency (answer PDF)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:57:55Z",
+   "published": "2024-02-05",
+   "content_hash": "aa588ed2426ea79f32a59d662d72da1cfcb530f9b5923660a785de0c9043d501",
+   "archive": "archive/eassembly/answers/shet_2024-01-07_168.pdf",
+   "method": "Public archive download of the answer file (one of a 10-file sample)",
+   "locator": "Question and answer table",
+   "reliability": "The Government's own written reply. It is the Government's statement, not an independently checked fact.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-ANS-SHET-2025-02-28-116": {
+   "title": "Assembly question Unstarred 116: Aided schools governed by administrators (answer PDF)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:57:57Z",
+   "published": "2025-03-24",
+   "content_hash": "7b47fb54f04026ecdc96d6305fd08b8500a2f31c51526be777168d2c29c43e65",
+   "archive": "archive/eassembly/answers/shet_2025-02-28_116.pdf",
+   "method": "Public archive download of the answer file (one of a 10-file sample)",
+   "locator": "Question and answer table",
+   "reliability": "The Government's own written reply. It is the Government's statement, not an independently checked fact.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-ANS-SHET-2025-07-11-009C": {
+   "title": "Assembly question Starred 009C: Stray cattle menace on public roads (answer PDF)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:57:59Z",
+   "published": "2025-08-06",
+   "content_hash": "29d5a20d373c6327d2721e3c9a8a98b5a5dc2c25768f8d4f0a3f0d96c4df3e7c",
+   "archive": "archive/eassembly/answers/shet_2025-07-11_009C.pdf",
+   "method": "Public archive download of the answer file (one of a 10-file sample)",
+   "locator": "Question and answer table",
+   "reliability": "The Government's own written reply. It is the Government's statement, not an independently checked fact.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-ANS-SHET-2026-02-14-080": {
+   "title": "Assembly question Unstarred 080: Replacement of old and corroded water pipelines (answer PDF)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:58:01Z",
+   "published": "2026-03-12",
+   "content_hash": "6ee1f816bc15fc86315ccd22ef3dd998cf4766acba8f3148854b50933590c871",
+   "archive": "archive/eassembly/answers/shet_2026-02-14_080.pdf",
+   "method": "Public archive download of the answer file (one of a 10-file sample)",
+   "locator": "Question and answer table",
+   "reliability": "The Government's own written reply. It is the Government's statement, not an independently checked fact.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-ANS-SHETYE-2022-06-15-016A": {
+   "title": "Assembly question Starred 016A: Condition of government primary school buildings (answer PDF)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:58:03Z",
+   "published": "2022-07-11",
+   "content_hash": "57e16c63efdadd12f083e99a7e00cae337a81fd5900da15358e2542054655ef0",
+   "archive": "archive/eassembly/answers/shetye_2022-06-15_016A.pdf",
+   "method": "Public archive download of the answer file (one of a 10-file sample)",
+   "locator": "Question and answer table",
+   "reliability": "The Government's own written reply. It is the Government's statement, not an independently checked fact.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-ANS-SHETYE-2023-06-27-010C": {
+   "title": "Assembly question Starred 010C: Contractual labourers in the Forest Department (answer PDF)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:58:05Z",
+   "published": "2023-07-27",
+   "content_hash": "1e02fa2f318a84053b043ecc96d6dd1add8f4863205b999259d7a9aa190bc311",
+   "archive": "archive/eassembly/answers/shetye_2023-06-27_010C.pdf",
+   "method": "Public archive download of the answer file (one of a 10-file sample)",
+   "locator": "Question and answer table",
+   "reliability": "The Government's own written reply. It is the Government's statement, not an independently checked fact.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-ANS-SHETYE-2024-01-12-065": {
+   "title": "Assembly question Unstarred 065: ESI hospital at Mulgao, Bicholim (answer PDF)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:58:06Z",
+   "published": "2024-02-09",
+   "content_hash": "d1ee69796f82bea47be6310151de557e0ac8ee715e5ae43ff86f52c21a19ad49",
+   "archive": "archive/eassembly/answers/shetye_2024-01-12_065.pdf",
+   "method": "Public archive download of the answer file (one of a 10-file sample)",
+   "locator": "Question and answer table",
+   "reliability": "The Government's own written reply. It is the Government's statement, not an independently checked fact.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-ANS-SHETYE-2025-01-10-054": {
+   "title": "Assembly question Unstarred 054: Solar electricity generation (answer PDF)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:58:09Z",
+   "published": "2025-02-07",
+   "content_hash": "d2faa5f14e39da10f0a0790246037daa6d1194dfd0c6f0c3287e8fc757799e09",
+   "archive": "archive/eassembly/answers/shetye_2025-01-10_054.pdf",
+   "method": "Public archive download of the answer file (one of a 10-file sample)",
+   "locator": "Question and answer table",
+   "reliability": "The Government's own written reply. It is the Government's statement, not an independently checked fact. The file is a scan and was read from page images.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-ANS-SHETYE-2025-12-23-008A": {
+   "title": "Assembly question Starred 008A: Road works in Bicholim constituency (answer PDF)",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:58:11Z",
+   "published": "2026-01-14",
+   "content_hash": "70e428a441b59b21ac2f72842f0fc4ca6421803dd968547fd2729c148d083659",
+   "archive": "archive/eassembly/answers/shetye_2025-12-23_008A.pdf",
+   "method": "Public archive download of the answer file (one of a 10-file sample)",
+   "locator": "Question and answer table",
+   "reliability": "The Government's own written reply. It is the Government's statement, not an independently checked fact.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-SHETYE": {
+   "title": "ECI Candidate Affidavit portal: Dr. Chandrakant Shetye: Form 26 affidavit, 2022 (portal id 2749; uploaded 27 Jan 2022)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:33:53Z",
+   "published": "2022-01-27",
+   "content_hash": "047ba2f2e769c3408c004f602832d27b3ac6f1ba774211669381de8351d11d8e",
+   "archive": "archive/eci_affidavits/shetye_2022_a2749.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images and cross-checked against the ADR/MyNeta summary; a person has not yet verified them.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-SHET": {
+   "title": "ECI Candidate Affidavit portal: Premendra Vishnu Shet: Form 26 affidavit, 2022 (portal id 3815, uploaded 28 Jan 2022; a second accepted upload, id 3805, is also archived and not yet compared line by line)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:34:43Z",
+   "published": "2022-01-27",
+   "content_hash": "b9ed2bf8d095d6b3fbc8d148f9b6be0d45993c009e4d6e8af1388ddb2fde3e72",
+   "archive": "archive/eci_affidavits/shet_2022_a3815.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images and cross-checked against the ADR/MyNeta summary; a person has not yet verified them.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-SAWANT": {
+   "title": "ECI Candidate Affidavit portal: Dr. Pramod Sawant: Form 26 affidavit, 2022 (portal id 2523; uploaded 27 Jan 2022)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T02:35:36Z",
+   "published": "2022-01-27",
+   "content_hash": "c391ac5863fb4db33a9810e2a8823aa9a040f8c381d952307f8cde406a529bfc",
+   "archive": "archive/eci_affidavits/sawant_2022_a2523.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images and cross-checked against the ADR/MyNeta summary; a person has not yet verified them.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  }
+ },
+ "constituencies": [
+  {
+   "ac_no": 3,
+   "name": "Bicholim",
+   "district": "North Goa",
+   "taluka": "Bicholim",
+   "mla": "Shri. Chandrakant Shetye",
+   "party": "Independent",
+   "margin": 318,
+   "recv": 9608,
+   "polled": 25545,
+   "minister": false,
+   "facts": [
+    {
+     "field": "Constituency",
+     "value": "3 - Bicholim",
+     "sources": [
+      "SRC-GLA-252"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-03-constituency"
+    },
+    {
+     "field": "MLA",
+     "value": "Shri. Chandrakant Shetye",
+     "sources": [
+      "SRC-GLA-252"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-03-mla"
+    },
+    {
+     "field": "Party (2022 contest)",
+     "value": "Independent",
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-ECI-SUCC",
+      "SRC-WP-BICHOLIM",
+      "SRC-MN-2022-WINNERS"
+     ],
+     "status": "Primary-source verified",
+     "note": "ECI lists the winner's party as IND; Wikipedia and ADR/MyNeta agree (corroborating).",
+     "claim_id": "CLM-03-party-2022-contest"
+    },
+    {
+     "field": "Votes polled (2022, valid votes for candidates, excl. NOTA)",
+     "value": 25545,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-GLA-252"
+     ],
+     "status": "Conflicting evidence",
+     "alternatives": [
+      {
+       "value": 25545,
+       "label": "ECI Detailed Results (displayed; authoritative result record)",
+       "sources": [
+        "SRC-ECI-DR-XLSX",
+        "SRC-ECI-DR-PDF"
+       ]
+      },
+      {
+       "value": 25936,
+       "label": "Goa Legislative Assembly member page",
+       "sources": [
+        "SRC-GLA-252"
+       ]
+      }
+     ],
+     "note": "Two official records disagree on votes polled: ECI 25,545 vs Assembly page 25,936. Both preserved. ECI's constituency result table is treated as more authoritative for election results; cause of the difference not established. ECI figure is computed as Σ candidate votes excluding NOTA.",
+     "claim_id": "CLM-03-votes-polled-2022-valid-votes-for-candidates-exc"
+    },
+    {
+     "field": "Votes received (2022)",
+     "value": 9608,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-GLA-252"
+     ],
+     "status": "Primary-source verified",
+     "note": "ECI and Assembly page agree.",
+     "claim_id": "CLM-03-votes-received-2022"
+    },
+    {
+     "field": "Victory margin (2022)",
+     "value": 318,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-GLA-252"
+     ],
+     "status": "Primary-source verified",
+     "note": "ECI: 9,608 - 9,290 = 318; matches Assembly page.",
+     "claim_id": "CLM-03-victory-margin-2022"
+    },
+    {
+     "field": "Runner-up (2022)",
+     "value": "Naresh Rajaram Sawal (Maharashtrawadi Gomantak Party) - 9,290 votes",
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF"
+     ],
+     "status": "Primary-source verified",
+     "note": null,
+     "claim_id": "CLM-03-runner-up-2022"
+    },
+    {
+     "field": "Registered electors (ECI)",
+     "value": 28231,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-03-registered-electors-eci"
+    },
+    {
+     "field": "NOTA votes (2022)",
+     "value": 341,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-03-nota-votes-2022"
+    }
+   ],
+   "committees": [
+    {
+     "role": "Member",
+     "committee": "Committee on Petitions (Since 31 May 2022)",
+     "claim_id": "CLM-03-committee-1"
+    },
+    {
+     "role": "Member",
+     "committee": "House Committee To Study Issues Related To River Mhadei (Since 24 Jan 2023)",
+     "claim_id": "CLM-03-committee-2"
+    },
+    {
+     "role": "Member",
+     "committee": "Budget Committee (Since 31 May 2022)",
+     "claim_id": "CLM-03-committee-3"
+    },
+    {
+     "role": "Member",
+     "committee": "Select Committee to study on the GOa Public Universities Bill 2025-Bill No 34 of 2025 (Since 08 Aug 2025)",
+     "claim_id": "CLM-03-committee-4"
+    },
+    {
+     "role": "Member",
+     "committee": "Commitee on Privileges",
+     "claim_id": "CLM-03-committee-5"
+    }
+   ],
+   "committees_source": "SRC-GLA-252",
+   "prior": null,
+   "mem_id": "252",
+   "affidavits": [
+    {
+     "year": 2022,
+     "candidate_id": 227,
+     "file": "archive/myneta/goa2022_cand227.html",
+     "name": "Dr. Chandrakant Shetye",
+     "party": "Independent",
+     "age": 50,
+     "profession_self": "ophthalmologist (Doctor) & Proprietor tor of M/s. vision Multi specialty Hospital & Vision EYe Care",
+     "profession_spouse": "Anesthetist (Doctor) & Proprietor of M/s Vision Hospital & Vision Clinic",
+     "education_category": "Post Graduate",
+     "total_assets": 596301413,
+     "total_liabilities": 34355590,
+     "declared_cases": 0,
+     "convictions_declared": null,
+     "movable": {
+      "self": 174092927,
+      "spouse": 54212723,
+      "huf": 0,
+      "dependent1": 6606496,
+      "dependent2": 7362917,
+      "dependent3": 0,
+      "total": 242275063
+     },
+     "immovable": {
+      "self": 150778000,
+      "spouse": 203248350,
+      "huf": 0,
+      "dependent1": 0,
+      "dependent2": 0,
+      "dependent3": 0,
+      "total": 354026350
+     },
+     "liabilities": {
+      "self": 10139363,
+      "spouse": 24216227,
+      "huf": 0,
+      "dependent1": 0,
+      "dependent2": 0,
+      "dependent3": 0,
+      "total": 34355590
+     },
+     "immovable_by_category": {
+      "agricultural_land": {
+       "subtotal": 13422350,
+       "items": 4
+      },
+      "non_agricultural_land": {
+       "subtotal": 45143333,
+       "items": 6
+      },
+      "commercial_buildings": {
+       "subtotal": 266839000,
+       "items": 3
+      },
+      "residential_buildings": {
+       "subtotal": 28500000,
+       "items": 3
+      },
+      "other": {
+       "subtotal": 5207100,
+       "items": 2
+      }
+     },
+     "itr_income": {
+      "self": {
+       "2020 - 2021": 40538250,
+       "2019 - 2020": 30155850,
+       "2018 - 2019": 37247940,
+       "2017 - 2018": 28325020,
+       "2016 - 2017": 27184640
+      },
+      "spouse": {
+       "2020 - 2021": 40538250,
+       "2019 - 2020": 30155850,
+       "2018 - 2019": 37247940,
+       "2017 - 2018": 28325020,
+       "2016 - 2017": 27184640
+      }
+     },
+     "source": "SRC-MN-2022-227",
+     "claims": {
+      "assets": "CLM-03-aff2022-assets",
+      "liabilities": "CLM-03-aff2022-liabilities",
+      "cases": "CLM-03-aff2022-cases",
+      "movable": "CLM-03-aff2022-movable",
+      "immovable": "CLM-03-aff2022-immovable"
+     }
+    }
+   ],
+   "earlier_affidavits_note": "No earlier-election affidavit for this person was found in the MyNeta Bicholim/Maem/Sanquelim 2012 and 2017 candidate lists. That does not mean none exists (they may have contested elsewhere under another spelling); no comparison is shown.",
+   "candidates": [
+    {
+     "rank": 1,
+     "name": "Dr. Chandrakant Shetye",
+     "party": "Independent",
+     "votes": 9608,
+     "pct": 37.12,
+     "postal": 240,
+     "nota": false,
+     "claim_id": "CLM-03-cand-1"
+    },
+    {
+     "rank": 2,
+     "name": "Naresh Rajaram Sawal",
+     "party": "Maharashtrawadi Gomantak Party",
+     "votes": 9290,
+     "pct": 35.89,
+     "postal": 378,
+     "nota": false,
+     "claim_id": "CLM-03-cand-2"
+    },
+    {
+     "rank": 3,
+     "name": "Rajesh Tulshidas Patnekar",
+     "party": "Bharatiya Janata Party",
+     "votes": 5141,
+     "pct": 19.86,
+     "postal": 122,
+     "nota": false,
+     "claim_id": "CLM-03-cand-3"
+    },
+    {
+     "rank": 4,
+     "name": "Meghashyam Vaman Raut",
+     "party": "Indian National Congress",
+     "votes": 913,
+     "pct": 3.53,
+     "postal": 12,
+     "nota": false,
+     "claim_id": "CLM-03-cand-4"
+    },
+    {
+     "rank": 5,
+     "name": "Anish Avinash Naik",
+     "party": "Revolutionary Goans Party",
+     "votes": 593,
+     "pct": 2.29,
+     "postal": 4,
+     "nota": false,
+     "claim_id": "CLM-03-cand-5"
+    },
+    {
+     "rank": 6,
+     "name": "Nota",
+     "party": "NOTA",
+     "votes": 341,
+     "pct": 1.32,
+     "postal": 5,
+     "nota": true,
+     "claim_id": "CLM-03-cand-6"
+    }
+   ],
+   "candidates_sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-DR-PDF"
+   ],
+   "issues": [
+    {
+     "ac": 3,
+     "id": "griev23",
+     "title": "Sanitation, water, power and service complaints at a grievance meeting",
+     "date": "2023-03-18",
+     "src": "SRC-NEWS-GRIEV23",
+     "theme": "Civic services",
+     "summary": "At the 'Prashasan Tumchya Dari' meeting in Bicholim, people from Bicholim, Mayem and Sankhali raised problems with sanitation, water, power, government facilities and staff service. Both local MLAs attended and spoke.",
+     "mla": "Attended and spoke (as reported); the report does not list follow-up actions.",
+     "claim_id": "CLM-03-issue-griev23"
+    },
+    {
+     "ac": 3,
+     "id": "delim",
+     "title": "Objection to ward delimitation and voter-list changes (Varchawada, Borde)",
+     "date": "2026-04-06",
+     "src": "SRC-NEWS-DELIM",
+     "theme": "Local governance",
+     "summary": "Residents said the new delimitation and voter-list changes ahead of the Bicholim municipal polls were unfair and could affect voting rights, and asked for a review. The MLA replied that election authorities carry out delimitation under the rules and that he did not interfere.",
+     "mla": "Responded that the process is run by election authorities (as reported). This is his stated position, not a finding.",
+     "claim_id": "CLM-03-issue-delim"
+    }
+   ],
+   "answers": [
+    {
+     "ac": 3,
+     "key": "shetye_2022-06-15_016A",
+     "no": "Starred 016A",
+     "subject": "Condition of government primary school buildings",
+     "answered": "2022-07-11",
+     "by": "Pramod Sawant, Minister for Education",
+     "points": [
+      "Government agreed three school buildings (Sal, Mulgao, Vadaval) were in poor condition.",
+      "Punarvasan school, Sal: repair started, to finish within 120 days after formalities.",
+      "Manasbaag school, Mulgao: work completed and handed over in January 2020, now functioning.",
+      "Naik Wada school, Vadaval: described as a closed school."
+     ],
+     "excerpt": "Government Primary School, Naik Wada at Vadaval. Closed School.",
+     "page": "1",
+     "src": "SRC-EAS-ANS-SHETYE-2022-06-15-016A",
+     "claim_id": "CLM-03-ans-016a"
+    },
+    {
+     "ac": 3,
+     "key": "shetye_2023-06-27_010C",
+     "no": "Starred 010C",
+     "subject": "Contractual labourers in the Forest Department",
+     "answered": "2023-07-27",
+     "by": "Vishwajit Rane, Minister for Forests",
+     "points": [
+      "Daily-wage workers are engaged for seasonal forestry work, for no more than 240 days in a calendar year.",
+      "The Government confirmed it had received representations from daily wagers asking for temporary status.",
+      "A proposal to regularise them or give them priority in permanent recruitment was moved and is under examination."
+     ],
+     "excerpt": "A proposal in this regard is moved and the same is under examination.",
+     "page": "1",
+     "src": "SRC-EAS-ANS-SHETYE-2023-06-27-010C",
+     "claim_id": "CLM-03-ans-010c"
+    },
+    {
+     "ac": 3,
+     "key": "shetye_2024-01-12_065",
+     "no": "Unstarred 065",
+     "subject": "ESI hospital at Mulgao, Bicholim",
+     "answered": "2024-02-09",
+     "by": "Atanasio Monserrate, Minister for Labour & Employment",
+     "points": [
+      "The Employees' State Insurance Corporation (a central body) will build a 150-bed model hospital at Mulgao.",
+      "About 20,235 sq. m of land has been acquired, and the sale deed is signed; ESIC has asked the Goa Housing Board to hand over possession.",
+      "ESIC paid ₹14,16,45,000 to the Goa Housing Board for the land in 2023-24. There is no state budget allocation for building it."
+     ],
+     "excerpt": "Sale Deed of the proposed land has been executed.",
+     "page": "1",
+     "src": "SRC-EAS-ANS-SHETYE-2024-01-12-065",
+     "claim_id": "CLM-03-ans-065"
+    },
+    {
+     "ac": 3,
+     "key": "shetye_2025-01-10_054",
+     "no": "Unstarred 054",
+     "subject": "Solar electricity generation",
+     "answered": "2025-02-07",
+     "by": "Ramkrishna Dhavlikar, Minister for New & Renewable Energy",
+     "points": [
+      "State-wide (not specific to Bicholim): 50% state subsidy for rooftop solar; a tender for 30 MW of rooftop solar on 383 government buildings was awarded.",
+      "Feasibility approvals of 35 MW of ground-mounted solar on farmland under PM-KUSUM; 336 MW identified on irrigation canals, with an MoU with IOCL.",
+      "SJVN studied floating solar on 4 dams (Amthane 7.23 MW, Anjune 27.6, Chapoli 27.6, Salaulim 134.8; 197.23 MW in all), and an expression of interest was invited for 100 MW of vertical-axis wind power.",
+      "The taluka-wise list of beneficiaries is in Annexure B, which is not in the archived PDF."
+     ],
+     "excerpt": "The tender for the installation of 30MW rooftop solar power plant on 383 numbers of Government Buildings has been awarded.",
+     "page": "1",
+     "scan": true,
+     "src": "SRC-EAS-ANS-SHETYE-2025-01-10-054",
+     "claim_id": "CLM-03-ans-054"
+    },
+    {
+     "ac": 3,
+     "key": "shetye_2025-12-23_008A",
+     "no": "Starred 008A",
+     "subject": "Road works in Bicholim constituency",
+     "answered": "2026-01-14",
+     "by": "Digambar Kamat, Minister for Public Works",
+     "points": [
+      "Asked whether many Bicholim roads are in poor condition, the Government said most roads are in traffic-worthy condition, and that potholes are being fixed under routine maintenance.",
+      "The list of works of the last five years (road, cost, dates) is in Annexure A, which is not in the archived PDF.",
+      "The archived reply text does not answer the parts on percentage progress or action against contractors."
+     ],
+     "excerpt": "Most of the roads are in traffic worthy condition",
+     "page": "1",
+     "src": "SRC-EAS-ANS-SHETYE-2025-12-23-008A",
+     "claim_id": "CLM-03-ans-008a"
+    }
+   ],
+   "projects": [
+    {
+     "ac": 3,
+     "id": "hotmix",
+     "name": "Hot-mix asphalt road works, Koteshwar to Bicholim bus stand",
+     "cat": "Roads",
+     "status": "Work inaugurated (reported 6 Apr 2026); completion not verified",
+     "cost": "about ₹80 lakh (1 km stretch, per officials quoted)",
+     "role": "MLA inaugurated the works (as reported)",
+     "src": "SRC-NEWS-HOTMIX",
+     "date": "2026-04-06",
+     "note": "MLA is quoted saying most municipal road projects are tendered and delays stem from pending NOCs and technical issues.",
+     "claim_id": "CLM-03-proj-hotmix"
+    },
+    {
+     "ac": 3,
+     "id": "advalpal",
+     "name": "Advalpal sports complex (Goa Sports Department)",
+     "cat": "Sports",
+     "status": "Completed and inaugurated (reported 27 May 2026); about ₹2 crore more planned for electrical works",
+     "cost": "nearly ₹4 crore (per report)",
+     "role": "MLA inaugurated the facility (as reported)",
+     "src": "SRC-NEWS-ADVALPAL",
+     "date": "2026-05-27",
+     "note": "Implemented by the Goa Sports Department.",
+     "claim_id": "CLM-03-proj-advalpal"
+    },
+    {
+     "ac": 3,
+     "id": "latambarcem",
+     "name": "Sports ground at Latambarcem under Khelo India",
+     "cat": "Sports",
+     "status": "Announced only (27 May 2026); no work order seen",
+     "cost": "₹10 crore (announced)",
+     "role": "Announced by MLA",
+     "src": "SRC-NEWS-ADVALPAL",
+     "date": "2026-05-27",
+     "note": "An announcement is not evidence of sanction or progress.",
+     "claim_id": "CLM-03-proj-latambarcem"
+    }
+   ],
+   "eci_affidavit": {
+    "source": "SRC-ECI-AFF-SHETYE",
+    "label": "Dr. Chandrakant Shetye: Form 26 affidavit, 2022 (portal id 2749; uploaded 27 Jan 2022)",
+    "rows": [
+     {
+      "label": "Income-tax returns, last 5 years, self",
+      "value": "2020-21: ₹40,538,250; 2019-20: ₹30,155,850; 2018-19: ₹37,247,940; 2017-18: ₹28,325,020; 2016-17: ₹27,184,640",
+      "page": 2,
+      "claim_id": "CLM-03-eciaff-1",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Income-tax returns, last 5 years, spouse",
+      "value": "2020-21: ₹40,538,250; 2019-20: ₹30,155,850; 2018-19: ₹37,247,940; 2017-18: ₹28,325,020; 2016-17: ₹27,184,640",
+      "page": 2,
+      "claim_id": "CLM-03-eciaff-2",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": "The affidavit states the same figures for the candidate and the spouse in every year; reproduced as written."
+     },
+     {
+      "label": "Pending criminal cases declared",
+      "value": "None (alternative (i) 'no pending criminal case'; Table shows Not Applicable)",
+      "page": 3,
+      "claim_id": "CLM-03-eciaff-3",
+      "status": "Single-source reported",
+      "agrees_with_myneta": null,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Movable assets, gross total, self",
+      "value": "₹174,092,927",
+      "page": 23,
+      "claim_id": "CLM-03-eciaff-4",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Movable assets, gross total, spouse",
+      "value": "₹54,212,723",
+      "page": 23,
+      "claim_id": "CLM-03-eciaff-5",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Immovable assets, total current market value, self",
+      "value": "₹150,778,000",
+      "page": 28,
+      "claim_id": "CLM-03-eciaff-6",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Immovable assets, total current market value, spouse",
+      "value": "₹203,248,350",
+      "page": 28,
+      "claim_id": "CLM-03-eciaff-7",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Liabilities, grand total, self",
+      "value": "₹10,139,363",
+      "page": 28,
+      "claim_id": "CLM-03-eciaff-8",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Liabilities, grand total, spouse",
+      "value": "₹24,216,227",
+      "page": 28,
+      "claim_id": "CLM-03-eciaff-9",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     }
+    ]
+   },
+   "corporate": {
+    "source": "SRC-ECI-AFF-SHETYE",
+    "entries": [
+     {
+      "kind": "Partnership firm",
+      "name": "Vision Healthcare Holdings",
+      "who": "Candidate",
+      "value": 20400000,
+      "page": 22,
+      "ex": "Partnership Firms 1) Vision Healthcare Holdings Rs. 2,04,00,000/-",
+      "note": "Declared under 'any other assets such as value of claims/interest'.",
+      "claim_id": "CLM-03-corp-1"
+     },
+     {
+      "kind": "Partnership firm",
+      "name": "Vision Super Speciality Eye Hospital, Kudal",
+      "who": "Candidate",
+      "value": 1921097,
+      "page": 23,
+      "ex": "4) Vision super Speciality Eye Hospital Kudal Rs. 19,21,097/-",
+      "note": "Listed in the same declaration as the partnership firm above.",
+      "claim_id": "CLM-03-corp-2"
+     },
+     {
+      "kind": "Partnership firm",
+      "name": "Vision Retina Clinic",
+      "who": "Candidate",
+      "value": 428949,
+      "page": 23,
+      "ex": "5) Vision Retina Clinic Rs. 4,28,949/-",
+      "note": "Listed in the same declaration as the partnership firm above.",
+      "claim_id": "CLM-03-corp-3"
+     },
+     {
+      "kind": "Partnership firm",
+      "name": "Care Imaging Centre",
+      "who": "Candidate",
+      "value": -355974,
+      "page": 23,
+      "ex": "3) Care Imaging Cente Rs. -355,974/-",
+      "note": "Shown as a negative figure in the affidavit.",
+      "claim_id": "CLM-03-corp-4"
+     },
+     {
+      "kind": "Partnership firm",
+      "name": "Care CT Scan",
+      "who": "Candidate",
+      "value": -24481,
+      "page": 23,
+      "ex": "2) Care CT Scan Rs. -24,481/-",
+      "note": "Shown as a negative figure in the affidavit.",
+      "claim_id": "CLM-03-corp-5"
+     },
+     {
+      "kind": "Company",
+      "name": "Vivid Realty Group",
+      "who": "Candidate",
+      "value": 3900000,
+      "page": 23,
+      "ex": "6) Vivid Realty Group Rs. 39,00,000/- Company",
+      "note": "Labelled 'Company' in the affidavit.",
+      "claim_id": "CLM-03-corp-6"
+     },
+     {
+      "kind": "Company",
+      "name": "Shetye Vision Hospital Pvt. Ltd.",
+      "who": "Candidate",
+      "value": 100000,
+      "page": 23,
+      "ex": "7) Shetye Vision Hospital Pvt. Ltd. Rs. 1,00,000/-",
+      "note": null,
+      "claim_id": "CLM-03-corp-7"
+     },
+     {
+      "kind": "Proprietorship (occupation)",
+      "name": "Vision Multispecialty Hospital & Vision Eye Care",
+      "who": "Candidate",
+      "value": null,
+      "page": 30,
+      "ex": "Proprietor of M/s. vision Multi specialty Hospital & Vision EYe Care",
+      "note": "Declared as part of the candidate's occupation (ophthalmologist).",
+      "claim_id": "CLM-03-corp-8"
+     },
+     {
+      "kind": "Proprietorship (occupation)",
+      "name": "Vision Hospital & Vision Clinic",
+      "who": "Spouse",
+      "value": null,
+      "page": 30,
+      "ex": "Proprietor of M/s Vision Hospital & vision clinic",
+      "note": "Declared as part of the spouse's occupation (anaesthetist).",
+      "claim_id": "CLM-03-corp-9"
+     }
+    ],
+    "contracts": {
+     "claim_id": "CLM-03-corp-contracts",
+     "page": 31
+    }
+   }
+  },
+  {
+   "ac_no": 16,
+   "name": "Maem",
+   "district": "North Goa",
+   "taluka": "Bicholim",
+   "mla": "Shri. Premendra Shet",
+   "party": "Bharatiya Janata Party",
+   "margin": 3136,
+   "recv": 7874,
+   "polled": 25156,
+   "minister": false,
+   "facts": [
+    {
+     "field": "Constituency",
+     "value": "16 - Maem",
+     "sources": [
+      "SRC-GLA-259"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-16-constituency"
+    },
+    {
+     "field": "MLA",
+     "value": "Shri. Premendra Shet",
+     "sources": [
+      "SRC-GLA-259"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-16-mla"
+    },
+    {
+     "field": "Party (2022 contest)",
+     "value": "Bharatiya Janata Party",
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-ECI-SUCC",
+      "SRC-WP-MAEM",
+      "SRC-MN-2022-WINNERS"
+     ],
+     "status": "Primary-source verified",
+     "note": "ECI lists the winner's party as BJP; Wikipedia and ADR/MyNeta agree (corroborating).",
+     "claim_id": "CLM-16-party-2022-contest"
+    },
+    {
+     "field": "Votes polled (2022, valid votes for candidates, excl. NOTA)",
+     "value": 25156,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-GLA-259"
+     ],
+     "status": "Primary-source verified",
+     "note": "Computed as the sum of candidate totals in the ECI table (formula: Σ candidate votes, NOTA excluded); equals the Assembly page figure.",
+     "claim_id": "CLM-16-votes-polled-2022-valid-votes-for-candidates-exc"
+    },
+    {
+     "field": "Votes received (2022)",
+     "value": 7874,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-GLA-259"
+     ],
+     "status": "Primary-source verified",
+     "note": "ECI and Assembly page agree.",
+     "claim_id": "CLM-16-votes-received-2022"
+    },
+    {
+     "field": "Victory margin (2022)",
+     "value": 3136,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-GLA-259",
+      "SRC-WP-MAEM"
+     ],
+     "status": "Conflicting evidence",
+     "note": "Two official records disagree on victory margin: ECI 3,136 vs Assembly page 3,134. Both preserved. ECI's constituency result table is treated as more authoritative for election results; cause of the difference not established. ECI arithmetic: 7,874 - 4,738.",
+     "alternatives": [
+      {
+       "value": 3136,
+       "label": "ECI Detailed Results (displayed; authoritative result record)",
+       "sources": [
+        "SRC-ECI-DR-XLSX",
+        "SRC-ECI-DR-PDF",
+        "SRC-WP-MAEM"
+       ]
+      },
+      {
+       "value": 3134,
+       "label": "Goa Legislative Assembly member page",
+       "sources": [
+        "SRC-GLA-259"
+       ]
+      }
+     ],
+     "claim_id": "CLM-16-victory-margin-2022"
+    },
+    {
+     "field": "Runner-up (2022)",
+     "value": "Santosh Kumar Sawant (Goa Forward Party) - 4,738 votes",
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF"
+     ],
+     "status": "Primary-source verified",
+     "note": null,
+     "claim_id": "CLM-16-runner-up-2022"
+    },
+    {
+     "field": "Registered electors (ECI)",
+     "value": 28919,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-16-registered-electors-eci"
+    },
+    {
+     "field": "NOTA votes (2022)",
+     "value": 332,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-16-nota-votes-2022"
+    }
+   ],
+   "committees": [
+    {
+     "role": "Member",
+     "committee": "Budget Committee",
+     "claim_id": "CLM-16-committee-1"
+    },
+    {
+     "role": "Member",
+     "committee": "Committee on Public Undertakings (Since 09 Sep 2022)",
+     "claim_id": "CLM-16-committee-2"
+    },
+    {
+     "role": "Chairman",
+     "committee": "Committee on Petitions (Since 19 Jan 2023)",
+     "claim_id": "CLM-16-committee-3"
+    },
+    {
+     "role": "Member",
+     "committee": "Committee on Petitions (09 Sep 2022 to 18 Jan 2023)",
+     "claim_id": "CLM-16-committee-4"
+    },
+    {
+     "role": "Chairman",
+     "committee": "Committee on Delegated Legislation (09 Sep 2022 to 18 Jan 2023)",
+     "claim_id": "CLM-16-committee-5"
+    },
+    {
+     "role": "Chairman",
+     "committee": "Library Committee (31 May 2022 to 18 Jan 2023)",
+     "claim_id": "CLM-16-committee-6"
+    },
+    {
+     "role": "Member",
+     "committee": "Estimates Committee",
+     "claim_id": "CLM-16-committee-7"
+    },
+    {
+     "role": "Member",
+     "committee": "House Committee To Study Issues Related To River Mhadei (Since 24 Jan 2023)",
+     "claim_id": "CLM-16-committee-8"
+    }
+   ],
+   "committees_source": "SRC-GLA-259",
+   "prior": null,
+   "mem_id": "259",
+   "affidavits": [
+    {
+     "year": 2022,
+     "candidate_id": 44,
+     "file": "archive/myneta/goa2022_cand44.html",
+     "name": "Premendra Vishnu Shet",
+     "party": "Bharatiya Janata Party",
+     "age": 50,
+     "profession_self": "Private Service",
+     "profession_spouse": "Business",
+     "education_category": "Graduate",
+     "total_assets": 44101862,
+     "total_liabilities": 16136133,
+     "declared_cases": 0,
+     "convictions_declared": null,
+     "movable": {
+      "self": 2847724,
+      "spouse": 17813585,
+      "huf": 0,
+      "dependent1": 670553,
+      "dependent2": 0,
+      "dependent3": 0,
+      "total": 21331862
+     },
+     "immovable": {
+      "self": 1450000,
+      "spouse": 21320000,
+      "huf": 0,
+      "dependent1": 0,
+      "dependent2": 0,
+      "dependent3": 0,
+      "total": 22770000
+     },
+     "liabilities": {
+      "self": 3063596,
+      "spouse": 13072537,
+      "huf": 0,
+      "dependent1": 0,
+      "dependent2": 0,
+      "dependent3": 0,
+      "total": 16136133
+     },
+     "immovable_by_category": {
+      "agricultural_land": {
+       "subtotal": 20450000,
+       "items": 2
+      },
+      "non_agricultural_land": {
+       "subtotal": null,
+       "items": 0
+      },
+      "commercial_buildings": {
+       "subtotal": 1320000,
+       "items": 1
+      },
+      "residential_buildings": {
+       "subtotal": 1000000,
+       "items": 1
+      },
+      "other": {
+       "subtotal": null,
+       "items": 0
+      }
+     },
+     "itr_income": {
+      "self": {
+       "2021 - 2022": 769170,
+       "2020 - 2021": 873040,
+       "2019 - 2020": 569010,
+       "2018 - 2019": 543440,
+       "2017 - 2018": 462500
+      },
+      "spouse": {
+       "2021 - 2022": 651930,
+       "2020 - 2021": 497720,
+       "2019 - 2020": 587404,
+       "2018 - 2019": 536270,
+       "2017 - 2018": 424570
+      }
+     },
+     "source": "SRC-MN-2022-44",
+     "claims": {
+      "assets": "CLM-16-aff2022-assets",
+      "liabilities": "CLM-16-aff2022-liabilities",
+      "cases": "CLM-16-aff2022-cases",
+      "movable": "CLM-16-aff2022-movable",
+      "immovable": "CLM-16-aff2022-immovable"
+     }
+    }
+   ],
+   "earlier_affidavits_note": "No earlier-election affidavit for this person was found in the MyNeta Bicholim/Maem/Sanquelim 2012 and 2017 candidate lists. That does not mean none exists (they may have contested elsewhere under another spelling); no comparison is shown.",
+   "candidates": [
+    {
+     "rank": 1,
+     "name": "Premendra Vishnu Shet",
+     "party": "Bharatiya Janata Party",
+     "votes": 7874,
+     "pct": 30.89,
+     "postal": 238,
+     "nota": false,
+     "claim_id": "CLM-16-cand-1"
+    },
+    {
+     "rank": 2,
+     "name": "Santosh Kumar Sawant",
+     "party": "Goa Forward Party",
+     "votes": 4738,
+     "pct": 18.59,
+     "postal": 125,
+     "nota": false,
+     "claim_id": "CLM-16-cand-2"
+    },
+    {
+     "rank": 3,
+     "name": "Shrikrishna Ravindra Parab",
+     "party": "Revolutionary Goans Party",
+     "votes": 3974,
+     "pct": 15.59,
+     "postal": 41,
+     "nota": false,
+     "claim_id": "CLM-16-cand-3"
+    },
+    {
+     "rank": 4,
+     "name": "Pravin Zantye",
+     "party": "Maharashtrawadi Gomantak Party",
+     "votes": 3424,
+     "pct": 13.43,
+     "postal": 184,
+     "nota": false,
+     "claim_id": "CLM-16-cand-4"
+    },
+    {
+     "rank": 5,
+     "name": "Milind Tulshidas Pilgaonkar",
+     "party": "Independent",
+     "votes": 2316,
+     "pct": 9.09,
+     "postal": 34,
+     "nota": false,
+     "claim_id": "CLM-16-cand-5"
+    },
+    {
+     "rank": 6,
+     "name": "Rajesh Tulshidas Kalangutkar",
+     "party": "Aam Aadmi Party",
+     "votes": 2084,
+     "pct": 8.18,
+     "postal": 31,
+     "nota": false,
+     "claim_id": "CLM-16-cand-6"
+    },
+    {
+     "rank": 7,
+     "name": "Rohan Vaman Sawaikar",
+     "party": "Independent",
+     "votes": 465,
+     "pct": 1.82,
+     "postal": 7,
+     "nota": false,
+     "claim_id": "CLM-16-cand-7"
+    },
+    {
+     "rank": 8,
+     "name": "Nota",
+     "party": "NOTA",
+     "votes": 332,
+     "pct": 1.3,
+     "postal": 1,
+     "nota": true,
+     "claim_id": "CLM-16-cand-8"
+    },
+    {
+     "rank": 9,
+     "name": "Sheela Sandeep Ghatwal",
+     "party": "Independent",
+     "votes": 192,
+     "pct": 0.75,
+     "postal": 1,
+     "nota": false,
+     "claim_id": "CLM-16-cand-9"
+    },
+    {
+     "rank": 10,
+     "name": "Deepkumar D. Mapari",
+     "party": "Independent",
+     "votes": 89,
+     "pct": 0.35,
+     "postal": 1,
+     "nota": false,
+     "claim_id": "CLM-16-cand-10"
+    }
+   ],
+   "candidates_sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-DR-PDF"
+   ],
+   "issues": [
+    {
+     "ac": 16,
+     "id": "ore",
+     "title": "Ore trucks on village roads",
+     "date": "2022-03-19",
+     "src": "SRC-NEWS-ORE22",
+     "theme": "Mining & transport",
+     "summary": "Mayem panchayat passed a resolution against ore being transported on village roads. The newly elected MLA said he stood with the villagers and asked the government to repair roads and the water pipeline first.",
+     "mla": "Publicly backed the villagers' resolution (as reported).",
+     "claim_id": "CLM-16-issue-ore"
+    },
+    {
+     "ac": 16,
+     "id": "visl",
+     "title": "Mineral transport dust and soil damaging farmland",
+     "date": "2026-08-22",
+     "src": "SRC-NEWS-VISL",
+     "theme": "Mining & transport",
+     "summary": "Farmers and plantation owners at Pilgao-Sarmanas complained that dust and soil from mineral transport washed into fields during rain, damaging crops. The MLA halted the company's transport there, per the report.",
+     "mla": "Halted the transport at the site (as reported); the report does not say whether it later resumed.",
+     "claim_id": "CLM-16-issue-visl"
+    },
+    {
+     "ac": 16,
+     "id": "griev23",
+     "title": "Sanitation, water, power and service complaints at a grievance meeting",
+     "date": "2023-03-18",
+     "src": "SRC-NEWS-GRIEV23",
+     "theme": "Civic services",
+     "summary": "At the 'Prashasan Tumchya Dari' meeting in Bicholim, people from Bicholim, Mayem and Sankhali raised problems with sanitation, water, power, government facilities and staff service. Both local MLAs attended and spoke.",
+     "mla": "Attended and spoke (as reported); the report does not list follow-up actions.",
+     "claim_id": "CLM-16-issue-griev23"
+    }
+   ],
+   "answers": [
+    {
+     "ac": 16,
+     "key": "shet_2022-12-28_002A",
+     "no": "Starred 002A",
+     "subject": "Resumption of mining activities in Goa",
+     "answered": "2023-01-18",
+     "by": "Pramod Sawant, Minister for Mines & Geology",
+     "points": [
+      "The Government said it is keen on resuming mining and has begun auctioning mining blocks under the central auction rules.",
+      "The first auction (notice issued 30 Sep 2022) finished on 21 Dec 2022: 4 blocks sold, to Vedanta Ltd (Bicholim block, 63.55% premium), Salgaocar Shipping (99.25%), Rajaram Bandekar (Shirigao) Mines (111.28%) and Fomento Resources (86.40%).",
+      "Mining starts only after the winning bidder gets statutory approvals; no date was given.",
+      "The tender requires winners to give preference in jobs to local residents, subject to availability and suitability."
+     ],
+     "excerpt": "The Department has successfully completed the auction of 04 Mining Blocks",
+     "page": "1",
+     "src": "SRC-EAS-ANS-SHET-2022-12-28-002A",
+     "claim_id": "CLM-16-ans-002a"
+    },
+    {
+     "ac": 16,
+     "key": "shet_2024-01-07_168",
+     "no": "Unstarred 168",
+     "subject": "Re-construction of the primary school at Ona, Mayem constituency",
+     "answered": "2024-02-05",
+     "by": "Pramod Sawant, Minister for Education",
+     "points": [
+      "A revised drawing for rebuilding the Government Primary School at Ona (Maulinguem) has been prepared.",
+      "The estimate was still being prepared through the PWD at the time.",
+      "Promised timeline: 360 days after the work order is issued."
+     ],
+     "excerpt": "Estimate is under preparation through Public Works Department",
+     "page": "1",
+     "src": "SRC-EAS-ANS-SHET-2024-01-07-168",
+     "claim_id": "CLM-16-ans-168"
+    },
+    {
+     "ac": 16,
+     "key": "shet_2025-02-28_116",
+     "no": "Unstarred 116",
+     "subject": "Aided schools governed by administrators",
+     "answered": "2025-03-24",
+     "by": "Pramod Sawant, Minister for Education",
+     "points": [
+      "Three aided schools in Goa were run by government-appointed authorised officers: Rauji Rane Memorial High School (Maulinguem, Bicholim) since June 2009; Shri Ganesh Vidyalaya (Harvale, Sankhali) since May 2016; St. Thomas Boys High School (Aldona) since May 2023.",
+      "Reason given: conflict between factions of the management.",
+      "Government said action will follow the rules, and that rules to derecognise schools already exist."
+     ],
+     "excerpt": "There are 03 Schools wherein authorized officers have been appointed.",
+     "page": "1",
+     "src": "SRC-EAS-ANS-SHET-2025-02-28-116",
+     "claim_id": "CLM-16-ans-116"
+    },
+    {
+     "ac": 16,
+     "key": "shet_2025-07-11_009C",
+     "no": "Starred 009C",
+     "subject": "Stray cattle menace on public roads",
+     "answered": "2025-08-06",
+     "by": "Nilkanth Halarnkar, Minister for Animal Husbandry & Veterinary Services",
+     "points": [
+      "Government said managing stray cattle is the job of municipal councils (in towns) and panchayats (in villages), and that it funds impounding through a state scheme.",
+      "Under that scheme 8,944 cattle were impounded, and ₹21,62,50,135 was released as grant-in-aid in 2024-25.",
+      "Asked whether it has a policy to build cattle farms, the Government answered: No."
+     ],
+     "excerpt": "8,944 cattle were impounded",
+     "page": "1",
+     "src": "SRC-EAS-ANS-SHET-2025-07-11-009C",
+     "claim_id": "CLM-16-ans-009c"
+    },
+    {
+     "ac": 16,
+     "key": "shet_2026-02-14_080",
+     "no": "Unstarred 080",
+     "subject": "Replacement of old and corroded water pipelines",
+     "answered": "2026-03-12",
+     "by": "Subhash Phal Dessai, Minister for Drinking Water",
+     "points": [
+      "The reply gives taluka-wise pipeline burst and leakage figures for 2024-25, and the replacement work orders, only in two annexures.",
+      "The archived PDF does not include those annexures, so no figures are shown here."
+     ],
+     "excerpt": "Details are enclosed as per Annexure II.",
+     "page": "1",
+     "src": "SRC-EAS-ANS-SHET-2026-02-14-080",
+     "claim_id": "CLM-16-ans-080"
+    }
+   ],
+   "projects": [
+    {
+     "ac": 16,
+     "id": "mayemlake",
+     "name": "Kayaking facility, Mayem Lake tourism complex (GTDC)",
+     "cat": "Tourism",
+     "status": "Facility inaugurated (reported 16 Jun 2026)",
+     "cost": "not stated",
+     "role": "MLA attended and spoke; inaugurated by GTDC chair and a Rajya Sabha MP's presence (as reported)",
+     "src": "SRC-NEWS-MAYEMLAKE",
+     "date": "2026-06-16",
+     "note": "Implemented by the GTDC. The MLA is quoted saying continuous efforts have been made on the lake since he took office; that is his statement, not a verified role.",
+     "claim_id": "CLM-16-proj-mayemlake"
+    },
+    {
+     "ac": 16,
+     "id": "mayemskill",
+     "name": "Tailoring training centre and relocated computer training centre, Mayem",
+     "cat": "Skills",
+     "status": "Inaugurated (reported 4 Nov 2025)",
+     "cost": "not stated",
+     "role": "MLA inaugurated; set up by Vedanta Sesa Goa under its CSR (private-sector funding)",
+     "src": "SRC-NEWS-MAYEMSKILL",
+     "date": "2025-11-04",
+     "note": "A corporate programme, not a government project.",
+     "claim_id": "CLM-16-proj-mayemskill"
+    }
+   ],
+   "eci_affidavit": {
+    "source": "SRC-ECI-AFF-SHET",
+    "label": "Premendra Vishnu Shet: Form 26 affidavit, 2022 (portal id 3815, uploaded 28 Jan 2022; a second accepted upload, id 3805, is also archived and not yet compared line by line)",
+    "rows": [
+     {
+      "label": "Income-tax returns, last 5 years, self",
+      "value": "2021-22: ₹769,170; 2020-21: ₹873,040; 2019-20: ₹569,010; 2018-19: ₹543,440; 2017-18: ₹462,500",
+      "page": 2,
+      "claim_id": "CLM-16-eciaff-1",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Income-tax returns, last 5 years, spouse",
+      "value": "2021-22: ₹651,930; 2020-21: ₹497,720; 2019-20: ₹587,404; 2018-19: ₹536,270; 2017-18: ₹424,570",
+      "page": 2,
+      "claim_id": "CLM-16-eciaff-2",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Pending criminal cases declared",
+      "value": "None (alternative (i); Table shows Not Applicable)",
+      "page": 2,
+      "claim_id": "CLM-16-eciaff-3",
+      "status": "Single-source reported",
+      "agrees_with_myneta": null,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Movable assets, gross total, self",
+      "value": "₹28,47,724.25",
+      "page": 5,
+      "claim_id": "CLM-16-eciaff-4",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": "Annexure A (page 18) totals self at ₹27,86,724.00 and spouse at ₹1,77,71,585.56 (vs ₹1,78,13,585.56 on page 5). The gaps (₹61,000 and ₹42,000) look like the declared cash-in-hand figures, which Annexure A does not list; this is an inference, not stated in the document."
+     },
+     {
+      "label": "Movable assets, gross total, spouse",
+      "value": "₹1,78,13,585.56",
+      "page": 5,
+      "claim_id": "CLM-16-eciaff-5",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Immovable assets, total current market value, self",
+      "value": "₹1,450,000",
+      "page": 21,
+      "claim_id": "CLM-16-eciaff-6",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Immovable assets, total current market value, spouse",
+      "value": "₹21,320,000",
+      "page": 21,
+      "claim_id": "CLM-16-eciaff-7",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": "The spouse's agricultural land is declared as jointly held with an approximate value of ₹2,00,00,000 for the joint holding; the total is as written, without apportionment."
+     },
+     {
+      "label": "Liabilities, grand total, self",
+      "value": "₹30,63,596.56",
+      "page": 7,
+      "claim_id": "CLM-16-eciaff-8",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Liabilities, grand total, spouse",
+      "value": "₹1,30,72,537.88",
+      "page": 7,
+      "claim_id": "CLM-16-eciaff-9",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     }
+    ]
+   },
+   "corporate": {
+    "source": "SRC-ECI-AFF-SHET",
+    "entries": [
+     {
+      "kind": "Proprietorship (business)",
+      "name": "Shree Sateri Painters",
+      "who": "Spouse",
+      "value": null,
+      "page": 11,
+      "ex": "SHREE SATERI PAINTERS (Proprietor- [spouse name omitted])",
+      "note": "The affidavit gives the spouse's source of income as business and names the spouse as proprietor of this firm. It also lists construction equipment (JCB earth movers, a sewage tanker) in the firm's name and commercial loans taken for the firm.",
+      "claim_id": "CLM-16-corp-1"
+     },
+     {
+      "kind": "Co-operative society",
+      "name": "Mayem Gramvikas Multi-Purpose Co-operative Society Ltd.",
+      "who": "Spouse / firm",
+      "value": null,
+      "page": 24,
+      "ex": "Mayem Gramvikas Multi Purpose Co-operative Society Limited., Mayem Loan Account",
+      "note": "Appears in the loan and deposit tables; the affidavit lists a loan account with this society.",
+      "claim_id": "CLM-16-corp-2"
+     }
+    ],
+    "contracts": {
+     "claim_id": "CLM-16-corp-contracts",
+     "page": 8
+    }
+   }
+  },
+  {
+   "ac_no": 17,
+   "name": "Sanquelim",
+   "district": "North Goa",
+   "taluka": "Bicholim",
+   "mla": "Shri. Pramod Sawant",
+   "party": "Bharatiya Janata Party",
+   "margin": 666,
+   "recv": 12250,
+   "polled": 25380,
+   "minister": true,
+   "facts": [
+    {
+     "field": "Constituency",
+     "value": "17 - Sanquelim",
+     "sources": [
+      "SRC-GLA-54"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-17-constituency"
+    },
+    {
+     "field": "MLA",
+     "value": "Shri. Pramod Sawant",
+     "sources": [
+      "SRC-GLA-54"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-17-mla"
+    },
+    {
+     "field": "Party (2022 contest)",
+     "value": "Bharatiya Janata Party",
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-ECI-SUCC",
+      "SRC-WP-SANQUELIM",
+      "SRC-MN-2022-WINNERS"
+     ],
+     "status": "Primary-source verified",
+     "note": "ECI lists the winner's party as BJP; Wikipedia and ADR/MyNeta agree (corroborating).",
+     "claim_id": "CLM-17-party-2022-contest"
+    },
+    {
+     "field": "Votes polled (2022, valid votes for candidates, excl. NOTA)",
+     "value": 25380,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-GLA-54"
+     ],
+     "status": "Primary-source verified",
+     "note": "Computed as the sum of candidate totals in the ECI table (formula: Σ candidate votes, NOTA excluded); equals the Assembly page figure.",
+     "claim_id": "CLM-17-votes-polled-2022-valid-votes-for-candidates-exc"
+    },
+    {
+     "field": "Votes received (2022)",
+     "value": 12250,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-GLA-54"
+     ],
+     "status": "Primary-source verified",
+     "note": "ECI and Assembly page agree.",
+     "claim_id": "CLM-17-votes-received-2022"
+    },
+    {
+     "field": "Victory margin (2022)",
+     "value": 666,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF",
+      "SRC-GLA-54"
+     ],
+     "status": "Primary-source verified",
+     "note": "ECI: 12,250 - 11,584 = 666; matches Assembly page.",
+     "claim_id": "CLM-17-victory-margin-2022"
+    },
+    {
+     "field": "Runner-up (2022)",
+     "value": "Dharmesh Saglani (Indian National Congress) - 11,584 votes",
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF"
+     ],
+     "status": "Primary-source verified",
+     "note": null,
+     "claim_id": "CLM-17-runner-up-2022"
+    },
+    {
+     "field": "Constitutional office (8th Assembly)",
+     "value": "Chief Minister (since 28 Mar 2022)",
+     "sources": [
+      "SRC-GLA-54"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-17-constitutional-office-8th-assembly"
+    },
+    {
+     "field": "Constitutional office (7th Assembly)",
+     "value": "Speaker (22 Mar 2017 to 18 Mar 2019); Chief Minister (19 Mar 2019 to 12 Mar 2022)",
+     "sources": [
+      "SRC-GLA-54"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-17-constitutional-office-7th-assembly"
+    },
+    {
+     "field": "Registered electors (ECI)",
+     "value": 27919,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-17-registered-electors-eci"
+    },
+    {
+     "field": "NOTA votes (2022)",
+     "value": 286,
+     "sources": [
+      "SRC-ECI-DR-XLSX",
+      "SRC-ECI-DR-PDF"
+     ],
+     "status": "Primary-source verified",
+     "claim_id": "CLM-17-nota-votes-2022"
+    }
+   ],
+   "committees": [
+    {
+     "role": "Member",
+     "committee": "Business Advisory Committee (Since 30 Mar 2022)",
+     "claim_id": "CLM-17-committee-1"
+    },
+    {
+     "role": "Member",
+     "committee": "Rules Committee (Since 31 May 2022)",
+     "claim_id": "CLM-17-committee-2"
+    }
+   ],
+   "committees_source": "SRC-GLA-54",
+   "prior": [
+    {
+     "year": 2017,
+     "party": "Bharatiya Janata Party",
+     "polled": 19938,
+     "recv": 10058,
+     "won": 2131,
+     "sources": [
+      "SRC-GLA-54"
+     ],
+     "claim_id": "CLM-17-election-2017"
+    },
+    {
+     "year": 2012,
+     "party": "Bharatiya Janata Party",
+     "polled": 21301,
+     "recv": 14255,
+     "won": 6918,
+     "sources": [
+      "SRC-GLA-54"
+     ],
+     "claim_id": "CLM-17-election-2012"
+    }
+   ],
+   "mem_id": "54",
+   "affidavits": [
+    {
+     "year": 2022,
+     "candidate_id": 157,
+     "file": "archive/myneta/goa2022_cand157.html",
+     "name": "Dr. Pramod Sawant",
+     "party": "Bharatiya Janata Party",
+     "age": 48,
+     "profession_self": "Ayurveda Practitioner",
+     "profession_spouse": "Higher Secondary Teacher",
+     "education_category": "Post Graduate",
+     "total_assets": 93779584,
+     "total_liabilities": 15014007,
+     "declared_cases": 0,
+     "convictions_declared": null,
+     "movable": {
+      "self": 34679728,
+      "spouse": 15065462,
+      "huf": 0,
+      "dependent1": 234394,
+      "dependent2": 0,
+      "dependent3": 0,
+      "total": 49979584
+     },
+     "immovable": {
+      "self": 42900000,
+      "spouse": 900000,
+      "huf": 0,
+      "dependent1": 0,
+      "dependent2": 0,
+      "dependent3": 0,
+      "total": 43800000
+     },
+     "liabilities": {
+      "self": 14516580,
+      "spouse": 497427,
+      "huf": 0,
+      "dependent1": 0,
+      "dependent2": 0,
+      "dependent3": 0,
+      "total": 15014007
+     },
+     "immovable_by_category": {
+      "agricultural_land": {
+       "subtotal": 7500000,
+       "items": 2
+      },
+      "non_agricultural_land": {
+       "subtotal": 8800000,
+       "items": 4
+      },
+      "commercial_buildings": {
+       "subtotal": null,
+       "items": 0
+      },
+      "residential_buildings": {
+       "subtotal": 26000000,
+       "items": 2
+      },
+      "other": {
+       "subtotal": 1500000,
+       "items": 1
+      }
+     },
+     "itr_income": {
+      "self": {
+       "2020 - 2021": 635470,
+       "2019 - 2020": 876010,
+       "2018 - 2019": 1536850,
+       "2017 - 2018": 590650,
+       "2016 - 2017": 549160
+      },
+      "spouse": {
+       "2020 - 2021": 1280840,
+       "2019 - 2020": 1494470,
+       "2018 - 2019": 1512140,
+       "2017 - 2018": 1149500,
+       "2016 - 2017": 909680
+      }
+     },
+     "source": "SRC-MN-2022-157",
+     "claims": {
+      "assets": "CLM-17-aff2022-assets",
+      "liabilities": "CLM-17-aff2022-liabilities",
+      "cases": "CLM-17-aff2022-cases",
+      "movable": "CLM-17-aff2022-movable",
+      "immovable": "CLM-17-aff2022-immovable"
+     }
+    },
+    {
+     "year": 2017,
+     "candidate_id": 35,
+     "file": "archive/myneta/goa2017_cand35.html",
+     "name": "Pramod Pandurang Sawant",
+     "party": "Bharatiya Janata Party",
+     "age": 43,
+     "profession_self": "Agriculture /Business/Ayurveda Prachtitioner",
+     "profession_spouse": "Teacher",
+     "education_category": "Post Graduate",
+     "total_assets": 27898739,
+     "total_liabilities": 8881172,
+     "declared_cases": 0,
+     "convictions_declared": null,
+     "movable": null,
+     "immovable": null,
+     "liabilities": null,
+     "immovable_by_category": {
+      "agricultural_land": {
+       "subtotal": 6200000,
+       "items": 2
+      },
+      "non_agricultural_land": {
+       "subtotal": 1500000,
+       "items": 1
+      },
+      "commercial_buildings": {
+       "subtotal": null,
+       "items": 0
+      },
+      "residential_buildings": {
+       "subtotal": 8550200,
+       "items": 3
+      },
+      "other": {
+       "subtotal": null,
+       "items": 0
+      }
+     },
+     "itr_income": {
+      "self": {}
+     },
+     "source": "SRC-MN-2017-35",
+     "claims": {
+      "assets": "CLM-17-aff2017-assets",
+      "liabilities": "CLM-17-aff2017-liabilities",
+      "cases": "CLM-17-aff2017-cases"
+     }
+    },
+    {
+     "year": 2012,
+     "candidate_id": 22,
+     "file": "archive/myneta/goa2012_cand22.html",
+     "name": "Pramod P Sawant",
+     "party": "Bharatiya Janata Party",
+     "age": 38,
+     "profession_self": "Agriculture /Business/Ayurvedic Practitioner",
+     "profession_spouse": "Teacher",
+     "education_category": "Post Graduate",
+     "total_assets": 12607982,
+     "total_liabilities": 4591560,
+     "declared_cases": 1,
+     "convictions_declared": true,
+     "movable": null,
+     "immovable": null,
+     "liabilities": null,
+     "immovable_by_category": {
+      "agricultural_land": {
+       "subtotal": 1800000,
+       "items": 1
+      },
+      "non_agricultural_land": {
+       "subtotal": 4550000,
+       "items": 2
+      },
+      "commercial_buildings": {
+       "subtotal": null,
+       "items": 0
+      },
+      "residential_buildings": {
+       "subtotal": 350000,
+       "items": 1
+      },
+      "other": {
+       "subtotal": null,
+       "items": 0
+      }
+     },
+     "itr_income": {
+      "self": {}
+     },
+     "source": "SRC-MN-2012-22",
+     "claims": {
+      "assets": "CLM-17-aff2012-assets",
+      "liabilities": "CLM-17-aff2012-liabilities",
+      "cases": "CLM-17-aff2012-cases"
+     }
+    }
+   ],
+   "earlier_affidavits_note": "Earlier affidavits (2012, 2017) for this MLA were found on MyNeta and are compared above.",
+   "candidates": [
+    {
+     "rank": 1,
+     "name": "Dr. Pramod Sawant",
+     "party": "Bharatiya Janata Party",
+     "votes": 12250,
+     "pct": 47.73,
+     "postal": 455,
+     "nota": false,
+     "claim_id": "CLM-17-cand-1"
+    },
+    {
+     "rank": 2,
+     "name": "Dharmesh Saglani",
+     "party": "Indian National Congress",
+     "votes": 11584,
+     "pct": 45.13,
+     "postal": 170,
+     "nota": false,
+     "claim_id": "CLM-17-cand-2"
+    },
+    {
+     "rank": 3,
+     "name": "Sujay Gauns",
+     "party": "Revolutionary Goans Party",
+     "votes": 742,
+     "pct": 2.89,
+     "postal": 2,
+     "nota": false,
+     "claim_id": "CLM-17-cand-3"
+    },
+    {
+     "rank": 4,
+     "name": "Mahadev Yeshwant Khandekar",
+     "party": "Maharashtrawadi Gomantak Party",
+     "votes": 370,
+     "pct": 1.44,
+     "postal": 9,
+     "nota": false,
+     "claim_id": "CLM-17-cand-4"
+    },
+    {
+     "rank": 5,
+     "name": "Nota",
+     "party": "NOTA",
+     "votes": 286,
+     "pct": 1.11,
+     "postal": 2,
+     "nota": true,
+     "claim_id": "CLM-17-cand-5"
+    },
+    {
+     "rank": 6,
+     "name": "Manojkumar Ghadi",
+     "party": "Aam Aadmi Party",
+     "votes": 109,
+     "pct": 0.42,
+     "postal": 1,
+     "nota": false,
+     "claim_id": "CLM-17-cand-6"
+    },
+    {
+     "rank": 7,
+     "name": "Sagar Dhargalkar",
+     "party": "Shiv Sena",
+     "votes": 99,
+     "pct": 0.39,
+     "postal": 2,
+     "nota": false,
+     "claim_id": "CLM-17-cand-7"
+    },
+    {
+     "rank": 8,
+     "name": "Sunil Datta Satodkar",
+     "party": "Independent",
+     "votes": 98,
+     "pct": 0.38,
+     "postal": 2,
+     "nota": false,
+     "claim_id": "CLM-17-cand-8"
+    },
+    {
+     "rank": 9,
+     "name": "Daudkhan Pathan",
+     "party": "Independent",
+     "votes": 32,
+     "pct": 0.12,
+     "postal": 1,
+     "nota": false,
+     "claim_id": "CLM-17-cand-9"
+    },
+    {
+     "rank": 10,
+     "name": "Mahesh Parab",
+     "party": "Independent",
+     "votes": 30,
+     "pct": 0.12,
+     "postal": 0,
+     "nota": false,
+     "claim_id": "CLM-17-cand-10"
+    },
+    {
+     "rank": 11,
+     "name": "Sunil Suresh Fulari",
+     "party": "Independent",
+     "votes": 27,
+     "pct": 0.11,
+     "postal": 0,
+     "nota": false,
+     "claim_id": "CLM-17-cand-11"
+    },
+    {
+     "rank": 12,
+     "name": "Lavu Gurunath Petkar",
+     "party": "Independent",
+     "votes": 25,
+     "pct": 0.1,
+     "postal": 0,
+     "nota": false,
+     "claim_id": "CLM-17-cand-12"
+    },
+    {
+     "rank": 13,
+     "name": "Navanath Ramkrishna Mulvi",
+     "party": "Jan Man Ki Baat Party",
+     "votes": 14,
+     "pct": 0.05,
+     "postal": 0,
+     "nota": false,
+     "claim_id": "CLM-17-cand-13"
+    }
+   ],
+   "candidates_sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-DR-PDF"
+   ],
+   "issues": [
+    {
+     "ac": 17,
+     "id": "mining",
+     "title": "Livelihoods lost after the mining closure (Pale, Surla and nearby)",
+     "date": "2022-01-29",
+     "src": "SRC-NEWS-SQMINING",
+     "theme": "Mining & jobs",
+     "summary": "Before the 2022 election, a report said the main open issue in Sanquelim was mining: many people in Pale, Surla and nearby areas lost work after mining stopped and were asking for it to restart, including through a mining corporation.",
+     "mla": "Not stated in the report. Published before the 2022 term began, so it describes the situation at election time, not the MLA's later actions.",
+     "claim_id": "CLM-17-issue-mining"
+    }
+   ],
+   "answers": [],
+   "projects": [
+    {
+     "ac": 17,
+     "id": "sqfort",
+     "name": "Sanquelim Fort restoration",
+     "cat": "Heritage / tourism",
+     "status": "Restoration completed and inaugurated by the Chief Minister (reported 4 Jun 2026)",
+     "cost": "₹3.25 crore (Dept of Archaeology, per report)",
+     "role": "Inaugurated by the CM, who is the constituency's MLA",
+     "src": "SRC-NEWS-SQFORT",
+     "date": "2026-06-04",
+     "note": "Plans for a cultural hub and a renaming were announced; these are announcements.",
+     "claim_id": "CLM-17-proj-sqfort"
+    },
+    {
+     "ac": 17,
+     "id": "sqroad",
+     "name": "Four-lane concrete road, Supachipud-Harvalem to Sanquelim Hospital Junction (Sanquelim Master Plan)",
+     "cat": "Roads",
+     "status": "Ongoing: CM said about 80% complete (reported 16 Jun 2026)",
+     "cost": "about ₹31 crore for about 3 km (per CM)",
+     "role": "Reviewed by the CM on site",
+     "src": "SRC-NEWS-SQROAD",
+     "date": "2026-06-16",
+     "note": "Includes an integrated utility duct; sewerage pipeline work in town was also described as under way.",
+     "claim_id": "CLM-17-proj-sqroad"
+    },
+    {
+     "ac": 17,
+     "id": "sqmaster",
+     "name": "Sanquelim road widening under the Master Plan (bus stand to Shivaji statue first)",
+     "cat": "Roads",
+     "status": "Work launched (reported 16 Apr 2025); about two years was the stated timeline",
+     "cost": "not stated",
+     "role": "Launched by the CM",
+     "src": "SRC-NEWS-SQMASTER",
+     "date": "2025-04-16",
+     "note": "Earlier stage of the same road programme as the item above; the reports do not say whether they are the same contract.",
+     "claim_id": "CLM-17-proj-sqmaster"
+    }
+   ],
+   "eci_affidavit": {
+    "source": "SRC-ECI-AFF-SAWANT",
+    "label": "Dr. Pramod Sawant: Form 26 affidavit, 2022 (portal id 2523; uploaded 27 Jan 2022)",
+    "rows": [
+     {
+      "label": "Income-tax returns, last 5 years, self",
+      "value": "2020-21: ₹635,470; 2019-20: ₹876,010; 2018-19: ₹1,536,850; 2017-18: ₹590,650; 2016-17: ₹549,160",
+      "page": 2,
+      "claim_id": "CLM-17-eciaff-1",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Income-tax returns, last 5 years, spouse",
+      "value": "2020-21: ₹1,280,840; 2019-20: ₹1,494,470; 2018-19: ₹1,512,140; 2017-18: ₹1,149,500; 2016-17: ₹909,680",
+      "page": 2,
+      "claim_id": "CLM-17-eciaff-2",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Pending criminal cases declared",
+      "value": "None (alternative (i); Table shows NOT APPLICABLE)",
+      "page": 2,
+      "claim_id": "CLM-17-eciaff-3",
+      "status": "Single-source reported",
+      "agrees_with_myneta": null,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Convictions declared",
+      "value": "None (Table shows NOT APPLICABLE)",
+      "page": 3,
+      "claim_id": "CLM-17-eciaff-4",
+      "status": "Single-source reported",
+      "agrees_with_myneta": null,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Movable assets, gross total, self",
+      "value": "₹34,679,728",
+      "page": 5,
+      "claim_id": "CLM-17-eciaff-5",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Movable assets, gross total, spouse",
+      "value": "₹15,065,462",
+      "page": 5,
+      "claim_id": "CLM-17-eciaff-6",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Immovable assets, total current market value, self",
+      "value": "₹42,900,000",
+      "page": 21,
+      "claim_id": "CLM-17-eciaff-7",
+      "status": "Conflicting evidence",
+      "agrees_with_myneta": true,
+      "alternatives": [
+       {
+        "value": "₹3,68,00,000",
+        "label": "Main affidavit, page 8, item (vi): 'Rs. 3,68,00,000/-'"
+       },
+       {
+        "value": "₹4,29,00,000",
+        "label": "Annexure B, page 21, item (vi): 'Rs. 4,29,00,000/-' (equals the sum of the annexure line items; ADR/MyNeta uses this figure)"
+       }
+      ],
+      "note": "The affidavit contains two different totals for the candidate's immovable assets. Both are preserved; the difference (₹61,00,000) is not explained in the document, and no inference is drawn."
+     },
+     {
+      "label": "Immovable assets, total current market value, spouse",
+      "value": "₹900,000",
+      "page": 21,
+      "claim_id": "CLM-17-eciaff-8",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Liabilities, grand total, self",
+      "value": "₹1,45,16,580.67",
+      "page": 9,
+      "claim_id": "CLM-17-eciaff-9",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     },
+     {
+      "label": "Liabilities, grand total, spouse",
+      "value": "₹4,97,427",
+      "page": 9,
+      "claim_id": "CLM-17-eciaff-10",
+      "status": "Single-source reported",
+      "agrees_with_myneta": true,
+      "alternatives": null,
+      "note": null
+     }
+    ]
+   },
+   "corporate": {
+    "source": "SRC-ECI-AFF-SAWANT",
+    "entries": [
+     {
+      "kind": "Co-operative society (shares)",
+      "name": "Gomanchal Dairy Farming Co-op. Society",
+      "who": "Candidate",
+      "value": 300000,
+      "page": 16,
+      "ex": "SHARES Gomanchal Dairy Farming Coop. Society Rs. 3,00,000/-",
+      "note": "Declared under investments in shares.",
+      "claim_id": "CLM-17-corp-1"
+     },
+     {
+      "kind": "Shares",
+      "name": "HDFC Securities",
+      "who": "Candidate",
+      "value": 347034,
+      "page": 16,
+      "ex": "HDFC Securities Rs. 3,47,034/-",
+      "note": "Declared under investments in shares.",
+      "claim_id": "CLM-17-corp-2"
+     },
+     {
+      "kind": "Co-operative bank (shares)",
+      "name": "Bicholim Urban Co-op. Bank Ltd.",
+      "who": "Spouse",
+      "value": 15100,
+      "page": 16,
+      "ex": "Bicholim Urban Coop. Bank Ltd. Rs. 15,100/-",
+      "note": "Declared under investments in shares.",
+      "claim_id": "CLM-17-corp-3"
+     },
+     {
+      "kind": "Mutual funds",
+      "name": "Aditya Birla SL Frontline Equity, ICICI Pru Multicap, UTI Regular Savings",
+      "who": "Spouse",
+      "value": 650000,
+      "page": 16,
+      "ex": "Aditya Birla SL Frontline Equity Fund Rs. 2,60,000/- ICICI Pru. Multicap Fund Rs. 2,60,000/- UTI Regular Savings Fund Rs. 1,30,000/-",
+      "note": "Three funds, ₹6,50,000 in total.",
+      "claim_id": "CLM-17-corp-4"
+     }
+    ],
+    "contracts": {
+     "claim_id": "CLM-17-corp-contracts",
+     "page": 10
+    }
+   }
+  }
+ ],
+ "geometry": [
+  {
+   "ac_no": 1,
+   "ring": [
+    [
+     73.67538,
+     15.72702
+    ],
+    [
+     73.68571,
+     15.7301
+    ],
+    [
+     73.6973,
+     15.72303
+    ],
+    [
+     73.7115,
+     15.72594
+    ],
+    [
+     73.72812,
+     15.72004
+    ],
+    [
+     73.73191,
+     15.72281
+    ],
+    [
+     73.74026,
+     15.7088
+    ],
+    [
+     73.73636,
+     15.70035
+    ],
+    [
+     73.74121,
+     15.69179
+    ],
+    [
+     73.74918,
+     15.69053
+    ],
+    [
+     73.75567,
+     15.68178
+    ],
+    [
+     73.76599,
+     15.67715
+    ],
+    [
+     73.78647,
+     15.6942
+    ],
+    [
+     73.81034,
+     15.67992
+    ],
+    [
+     73.80686,
+     15.6997
+    ],
+    [
+     73.8192,
+     15.7024
+    ],
+    [
+     73.82362,
+     15.69593
+    ],
+    [
+     73.81783,
+     15.67458
+    ],
+    [
+     73.82155,
+     15.66256
+    ],
+    [
+     73.81232,
+     15.65253
+    ],
+    [
+     73.7975,
+     15.64862
+    ],
+    [
+     73.78423,
+     15.65334
+    ],
+    [
+     73.77246,
+     15.63996
+    ],
+    [
+     73.73042,
+     15.62253
+    ],
+    [
+     73.71446,
+     15.65077
+    ],
+    [
+     73.70199,
+     15.69057
+    ],
+    [
+     73.69814,
+     15.6925
+    ],
+    [
+     73.69943,
+     15.69926
+    ],
+    [
+     73.6942,
+     15.70134
+    ],
+    [
+     73.69025,
+     15.72212
+    ],
+    [
+     73.67965,
+     15.72089
+    ],
+    [
+     73.6802,
+     15.72537
+    ],
+    [
+     73.67538,
+     15.72702
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.67538,
+      15.72702
+     ],
+     [
+      73.68571,
+      15.7301
+     ],
+     [
+      73.6973,
+      15.72303
+     ],
+     [
+      73.7115,
+      15.72594
+     ],
+     [
+      73.72812,
+      15.72004
+     ],
+     [
+      73.73191,
+      15.72281
+     ],
+     [
+      73.74026,
+      15.7088
+     ],
+     [
+      73.73636,
+      15.70035
+     ],
+     [
+      73.74121,
+      15.69179
+     ],
+     [
+      73.74918,
+      15.69053
+     ],
+     [
+      73.75567,
+      15.68178
+     ],
+     [
+      73.76599,
+      15.67715
+     ],
+     [
+      73.78647,
+      15.6942
+     ],
+     [
+      73.81034,
+      15.67992
+     ],
+     [
+      73.80686,
+      15.6997
+     ],
+     [
+      73.8192,
+      15.7024
+     ],
+     [
+      73.82362,
+      15.69593
+     ],
+     [
+      73.81783,
+      15.67458
+     ],
+     [
+      73.82155,
+      15.66256
+     ],
+     [
+      73.81232,
+      15.65253
+     ],
+     [
+      73.7975,
+      15.64862
+     ],
+     [
+      73.78423,
+      15.65334
+     ],
+     [
+      73.77246,
+      15.63996
+     ],
+     [
+      73.73042,
+      15.62253
+     ],
+     [
+      73.71446,
+      15.65077
+     ],
+     [
+      73.70199,
+      15.69057
+     ],
+     [
+      73.69814,
+      15.6925
+     ],
+     [
+      73.69943,
+      15.69926
+     ],
+     [
+      73.6942,
+      15.70134
+     ],
+     [
+      73.69025,
+      15.72212
+     ],
+     [
+      73.67965,
+      15.72089
+     ],
+     [
+      73.6802,
+      15.72537
+     ],
+     [
+      73.67538,
+      15.72702
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 1,
+    "acName": "Mandrem",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 2,
+   "ring": [
+    [
+     73.73191,
+     15.72281
+    ],
+    [
+     73.74184,
+     15.73581
+    ],
+    [
+     73.76512,
+     15.73364
+    ],
+    [
+     73.7852,
+     15.72587
+    ],
+    [
+     73.7907,
+     15.73565
+    ],
+    [
+     73.80083,
+     15.73536
+    ],
+    [
+     73.81015,
+     15.74319
+    ],
+    [
+     73.82391,
+     15.74073
+    ],
+    [
+     73.8311,
+     15.75355
+    ],
+    [
+     73.83002,
+     15.76527
+    ],
+    [
+     73.83774,
+     15.7671
+    ],
+    [
+     73.84346,
+     15.78156
+    ],
+    [
+     73.85188,
+     15.78105
+    ],
+    [
+     73.84699,
+     15.78665
+    ],
+    [
+     73.85655,
+     15.80124
+    ],
+    [
+     73.86747,
+     15.79703
+    ],
+    [
+     73.86596,
+     15.78521
+    ],
+    [
+     73.87986,
+     15.77458
+    ],
+    [
+     73.87235,
+     15.7591
+    ],
+    [
+     73.87573,
+     15.75108
+    ],
+    [
+     73.93875,
+     15.74345
+    ],
+    [
+     73.94331,
+     15.72568
+    ],
+    [
+     73.95223,
+     15.71679
+    ],
+    [
+     73.94497,
+     15.69945
+    ],
+    [
+     73.93071,
+     15.70065
+    ],
+    [
+     73.91356,
+     15.69225
+    ],
+    [
+     73.90344,
+     15.70163
+    ],
+    [
+     73.89192,
+     15.70295
+    ],
+    [
+     73.88373,
+     15.69351
+    ],
+    [
+     73.88383,
+     15.68517
+    ],
+    [
+     73.87749,
+     15.68014
+    ],
+    [
+     73.86039,
+     15.67822
+    ],
+    [
+     73.84234,
+     15.66546
+    ],
+    [
+     73.84095,
+     15.64775
+    ],
+    [
+     73.81232,
+     15.65253
+    ],
+    [
+     73.82155,
+     15.66256
+    ],
+    [
+     73.81783,
+     15.67458
+    ],
+    [
+     73.82362,
+     15.69593
+    ],
+    [
+     73.8192,
+     15.7024
+    ],
+    [
+     73.80686,
+     15.6997
+    ],
+    [
+     73.81034,
+     15.67992
+    ],
+    [
+     73.78647,
+     15.6942
+    ],
+    [
+     73.76599,
+     15.67715
+    ],
+    [
+     73.75567,
+     15.68178
+    ],
+    [
+     73.74918,
+     15.69053
+    ],
+    [
+     73.74121,
+     15.69179
+    ],
+    [
+     73.73636,
+     15.70035
+    ],
+    [
+     73.74026,
+     15.7088
+    ],
+    [
+     73.73191,
+     15.72281
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.73191,
+      15.72281
+     ],
+     [
+      73.74184,
+      15.73581
+     ],
+     [
+      73.76512,
+      15.73364
+     ],
+     [
+      73.7852,
+      15.72587
+     ],
+     [
+      73.7907,
+      15.73565
+     ],
+     [
+      73.80083,
+      15.73536
+     ],
+     [
+      73.81015,
+      15.74319
+     ],
+     [
+      73.82391,
+      15.74073
+     ],
+     [
+      73.8311,
+      15.75355
+     ],
+     [
+      73.83002,
+      15.76527
+     ],
+     [
+      73.83774,
+      15.7671
+     ],
+     [
+      73.84346,
+      15.78156
+     ],
+     [
+      73.85188,
+      15.78105
+     ],
+     [
+      73.84699,
+      15.78665
+     ],
+     [
+      73.85655,
+      15.80124
+     ],
+     [
+      73.86747,
+      15.79703
+     ],
+     [
+      73.86596,
+      15.78521
+     ],
+     [
+      73.87986,
+      15.77458
+     ],
+     [
+      73.87235,
+      15.7591
+     ],
+     [
+      73.87573,
+      15.75108
+     ],
+     [
+      73.93875,
+      15.74345
+     ],
+     [
+      73.94331,
+      15.72568
+     ],
+     [
+      73.95223,
+      15.71679
+     ],
+     [
+      73.94497,
+      15.69945
+     ],
+     [
+      73.93071,
+      15.70065
+     ],
+     [
+      73.91356,
+      15.69225
+     ],
+     [
+      73.90344,
+      15.70163
+     ],
+     [
+      73.89192,
+      15.70295
+     ],
+     [
+      73.88373,
+      15.69351
+     ],
+     [
+      73.88383,
+      15.68517
+     ],
+     [
+      73.87749,
+      15.68014
+     ],
+     [
+      73.86039,
+      15.67822
+     ],
+     [
+      73.84234,
+      15.66546
+     ],
+     [
+      73.84095,
+      15.64775
+     ],
+     [
+      73.81232,
+      15.65253
+     ],
+     [
+      73.82155,
+      15.66256
+     ],
+     [
+      73.81783,
+      15.67458
+     ],
+     [
+      73.82362,
+      15.69593
+     ],
+     [
+      73.8192,
+      15.7024
+     ],
+     [
+      73.80686,
+      15.6997
+     ],
+     [
+      73.81034,
+      15.67992
+     ],
+     [
+      73.78647,
+      15.6942
+     ],
+     [
+      73.76599,
+      15.67715
+     ],
+     [
+      73.75567,
+      15.68178
+     ],
+     [
+      73.74918,
+      15.69053
+     ],
+     [
+      73.74121,
+      15.69179
+     ],
+     [
+      73.73636,
+      15.70035
+     ],
+     [
+      73.74026,
+      15.7088
+     ],
+     [
+      73.73191,
+      15.72281
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 2,
+    "acName": "Pernem (SC)",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 3,
+   "ring": [
+    [
+     73.94497,
+     15.69945
+    ],
+    [
+     73.9598,
+     15.69971
+    ],
+    [
+     73.96414,
+     15.69203
+    ],
+    [
+     73.96342,
+     15.67179
+    ],
+    [
+     73.96809,
+     15.66043
+    ],
+    [
+     73.96158,
+     15.64201
+    ],
+    [
+     73.97255,
+     15.62799
+    ],
+    [
+     73.96374,
+     15.62074
+    ],
+    [
+     73.9507,
+     15.62054
+    ],
+    [
+     73.94418,
+     15.6159
+    ],
+    [
+     73.97317,
+     15.59971
+    ],
+    [
+     73.96227,
+     15.59067
+    ],
+    [
+     73.95556,
+     15.59213
+    ],
+    [
+     73.96019,
+     15.57391
+    ],
+    [
+     73.95266,
+     15.56809
+    ],
+    [
+     73.94614,
+     15.56799
+    ],
+    [
+     73.945,
+     15.57974
+    ],
+    [
+     73.90999,
+     15.6061
+    ],
+    [
+     73.90073,
+     15.61864
+    ],
+    [
+     73.90004,
+     15.63195
+    ],
+    [
+     73.89066,
+     15.63421
+    ],
+    [
+     73.88218,
+     15.64962
+    ],
+    [
+     73.90193,
+     15.65298
+    ],
+    [
+     73.90359,
+     15.66832
+    ],
+    [
+     73.89198,
+     15.68155
+    ],
+    [
+     73.88383,
+     15.68517
+    ],
+    [
+     73.88373,
+     15.69351
+    ],
+    [
+     73.89192,
+     15.70295
+    ],
+    [
+     73.90344,
+     15.70163
+    ],
+    [
+     73.91356,
+     15.69225
+    ],
+    [
+     73.93071,
+     15.70065
+    ],
+    [
+     73.94497,
+     15.69945
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.94497,
+      15.69945
+     ],
+     [
+      73.9598,
+      15.69971
+     ],
+     [
+      73.96414,
+      15.69203
+     ],
+     [
+      73.96342,
+      15.67179
+     ],
+     [
+      73.96809,
+      15.66043
+     ],
+     [
+      73.96158,
+      15.64201
+     ],
+     [
+      73.97255,
+      15.62799
+     ],
+     [
+      73.96374,
+      15.62074
+     ],
+     [
+      73.9507,
+      15.62054
+     ],
+     [
+      73.94418,
+      15.6159
+     ],
+     [
+      73.97317,
+      15.59971
+     ],
+     [
+      73.96227,
+      15.59067
+     ],
+     [
+      73.95556,
+      15.59213
+     ],
+     [
+      73.96019,
+      15.57391
+     ],
+     [
+      73.95266,
+      15.56809
+     ],
+     [
+      73.94614,
+      15.56799
+     ],
+     [
+      73.945,
+      15.57974
+     ],
+     [
+      73.90999,
+      15.6061
+     ],
+     [
+      73.90073,
+      15.61864
+     ],
+     [
+      73.90004,
+      15.63195
+     ],
+     [
+      73.89066,
+      15.63421
+     ],
+     [
+      73.88218,
+      15.64962
+     ],
+     [
+      73.90193,
+      15.65298
+     ],
+     [
+      73.90359,
+      15.66832
+     ],
+     [
+      73.89198,
+      15.68155
+     ],
+     [
+      73.88383,
+      15.68517
+     ],
+     [
+      73.88373,
+      15.69351
+     ],
+     [
+      73.89192,
+      15.70295
+     ],
+     [
+      73.90344,
+      15.70163
+     ],
+     [
+      73.91356,
+      15.69225
+     ],
+     [
+      73.93071,
+      15.70065
+     ],
+     [
+      73.94497,
+      15.69945
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 3,
+    "acName": "Bicholim",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 4,
+   "ring": [
+    [
+     73.89198,
+     15.68155
+    ],
+    [
+     73.90359,
+     15.66832
+    ],
+    [
+     73.90193,
+     15.65298
+    ],
+    [
+     73.88218,
+     15.64962
+    ],
+    [
+     73.89066,
+     15.63421
+    ],
+    [
+     73.90004,
+     15.63195
+    ],
+    [
+     73.90073,
+     15.61864
+    ],
+    [
+     73.899,
+     15.60958
+    ],
+    [
+     73.88761,
+     15.61291
+    ],
+    [
+     73.87788,
+     15.61539
+    ],
+    [
+     73.86905,
+     15.6118
+    ],
+    [
+     73.86432,
+     15.60059
+    ],
+    [
+     73.8337,
+     15.60762
+    ],
+    [
+     73.81386,
+     15.62438
+    ],
+    [
+     73.7969,
+     15.63589
+    ],
+    [
+     73.78146,
+     15.63753
+    ],
+    [
+     73.77246,
+     15.63996
+    ],
+    [
+     73.78423,
+     15.65334
+    ],
+    [
+     73.7975,
+     15.64862
+    ],
+    [
+     73.81232,
+     15.65253
+    ],
+    [
+     73.84095,
+     15.64775
+    ],
+    [
+     73.84234,
+     15.66546
+    ],
+    [
+     73.86039,
+     15.67822
+    ],
+    [
+     73.87749,
+     15.68014
+    ],
+    [
+     73.88383,
+     15.68517
+    ],
+    [
+     73.89198,
+     15.68155
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.89198,
+      15.68155
+     ],
+     [
+      73.90359,
+      15.66832
+     ],
+     [
+      73.90193,
+      15.65298
+     ],
+     [
+      73.88218,
+      15.64962
+     ],
+     [
+      73.89066,
+      15.63421
+     ],
+     [
+      73.90004,
+      15.63195
+     ],
+     [
+      73.90073,
+      15.61864
+     ],
+     [
+      73.899,
+      15.60958
+     ],
+     [
+      73.88761,
+      15.61291
+     ],
+     [
+      73.87788,
+      15.61539
+     ],
+     [
+      73.86905,
+      15.6118
+     ],
+     [
+      73.86432,
+      15.60059
+     ],
+     [
+      73.8337,
+      15.60762
+     ],
+     [
+      73.81386,
+      15.62438
+     ],
+     [
+      73.7969,
+      15.63589
+     ],
+     [
+      73.78146,
+      15.63753
+     ],
+     [
+      73.77246,
+      15.63996
+     ],
+     [
+      73.78423,
+      15.65334
+     ],
+     [
+      73.7975,
+      15.64862
+     ],
+     [
+      73.81232,
+      15.65253
+     ],
+     [
+      73.84095,
+      15.64775
+     ],
+     [
+      73.84234,
+      15.66546
+     ],
+     [
+      73.86039,
+      15.67822
+     ],
+     [
+      73.87749,
+      15.68014
+     ],
+     [
+      73.88383,
+      15.68517
+     ],
+     [
+      73.89198,
+      15.68155
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 4,
+    "acName": "Tivim",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 5,
+   "ring": [
+    [
+     73.8337,
+     15.60762
+    ],
+    [
+     73.82688,
+     15.59222
+    ],
+    [
+     73.81036,
+     15.58029
+    ],
+    [
+     73.7981,
+     15.57831
+    ],
+    [
+     73.79645,
+     15.58836
+    ],
+    [
+     73.80189,
+     15.60936
+    ],
+    [
+     73.81386,
+     15.62438
+    ],
+    [
+     73.8337,
+     15.60762
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.8337,
+      15.60762
+     ],
+     [
+      73.82688,
+      15.59222
+     ],
+     [
+      73.81036,
+      15.58029
+     ],
+     [
+      73.7981,
+      15.57831
+     ],
+     [
+      73.79645,
+      15.58836
+     ],
+     [
+      73.80189,
+      15.60936
+     ],
+     [
+      73.81386,
+      15.62438
+     ],
+     [
+      73.8337,
+      15.60762
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 5,
+    "acName": "Mapusa",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 6,
+   "ring": [
+    [
+     73.78146,
+     15.63753
+    ],
+    [
+     73.7969,
+     15.63589
+    ],
+    [
+     73.81386,
+     15.62438
+    ],
+    [
+     73.80189,
+     15.60936
+    ],
+    [
+     73.79645,
+     15.58836
+    ],
+    [
+     73.7981,
+     15.57831
+    ],
+    [
+     73.79698,
+     15.57384
+    ],
+    [
+     73.77407,
+     15.58584
+    ],
+    [
+     73.74124,
+     15.56534
+    ],
+    [
+     73.73192,
+     15.5907
+    ],
+    [
+     73.73168,
+     15.60775
+    ],
+    [
+     73.73994,
+     15.60675
+    ],
+    [
+     73.73755,
+     15.61706
+    ],
+    [
+     73.73042,
+     15.62253
+    ],
+    [
+     73.77246,
+     15.63996
+    ],
+    [
+     73.78146,
+     15.63753
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.78146,
+      15.63753
+     ],
+     [
+      73.7969,
+      15.63589
+     ],
+     [
+      73.81386,
+      15.62438
+     ],
+     [
+      73.80189,
+      15.60936
+     ],
+     [
+      73.79645,
+      15.58836
+     ],
+     [
+      73.7981,
+      15.57831
+     ],
+     [
+      73.79698,
+      15.57384
+     ],
+     [
+      73.77407,
+      15.58584
+     ],
+     [
+      73.74124,
+      15.56534
+     ],
+     [
+      73.73192,
+      15.5907
+     ],
+     [
+      73.73168,
+      15.60775
+     ],
+     [
+      73.73994,
+      15.60675
+     ],
+     [
+      73.73755,
+      15.61706
+     ],
+     [
+      73.73042,
+      15.62253
+     ],
+     [
+      73.77246,
+      15.63996
+     ],
+     [
+      73.78146,
+      15.63753
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 6,
+    "acName": "Siolim",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 7,
+   "ring": [
+    [
+     73.81036,
+     15.58029
+    ],
+    [
+     73.80747,
+     15.57549
+    ],
+    [
+     73.81512,
+     15.57318
+    ],
+    [
+     73.81184,
+     15.57342
+    ],
+    [
+     73.82215,
+     15.56435
+    ],
+    [
+     73.81803,
+     15.55866
+    ],
+    [
+     73.81274,
+     15.56386
+    ],
+    [
+     73.80702,
+     15.56203
+    ],
+    [
+     73.81624,
+     15.54014
+    ],
+    [
+     73.82555,
+     15.53274
+    ],
+    [
+     73.82807,
+     15.5086
+    ],
+    [
+     73.81324,
+     15.50736
+    ],
+    [
+     73.80595,
+     15.49583
+    ],
+    [
+     73.79159,
+     15.50049
+    ],
+    [
+     73.78277,
+     15.49801
+    ],
+    [
+     73.77754,
+     15.50362
+    ],
+    [
+     73.78313,
+     15.52064
+    ],
+    [
+     73.7883,
+     15.52222
+    ],
+    [
+     73.78099,
+     15.53467
+    ],
+    [
+     73.77825,
+     15.55182
+    ],
+    [
+     73.76709,
+     15.55713
+    ],
+    [
+     73.78212,
+     15.56264
+    ],
+    [
+     73.79525,
+     15.56144
+    ],
+    [
+     73.79698,
+     15.57384
+    ],
+    [
+     73.7981,
+     15.57831
+    ],
+    [
+     73.81036,
+     15.58029
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.81036,
+      15.58029
+     ],
+     [
+      73.80747,
+      15.57549
+     ],
+     [
+      73.81512,
+      15.57318
+     ],
+     [
+      73.81184,
+      15.57342
+     ],
+     [
+      73.82215,
+      15.56435
+     ],
+     [
+      73.81803,
+      15.55866
+     ],
+     [
+      73.81274,
+      15.56386
+     ],
+     [
+      73.80702,
+      15.56203
+     ],
+     [
+      73.81624,
+      15.54014
+     ],
+     [
+      73.82555,
+      15.53274
+     ],
+     [
+      73.82807,
+      15.5086
+     ],
+     [
+      73.81324,
+      15.50736
+     ],
+     [
+      73.80595,
+      15.49583
+     ],
+     [
+      73.79159,
+      15.50049
+     ],
+     [
+      73.78277,
+      15.49801
+     ],
+     [
+      73.77754,
+      15.50362
+     ],
+     [
+      73.78313,
+      15.52064
+     ],
+     [
+      73.7883,
+      15.52222
+     ],
+     [
+      73.78099,
+      15.53467
+     ],
+     [
+      73.77825,
+      15.55182
+     ],
+     [
+      73.76709,
+      15.55713
+     ],
+     [
+      73.78212,
+      15.56264
+     ],
+     [
+      73.79525,
+      15.56144
+     ],
+     [
+      73.79698,
+      15.57384
+     ],
+     [
+      73.7981,
+      15.57831
+     ],
+     [
+      73.81036,
+      15.58029
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 7,
+    "acName": "Saligao",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 8,
+   "ring": [
+    [
+     73.79698,
+     15.57384
+    ],
+    [
+     73.79525,
+     15.56144
+    ],
+    [
+     73.78212,
+     15.56264
+    ],
+    [
+     73.76709,
+     15.55713
+    ],
+    [
+     73.77825,
+     15.55182
+    ],
+    [
+     73.78099,
+     15.53467
+    ],
+    [
+     73.7883,
+     15.52222
+    ],
+    [
+     73.78313,
+     15.52064
+    ],
+    [
+     73.77754,
+     15.50362
+    ],
+    [
+     73.78277,
+     15.49801
+    ],
+    [
+     73.78815,
+     15.4947
+    ],
+    [
+     73.7758,
+     15.49063
+    ],
+    [
+     73.76623,
+     15.49466
+    ],
+    [
+     73.75504,
+     15.54643
+    ],
+    [
+     73.74898,
+     15.56253
+    ],
+    [
+     73.74124,
+     15.56534
+    ],
+    [
+     73.77407,
+     15.58584
+    ],
+    [
+     73.79698,
+     15.57384
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.79698,
+      15.57384
+     ],
+     [
+      73.79525,
+      15.56144
+     ],
+     [
+      73.78212,
+      15.56264
+     ],
+     [
+      73.76709,
+      15.55713
+     ],
+     [
+      73.77825,
+      15.55182
+     ],
+     [
+      73.78099,
+      15.53467
+     ],
+     [
+      73.7883,
+      15.52222
+     ],
+     [
+      73.78313,
+      15.52064
+     ],
+     [
+      73.77754,
+      15.50362
+     ],
+     [
+      73.78277,
+      15.49801
+     ],
+     [
+      73.78815,
+      15.4947
+     ],
+     [
+      73.7758,
+      15.49063
+     ],
+     [
+      73.76623,
+      15.49466
+     ],
+     [
+      73.75504,
+      15.54643
+     ],
+     [
+      73.74898,
+      15.56253
+     ],
+     [
+      73.74124,
+      15.56534
+     ],
+     [
+      73.77407,
+      15.58584
+     ],
+     [
+      73.79698,
+      15.57384
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 8,
+    "acName": "Calangute",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 9,
+   "ring": [
+    [
+     73.82215,
+     15.56435
+    ],
+    [
+     73.83395,
+     15.57387
+    ],
+    [
+     73.83995,
+     15.57327
+    ],
+    [
+     73.85324,
+     15.56378
+    ],
+    [
+     73.85029,
+     15.56273
+    ],
+    [
+     73.85465,
+     15.55599
+    ],
+    [
+     73.86962,
+     15.55816
+    ],
+    [
+     73.86832,
+     15.54352
+    ],
+    [
+     73.87534,
+     15.53551
+    ],
+    [
+     73.87386,
+     15.5312
+    ],
+    [
+     73.85992,
+     15.5261
+    ],
+    [
+     73.84863,
+     15.52439
+    ],
+    [
+     73.83645,
+     15.50796
+    ],
+    [
+     73.82807,
+     15.5086
+    ],
+    [
+     73.82555,
+     15.53274
+    ],
+    [
+     73.81624,
+     15.54014
+    ],
+    [
+     73.80702,
+     15.56203
+    ],
+    [
+     73.81274,
+     15.56386
+    ],
+    [
+     73.81803,
+     15.55866
+    ],
+    [
+     73.82215,
+     15.56435
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.82215,
+      15.56435
+     ],
+     [
+      73.83395,
+      15.57387
+     ],
+     [
+      73.83995,
+      15.57327
+     ],
+     [
+      73.85324,
+      15.56378
+     ],
+     [
+      73.85029,
+      15.56273
+     ],
+     [
+      73.85465,
+      15.55599
+     ],
+     [
+      73.86962,
+      15.55816
+     ],
+     [
+      73.86832,
+      15.54352
+     ],
+     [
+      73.87534,
+      15.53551
+     ],
+     [
+      73.87386,
+      15.5312
+     ],
+     [
+      73.85992,
+      15.5261
+     ],
+     [
+      73.84863,
+      15.52439
+     ],
+     [
+      73.83645,
+      15.50796
+     ],
+     [
+      73.82807,
+      15.5086
+     ],
+     [
+      73.82555,
+      15.53274
+     ],
+     [
+      73.81624,
+      15.54014
+     ],
+     [
+      73.80702,
+      15.56203
+     ],
+     [
+      73.81274,
+      15.56386
+     ],
+     [
+      73.81803,
+      15.55866
+     ],
+     [
+      73.82215,
+      15.56435
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 9,
+    "acName": "Porvorim",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 10,
+   "ring": [
+    [
+     73.88761,
+     15.61291
+    ],
+    [
+     73.89584,
+     15.59732
+    ],
+    [
+     73.8867,
+     15.57828
+    ],
+    [
+     73.89203,
+     15.57269
+    ],
+    [
+     73.89684,
+     15.57699
+    ],
+    [
+     73.90125,
+     15.57482
+    ],
+    [
+     73.906,
+     15.56372
+    ],
+    [
+     73.89943,
+     15.56372
+    ],
+    [
+     73.89767,
+     15.55666
+    ],
+    [
+     73.88422,
+     15.56629
+    ],
+    [
+     73.87062,
+     15.56468
+    ],
+    [
+     73.86962,
+     15.55816
+    ],
+    [
+     73.85465,
+     15.55599
+    ],
+    [
+     73.85029,
+     15.56273
+    ],
+    [
+     73.85324,
+     15.56378
+    ],
+    [
+     73.83995,
+     15.57327
+    ],
+    [
+     73.83395,
+     15.57387
+    ],
+    [
+     73.82215,
+     15.56435
+    ],
+    [
+     73.81184,
+     15.57342
+    ],
+    [
+     73.81512,
+     15.57318
+    ],
+    [
+     73.80747,
+     15.57549
+    ],
+    [
+     73.81036,
+     15.58029
+    ],
+    [
+     73.82688,
+     15.59222
+    ],
+    [
+     73.8337,
+     15.60762
+    ],
+    [
+     73.86432,
+     15.60059
+    ],
+    [
+     73.86905,
+     15.6118
+    ],
+    [
+     73.87788,
+     15.61539
+    ],
+    [
+     73.88761,
+     15.61291
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.88761,
+      15.61291
+     ],
+     [
+      73.89584,
+      15.59732
+     ],
+     [
+      73.8867,
+      15.57828
+     ],
+     [
+      73.89203,
+      15.57269
+     ],
+     [
+      73.89684,
+      15.57699
+     ],
+     [
+      73.90125,
+      15.57482
+     ],
+     [
+      73.906,
+      15.56372
+     ],
+     [
+      73.89943,
+      15.56372
+     ],
+     [
+      73.89767,
+      15.55666
+     ],
+     [
+      73.88422,
+      15.56629
+     ],
+     [
+      73.87062,
+      15.56468
+     ],
+     [
+      73.86962,
+      15.55816
+     ],
+     [
+      73.85465,
+      15.55599
+     ],
+     [
+      73.85029,
+      15.56273
+     ],
+     [
+      73.85324,
+      15.56378
+     ],
+     [
+      73.83995,
+      15.57327
+     ],
+     [
+      73.83395,
+      15.57387
+     ],
+     [
+      73.82215,
+      15.56435
+     ],
+     [
+      73.81184,
+      15.57342
+     ],
+     [
+      73.81512,
+      15.57318
+     ],
+     [
+      73.80747,
+      15.57549
+     ],
+     [
+      73.81036,
+      15.58029
+     ],
+     [
+      73.82688,
+      15.59222
+     ],
+     [
+      73.8337,
+      15.60762
+     ],
+     [
+      73.86432,
+      15.60059
+     ],
+     [
+      73.86905,
+      15.6118
+     ],
+     [
+      73.87788,
+      15.61539
+     ],
+     [
+      73.88761,
+      15.61291
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 10,
+    "acName": "Aldona",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 11,
+   "ring": [
+    [
+     73.81432,
+     15.49199
+    ],
+    [
+     73.82189,
+     15.49848
+    ],
+    [
+     73.8348,
+     15.50031
+    ],
+    [
+     73.83241,
+     15.48348
+    ],
+    [
+     73.82657,
+     15.48196
+    ],
+    [
+     73.82577,
+     15.47596
+    ],
+    [
+     73.80809,
+     15.47498
+    ],
+    [
+     73.81432,
+     15.49199
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.81432,
+      15.49199
+     ],
+     [
+      73.82189,
+      15.49848
+     ],
+     [
+      73.8348,
+      15.50031
+     ],
+     [
+      73.83241,
+      15.48348
+     ],
+     [
+      73.82657,
+      15.48196
+     ],
+     [
+      73.82577,
+      15.47596
+     ],
+     [
+      73.80809,
+      15.47498
+     ],
+     [
+      73.81432,
+      15.49199
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 11,
+    "acName": "Panaji",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 13,
+   "ring": [
+    [
+     73.8348,
+     15.50031
+    ],
+    [
+     73.86774,
+     15.50617
+    ],
+    [
+     73.89384,
+     15.50263
+    ],
+    [
+     73.89592,
+     15.49026
+    ],
+    [
+     73.88883,
+     15.48866
+    ],
+    [
+     73.87643,
+     15.47025
+    ],
+    [
+     73.85751,
+     15.46422
+    ],
+    [
+     73.84773,
+     15.45602
+    ],
+    [
+     73.83811,
+     15.4559
+    ],
+    [
+     73.83987,
+     15.44912
+    ],
+    [
+     73.832,
+     15.45263
+    ],
+    [
+     73.82577,
+     15.47596
+    ],
+    [
+     73.82657,
+     15.48196
+    ],
+    [
+     73.83241,
+     15.48348
+    ],
+    [
+     73.8348,
+     15.50031
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.8348,
+      15.50031
+     ],
+     [
+      73.86774,
+      15.50617
+     ],
+     [
+      73.89384,
+      15.50263
+     ],
+     [
+      73.89592,
+      15.49026
+     ],
+     [
+      73.88883,
+      15.48866
+     ],
+     [
+      73.87643,
+      15.47025
+     ],
+     [
+      73.85751,
+      15.46422
+     ],
+     [
+      73.84773,
+      15.45602
+     ],
+     [
+      73.83811,
+      15.4559
+     ],
+     [
+      73.83987,
+      15.44912
+     ],
+     [
+      73.832,
+      15.45263
+     ],
+     [
+      73.82577,
+      15.47596
+     ],
+     [
+      73.82657,
+      15.48196
+     ],
+     [
+      73.83241,
+      15.48348
+     ],
+     [
+      73.8348,
+      15.50031
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 13,
+    "acName": "St. Cruz",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 14,
+   "ring": [
+    [
+     73.89592,
+     15.49026
+    ],
+    [
+     73.89798,
+     15.48457
+    ],
+    [
+     73.90889,
+     15.48108
+    ],
+    [
+     73.90996,
+     15.4698
+    ],
+    [
+     73.92592,
+     15.46824
+    ],
+    [
+     73.93373,
+     15.46005
+    ],
+    [
+     73.92923,
+     15.45224
+    ],
+    [
+     73.93487,
+     15.43722
+    ],
+    [
+     73.91056,
+     15.42509
+    ],
+    [
+     73.9042,
+     15.41758
+    ],
+    [
+     73.89455,
+     15.41975
+    ],
+    [
+     73.88059,
+     15.43506
+    ],
+    [
+     73.88179,
+     15.43098
+    ],
+    [
+     73.86316,
+     15.42896
+    ],
+    [
+     73.86042,
+     15.44182
+    ],
+    [
+     73.85219,
+     15.44989
+    ],
+    [
+     73.84721,
+     15.45269
+    ],
+    [
+     73.83987,
+     15.44912
+    ],
+    [
+     73.83811,
+     15.4559
+    ],
+    [
+     73.84773,
+     15.45602
+    ],
+    [
+     73.85751,
+     15.46422
+    ],
+    [
+     73.87643,
+     15.47025
+    ],
+    [
+     73.88883,
+     15.48866
+    ],
+    [
+     73.89592,
+     15.49026
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.89592,
+      15.49026
+     ],
+     [
+      73.89798,
+      15.48457
+     ],
+     [
+      73.90889,
+      15.48108
+     ],
+     [
+      73.90996,
+      15.4698
+     ],
+     [
+      73.92592,
+      15.46824
+     ],
+     [
+      73.93373,
+      15.46005
+     ],
+     [
+      73.92923,
+      15.45224
+     ],
+     [
+      73.93487,
+      15.43722
+     ],
+     [
+      73.91056,
+      15.42509
+     ],
+     [
+      73.9042,
+      15.41758
+     ],
+     [
+      73.89455,
+      15.41975
+     ],
+     [
+      73.88059,
+      15.43506
+     ],
+     [
+      73.88179,
+      15.43098
+     ],
+     [
+      73.86316,
+      15.42896
+     ],
+     [
+      73.86042,
+      15.44182
+     ],
+     [
+      73.85219,
+      15.44989
+     ],
+     [
+      73.84721,
+      15.45269
+     ],
+     [
+      73.83987,
+      15.44912
+     ],
+     [
+      73.83811,
+      15.4559
+     ],
+     [
+      73.84773,
+      15.45602
+     ],
+     [
+      73.85751,
+      15.46422
+     ],
+     [
+      73.87643,
+      15.47025
+     ],
+     [
+      73.88883,
+      15.48866
+     ],
+     [
+      73.89592,
+      15.49026
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 14,
+    "acName": "St. Andre",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 15,
+   "ring": [
+    [
+     73.96027,
+     15.54194
+    ],
+    [
+     73.95065,
+     15.52494
+    ],
+    [
+     73.94455,
+     15.52436
+    ],
+    [
+     73.96044,
+     15.50203
+    ],
+    [
+     73.95421,
+     15.49749
+    ],
+    [
+     73.95161,
+     15.47724
+    ],
+    [
+     73.95582,
+     15.46846
+    ],
+    [
+     73.95539,
+     15.46256
+    ],
+    [
+     73.94637,
+     15.45462
+    ],
+    [
+     73.94561,
+     15.43902
+    ],
+    [
+     73.93648,
+     15.43479
+    ],
+    [
+     73.93487,
+     15.43722
+    ],
+    [
+     73.92923,
+     15.45224
+    ],
+    [
+     73.93373,
+     15.46005
+    ],
+    [
+     73.92592,
+     15.46824
+    ],
+    [
+     73.90996,
+     15.4698
+    ],
+    [
+     73.90889,
+     15.48108
+    ],
+    [
+     73.89798,
+     15.48457
+    ],
+    [
+     73.89592,
+     15.49026
+    ],
+    [
+     73.89384,
+     15.50263
+    ],
+    [
+     73.91006,
+     15.50569
+    ],
+    [
+     73.91169,
+     15.51022
+    ],
+    [
+     73.88607,
+     15.50811
+    ],
+    [
+     73.87674,
+     15.51108
+    ],
+    [
+     73.89303,
+     15.5318
+    ],
+    [
+     73.91938,
+     15.54154
+    ],
+    [
+     73.93116,
+     15.53473
+    ],
+    [
+     73.94684,
+     15.54742
+    ],
+    [
+     73.96027,
+     15.54194
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.96027,
+      15.54194
+     ],
+     [
+      73.95065,
+      15.52494
+     ],
+     [
+      73.94455,
+      15.52436
+     ],
+     [
+      73.96044,
+      15.50203
+     ],
+     [
+      73.95421,
+      15.49749
+     ],
+     [
+      73.95161,
+      15.47724
+     ],
+     [
+      73.95582,
+      15.46846
+     ],
+     [
+      73.95539,
+      15.46256
+     ],
+     [
+      73.94637,
+      15.45462
+     ],
+     [
+      73.94561,
+      15.43902
+     ],
+     [
+      73.93648,
+      15.43479
+     ],
+     [
+      73.93487,
+      15.43722
+     ],
+     [
+      73.92923,
+      15.45224
+     ],
+     [
+      73.93373,
+      15.46005
+     ],
+     [
+      73.92592,
+      15.46824
+     ],
+     [
+      73.90996,
+      15.4698
+     ],
+     [
+      73.90889,
+      15.48108
+     ],
+     [
+      73.89798,
+      15.48457
+     ],
+     [
+      73.89592,
+      15.49026
+     ],
+     [
+      73.89384,
+      15.50263
+     ],
+     [
+      73.91006,
+      15.50569
+     ],
+     [
+      73.91169,
+      15.51022
+     ],
+     [
+      73.88607,
+      15.50811
+     ],
+     [
+      73.87674,
+      15.51108
+     ],
+     [
+      73.89303,
+      15.5318
+     ],
+     [
+      73.91938,
+      15.54154
+     ],
+     [
+      73.93116,
+      15.53473
+     ],
+     [
+      73.94684,
+      15.54742
+     ],
+     [
+      73.96027,
+      15.54194
+     ]
+    ],
+    [
+     [
+      73.90427,
+      15.54038
+     ],
+     [
+      73.90178,
+      15.53855
+     ],
+     [
+      73.89937,
+      15.54155
+     ],
+     [
+      73.91015,
+      15.547
+     ],
+     [
+      73.90427,
+      15.54038
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 15,
+    "acName": "Cumbarjua",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 16,
+   "ring": [
+    [
+     73.97255,
+     15.62799
+    ],
+    [
+     73.97921,
+     15.62752
+    ],
+    [
+     73.991,
+     15.61203
+    ],
+    [
+     74.01716,
+     15.60763
+    ],
+    [
+     74.01191,
+     15.59613
+    ],
+    [
+     73.98813,
+     15.58667
+    ],
+    [
+     73.99036,
+     15.5796
+    ],
+    [
+     74.0093,
+     15.57033
+    ],
+    [
+     74.00229,
+     15.56314
+    ],
+    [
+     73.99239,
+     15.56356
+    ],
+    [
+     73.9868,
+     15.55174
+    ],
+    [
+     73.97198,
+     15.55335
+    ],
+    [
+     73.96194,
+     15.53953
+    ],
+    [
+     73.96027,
+     15.54194
+    ],
+    [
+     73.94684,
+     15.54742
+    ],
+    [
+     73.93116,
+     15.53473
+    ],
+    [
+     73.91938,
+     15.54154
+    ],
+    [
+     73.92427,
+     15.54159
+    ],
+    [
+     73.90323,
+     15.5499
+    ],
+    [
+     73.89532,
+     15.54585
+    ],
+    [
+     73.87738,
+     15.52127
+    ],
+    [
+     73.86076,
+     15.51287
+    ],
+    [
+     73.85173,
+     15.51468
+    ],
+    [
+     73.85992,
+     15.5261
+    ],
+    [
+     73.87386,
+     15.5312
+    ],
+    [
+     73.87534,
+     15.53551
+    ],
+    [
+     73.86832,
+     15.54352
+    ],
+    [
+     73.86962,
+     15.55816
+    ],
+    [
+     73.87062,
+     15.56468
+    ],
+    [
+     73.88422,
+     15.56629
+    ],
+    [
+     73.89767,
+     15.55666
+    ],
+    [
+     73.89943,
+     15.56372
+    ],
+    [
+     73.906,
+     15.56372
+    ],
+    [
+     73.90125,
+     15.57482
+    ],
+    [
+     73.89684,
+     15.57699
+    ],
+    [
+     73.89203,
+     15.57269
+    ],
+    [
+     73.8867,
+     15.57828
+    ],
+    [
+     73.89584,
+     15.59732
+    ],
+    [
+     73.88761,
+     15.61291
+    ],
+    [
+     73.899,
+     15.60958
+    ],
+    [
+     73.90073,
+     15.61864
+    ],
+    [
+     73.90999,
+     15.6061
+    ],
+    [
+     73.945,
+     15.57974
+    ],
+    [
+     73.94614,
+     15.56799
+    ],
+    [
+     73.95266,
+     15.56809
+    ],
+    [
+     73.96019,
+     15.57391
+    ],
+    [
+     73.95556,
+     15.59213
+    ],
+    [
+     73.96227,
+     15.59067
+    ],
+    [
+     73.97317,
+     15.59971
+    ],
+    [
+     73.94418,
+     15.6159
+    ],
+    [
+     73.9507,
+     15.62054
+    ],
+    [
+     73.96374,
+     15.62074
+    ],
+    [
+     73.97255,
+     15.62799
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.97255,
+      15.62799
+     ],
+     [
+      73.97921,
+      15.62752
+     ],
+     [
+      73.991,
+      15.61203
+     ],
+     [
+      74.01716,
+      15.60763
+     ],
+     [
+      74.01191,
+      15.59613
+     ],
+     [
+      73.98813,
+      15.58667
+     ],
+     [
+      73.99036,
+      15.5796
+     ],
+     [
+      74.0093,
+      15.57033
+     ],
+     [
+      74.00229,
+      15.56314
+     ],
+     [
+      73.99239,
+      15.56356
+     ],
+     [
+      73.9868,
+      15.55174
+     ],
+     [
+      73.97198,
+      15.55335
+     ],
+     [
+      73.96194,
+      15.53953
+     ],
+     [
+      73.96027,
+      15.54194
+     ],
+     [
+      73.94684,
+      15.54742
+     ],
+     [
+      73.93116,
+      15.53473
+     ],
+     [
+      73.91938,
+      15.54154
+     ],
+     [
+      73.92427,
+      15.54159
+     ],
+     [
+      73.90323,
+      15.5499
+     ],
+     [
+      73.89532,
+      15.54585
+     ],
+     [
+      73.87738,
+      15.52127
+     ],
+     [
+      73.86076,
+      15.51287
+     ],
+     [
+      73.85173,
+      15.51468
+     ],
+     [
+      73.85992,
+      15.5261
+     ],
+     [
+      73.87386,
+      15.5312
+     ],
+     [
+      73.87534,
+      15.53551
+     ],
+     [
+      73.86832,
+      15.54352
+     ],
+     [
+      73.86962,
+      15.55816
+     ],
+     [
+      73.87062,
+      15.56468
+     ],
+     [
+      73.88422,
+      15.56629
+     ],
+     [
+      73.89767,
+      15.55666
+     ],
+     [
+      73.89943,
+      15.56372
+     ],
+     [
+      73.906,
+      15.56372
+     ],
+     [
+      73.90125,
+      15.57482
+     ],
+     [
+      73.89684,
+      15.57699
+     ],
+     [
+      73.89203,
+      15.57269
+     ],
+     [
+      73.8867,
+      15.57828
+     ],
+     [
+      73.89584,
+      15.59732
+     ],
+     [
+      73.88761,
+      15.61291
+     ],
+     [
+      73.899,
+      15.60958
+     ],
+     [
+      73.90073,
+      15.61864
+     ],
+     [
+      73.90999,
+      15.6061
+     ],
+     [
+      73.945,
+      15.57974
+     ],
+     [
+      73.94614,
+      15.56799
+     ],
+     [
+      73.95266,
+      15.56809
+     ],
+     [
+      73.96019,
+      15.57391
+     ],
+     [
+      73.95556,
+      15.59213
+     ],
+     [
+      73.96227,
+      15.59067
+     ],
+     [
+      73.97317,
+      15.59971
+     ],
+     [
+      73.94418,
+      15.6159
+     ],
+     [
+      73.9507,
+      15.62054
+     ],
+     [
+      73.96374,
+      15.62074
+     ],
+     [
+      73.97255,
+      15.62799
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 16,
+    "acName": "Maem",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 17,
+   "ring": [
+    [
+     74.0093,
+     15.57033
+    ],
+    [
+     74.02016,
+     15.56652
+    ],
+    [
+     74.04276,
+     15.57381
+    ],
+    [
+     74.05433,
+     15.57017
+    ],
+    [
+     74.05294,
+     15.56137
+    ],
+    [
+     74.04044,
+     15.55032
+    ],
+    [
+     74.03879,
+     15.53148
+    ],
+    [
+     74.04601,
+     15.51966
+    ],
+    [
+     74.06674,
+     15.50599
+    ],
+    [
+     74.07274,
+     15.48815
+    ],
+    [
+     74.09297,
+     15.47602
+    ],
+    [
+     74.09412,
+     15.47135
+    ],
+    [
+     74.08329,
+     15.47468
+    ],
+    [
+     74.07147,
+     15.46972
+    ],
+    [
+     74.06335,
+     15.47335
+    ],
+    [
+     74.06413,
+     15.46417
+    ],
+    [
+     74.04774,
+     15.46567
+    ],
+    [
+     74.04982,
+     15.45333
+    ],
+    [
+     74.04184,
+     15.45061
+    ],
+    [
+     74.01632,
+     15.49759
+    ],
+    [
+     73.99935,
+     15.50115
+    ],
+    [
+     73.99149,
+     15.51277
+    ],
+    [
+     73.96958,
+     15.52509
+    ],
+    [
+     73.96194,
+     15.53953
+    ],
+    [
+     73.97198,
+     15.55335
+    ],
+    [
+     73.9868,
+     15.55174
+    ],
+    [
+     73.99239,
+     15.56356
+    ],
+    [
+     74.00229,
+     15.56314
+    ],
+    [
+     74.0093,
+     15.57033
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.0093,
+      15.57033
+     ],
+     [
+      74.02016,
+      15.56652
+     ],
+     [
+      74.04276,
+      15.57381
+     ],
+     [
+      74.05433,
+      15.57017
+     ],
+     [
+      74.05294,
+      15.56137
+     ],
+     [
+      74.04044,
+      15.55032
+     ],
+     [
+      74.03879,
+      15.53148
+     ],
+     [
+      74.04601,
+      15.51966
+     ],
+     [
+      74.06674,
+      15.50599
+     ],
+     [
+      74.07274,
+      15.48815
+     ],
+     [
+      74.09297,
+      15.47602
+     ],
+     [
+      74.09412,
+      15.47135
+     ],
+     [
+      74.08329,
+      15.47468
+     ],
+     [
+      74.07147,
+      15.46972
+     ],
+     [
+      74.06335,
+      15.47335
+     ],
+     [
+      74.06413,
+      15.46417
+     ],
+     [
+      74.04774,
+      15.46567
+     ],
+     [
+      74.04982,
+      15.45333
+     ],
+     [
+      74.04184,
+      15.45061
+     ],
+     [
+      74.01632,
+      15.49759
+     ],
+     [
+      73.99935,
+      15.50115
+     ],
+     [
+      73.99149,
+      15.51277
+     ],
+     [
+      73.96958,
+      15.52509
+     ],
+     [
+      73.96194,
+      15.53953
+     ],
+     [
+      73.97198,
+      15.55335
+     ],
+     [
+      73.9868,
+      15.55174
+     ],
+     [
+      73.99239,
+      15.56356
+     ],
+     [
+      74.00229,
+      15.56314
+     ],
+     [
+      74.0093,
+      15.57033
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 17,
+    "acName": "Sanquelim",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 18,
+   "ring": [
+    [
+     74.11795,
+     15.65184
+    ],
+    [
+     74.13485,
+     15.64833
+    ],
+    [
+     74.16492,
+     15.6536
+    ],
+    [
+     74.16741,
+     15.67179
+    ],
+    [
+     74.1814,
+     15.68227
+    ],
+    [
+     74.18902,
+     15.68043
+    ],
+    [
+     74.18607,
+     15.66874
+    ],
+    [
+     74.20344,
+     15.66361
+    ],
+    [
+     74.20255,
+     15.65421
+    ],
+    [
+     74.19603,
+     15.62851
+    ],
+    [
+     74.17653,
+     15.6054
+    ],
+    [
+     74.16531,
+     15.60787
+    ],
+    [
+     74.15297,
+     15.59586
+    ],
+    [
+     74.1516,
+     15.59224
+    ],
+    [
+     74.1602,
+     15.58155
+    ],
+    [
+     74.1524,
+     15.579
+    ],
+    [
+     74.14889,
+     15.56983
+    ],
+    [
+     74.14196,
+     15.57205
+    ],
+    [
+     74.13562,
+     15.5686
+    ],
+    [
+     74.14076,
+     15.56024
+    ],
+    [
+     74.12761,
+     15.54462
+    ],
+    [
+     74.12878,
+     15.53795
+    ],
+    [
+     74.12287,
+     15.53232
+    ],
+    [
+     74.12526,
+     15.52504
+    ],
+    [
+     74.11339,
+     15.52138
+    ],
+    [
+     74.12302,
+     15.50751
+    ],
+    [
+     74.13391,
+     15.50978
+    ],
+    [
+     74.13731,
+     15.48711
+    ],
+    [
+     74.12323,
+     15.48421
+    ],
+    [
+     74.11749,
+     15.47853
+    ],
+    [
+     74.10562,
+     15.48085
+    ],
+    [
+     74.09412,
+     15.47135
+    ],
+    [
+     74.09297,
+     15.47602
+    ],
+    [
+     74.07274,
+     15.48815
+    ],
+    [
+     74.06674,
+     15.50599
+    ],
+    [
+     74.04601,
+     15.51966
+    ],
+    [
+     74.03879,
+     15.53148
+    ],
+    [
+     74.04044,
+     15.55032
+    ],
+    [
+     74.05294,
+     15.56137
+    ],
+    [
+     74.05433,
+     15.57017
+    ],
+    [
+     74.04276,
+     15.57381
+    ],
+    [
+     74.02016,
+     15.56652
+    ],
+    [
+     74.0093,
+     15.57033
+    ],
+    [
+     73.99036,
+     15.5796
+    ],
+    [
+     73.98813,
+     15.58667
+    ],
+    [
+     74.01191,
+     15.59613
+    ],
+    [
+     74.01716,
+     15.60763
+    ],
+    [
+     74.02671,
+     15.61012
+    ],
+    [
+     74.03119,
+     15.62305
+    ],
+    [
+     74.07891,
+     15.6312
+    ],
+    [
+     74.11763,
+     15.65174
+    ],
+    [
+     74.11795,
+     15.65184
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.11795,
+      15.65184
+     ],
+     [
+      74.13485,
+      15.64833
+     ],
+     [
+      74.16492,
+      15.6536
+     ],
+     [
+      74.16741,
+      15.67179
+     ],
+     [
+      74.1814,
+      15.68227
+     ],
+     [
+      74.18902,
+      15.68043
+     ],
+     [
+      74.18607,
+      15.66874
+     ],
+     [
+      74.20344,
+      15.66361
+     ],
+     [
+      74.20255,
+      15.65421
+     ],
+     [
+      74.19603,
+      15.62851
+     ],
+     [
+      74.17653,
+      15.6054
+     ],
+     [
+      74.16531,
+      15.60787
+     ],
+     [
+      74.15297,
+      15.59586
+     ],
+     [
+      74.1516,
+      15.59224
+     ],
+     [
+      74.1602,
+      15.58155
+     ],
+     [
+      74.1524,
+      15.579
+     ],
+     [
+      74.14889,
+      15.56983
+     ],
+     [
+      74.14196,
+      15.57205
+     ],
+     [
+      74.13562,
+      15.5686
+     ],
+     [
+      74.14076,
+      15.56024
+     ],
+     [
+      74.12761,
+      15.54462
+     ],
+     [
+      74.12878,
+      15.53795
+     ],
+     [
+      74.12287,
+      15.53232
+     ],
+     [
+      74.12526,
+      15.52504
+     ],
+     [
+      74.11339,
+      15.52138
+     ],
+     [
+      74.12302,
+      15.50751
+     ],
+     [
+      74.13391,
+      15.50978
+     ],
+     [
+      74.13731,
+      15.48711
+     ],
+     [
+      74.12323,
+      15.48421
+     ],
+     [
+      74.11749,
+      15.47853
+     ],
+     [
+      74.10562,
+      15.48085
+     ],
+     [
+      74.09412,
+      15.47135
+     ],
+     [
+      74.09297,
+      15.47602
+     ],
+     [
+      74.07274,
+      15.48815
+     ],
+     [
+      74.06674,
+      15.50599
+     ],
+     [
+      74.04601,
+      15.51966
+     ],
+     [
+      74.03879,
+      15.53148
+     ],
+     [
+      74.04044,
+      15.55032
+     ],
+     [
+      74.05294,
+      15.56137
+     ],
+     [
+      74.05433,
+      15.57017
+     ],
+     [
+      74.04276,
+      15.57381
+     ],
+     [
+      74.02016,
+      15.56652
+     ],
+     [
+      74.0093,
+      15.57033
+     ],
+     [
+      73.99036,
+      15.5796
+     ],
+     [
+      73.98813,
+      15.58667
+     ],
+     [
+      74.01191,
+      15.59613
+     ],
+     [
+      74.01716,
+      15.60763
+     ],
+     [
+      74.02671,
+      15.61012
+     ],
+     [
+      74.03119,
+      15.62305
+     ],
+     [
+      74.07891,
+      15.6312
+     ],
+     [
+      74.11763,
+      15.65174
+     ],
+     [
+      74.11795,
+      15.65184
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 18,
+    "acName": "Poriem",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 19,
+   "ring": [
+    [
+     74.20255,
+     15.65421
+    ],
+    [
+     74.2045,
+     15.65071
+    ],
+    [
+     74.22048,
+     15.65435
+    ],
+    [
+     74.22229,
+     15.65701
+    ],
+    [
+     74.21453,
+     15.66322
+    ],
+    [
+     74.22383,
+     15.66901
+    ],
+    [
+     74.22818,
+     15.66514
+    ],
+    [
+     74.23599,
+     15.66851
+    ],
+    [
+     74.24448,
+     15.65846
+    ],
+    [
+     74.2505,
+     15.65783
+    ],
+    [
+     74.24391,
+     15.62582
+    ],
+    [
+     74.24781,
+     15.62294
+    ],
+    [
+     74.25477,
+     15.62643
+    ],
+    [
+     74.26405,
+     15.6158
+    ],
+    [
+     74.26038,
+     15.59276
+    ],
+    [
+     74.24857,
+     15.58042
+    ],
+    [
+     74.2448,
+     15.56713
+    ],
+    [
+     74.25737,
+     15.56222
+    ],
+    [
+     74.26191,
+     15.5656
+    ],
+    [
+     74.27794,
+     15.54575
+    ],
+    [
+     74.28233,
+     15.53192
+    ],
+    [
+     74.27856,
+     15.52284
+    ],
+    [
+     74.2742,
+     15.51272
+    ],
+    [
+     74.25434,
+     15.50254
+    ],
+    [
+     74.2509,
+     15.49332
+    ],
+    [
+     74.22997,
+     15.48654
+    ],
+    [
+     74.22093,
+     15.4778
+    ],
+    [
+     74.19781,
+     15.46834
+    ],
+    [
+     74.18539,
+     15.44607
+    ],
+    [
+     74.17599,
+     15.43958
+    ],
+    [
+     74.16664,
+     15.44415
+    ],
+    [
+     74.14015,
+     15.44151
+    ],
+    [
+     74.13389,
+     15.43575
+    ],
+    [
+     74.12597,
+     15.43865
+    ],
+    [
+     74.11722,
+     15.43428
+    ],
+    [
+     74.109,
+     15.42019
+    ],
+    [
+     74.10591,
+     15.42774
+    ],
+    [
+     74.09725,
+     15.42627
+    ],
+    [
+     74.07189,
+     15.41237
+    ],
+    [
+     74.05358,
+     15.4109
+    ],
+    [
+     74.04726,
+     15.42157
+    ],
+    [
+     74.05194,
+     15.43565
+    ],
+    [
+     74.04661,
+     15.43455
+    ],
+    [
+     74.03647,
+     15.45003
+    ],
+    [
+     74.03434,
+     15.45272
+    ],
+    [
+     74.04184,
+     15.45061
+    ],
+    [
+     74.04982,
+     15.45333
+    ],
+    [
+     74.04774,
+     15.46567
+    ],
+    [
+     74.06413,
+     15.46417
+    ],
+    [
+     74.06335,
+     15.47335
+    ],
+    [
+     74.07147,
+     15.46972
+    ],
+    [
+     74.08329,
+     15.47468
+    ],
+    [
+     74.09412,
+     15.47135
+    ],
+    [
+     74.10562,
+     15.48085
+    ],
+    [
+     74.11749,
+     15.47853
+    ],
+    [
+     74.12323,
+     15.48421
+    ],
+    [
+     74.13731,
+     15.48711
+    ],
+    [
+     74.13391,
+     15.50978
+    ],
+    [
+     74.12302,
+     15.50751
+    ],
+    [
+     74.11339,
+     15.52138
+    ],
+    [
+     74.12526,
+     15.52504
+    ],
+    [
+     74.12287,
+     15.53232
+    ],
+    [
+     74.12878,
+     15.53795
+    ],
+    [
+     74.12761,
+     15.54462
+    ],
+    [
+     74.14076,
+     15.56024
+    ],
+    [
+     74.13562,
+     15.5686
+    ],
+    [
+     74.14196,
+     15.57205
+    ],
+    [
+     74.14889,
+     15.56983
+    ],
+    [
+     74.1524,
+     15.579
+    ],
+    [
+     74.1602,
+     15.58155
+    ],
+    [
+     74.1516,
+     15.59224
+    ],
+    [
+     74.15297,
+     15.59586
+    ],
+    [
+     74.16531,
+     15.60787
+    ],
+    [
+     74.17653,
+     15.6054
+    ],
+    [
+     74.19603,
+     15.62851
+    ],
+    [
+     74.20255,
+     15.65421
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.20255,
+      15.65421
+     ],
+     [
+      74.2045,
+      15.65071
+     ],
+     [
+      74.22048,
+      15.65435
+     ],
+     [
+      74.22229,
+      15.65701
+     ],
+     [
+      74.21453,
+      15.66322
+     ],
+     [
+      74.22383,
+      15.66901
+     ],
+     [
+      74.22818,
+      15.66514
+     ],
+     [
+      74.23599,
+      15.66851
+     ],
+     [
+      74.24448,
+      15.65846
+     ],
+     [
+      74.2505,
+      15.65783
+     ],
+     [
+      74.24391,
+      15.62582
+     ],
+     [
+      74.24781,
+      15.62294
+     ],
+     [
+      74.25477,
+      15.62643
+     ],
+     [
+      74.26405,
+      15.6158
+     ],
+     [
+      74.26038,
+      15.59276
+     ],
+     [
+      74.24857,
+      15.58042
+     ],
+     [
+      74.2448,
+      15.56713
+     ],
+     [
+      74.25737,
+      15.56222
+     ],
+     [
+      74.26191,
+      15.5656
+     ],
+     [
+      74.27794,
+      15.54575
+     ],
+     [
+      74.28233,
+      15.53192
+     ],
+     [
+      74.27856,
+      15.52284
+     ],
+     [
+      74.2742,
+      15.51272
+     ],
+     [
+      74.25434,
+      15.50254
+     ],
+     [
+      74.2509,
+      15.49332
+     ],
+     [
+      74.22997,
+      15.48654
+     ],
+     [
+      74.22093,
+      15.4778
+     ],
+     [
+      74.19781,
+      15.46834
+     ],
+     [
+      74.18539,
+      15.44607
+     ],
+     [
+      74.17599,
+      15.43958
+     ],
+     [
+      74.16664,
+      15.44415
+     ],
+     [
+      74.14015,
+      15.44151
+     ],
+     [
+      74.13389,
+      15.43575
+     ],
+     [
+      74.12597,
+      15.43865
+     ],
+     [
+      74.11722,
+      15.43428
+     ],
+     [
+      74.109,
+      15.42019
+     ],
+     [
+      74.10591,
+      15.42774
+     ],
+     [
+      74.09725,
+      15.42627
+     ],
+     [
+      74.07189,
+      15.41237
+     ],
+     [
+      74.05358,
+      15.4109
+     ],
+     [
+      74.04726,
+      15.42157
+     ],
+     [
+      74.05194,
+      15.43565
+     ],
+     [
+      74.04661,
+      15.43455
+     ],
+     [
+      74.03647,
+      15.45003
+     ],
+     [
+      74.03434,
+      15.45272
+     ],
+     [
+      74.04184,
+      15.45061
+     ],
+     [
+      74.04982,
+      15.45333
+     ],
+     [
+      74.04774,
+      15.46567
+     ],
+     [
+      74.06413,
+      15.46417
+     ],
+     [
+      74.06335,
+      15.47335
+     ],
+     [
+      74.07147,
+      15.46972
+     ],
+     [
+      74.08329,
+      15.47468
+     ],
+     [
+      74.09412,
+      15.47135
+     ],
+     [
+      74.10562,
+      15.48085
+     ],
+     [
+      74.11749,
+      15.47853
+     ],
+     [
+      74.12323,
+      15.48421
+     ],
+     [
+      74.13731,
+      15.48711
+     ],
+     [
+      74.13391,
+      15.50978
+     ],
+     [
+      74.12302,
+      15.50751
+     ],
+     [
+      74.11339,
+      15.52138
+     ],
+     [
+      74.12526,
+      15.52504
+     ],
+     [
+      74.12287,
+      15.53232
+     ],
+     [
+      74.12878,
+      15.53795
+     ],
+     [
+      74.12761,
+      15.54462
+     ],
+     [
+      74.14076,
+      15.56024
+     ],
+     [
+      74.13562,
+      15.5686
+     ],
+     [
+      74.14196,
+      15.57205
+     ],
+     [
+      74.14889,
+      15.56983
+     ],
+     [
+      74.1524,
+      15.579
+     ],
+     [
+      74.1602,
+      15.58155
+     ],
+     [
+      74.1516,
+      15.59224
+     ],
+     [
+      74.15297,
+      15.59586
+     ],
+     [
+      74.16531,
+      15.60787
+     ],
+     [
+      74.17653,
+      15.6054
+     ],
+     [
+      74.19603,
+      15.62851
+     ],
+     [
+      74.20255,
+      15.65421
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 19,
+    "acName": "Valpoi",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 20,
+   "ring": [
+    [
+     73.96194,
+     15.53953
+    ],
+    [
+     73.96958,
+     15.52509
+    ],
+    [
+     73.99149,
+     15.51277
+    ],
+    [
+     73.99935,
+     15.50115
+    ],
+    [
+     74.01632,
+     15.49759
+    ],
+    [
+     74.04184,
+     15.45061
+    ],
+    [
+     74.03434,
+     15.45272
+    ],
+    [
+     74.03647,
+     15.45003
+    ],
+    [
+     74.02011,
+     15.44777
+    ],
+    [
+     74.02212,
+     15.43112
+    ],
+    [
+     74.0037,
+     15.42327
+    ],
+    [
+     73.99986,
+     15.41521
+    ],
+    [
+     73.98491,
+     15.41712
+    ],
+    [
+     73.98286,
+     15.42353
+    ],
+    [
+     73.97239,
+     15.42482
+    ],
+    [
+     73.96246,
+     15.42229
+    ],
+    [
+     73.95734,
+     15.41262
+    ],
+    [
+     73.96602,
+     15.43808
+    ],
+    [
+     73.96206,
+     15.44754
+    ],
+    [
+     73.97118,
+     15.46722
+    ],
+    [
+     73.95582,
+     15.46846
+    ],
+    [
+     73.95161,
+     15.47724
+    ],
+    [
+     73.95421,
+     15.49749
+    ],
+    [
+     73.96044,
+     15.50203
+    ],
+    [
+     73.94455,
+     15.52436
+    ],
+    [
+     73.95065,
+     15.52494
+    ],
+    [
+     73.96027,
+     15.54194
+    ],
+    [
+     73.96194,
+     15.53953
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.96194,
+      15.53953
+     ],
+     [
+      73.96958,
+      15.52509
+     ],
+     [
+      73.99149,
+      15.51277
+     ],
+     [
+      73.99935,
+      15.50115
+     ],
+     [
+      74.01632,
+      15.49759
+     ],
+     [
+      74.04184,
+      15.45061
+     ],
+     [
+      74.03434,
+      15.45272
+     ],
+     [
+      74.03647,
+      15.45003
+     ],
+     [
+      74.02011,
+      15.44777
+     ],
+     [
+      74.02212,
+      15.43112
+     ],
+     [
+      74.0037,
+      15.42327
+     ],
+     [
+      73.99986,
+      15.41521
+     ],
+     [
+      73.98491,
+      15.41712
+     ],
+     [
+      73.98286,
+      15.42353
+     ],
+     [
+      73.97239,
+      15.42482
+     ],
+     [
+      73.96246,
+      15.42229
+     ],
+     [
+      73.95734,
+      15.41262
+     ],
+     [
+      73.96602,
+      15.43808
+     ],
+     [
+      73.96206,
+      15.44754
+     ],
+     [
+      73.97118,
+      15.46722
+     ],
+     [
+      73.95582,
+      15.46846
+     ],
+     [
+      73.95161,
+      15.47724
+     ],
+     [
+      73.95421,
+      15.49749
+     ],
+     [
+      73.96044,
+      15.50203
+     ],
+     [
+      73.94455,
+      15.52436
+     ],
+     [
+      73.95065,
+      15.52494
+     ],
+     [
+      73.96027,
+      15.54194
+     ],
+     [
+      73.96194,
+      15.53953
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 20,
+    "acName": "Priol",
+    "seatType": null,
+    "pcNo": 1,
+    "pcName": "NORTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 22,
+   "ring": [
+    [
+     74.07189,
+     15.41237
+    ],
+    [
+     74.0764,
+     15.39284
+    ],
+    [
+     74.08877,
+     15.38974
+    ],
+    [
+     74.10282,
+     15.36919
+    ],
+    [
+     74.10016,
+     15.35656
+    ],
+    [
+     74.1038,
+     15.34861
+    ],
+    [
+     74.09843,
+     15.34894
+    ],
+    [
+     74.08404,
+     15.32704
+    ],
+    [
+     74.09296,
+     15.29919
+    ],
+    [
+     74.10675,
+     15.2868
+    ],
+    [
+     74.10218,
+     15.27221
+    ],
+    [
+     74.09483,
+     15.27126
+    ],
+    [
+     74.0878,
+     15.27749
+    ],
+    [
+     74.08221,
+     15.2806
+    ],
+    [
+     74.07539,
+     15.2767
+    ],
+    [
+     74.06999,
+     15.2936
+    ],
+    [
+     74.04652,
+     15.30122
+    ],
+    [
+     74.03592,
+     15.30774
+    ],
+    [
+     74.02688,
+     15.30329
+    ],
+    [
+     74.01367,
+     15.30506
+    ],
+    [
+     74.0055,
+     15.3336
+    ],
+    [
+     74.00461,
+     15.34833
+    ],
+    [
+     73.97676,
+     15.36746
+    ],
+    [
+     73.99225,
+     15.38153
+    ],
+    [
+     73.99674,
+     15.37503
+    ],
+    [
+     74.00151,
+     15.3827
+    ],
+    [
+     74.02389,
+     15.3964
+    ],
+    [
+     74.01568,
+     15.40595
+    ],
+    [
+     74.03375,
+     15.41556
+    ],
+    [
+     74.0365,
+     15.40451
+    ],
+    [
+     74.04262,
+     15.40143
+    ],
+    [
+     74.05358,
+     15.4109
+    ],
+    [
+     74.07189,
+     15.41237
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.07189,
+      15.41237
+     ],
+     [
+      74.0764,
+      15.39284
+     ],
+     [
+      74.08877,
+      15.38974
+     ],
+     [
+      74.10282,
+      15.36919
+     ],
+     [
+      74.10016,
+      15.35656
+     ],
+     [
+      74.1038,
+      15.34861
+     ],
+     [
+      74.09843,
+      15.34894
+     ],
+     [
+      74.08404,
+      15.32704
+     ],
+     [
+      74.09296,
+      15.29919
+     ],
+     [
+      74.10675,
+      15.2868
+     ],
+     [
+      74.10218,
+      15.27221
+     ],
+     [
+      74.09483,
+      15.27126
+     ],
+     [
+      74.0878,
+      15.27749
+     ],
+     [
+      74.08221,
+      15.2806
+     ],
+     [
+      74.07539,
+      15.2767
+     ],
+     [
+      74.06999,
+      15.2936
+     ],
+     [
+      74.04652,
+      15.30122
+     ],
+     [
+      74.03592,
+      15.30774
+     ],
+     [
+      74.02688,
+      15.30329
+     ],
+     [
+      74.01367,
+      15.30506
+     ],
+     [
+      74.0055,
+      15.3336
+     ],
+     [
+      74.00461,
+      15.34833
+     ],
+     [
+      73.97676,
+      15.36746
+     ],
+     [
+      73.99225,
+      15.38153
+     ],
+     [
+      73.99674,
+      15.37503
+     ],
+     [
+      74.00151,
+      15.3827
+     ],
+     [
+      74.02389,
+      15.3964
+     ],
+     [
+      74.01568,
+      15.40595
+     ],
+     [
+      74.03375,
+      15.41556
+     ],
+     [
+      74.0365,
+      15.40451
+     ],
+     [
+      74.04262,
+      15.40143
+     ],
+     [
+      74.05358,
+      15.4109
+     ],
+     [
+      74.07189,
+      15.41237
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 22,
+    "acName": "Siroda",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 23,
+   "ring": [
+    [
+     73.95582,
+     15.46846
+    ],
+    [
+     73.97118,
+     15.46722
+    ],
+    [
+     73.96206,
+     15.44754
+    ],
+    [
+     73.96602,
+     15.43808
+    ],
+    [
+     73.95734,
+     15.41262
+    ],
+    [
+     73.96246,
+     15.42229
+    ],
+    [
+     73.97239,
+     15.42482
+    ],
+    [
+     73.98286,
+     15.42353
+    ],
+    [
+     73.98491,
+     15.41712
+    ],
+    [
+     73.99986,
+     15.41521
+    ],
+    [
+     74.00688,
+     15.40661
+    ],
+    [
+     73.98888,
+     15.39939
+    ],
+    [
+     74.00151,
+     15.3827
+    ],
+    [
+     73.99674,
+     15.37503
+    ],
+    [
+     73.99225,
+     15.38153
+    ],
+    [
+     73.97676,
+     15.36746
+    ],
+    [
+     73.95892,
+     15.37212
+    ],
+    [
+     73.95728,
+     15.37603
+    ],
+    [
+     73.94907,
+     15.40076
+    ],
+    [
+     73.9228,
+     15.40539
+    ],
+    [
+     73.93985,
+     15.40864
+    ],
+    [
+     73.9257,
+     15.41617
+    ],
+    [
+     73.92606,
+     15.4225
+    ],
+    [
+     73.93648,
+     15.43479
+    ],
+    [
+     73.94561,
+     15.43902
+    ],
+    [
+     73.94637,
+     15.45462
+    ],
+    [
+     73.95539,
+     15.46256
+    ],
+    [
+     73.95582,
+     15.46846
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.95582,
+      15.46846
+     ],
+     [
+      73.97118,
+      15.46722
+     ],
+     [
+      73.96206,
+      15.44754
+     ],
+     [
+      73.96602,
+      15.43808
+     ],
+     [
+      73.95734,
+      15.41262
+     ],
+     [
+      73.96246,
+      15.42229
+     ],
+     [
+      73.97239,
+      15.42482
+     ],
+     [
+      73.98286,
+      15.42353
+     ],
+     [
+      73.98491,
+      15.41712
+     ],
+     [
+      73.99986,
+      15.41521
+     ],
+     [
+      74.00688,
+      15.40661
+     ],
+     [
+      73.98888,
+      15.39939
+     ],
+     [
+      74.00151,
+      15.3827
+     ],
+     [
+      73.99674,
+      15.37503
+     ],
+     [
+      73.99225,
+      15.38153
+     ],
+     [
+      73.97676,
+      15.36746
+     ],
+     [
+      73.95892,
+      15.37212
+     ],
+     [
+      73.95728,
+      15.37603
+     ],
+     [
+      73.94907,
+      15.40076
+     ],
+     [
+      73.9228,
+      15.40539
+     ],
+     [
+      73.93985,
+      15.40864
+     ],
+     [
+      73.9257,
+      15.41617
+     ],
+     [
+      73.92606,
+      15.4225
+     ],
+     [
+      73.93648,
+      15.43479
+     ],
+     [
+      73.94561,
+      15.43902
+     ],
+     [
+      73.94637,
+      15.45462
+     ],
+     [
+      73.95539,
+      15.46256
+     ],
+     [
+      73.95582,
+      15.46846
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "NORTH GOA",
+    "acNo": 23,
+    "acName": "Marcaim",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 24,
+   "ring": [
+    [
+     73.80667,
+     15.39936
+    ],
+    [
+     73.80609,
+     15.3937
+    ],
+    [
+     73.79147,
+     15.39435
+    ],
+    [
+     73.78387,
+     15.41366
+    ],
+    [
+     73.79488,
+     15.41439
+    ],
+    [
+     73.80667,
+     15.39936
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.80667,
+      15.39936
+     ],
+     [
+      73.80609,
+      15.3937
+     ],
+     [
+      73.79147,
+      15.39435
+     ],
+     [
+      73.78387,
+      15.41366
+     ],
+     [
+      73.79488,
+      15.41439
+     ],
+     [
+      73.80667,
+      15.39936
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 24,
+    "acName": "Mormugao",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 25,
+   "ring": [
+    [
+     73.80667,
+     15.39936
+    ],
+    [
+     73.8161,
+     15.40334
+    ],
+    [
+     73.8172,
+     15.41055
+    ],
+    [
+     73.82309,
+     15.40836
+    ],
+    [
+     73.82409,
+     15.4032
+    ],
+    [
+     73.82915,
+     15.40707
+    ],
+    [
+     73.8307,
+     15.3968
+    ],
+    [
+     73.83796,
+     15.39281
+    ],
+    [
+     73.82432,
+     15.37082
+    ],
+    [
+     73.80824,
+     15.37711
+    ],
+    [
+     73.80609,
+     15.3937
+    ],
+    [
+     73.80667,
+     15.39936
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.80667,
+      15.39936
+     ],
+     [
+      73.8161,
+      15.40334
+     ],
+     [
+      73.8172,
+      15.41055
+     ],
+     [
+      73.82309,
+      15.40836
+     ],
+     [
+      73.82409,
+      15.4032
+     ],
+     [
+      73.82915,
+      15.40707
+     ],
+     [
+      73.8307,
+      15.3968
+     ],
+     [
+      73.83796,
+      15.39281
+     ],
+     [
+      73.82432,
+      15.37082
+     ],
+     [
+      73.80824,
+      15.37711
+     ],
+     [
+      73.80609,
+      15.3937
+     ],
+     [
+      73.80667,
+      15.39936
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 25,
+    "acName": "Vasco-Da-Gama",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 26,
+   "ring": [
+    [
+     73.82915,
+     15.40707
+    ],
+    [
+     73.84127,
+     15.41016
+    ],
+    [
+     73.84657,
+     15.39817
+    ],
+    [
+     73.85417,
+     15.40115
+    ],
+    [
+     73.85866,
+     15.39766
+    ],
+    [
+     73.86291,
+     15.40144
+    ],
+    [
+     73.86536,
+     15.38974
+    ],
+    [
+     73.85813,
+     15.38081
+    ],
+    [
+     73.84846,
+     15.37905
+    ],
+    [
+     73.85437,
+     15.36633
+    ],
+    [
+     73.85166,
+     15.36115
+    ],
+    [
+     73.84175,
+     15.36031
+    ],
+    [
+     73.8333,
+     15.37033
+    ],
+    [
+     73.82432,
+     15.37082
+    ],
+    [
+     73.83796,
+     15.39281
+    ],
+    [
+     73.8307,
+     15.3968
+    ],
+    [
+     73.82915,
+     15.40707
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.82915,
+      15.40707
+     ],
+     [
+      73.84127,
+      15.41016
+     ],
+     [
+      73.84657,
+      15.39817
+     ],
+     [
+      73.85417,
+      15.40115
+     ],
+     [
+      73.85866,
+      15.39766
+     ],
+     [
+      73.86291,
+      15.40144
+     ],
+     [
+      73.86536,
+      15.38974
+     ],
+     [
+      73.85813,
+      15.38081
+     ],
+     [
+      73.84846,
+      15.37905
+     ],
+     [
+      73.85437,
+      15.36633
+     ],
+     [
+      73.85166,
+      15.36115
+     ],
+     [
+      73.84175,
+      15.36031
+     ],
+     [
+      73.8333,
+      15.37033
+     ],
+     [
+      73.82432,
+      15.37082
+     ],
+     [
+      73.83796,
+      15.39281
+     ],
+     [
+      73.8307,
+      15.3968
+     ],
+     [
+      73.82915,
+      15.40707
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 26,
+    "acName": "Dabolim",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 27,
+   "ring": [
+    [
+     73.90669,
+     15.40897
+    ],
+    [
+     73.91309,
+     15.40449
+    ],
+    [
+     73.9228,
+     15.40539
+    ],
+    [
+     73.94907,
+     15.40076
+    ],
+    [
+     73.95728,
+     15.37603
+    ],
+    [
+     73.93567,
+     15.37066
+    ],
+    [
+     73.92729,
+     15.37368
+    ],
+    [
+     73.92321,
+     15.36278
+    ],
+    [
+     73.91281,
+     15.35558
+    ],
+    [
+     73.91272,
+     15.33868
+    ],
+    [
+     73.90464,
+     15.32642
+    ],
+    [
+     73.89744,
+     15.32375
+    ],
+    [
+     73.87441,
+     15.36997
+    ],
+    [
+     73.85437,
+     15.36633
+    ],
+    [
+     73.84846,
+     15.37905
+    ],
+    [
+     73.85813,
+     15.38081
+    ],
+    [
+     73.86536,
+     15.38974
+    ],
+    [
+     73.86291,
+     15.40144
+    ],
+    [
+     73.87487,
+     15.39646
+    ],
+    [
+     73.88316,
+     15.39892
+    ],
+    [
+     73.89186,
+     15.40856
+    ],
+    [
+     73.90316,
+     15.40349
+    ],
+    [
+     73.90669,
+     15.40897
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.90669,
+      15.40897
+     ],
+     [
+      73.91309,
+      15.40449
+     ],
+     [
+      73.9228,
+      15.40539
+     ],
+     [
+      73.94907,
+      15.40076
+     ],
+     [
+      73.95728,
+      15.37603
+     ],
+     [
+      73.93567,
+      15.37066
+     ],
+     [
+      73.92729,
+      15.37368
+     ],
+     [
+      73.92321,
+      15.36278
+     ],
+     [
+      73.91281,
+      15.35558
+     ],
+     [
+      73.91272,
+      15.33868
+     ],
+     [
+      73.90464,
+      15.32642
+     ],
+     [
+      73.89744,
+      15.32375
+     ],
+     [
+      73.87441,
+      15.36997
+     ],
+     [
+      73.85437,
+      15.36633
+     ],
+     [
+      73.84846,
+      15.37905
+     ],
+     [
+      73.85813,
+      15.38081
+     ],
+     [
+      73.86536,
+      15.38974
+     ],
+     [
+      73.86291,
+      15.40144
+     ],
+     [
+      73.87487,
+      15.39646
+     ],
+     [
+      73.88316,
+      15.39892
+     ],
+     [
+      73.89186,
+      15.40856
+     ],
+     [
+      73.90316,
+      15.40349
+     ],
+     [
+      73.90669,
+      15.40897
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 27,
+    "acName": "Cortalim",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 28,
+   "ring": [
+    [
+     73.95892,
+     15.37212
+    ],
+    [
+     73.97676,
+     15.36746
+    ],
+    [
+     74.00461,
+     15.34833
+    ],
+    [
+     74.0055,
+     15.3336
+    ],
+    [
+     73.99459,
+     15.33679
+    ],
+    [
+     73.96361,
+     15.32703
+    ],
+    [
+     73.96612,
+     15.31769
+    ],
+    [
+     73.95993,
+     15.30417
+    ],
+    [
+     73.94559,
+     15.29552
+    ],
+    [
+     73.94384,
+     15.30218
+    ],
+    [
+     73.93443,
+     15.29887
+    ],
+    [
+     73.9305,
+     15.29057
+    ],
+    [
+     73.92028,
+     15.29383
+    ],
+    [
+     73.90915,
+     15.28818
+    ],
+    [
+     73.89744,
+     15.32375
+    ],
+    [
+     73.90464,
+     15.32642
+    ],
+    [
+     73.91272,
+     15.33868
+    ],
+    [
+     73.91281,
+     15.35558
+    ],
+    [
+     73.92321,
+     15.36278
+    ],
+    [
+     73.92729,
+     15.37368
+    ],
+    [
+     73.93567,
+     15.37066
+    ],
+    [
+     73.95728,
+     15.37603
+    ],
+    [
+     73.95892,
+     15.37212
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.95892,
+      15.37212
+     ],
+     [
+      73.97676,
+      15.36746
+     ],
+     [
+      74.00461,
+      15.34833
+     ],
+     [
+      74.0055,
+      15.3336
+     ],
+     [
+      73.99459,
+      15.33679
+     ],
+     [
+      73.96361,
+      15.32703
+     ],
+     [
+      73.96612,
+      15.31769
+     ],
+     [
+      73.95993,
+      15.30417
+     ],
+     [
+      73.94559,
+      15.29552
+     ],
+     [
+      73.94384,
+      15.30218
+     ],
+     [
+      73.93443,
+      15.29887
+     ],
+     [
+      73.9305,
+      15.29057
+     ],
+     [
+      73.92028,
+      15.29383
+     ],
+     [
+      73.90915,
+      15.28818
+     ],
+     [
+      73.89744,
+      15.32375
+     ],
+     [
+      73.90464,
+      15.32642
+     ],
+     [
+      73.91272,
+      15.33868
+     ],
+     [
+      73.91281,
+      15.35558
+     ],
+     [
+      73.92321,
+      15.36278
+     ],
+     [
+      73.92729,
+      15.37368
+     ],
+     [
+      73.93567,
+      15.37066
+     ],
+     [
+      73.95728,
+      15.37603
+     ],
+     [
+      73.95892,
+      15.37212
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 28,
+    "acName": "Nuvem",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 29,
+   "ring": [
+    [
+     74.0055,
+     15.3336
+    ],
+    [
+     74.01367,
+     15.30506
+    ],
+    [
+     74.02688,
+     15.30329
+    ],
+    [
+     74.03592,
+     15.30774
+    ],
+    [
+     74.04652,
+     15.30122
+    ],
+    [
+     74.0328,
+     15.26549
+    ],
+    [
+     73.99844,
+     15.26695
+    ],
+    [
+     73.99353,
+     15.27914
+    ],
+    [
+     73.99409,
+     15.28172
+    ],
+    [
+     73.98893,
+     15.29515
+    ],
+    [
+     73.96767,
+     15.30197
+    ],
+    [
+     73.95993,
+     15.30417
+    ],
+    [
+     73.96612,
+     15.31769
+    ],
+    [
+     73.96361,
+     15.32703
+    ],
+    [
+     73.99459,
+     15.33679
+    ],
+    [
+     74.0055,
+     15.3336
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.0055,
+      15.3336
+     ],
+     [
+      74.01367,
+      15.30506
+     ],
+     [
+      74.02688,
+      15.30329
+     ],
+     [
+      74.03592,
+      15.30774
+     ],
+     [
+      74.04652,
+      15.30122
+     ],
+     [
+      74.0328,
+      15.26549
+     ],
+     [
+      73.99844,
+      15.26695
+     ],
+     [
+      73.99353,
+      15.27914
+     ],
+     [
+      73.99409,
+      15.28172
+     ],
+     [
+      73.98893,
+      15.29515
+     ],
+     [
+      73.96767,
+      15.30197
+     ],
+     [
+      73.95993,
+      15.30417
+     ],
+     [
+      73.96612,
+      15.31769
+     ],
+     [
+      73.96361,
+      15.32703
+     ],
+     [
+      73.99459,
+      15.33679
+     ],
+     [
+      74.0055,
+      15.3336
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 29,
+    "acName": "Curtorim",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 30,
+   "ring": [
+    [
+     73.96767,
+     15.30197
+    ],
+    [
+     73.98893,
+     15.29515
+    ],
+    [
+     73.99409,
+     15.28172
+    ],
+    [
+     73.94584,
+     15.29363
+    ],
+    [
+     73.94559,
+     15.29552
+    ],
+    [
+     73.95993,
+     15.30417
+    ],
+    [
+     73.96767,
+     15.30197
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.96767,
+      15.30197
+     ],
+     [
+      73.98893,
+      15.29515
+     ],
+     [
+      73.99409,
+      15.28172
+     ],
+     [
+      73.94584,
+      15.29363
+     ],
+     [
+      73.94559,
+      15.29552
+     ],
+     [
+      73.95993,
+      15.30417
+     ],
+     [
+      73.96767,
+      15.30197
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 30,
+    "acName": "Fatorda",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 31,
+   "ring": [
+    [
+     73.99409,
+     15.28172
+    ],
+    [
+     73.99353,
+     15.27914
+    ],
+    [
+     73.98351,
+     15.27595
+    ],
+    [
+     73.97886,
+     15.26807
+    ],
+    [
+     73.9766,
+     15.27753
+    ],
+    [
+     73.96834,
+     15.27535
+    ],
+    [
+     73.96666,
+     15.26659
+    ],
+    [
+     73.95707,
+     15.27051
+    ],
+    [
+     73.95234,
+     15.27038
+    ],
+    [
+     73.94584,
+     15.27987
+    ],
+    [
+     73.94584,
+     15.29363
+    ],
+    [
+     73.99409,
+     15.28172
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.99409,
+      15.28172
+     ],
+     [
+      73.99353,
+      15.27914
+     ],
+     [
+      73.98351,
+      15.27595
+     ],
+     [
+      73.97886,
+      15.26807
+     ],
+     [
+      73.9766,
+      15.27753
+     ],
+     [
+      73.96834,
+      15.27535
+     ],
+     [
+      73.96666,
+      15.26659
+     ],
+     [
+      73.95707,
+      15.27051
+     ],
+     [
+      73.95234,
+      15.27038
+     ],
+     [
+      73.94584,
+      15.27987
+     ],
+     [
+      73.94584,
+      15.29363
+     ],
+     [
+      73.99409,
+      15.28172
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 31,
+    "acName": "Margao",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 32,
+   "ring": [
+    [
+     73.94559,
+     15.29552
+    ],
+    [
+     73.94584,
+     15.29363
+    ],
+    [
+     73.94584,
+     15.27987
+    ],
+    [
+     73.95234,
+     15.27038
+    ],
+    [
+     73.95707,
+     15.27051
+    ],
+    [
+     73.94452,
+     15.24853
+    ],
+    [
+     73.94606,
+     15.24071
+    ],
+    [
+     73.96238,
+     15.2243
+    ],
+    [
+     73.95909,
+     15.21618
+    ],
+    [
+     73.96548,
+     15.21072
+    ],
+    [
+     73.96,
+     15.20282
+    ],
+    [
+     73.97033,
+     15.20215
+    ],
+    [
+     73.97111,
+     15.1983
+    ],
+    [
+     73.96181,
+     15.19206
+    ],
+    [
+     73.96507,
+     15.18215
+    ],
+    [
+     73.95961,
+     15.17344
+    ],
+    [
+     73.94242,
+     15.17029
+    ],
+    [
+     73.90915,
+     15.28818
+    ],
+    [
+     73.92028,
+     15.29383
+    ],
+    [
+     73.9305,
+     15.29057
+    ],
+    [
+     73.93443,
+     15.29887
+    ],
+    [
+     73.94384,
+     15.30218
+    ],
+    [
+     73.94559,
+     15.29552
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.94559,
+      15.29552
+     ],
+     [
+      73.94584,
+      15.29363
+     ],
+     [
+      73.94584,
+      15.27987
+     ],
+     [
+      73.95234,
+      15.27038
+     ],
+     [
+      73.95707,
+      15.27051
+     ],
+     [
+      73.94452,
+      15.24853
+     ],
+     [
+      73.94606,
+      15.24071
+     ],
+     [
+      73.96238,
+      15.2243
+     ],
+     [
+      73.95909,
+      15.21618
+     ],
+     [
+      73.96548,
+      15.21072
+     ],
+     [
+      73.96,
+      15.20282
+     ],
+     [
+      73.97033,
+      15.20215
+     ],
+     [
+      73.97111,
+      15.1983
+     ],
+     [
+      73.96181,
+      15.19206
+     ],
+     [
+      73.96507,
+      15.18215
+     ],
+     [
+      73.95961,
+      15.17344
+     ],
+     [
+      73.94242,
+      15.17029
+     ],
+     [
+      73.90915,
+      15.28818
+     ],
+     [
+      73.92028,
+      15.29383
+     ],
+     [
+      73.9305,
+      15.29057
+     ],
+     [
+      73.93443,
+      15.29887
+     ],
+     [
+      73.94384,
+      15.30218
+     ],
+     [
+      73.94559,
+      15.29552
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 32,
+    "acName": "Benaulim",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 33,
+   "ring": [
+    [
+     73.99353,
+     15.27914
+    ],
+    [
+     73.99844,
+     15.26695
+    ],
+    [
+     73.99427,
+     15.26108
+    ],
+    [
+     73.98986,
+     15.26305
+    ],
+    [
+     73.98952,
+     15.24637
+    ],
+    [
+     73.98268,
+     15.25591
+    ],
+    [
+     73.97529,
+     15.25215
+    ],
+    [
+     73.97368,
+     15.23597
+    ],
+    [
+     73.96238,
+     15.2243
+    ],
+    [
+     73.94606,
+     15.24071
+    ],
+    [
+     73.94452,
+     15.24853
+    ],
+    [
+     73.95707,
+     15.27051
+    ],
+    [
+     73.96666,
+     15.26659
+    ],
+    [
+     73.96834,
+     15.27535
+    ],
+    [
+     73.9766,
+     15.27753
+    ],
+    [
+     73.97886,
+     15.26807
+    ],
+    [
+     73.98351,
+     15.27595
+    ],
+    [
+     73.99353,
+     15.27914
+    ]
+   ],
+   "rings": [
+    [
+     [
+      73.99353,
+      15.27914
+     ],
+     [
+      73.99844,
+      15.26695
+     ],
+     [
+      73.99427,
+      15.26108
+     ],
+     [
+      73.98986,
+      15.26305
+     ],
+     [
+      73.98952,
+      15.24637
+     ],
+     [
+      73.98268,
+      15.25591
+     ],
+     [
+      73.97529,
+      15.25215
+     ],
+     [
+      73.97368,
+      15.23597
+     ],
+     [
+      73.96238,
+      15.2243
+     ],
+     [
+      73.94606,
+      15.24071
+     ],
+     [
+      73.94452,
+      15.24853
+     ],
+     [
+      73.95707,
+      15.27051
+     ],
+     [
+      73.96666,
+      15.26659
+     ],
+     [
+      73.96834,
+      15.27535
+     ],
+     [
+      73.9766,
+      15.27753
+     ],
+     [
+      73.97886,
+      15.26807
+     ],
+     [
+      73.98351,
+      15.27595
+     ],
+     [
+      73.99353,
+      15.27914
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 33,
+    "acName": "Navelim",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 34,
+   "ring": [
+    [
+     74.07539,
+     15.2767
+    ],
+    [
+     74.05593,
+     15.25955
+    ],
+    [
+     74.04615,
+     15.25513
+    ],
+    [
+     74.04251,
+     15.24668
+    ],
+    [
+     74.04469,
+     15.23496
+    ],
+    [
+     74.06257,
+     15.22688
+    ],
+    [
+     74.05602,
+     15.21746
+    ],
+    [
+     74.06921,
+     15.20696
+    ],
+    [
+     74.06318,
+     15.18075
+    ],
+    [
+     74.0416,
+     15.17829
+    ],
+    [
+     74.03603,
+     15.16911
+    ],
+    [
+     74.03429,
+     15.15799
+    ],
+    [
+     74.04768,
+     15.14217
+    ],
+    [
+     74.0371,
+     15.13736
+    ],
+    [
+     74.02393,
+     15.13876
+    ],
+    [
+     74.00644,
+     15.16136
+    ],
+    [
+     73.99597,
+     15.15673
+    ],
+    [
+     73.99137,
+     15.16902
+    ],
+    [
+     73.97564,
+     15.17254
+    ],
+    [
+     73.9884,
+     15.17975
+    ],
+    [
+     73.98636,
+     15.18692
+    ],
+    [
+     74.00702,
+     15.19248
+    ],
+    [
+     74.01497,
+     15.21326
+    ],
+    [
+     74.00868,
+     15.23282
+    ],
+    [
+     74.02808,
+     15.24187
+    ],
+    [
+     74.02724,
+     15.25718
+    ],
+    [
+     74.0328,
+     15.26549
+    ],
+    [
+     74.04652,
+     15.30122
+    ],
+    [
+     74.06999,
+     15.2936
+    ],
+    [
+     74.07539,
+     15.2767
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.07539,
+      15.2767
+     ],
+     [
+      74.05593,
+      15.25955
+     ],
+     [
+      74.04615,
+      15.25513
+     ],
+     [
+      74.04251,
+      15.24668
+     ],
+     [
+      74.04469,
+      15.23496
+     ],
+     [
+      74.06257,
+      15.22688
+     ],
+     [
+      74.05602,
+      15.21746
+     ],
+     [
+      74.06921,
+      15.20696
+     ],
+     [
+      74.06318,
+      15.18075
+     ],
+     [
+      74.0416,
+      15.17829
+     ],
+     [
+      74.03603,
+      15.16911
+     ],
+     [
+      74.03429,
+      15.15799
+     ],
+     [
+      74.04768,
+      15.14217
+     ],
+     [
+      74.0371,
+      15.13736
+     ],
+     [
+      74.02393,
+      15.13876
+     ],
+     [
+      74.00644,
+      15.16136
+     ],
+     [
+      73.99597,
+      15.15673
+     ],
+     [
+      73.99137,
+      15.16902
+     ],
+     [
+      73.97564,
+      15.17254
+     ],
+     [
+      73.9884,
+      15.17975
+     ],
+     [
+      73.98636,
+      15.18692
+     ],
+     [
+      74.00702,
+      15.19248
+     ],
+     [
+      74.01497,
+      15.21326
+     ],
+     [
+      74.00868,
+      15.23282
+     ],
+     [
+      74.02808,
+      15.24187
+     ],
+     [
+      74.02724,
+      15.25718
+     ],
+     [
+      74.0328,
+      15.26549
+     ],
+     [
+      74.04652,
+      15.30122
+     ],
+     [
+      74.06999,
+      15.2936
+     ],
+     [
+      74.07539,
+      15.2767
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 34,
+    "acName": "Cuncolim",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 35,
+   "ring": [
+    [
+     74.0328,
+     15.26549
+    ],
+    [
+     74.02724,
+     15.25718
+    ],
+    [
+     74.02808,
+     15.24187
+    ],
+    [
+     74.00868,
+     15.23282
+    ],
+    [
+     74.01497,
+     15.21326
+    ],
+    [
+     74.00702,
+     15.19248
+    ],
+    [
+     73.98636,
+     15.18692
+    ],
+    [
+     73.9884,
+     15.17975
+    ],
+    [
+     73.97564,
+     15.17254
+    ],
+    [
+     73.99137,
+     15.16902
+    ],
+    [
+     73.99597,
+     15.15673
+    ],
+    [
+     73.95928,
+     15.13958
+    ],
+    [
+     73.94928,
+     15.14339
+    ],
+    [
+     73.94242,
+     15.17029
+    ],
+    [
+     73.95961,
+     15.17344
+    ],
+    [
+     73.96507,
+     15.18215
+    ],
+    [
+     73.96181,
+     15.19206
+    ],
+    [
+     73.97111,
+     15.1983
+    ],
+    [
+     73.97033,
+     15.20215
+    ],
+    [
+     73.96,
+     15.20282
+    ],
+    [
+     73.96548,
+     15.21072
+    ],
+    [
+     73.95909,
+     15.21618
+    ],
+    [
+     73.96238,
+     15.2243
+    ],
+    [
+     73.97368,
+     15.23597
+    ],
+    [
+     73.97529,
+     15.25215
+    ],
+    [
+     73.98268,
+     15.25591
+    ],
+    [
+     73.98952,
+     15.24637
+    ],
+    [
+     73.98986,
+     15.26305
+    ],
+    [
+     73.99427,
+     15.26108
+    ],
+    [
+     73.99844,
+     15.26695
+    ],
+    [
+     74.0328,
+     15.26549
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.0328,
+      15.26549
+     ],
+     [
+      74.02724,
+      15.25718
+     ],
+     [
+      74.02808,
+      15.24187
+     ],
+     [
+      74.00868,
+      15.23282
+     ],
+     [
+      74.01497,
+      15.21326
+     ],
+     [
+      74.00702,
+      15.19248
+     ],
+     [
+      73.98636,
+      15.18692
+     ],
+     [
+      73.9884,
+      15.17975
+     ],
+     [
+      73.97564,
+      15.17254
+     ],
+     [
+      73.99137,
+      15.16902
+     ],
+     [
+      73.99597,
+      15.15673
+     ],
+     [
+      73.95928,
+      15.13958
+     ],
+     [
+      73.94928,
+      15.14339
+     ],
+     [
+      73.94242,
+      15.17029
+     ],
+     [
+      73.95961,
+      15.17344
+     ],
+     [
+      73.96507,
+      15.18215
+     ],
+     [
+      73.96181,
+      15.19206
+     ],
+     [
+      73.97111,
+      15.1983
+     ],
+     [
+      73.97033,
+      15.20215
+     ],
+     [
+      73.96,
+      15.20282
+     ],
+     [
+      73.96548,
+      15.21072
+     ],
+     [
+      73.95909,
+      15.21618
+     ],
+     [
+      73.96238,
+      15.2243
+     ],
+     [
+      73.97368,
+      15.23597
+     ],
+     [
+      73.97529,
+      15.25215
+     ],
+     [
+      73.98268,
+      15.25591
+     ],
+     [
+      73.98952,
+      15.24637
+     ],
+     [
+      73.98986,
+      15.26305
+     ],
+     [
+      73.99427,
+      15.26108
+     ],
+     [
+      73.99844,
+      15.26695
+     ],
+     [
+      74.0328,
+      15.26549
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 35,
+    "acName": "Velim",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 36,
+   "ring": [
+    [
+     74.05593,
+     15.25955
+    ],
+    [
+     74.06697,
+     15.24771
+    ],
+    [
+     74.06732,
+     15.23518
+    ],
+    [
+     74.08288,
+     15.22497
+    ],
+    [
+     74.08245,
+     15.22065
+    ],
+    [
+     74.08578,
+     15.2221
+    ],
+    [
+     74.0862,
+     15.21482
+    ],
+    [
+     74.09606,
+     15.20546
+    ],
+    [
+     74.09829,
+     15.19695
+    ],
+    [
+     74.09501,
+     15.19253
+    ],
+    [
+     74.06575,
+     15.1787
+    ],
+    [
+     74.06975,
+     15.17044
+    ],
+    [
+     74.05318,
+     15.14171
+    ],
+    [
+     74.06525,
+     15.12712
+    ],
+    [
+     74.05863,
+     15.12341
+    ],
+    [
+     74.05997,
+     15.1022
+    ],
+    [
+     74.12482,
+     15.08815
+    ],
+    [
+     74.13128,
+     15.08436
+    ],
+    [
+     74.12648,
+     15.07171
+    ],
+    [
+     74.10785,
+     15.0714
+    ],
+    [
+     74.10683,
+     15.06059
+    ],
+    [
+     74.09352,
+     15.06096
+    ],
+    [
+     74.08923,
+     15.05457
+    ],
+    [
+     74.02293,
+     15.05388
+    ],
+    [
+     74.01589,
+     15.05679
+    ],
+    [
+     74.01178,
+     15.06501
+    ],
+    [
+     73.99922,
+     15.06488
+    ],
+    [
+     73.99165,
+     15.05604
+    ],
+    [
+     73.98182,
+     15.05496
+    ],
+    [
+     73.97439,
+     15.05079
+    ],
+    [
+     73.96703,
+     15.06592
+    ],
+    [
+     73.95463,
+     15.07368
+    ],
+    [
+     73.93184,
+     15.07913
+    ],
+    [
+     73.92553,
+     15.08655
+    ],
+    [
+     73.9121,
+     15.0857
+    ],
+    [
+     73.92694,
+     15.09694
+    ],
+    [
+     73.92504,
+     15.10571
+    ],
+    [
+     73.91798,
+     15.1081
+    ],
+    [
+     73.93537,
+     15.11214
+    ],
+    [
+     73.94095,
+     15.12061
+    ],
+    [
+     73.93597,
+     15.13391
+    ],
+    [
+     73.94928,
+     15.14339
+    ],
+    [
+     73.95928,
+     15.13958
+    ],
+    [
+     73.99597,
+     15.15673
+    ],
+    [
+     74.00644,
+     15.16136
+    ],
+    [
+     74.02393,
+     15.13876
+    ],
+    [
+     74.0371,
+     15.13736
+    ],
+    [
+     74.04768,
+     15.14217
+    ],
+    [
+     74.03429,
+     15.15799
+    ],
+    [
+     74.03603,
+     15.16911
+    ],
+    [
+     74.0416,
+     15.17829
+    ],
+    [
+     74.06318,
+     15.18075
+    ],
+    [
+     74.06921,
+     15.20696
+    ],
+    [
+     74.05602,
+     15.21746
+    ],
+    [
+     74.06257,
+     15.22688
+    ],
+    [
+     74.04469,
+     15.23496
+    ],
+    [
+     74.04251,
+     15.24668
+    ],
+    [
+     74.04615,
+     15.25513
+    ],
+    [
+     74.05593,
+     15.25955
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.05593,
+      15.25955
+     ],
+     [
+      74.06697,
+      15.24771
+     ],
+     [
+      74.06732,
+      15.23518
+     ],
+     [
+      74.08288,
+      15.22497
+     ],
+     [
+      74.08245,
+      15.22065
+     ],
+     [
+      74.08578,
+      15.2221
+     ],
+     [
+      74.0862,
+      15.21482
+     ],
+     [
+      74.09606,
+      15.20546
+     ],
+     [
+      74.09829,
+      15.19695
+     ],
+     [
+      74.09501,
+      15.19253
+     ],
+     [
+      74.06575,
+      15.1787
+     ],
+     [
+      74.06975,
+      15.17044
+     ],
+     [
+      74.05318,
+      15.14171
+     ],
+     [
+      74.06525,
+      15.12712
+     ],
+     [
+      74.05863,
+      15.12341
+     ],
+     [
+      74.05997,
+      15.1022
+     ],
+     [
+      74.12482,
+      15.08815
+     ],
+     [
+      74.13128,
+      15.08436
+     ],
+     [
+      74.12648,
+      15.07171
+     ],
+     [
+      74.10785,
+      15.0714
+     ],
+     [
+      74.10683,
+      15.06059
+     ],
+     [
+      74.09352,
+      15.06096
+     ],
+     [
+      74.08923,
+      15.05457
+     ],
+     [
+      74.02293,
+      15.05388
+     ],
+     [
+      74.01589,
+      15.05679
+     ],
+     [
+      74.01178,
+      15.06501
+     ],
+     [
+      73.99922,
+      15.06488
+     ],
+     [
+      73.99165,
+      15.05604
+     ],
+     [
+      73.98182,
+      15.05496
+     ],
+     [
+      73.97439,
+      15.05079
+     ],
+     [
+      73.96703,
+      15.06592
+     ],
+     [
+      73.95463,
+      15.07368
+     ],
+     [
+      73.93184,
+      15.07913
+     ],
+     [
+      73.92553,
+      15.08655
+     ],
+     [
+      73.9121,
+      15.0857
+     ],
+     [
+      73.92694,
+      15.09694
+     ],
+     [
+      73.92504,
+      15.10571
+     ],
+     [
+      73.91798,
+      15.1081
+     ],
+     [
+      73.93537,
+      15.11214
+     ],
+     [
+      73.94095,
+      15.12061
+     ],
+     [
+      73.93597,
+      15.13391
+     ],
+     [
+      73.94928,
+      15.14339
+     ],
+     [
+      73.95928,
+      15.13958
+     ],
+     [
+      73.99597,
+      15.15673
+     ],
+     [
+      74.00644,
+      15.16136
+     ],
+     [
+      74.02393,
+      15.13876
+     ],
+     [
+      74.0371,
+      15.13736
+     ],
+     [
+      74.04768,
+      15.14217
+     ],
+     [
+      74.03429,
+      15.15799
+     ],
+     [
+      74.03603,
+      15.16911
+     ],
+     [
+      74.0416,
+      15.17829
+     ],
+     [
+      74.06318,
+      15.18075
+     ],
+     [
+      74.06921,
+      15.20696
+     ],
+     [
+      74.05602,
+      15.21746
+     ],
+     [
+      74.06257,
+      15.22688
+     ],
+     [
+      74.04469,
+      15.23496
+     ],
+     [
+      74.04251,
+      15.24668
+     ],
+     [
+      74.04615,
+      15.25513
+     ],
+     [
+      74.05593,
+      15.25955
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 36,
+    "acName": "Quepem",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 37,
+   "ring": [
+    [
+     74.0878,
+     15.27749
+    ],
+    [
+     74.09483,
+     15.27126
+    ],
+    [
+     74.10218,
+     15.27221
+    ],
+    [
+     74.11058,
+     15.26931
+    ],
+    [
+     74.12227,
+     15.27509
+    ],
+    [
+     74.12533,
+     15.26653
+    ],
+    [
+     74.12898,
+     15.25368
+    ],
+    [
+     74.1435,
+     15.25044
+    ],
+    [
+     74.14608,
+     15.24073
+    ],
+    [
+     74.1335,
+     15.23484
+    ],
+    [
+     74.13356,
+     15.21963
+    ],
+    [
+     74.12581,
+     15.21867
+    ],
+    [
+     74.11439,
+     15.20901
+    ],
+    [
+     74.10927,
+     15.21044
+    ],
+    [
+     74.11216,
+     15.19279
+    ],
+    [
+     74.09501,
+     15.19253
+    ],
+    [
+     74.09829,
+     15.19695
+    ],
+    [
+     74.09606,
+     15.20546
+    ],
+    [
+     74.0862,
+     15.21482
+    ],
+    [
+     74.08578,
+     15.2221
+    ],
+    [
+     74.08245,
+     15.22065
+    ],
+    [
+     74.08288,
+     15.22497
+    ],
+    [
+     74.06732,
+     15.23518
+    ],
+    [
+     74.06697,
+     15.24771
+    ],
+    [
+     74.05593,
+     15.25955
+    ],
+    [
+     74.07539,
+     15.2767
+    ],
+    [
+     74.08221,
+     15.2806
+    ],
+    [
+     74.0878,
+     15.27749
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.0878,
+      15.27749
+     ],
+     [
+      74.09483,
+      15.27126
+     ],
+     [
+      74.10218,
+      15.27221
+     ],
+     [
+      74.11058,
+      15.26931
+     ],
+     [
+      74.12227,
+      15.27509
+     ],
+     [
+      74.12533,
+      15.26653
+     ],
+     [
+      74.12898,
+      15.25368
+     ],
+     [
+      74.1435,
+      15.25044
+     ],
+     [
+      74.14608,
+      15.24073
+     ],
+     [
+      74.1335,
+      15.23484
+     ],
+     [
+      74.13356,
+      15.21963
+     ],
+     [
+      74.12581,
+      15.21867
+     ],
+     [
+      74.11439,
+      15.20901
+     ],
+     [
+      74.10927,
+      15.21044
+     ],
+     [
+      74.11216,
+      15.19279
+     ],
+     [
+      74.09501,
+      15.19253
+     ],
+     [
+      74.09829,
+      15.19695
+     ],
+     [
+      74.09606,
+      15.20546
+     ],
+     [
+      74.0862,
+      15.21482
+     ],
+     [
+      74.08578,
+      15.2221
+     ],
+     [
+      74.08245,
+      15.22065
+     ],
+     [
+      74.08288,
+      15.22497
+     ],
+     [
+      74.06732,
+      15.23518
+     ],
+     [
+      74.06697,
+      15.24771
+     ],
+     [
+      74.05593,
+      15.25955
+     ],
+     [
+      74.07539,
+      15.2767
+     ],
+     [
+      74.08221,
+      15.2806
+     ],
+     [
+      74.0878,
+      15.27749
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 37,
+    "acName": "Curchorem",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 38,
+   "ring": [
+    [
+     74.2509,
+     15.49332
+    ],
+    [
+     74.27774,
+     15.44054
+    ],
+    [
+     74.26887,
+     15.41963
+    ],
+    [
+     74.27865,
+     15.40522
+    ],
+    [
+     74.27656,
+     15.39027
+    ],
+    [
+     74.28307,
+     15.38304
+    ],
+    [
+     74.29895,
+     15.38201
+    ],
+    [
+     74.3231,
+     15.36746
+    ],
+    [
+     74.31626,
+     15.36223
+    ],
+    [
+     74.32214,
+     15.34305
+    ],
+    [
+     74.31673,
+     15.33061
+    ],
+    [
+     74.32088,
+     15.31492
+    ],
+    [
+     74.336,
+     15.29511
+    ],
+    [
+     74.32608,
+     15.28366
+    ],
+    [
+     74.30807,
+     15.28315
+    ],
+    [
+     74.29454,
+     15.28877
+    ],
+    [
+     74.29378,
+     15.28457
+    ],
+    [
+     74.28173,
+     15.28016
+    ],
+    [
+     74.2726,
+     15.28199
+    ],
+    [
+     74.26113,
+     15.26073
+    ],
+    [
+     74.25136,
+     15.25787
+    ],
+    [
+     74.23647,
+     15.26586
+    ],
+    [
+     74.22245,
+     15.26576
+    ],
+    [
+     74.21566,
+     15.25571
+    ],
+    [
+     74.20529,
+     15.25143
+    ],
+    [
+     74.18616,
+     15.25817
+    ],
+    [
+     74.17488,
+     15.24565
+    ],
+    [
+     74.16313,
+     15.25151
+    ],
+    [
+     74.15423,
+     15.26394
+    ],
+    [
+     74.13668,
+     15.25457
+    ],
+    [
+     74.12533,
+     15.26653
+    ],
+    [
+     74.12227,
+     15.27509
+    ],
+    [
+     74.11058,
+     15.26931
+    ],
+    [
+     74.10218,
+     15.27221
+    ],
+    [
+     74.10675,
+     15.2868
+    ],
+    [
+     74.09296,
+     15.29919
+    ],
+    [
+     74.08404,
+     15.32704
+    ],
+    [
+     74.09843,
+     15.34894
+    ],
+    [
+     74.1038,
+     15.34861
+    ],
+    [
+     74.10016,
+     15.35656
+    ],
+    [
+     74.10282,
+     15.36919
+    ],
+    [
+     74.08877,
+     15.38974
+    ],
+    [
+     74.0764,
+     15.39284
+    ],
+    [
+     74.07189,
+     15.41237
+    ],
+    [
+     74.09725,
+     15.42627
+    ],
+    [
+     74.10591,
+     15.42774
+    ],
+    [
+     74.109,
+     15.42019
+    ],
+    [
+     74.11722,
+     15.43428
+    ],
+    [
+     74.12597,
+     15.43865
+    ],
+    [
+     74.13389,
+     15.43575
+    ],
+    [
+     74.14015,
+     15.44151
+    ],
+    [
+     74.16664,
+     15.44415
+    ],
+    [
+     74.17599,
+     15.43958
+    ],
+    [
+     74.18539,
+     15.44607
+    ],
+    [
+     74.19781,
+     15.46834
+    ],
+    [
+     74.22093,
+     15.4778
+    ],
+    [
+     74.22997,
+     15.48654
+    ],
+    [
+     74.2509,
+     15.49332
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.2509,
+      15.49332
+     ],
+     [
+      74.27774,
+      15.44054
+     ],
+     [
+      74.26887,
+      15.41963
+     ],
+     [
+      74.27865,
+      15.40522
+     ],
+     [
+      74.27656,
+      15.39027
+     ],
+     [
+      74.28307,
+      15.38304
+     ],
+     [
+      74.29895,
+      15.38201
+     ],
+     [
+      74.3231,
+      15.36746
+     ],
+     [
+      74.31626,
+      15.36223
+     ],
+     [
+      74.32214,
+      15.34305
+     ],
+     [
+      74.31673,
+      15.33061
+     ],
+     [
+      74.32088,
+      15.31492
+     ],
+     [
+      74.336,
+      15.29511
+     ],
+     [
+      74.32608,
+      15.28366
+     ],
+     [
+      74.30807,
+      15.28315
+     ],
+     [
+      74.29454,
+      15.28877
+     ],
+     [
+      74.29378,
+      15.28457
+     ],
+     [
+      74.28173,
+      15.28016
+     ],
+     [
+      74.2726,
+      15.28199
+     ],
+     [
+      74.26113,
+      15.26073
+     ],
+     [
+      74.25136,
+      15.25787
+     ],
+     [
+      74.23647,
+      15.26586
+     ],
+     [
+      74.22245,
+      15.26576
+     ],
+     [
+      74.21566,
+      15.25571
+     ],
+     [
+      74.20529,
+      15.25143
+     ],
+     [
+      74.18616,
+      15.25817
+     ],
+     [
+      74.17488,
+      15.24565
+     ],
+     [
+      74.16313,
+      15.25151
+     ],
+     [
+      74.15423,
+      15.26394
+     ],
+     [
+      74.13668,
+      15.25457
+     ],
+     [
+      74.12533,
+      15.26653
+     ],
+     [
+      74.12227,
+      15.27509
+     ],
+     [
+      74.11058,
+      15.26931
+     ],
+     [
+      74.10218,
+      15.27221
+     ],
+     [
+      74.10675,
+      15.2868
+     ],
+     [
+      74.09296,
+      15.29919
+     ],
+     [
+      74.08404,
+      15.32704
+     ],
+     [
+      74.09843,
+      15.34894
+     ],
+     [
+      74.1038,
+      15.34861
+     ],
+     [
+      74.10016,
+      15.35656
+     ],
+     [
+      74.10282,
+      15.36919
+     ],
+     [
+      74.08877,
+      15.38974
+     ],
+     [
+      74.0764,
+      15.39284
+     ],
+     [
+      74.07189,
+      15.41237
+     ],
+     [
+      74.09725,
+      15.42627
+     ],
+     [
+      74.10591,
+      15.42774
+     ],
+     [
+      74.109,
+      15.42019
+     ],
+     [
+      74.11722,
+      15.43428
+     ],
+     [
+      74.12597,
+      15.43865
+     ],
+     [
+      74.13389,
+      15.43575
+     ],
+     [
+      74.14015,
+      15.44151
+     ],
+     [
+      74.16664,
+      15.44415
+     ],
+     [
+      74.17599,
+      15.43958
+     ],
+     [
+      74.18539,
+      15.44607
+     ],
+     [
+      74.19781,
+      15.46834
+     ],
+     [
+      74.22093,
+      15.4778
+     ],
+     [
+      74.22997,
+      15.48654
+     ],
+     [
+      74.2509,
+      15.49332
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 38,
+    "acName": "Sanvordem",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 39,
+   "ring": [
+    [
+     74.25136,
+     15.25787
+    ],
+    [
+     74.25961,
+     15.24076
+    ],
+    [
+     74.28704,
+     15.23198
+    ],
+    [
+     74.29106,
+     15.2347
+    ],
+    [
+     74.30135,
+     15.22445
+    ],
+    [
+     74.29991,
+     15.21912
+    ],
+    [
+     74.30484,
+     15.21607
+    ],
+    [
+     74.3105,
+     15.1944
+    ],
+    [
+     74.31674,
+     15.18695
+    ],
+    [
+     74.2957,
+     15.15148
+    ],
+    [
+     74.28506,
+     15.14836
+    ],
+    [
+     74.28298,
+     15.13056
+    ],
+    [
+     74.2867,
+     15.12138
+    ],
+    [
+     74.28243,
+     15.10661
+    ],
+    [
+     74.27635,
+     15.10518
+    ],
+    [
+     74.27257,
+     15.09743
+    ],
+    [
+     74.27898,
+     15.09536
+    ],
+    [
+     74.28054,
+     15.06906
+    ],
+    [
+     74.2899,
+     15.06474
+    ],
+    [
+     74.29545,
+     15.04556
+    ],
+    [
+     74.29625,
+     15.0412
+    ],
+    [
+     74.28336,
+     15.03166
+    ],
+    [
+     74.28359,
+     15.0238
+    ],
+    [
+     74.26684,
+     15.00716
+    ],
+    [
+     74.26783,
+     15.0019
+    ],
+    [
+     74.25347,
+     14.99738
+    ],
+    [
+     74.22831,
+     15.02085
+    ],
+    [
+     74.22991,
+     15.03822
+    ],
+    [
+     74.2145,
+     15.04761
+    ],
+    [
+     74.20198,
+     15.04339
+    ],
+    [
+     74.1775,
+     15.04454
+    ],
+    [
+     74.16113,
+     15.05469
+    ],
+    [
+     74.16891,
+     15.06298
+    ],
+    [
+     74.16095,
+     15.06991
+    ],
+    [
+     74.12648,
+     15.07171
+    ],
+    [
+     74.13128,
+     15.08436
+    ],
+    [
+     74.12482,
+     15.08815
+    ],
+    [
+     74.05997,
+     15.1022
+    ],
+    [
+     74.05863,
+     15.12341
+    ],
+    [
+     74.06525,
+     15.12712
+    ],
+    [
+     74.05318,
+     15.14171
+    ],
+    [
+     74.06975,
+     15.17044
+    ],
+    [
+     74.06575,
+     15.1787
+    ],
+    [
+     74.09501,
+     15.19253
+    ],
+    [
+     74.11216,
+     15.19279
+    ],
+    [
+     74.10927,
+     15.21044
+    ],
+    [
+     74.11439,
+     15.20901
+    ],
+    [
+     74.12581,
+     15.21867
+    ],
+    [
+     74.13356,
+     15.21963
+    ],
+    [
+     74.1335,
+     15.23484
+    ],
+    [
+     74.14608,
+     15.24073
+    ],
+    [
+     74.1435,
+     15.25044
+    ],
+    [
+     74.12898,
+     15.25368
+    ],
+    [
+     74.12533,
+     15.26653
+    ],
+    [
+     74.13668,
+     15.25457
+    ],
+    [
+     74.15423,
+     15.26394
+    ],
+    [
+     74.16313,
+     15.25151
+    ],
+    [
+     74.17488,
+     15.24565
+    ],
+    [
+     74.18616,
+     15.25817
+    ],
+    [
+     74.20529,
+     15.25143
+    ],
+    [
+     74.21566,
+     15.25571
+    ],
+    [
+     74.22245,
+     15.26576
+    ],
+    [
+     74.23647,
+     15.26586
+    ],
+    [
+     74.25136,
+     15.25787
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.25136,
+      15.25787
+     ],
+     [
+      74.25961,
+      15.24076
+     ],
+     [
+      74.28704,
+      15.23198
+     ],
+     [
+      74.29106,
+      15.2347
+     ],
+     [
+      74.30135,
+      15.22445
+     ],
+     [
+      74.29991,
+      15.21912
+     ],
+     [
+      74.30484,
+      15.21607
+     ],
+     [
+      74.3105,
+      15.1944
+     ],
+     [
+      74.31674,
+      15.18695
+     ],
+     [
+      74.2957,
+      15.15148
+     ],
+     [
+      74.28506,
+      15.14836
+     ],
+     [
+      74.28298,
+      15.13056
+     ],
+     [
+      74.2867,
+      15.12138
+     ],
+     [
+      74.28243,
+      15.10661
+     ],
+     [
+      74.27635,
+      15.10518
+     ],
+     [
+      74.27257,
+      15.09743
+     ],
+     [
+      74.27898,
+      15.09536
+     ],
+     [
+      74.28054,
+      15.06906
+     ],
+     [
+      74.2899,
+      15.06474
+     ],
+     [
+      74.29545,
+      15.04556
+     ],
+     [
+      74.29625,
+      15.0412
+     ],
+     [
+      74.28336,
+      15.03166
+     ],
+     [
+      74.28359,
+      15.0238
+     ],
+     [
+      74.26684,
+      15.00716
+     ],
+     [
+      74.26783,
+      15.0019
+     ],
+     [
+      74.25347,
+      14.99738
+     ],
+     [
+      74.22831,
+      15.02085
+     ],
+     [
+      74.22991,
+      15.03822
+     ],
+     [
+      74.2145,
+      15.04761
+     ],
+     [
+      74.20198,
+      15.04339
+     ],
+     [
+      74.1775,
+      15.04454
+     ],
+     [
+      74.16113,
+      15.05469
+     ],
+     [
+      74.16891,
+      15.06298
+     ],
+     [
+      74.16095,
+      15.06991
+     ],
+     [
+      74.12648,
+      15.07171
+     ],
+     [
+      74.13128,
+      15.08436
+     ],
+     [
+      74.12482,
+      15.08815
+     ],
+     [
+      74.05997,
+      15.1022
+     ],
+     [
+      74.05863,
+      15.12341
+     ],
+     [
+      74.06525,
+      15.12712
+     ],
+     [
+      74.05318,
+      15.14171
+     ],
+     [
+      74.06975,
+      15.17044
+     ],
+     [
+      74.06575,
+      15.1787
+     ],
+     [
+      74.09501,
+      15.19253
+     ],
+     [
+      74.11216,
+      15.19279
+     ],
+     [
+      74.10927,
+      15.21044
+     ],
+     [
+      74.11439,
+      15.20901
+     ],
+     [
+      74.12581,
+      15.21867
+     ],
+     [
+      74.13356,
+      15.21963
+     ],
+     [
+      74.1335,
+      15.23484
+     ],
+     [
+      74.14608,
+      15.24073
+     ],
+     [
+      74.1435,
+      15.25044
+     ],
+     [
+      74.12898,
+      15.25368
+     ],
+     [
+      74.12533,
+      15.26653
+     ],
+     [
+      74.13668,
+      15.25457
+     ],
+     [
+      74.15423,
+      15.26394
+     ],
+     [
+      74.16313,
+      15.25151
+     ],
+     [
+      74.17488,
+      15.24565
+     ],
+     [
+      74.18616,
+      15.25817
+     ],
+     [
+      74.20529,
+      15.25143
+     ],
+     [
+      74.21566,
+      15.25571
+     ],
+     [
+      74.22245,
+      15.26576
+     ],
+     [
+      74.23647,
+      15.26586
+     ],
+     [
+      74.25136,
+      15.25787
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 39,
+    "acName": "Sanguem",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  },
+  {
+   "ac_no": 40,
+   "ring": [
+    [
+     74.12648,
+     15.07171
+    ],
+    [
+     74.16095,
+     15.06991
+    ],
+    [
+     74.16891,
+     15.06298
+    ],
+    [
+     74.16113,
+     15.05469
+    ],
+    [
+     74.1775,
+     15.04454
+    ],
+    [
+     74.20198,
+     15.04339
+    ],
+    [
+     74.2145,
+     15.04761
+    ],
+    [
+     74.22991,
+     15.03822
+    ],
+    [
+     74.22831,
+     15.02085
+    ],
+    [
+     74.25347,
+     14.99738
+    ],
+    [
+     74.2523,
+     14.99253
+    ],
+    [
+     74.26444,
+     14.9785
+    ],
+    [
+     74.2547,
+     14.96973
+    ],
+    [
+     74.25368,
+     14.9605
+    ],
+    [
+     74.24893,
+     14.95949
+    ],
+    [
+     74.23706,
+     14.96752
+    ],
+    [
+     74.23054,
+     14.95106
+    ],
+    [
+     74.21373,
+     14.9473
+    ],
+    [
+     74.20126,
+     14.9256
+    ],
+    [
+     74.19253,
+     14.93223
+    ],
+    [
+     74.19195,
+     14.94415
+    ],
+    [
+     74.17918,
+     14.95063
+    ],
+    [
+     74.17906,
+     14.95733
+    ],
+    [
+     74.1638,
+     14.95859
+    ],
+    [
+     74.15912,
+     14.95575
+    ],
+    [
+     74.15394,
+     14.93968
+    ],
+    [
+     74.16619,
+     14.91897
+    ],
+    [
+     74.16208,
+     14.9119
+    ],
+    [
+     74.14155,
+     14.92262
+    ],
+    [
+     74.12449,
+     14.9253
+    ],
+    [
+     74.11996,
+     14.91659
+    ],
+    [
+     74.11501,
+     14.91825
+    ],
+    [
+     74.1048,
+     14.91287
+    ],
+    [
+     74.10179,
+     14.91562
+    ],
+    [
+     74.08569,
+     14.90064
+    ],
+    [
+     74.08097,
+     14.91055
+    ],
+    [
+     74.06667,
+     14.90728
+    ],
+    [
+     74.04403,
+     14.91752
+    ],
+    [
+     74.04747,
+     14.93457
+    ],
+    [
+     74.04334,
+     14.94765
+    ],
+    [
+     74.04985,
+     14.95918
+    ],
+    [
+     74.04042,
+     14.98235
+    ],
+    [
+     74.03527,
+     14.98361
+    ],
+    [
+     74.0393,
+     14.98494
+    ],
+    [
+     74.03489,
+     14.99721
+    ],
+    [
+     74.028,
+     14.99833
+    ],
+    [
+     74.03006,
+     15.0011
+    ],
+    [
+     74.02413,
+     15.00258
+    ],
+    [
+     74.02726,
+     15.0056
+    ],
+    [
+     74.02132,
+     15.01153
+    ],
+    [
+     74.01295,
+     15.01049
+    ],
+    [
+     73.99717,
+     15.02169
+    ],
+    [
+     73.99283,
+     15.01814
+    ],
+    [
+     73.98895,
+     15.02042
+    ],
+    [
+     73.98534,
+     15.02645
+    ],
+    [
+     73.99012,
+     15.0341
+    ],
+    [
+     73.98182,
+     15.05496
+    ],
+    [
+     73.99165,
+     15.05604
+    ],
+    [
+     73.99922,
+     15.06488
+    ],
+    [
+     74.01178,
+     15.06501
+    ],
+    [
+     74.01589,
+     15.05679
+    ],
+    [
+     74.02293,
+     15.05388
+    ],
+    [
+     74.08923,
+     15.05457
+    ],
+    [
+     74.09352,
+     15.06096
+    ],
+    [
+     74.10683,
+     15.06059
+    ],
+    [
+     74.10785,
+     15.0714
+    ],
+    [
+     74.12648,
+     15.07171
+    ]
+   ],
+   "rings": [
+    [
+     [
+      74.12648,
+      15.07171
+     ],
+     [
+      74.16095,
+      15.06991
+     ],
+     [
+      74.16891,
+      15.06298
+     ],
+     [
+      74.16113,
+      15.05469
+     ],
+     [
+      74.1775,
+      15.04454
+     ],
+     [
+      74.20198,
+      15.04339
+     ],
+     [
+      74.2145,
+      15.04761
+     ],
+     [
+      74.22991,
+      15.03822
+     ],
+     [
+      74.22831,
+      15.02085
+     ],
+     [
+      74.25347,
+      14.99738
+     ],
+     [
+      74.2523,
+      14.99253
+     ],
+     [
+      74.26444,
+      14.9785
+     ],
+     [
+      74.2547,
+      14.96973
+     ],
+     [
+      74.25368,
+      14.9605
+     ],
+     [
+      74.24893,
+      14.95949
+     ],
+     [
+      74.23706,
+      14.96752
+     ],
+     [
+      74.23054,
+      14.95106
+     ],
+     [
+      74.21373,
+      14.9473
+     ],
+     [
+      74.20126,
+      14.9256
+     ],
+     [
+      74.19253,
+      14.93223
+     ],
+     [
+      74.19195,
+      14.94415
+     ],
+     [
+      74.17918,
+      14.95063
+     ],
+     [
+      74.17906,
+      14.95733
+     ],
+     [
+      74.1638,
+      14.95859
+     ],
+     [
+      74.15912,
+      14.95575
+     ],
+     [
+      74.15394,
+      14.93968
+     ],
+     [
+      74.16619,
+      14.91897
+     ],
+     [
+      74.16208,
+      14.9119
+     ],
+     [
+      74.14155,
+      14.92262
+     ],
+     [
+      74.12449,
+      14.9253
+     ],
+     [
+      74.11996,
+      14.91659
+     ],
+     [
+      74.11501,
+      14.91825
+     ],
+     [
+      74.1048,
+      14.91287
+     ],
+     [
+      74.10179,
+      14.91562
+     ],
+     [
+      74.08569,
+      14.90064
+     ],
+     [
+      74.08097,
+      14.91055
+     ],
+     [
+      74.06667,
+      14.90728
+     ],
+     [
+      74.04403,
+      14.91752
+     ],
+     [
+      74.04747,
+      14.93457
+     ],
+     [
+      74.04334,
+      14.94765
+     ],
+     [
+      74.04985,
+      14.95918
+     ],
+     [
+      74.04042,
+      14.98235
+     ],
+     [
+      74.03527,
+      14.98361
+     ],
+     [
+      74.0393,
+      14.98494
+     ],
+     [
+      74.03489,
+      14.99721
+     ],
+     [
+      74.028,
+      14.99833
+     ],
+     [
+      74.03006,
+      15.0011
+     ],
+     [
+      74.02413,
+      15.00258
+     ],
+     [
+      74.02726,
+      15.0056
+     ],
+     [
+      74.02132,
+      15.01153
+     ],
+     [
+      74.01295,
+      15.01049
+     ],
+     [
+      73.99717,
+      15.02169
+     ],
+     [
+      73.99283,
+      15.01814
+     ],
+     [
+      73.98895,
+      15.02042
+     ],
+     [
+      73.98534,
+      15.02645
+     ],
+     [
+      73.99012,
+      15.0341
+     ],
+     [
+      73.98182,
+      15.05496
+     ],
+     [
+      73.99165,
+      15.05604
+     ],
+     [
+      73.99922,
+      15.06488
+     ],
+     [
+      74.01178,
+      15.06501
+     ],
+     [
+      74.01589,
+      15.05679
+     ],
+     [
+      74.02293,
+      15.05388
+     ],
+     [
+      74.08923,
+      15.05457
+     ],
+     [
+      74.09352,
+      15.06096
+     ],
+     [
+      74.10683,
+      15.06059
+     ],
+     [
+      74.10785,
+      15.0714
+     ],
+     [
+      74.12648,
+      15.07171
+     ]
+    ]
+   ],
+   "props": {
+    "stateName": "GOA",
+    "stateCode": "GA",
+    "districtName": "SOUTH GOA",
+    "acNo": 40,
+    "acName": "Canacona",
+    "seatType": null,
+    "pcNo": 2,
+    "pcName": "SOUTH GOA",
+    "quality": "unverified",
+    "sources": [
+     "TBD"
+    ]
+   }
+  }
+ ],
+ "completeness": [
+  [
+   "Identity and 2022 result",
+   "Researched",
+   "ECI Detailed Results + Assembly record; discrepancies shown, not resolved"
+  ],
+  [
+   "Committee memberships",
+   "Researched",
+   "Assembly record"
+  ],
+  [
+   "Election affidavits (assets / liabilities)",
+   "Partially researched",
+   "2022 original ECI affidavits read from page images (read from page images, cross-checked vs ADR/MyNeta); 2012/2017 originals not on the ECI portal"
+  ],
+  [
+   "Legislative questions",
+   "Researched",
+   "Assembly archive (Bicholim 821, Maem 625; Chief Minister asks none) + PRS cross-check for Bicholim; answers/PDFs not read"
+  ],
+  [
+   "Development projects",
+   "Partially researched",
+   "8 projects from single news reports (Apr 2025 to Jun 2026); no government work orders or photographs"
+  ],
+  [
+   "Constituency issues",
+   "Partially researched",
+   "6 issues from single news reports across the three constituencies; no systematic issue survey, no government-response records"
+  ],
+  [
+   "Promises",
+   "Not yet researched",
+   "Manifestos / statements not yet collected"
+  ],
+  [
+   "Corporate interests (MCA)",
+   "Not yet researched",
+   "No MCA lookups done; absence is not evidence of absence"
+  ],
+  [
+   "Political history / defections",
+   "Partially researched",
+   "Only prior election results (Sanquelim, from Assembly record)"
+  ],
+  [
+   "News archive",
+   "Not yet researched",
+   "Ingestion pipeline not built"
+  ]
+ ],
+ "map_source": "SRC-GEO-MARMA"
+};
