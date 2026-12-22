@@ -8554,6 +8554,22 @@
    "origin": "researcher_pipeline"
   },
   {
+   "claim_id": "CLM-26-laq-addressed",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC26",
+   "attribute_name": "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)",
+   "original_value": 1512,
+   "sources": [
+    "SRC-EAS-LAQ-ALL"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "These are questions put to his departments by members; he did not table them. Questions are matched to this minister by the archive's QuestionToMember code 26; matched because the titles fall in his departments (transport, industries, panchayats), not from a published key. Treat the count as approximate.",
+   "claim_description": "Count of archive question records whose addressed minister code is 26",
+   "origin": "researcher_pipeline"
+  },
+  {
    "claim_id": "CLM-19-party-inc_early",
    "entity_type": "constituency_mla",
    "entity_id": "AC19",

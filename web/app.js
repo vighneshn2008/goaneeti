@@ -679,7 +679,7 @@
     q = q || (D.dept_questions || {})[ac]; if (!q) return "";
     const who = ac === 17 ? "the Chief Minister" : "his departments", me = ac === 17 ? "He" : "He";
     const yr = Object.entries(q.by_year).filter(([y]) => y !== "unknown"), top = Object.entries(q.topics), mx = Math.max(...top.map((t) => t[1]));
-    return `<h3 style="margin:22px 0 8px">Questions put to ${who}</h3><p class="sub"><b>${fmt(q.total)}</b> question titles in the 8th Assembly ${cb(q.claim_id, "Questions addressed", [q.source])}. Titles only; replies not read.${ac === 19 ? " Count approximate (department match)." : ""}</p>
+    return `<h3 style="margin:22px 0 8px">Questions put to ${who}</h3><p class="sub"><b>${fmt(q.total)}</b> question titles in the 8th Assembly ${cb(q.claim_id, "Questions addressed", [q.source])}. Titles only; replies not read.${ac !== 17 ? " Count approximate (department match)." : ""}</p>
       <div class="tiles">${tile("navy", "talk", "Questions per year", lineChart(yr.map(([y, n]) => [y, n]), fmt, "#F28C28"), "2026 is part of a year. Year is estimated from the sitting number.", cb(q.claim_id, "Questions addressed", [q.source]))}
       ${tile("white", "chart", "What they are about", top.map(([t, n]) => `<div class="b" style="grid-template-columns:200px 1fr"><span>${esc(t)}</span><span><i style="display:block;height:10px;width:${Math.max(3, Math.round((n / mx) * 100))}%;background:#F28C28"></i> <small>${fmt(n)}</small></span></div>`).join(""), "Topic read from title keywords only; 'Other' means no keyword matched.", "")}</div>
       <h3 style="margin:18px 0 8px">Most recent question titles</h3><ul class="plain">${q.recent.map((r) => `<li>${esc(r.title)} <small>· sitting ${r.sitting}, no. ${esc(r.no)}</small></li>`).join("")}</ul>`;

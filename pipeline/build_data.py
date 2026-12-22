@@ -809,6 +809,13 @@ def _topic19(t):
     for n, r in _TOP:
         if re.search(r, t): return n
     return "Other"
+_TOP26 = [("Transport: buses, taxis, vehicles", r"transport|bus|kadamba|ktc|taxi|cab|vehicle|rickshaw|motorcycle|licen[cs]e|scrap|driving|permit|ferry|aggregator|goamiles"), ("Industries, estates and investment", r"industr|estate|idc|gidc|plot|invest|msme|ipb|khadi|handloom|trade|commerce|startup|incentive|export|factory"),
+          ("Panchayats and village administration", r"panchayat|gram sabha|bdo|village|zilla|secretar|sarpanch|ward"), ("Protocol, legislative affairs and events", r"protocol|liberation|function|legislative|assembly|committee|visit|guest|bill|act\b|amendment")]
+def _topic26(t):
+    t = t.lower()
+    for n, r in _TOP26:
+        if re.search(r, t): return n
+    return "Other"
 _ap = A / "eassembly/laq_all_summaries.json"
 if _ap.exists():
     _sy = {}
@@ -816,12 +823,12 @@ if _ap.exists():
         for _i in json.load(open(A / f"eassembly/laq_owner_{_o}.json", encoding="utf8"))["items"]:
             _sy.setdefault(_i["detail"]["SittingId"], []).append(int(_i["inward"][:4]))
     _sy = {k: round(_st.median(v)) for k, v in _sy.items()}
-    _raw = json.load(open(_ap, encoding="utf8")); _stat = {19: [_cl.Counter(), _cl.Counter(), []], 17: [_cl.Counter(), _cl.Counter(), []]}
+    _raw = json.load(open(_ap, encoding="utf8")); _stat = {19: [_cl.Counter(), _cl.Counter(), []], 17: [_cl.Counter(), _cl.Counter(), []], 26: [_cl.Counter(), _cl.Counter(), []]}
     for _s, _rows in _raw["sittings"].items():
         for _r in _rows:
             _m = _r["AppSummary"]; _q = _m.get("QuestionToMember")
             if _q not in _stat: continue
-            _t = (_m.get("Title") or "").strip().title(); _stat[_q][0][str(_sy.get(int(_s), "unknown"))] += 1; _stat[_q][1][_topic19(_t)] += 1
+            _t = (_m.get("Title") or "").strip().title(); _stat[_q][0][str(_sy.get(int(_s), "unknown"))] += 1; _stat[_q][1][(_topic26 if _q == 26 else _topic19)(_t)] += 1
             if not re.search(r"taleigao|taleigaon|ponda", _t, re.I): _stat[_q][2].append((int(_s), str(_m.get("QuestionNo")), _t))
     _byy, _byt, _rec = _stat[19]; _rec.sort(reverse=True); _tot = sum(_byy.values())
     src("SRC-EAS-LAQ-ALL", title="eAssembly archive search: question titles of the 8th Assembly (all sittings harvested)", publisher="Goa Legislative Assembly (eAssembly public archive)",
@@ -837,6 +844,12 @@ if _ap.exists():
     claim("CLM-17-laq-addressed", 17, "Assembly questions addressed to the Chief Minister, 8th Assembly (archive titles)", sum(_b17.values()), ["SRC-EAS-LAQ-ALL"], "Single-source reported", "2026-12-22",
           desc="Count of archive question records whose addressed minister code is 17", note="Questions put to the Chief Minister by members; he did not table them. Code 17 matches his member id on the Assembly site.")
     DEPTQ[17] = dict(total=sum(_b17.values()), by_year=dict(sorted(_b17.items())), topics=dict(_t17.most_common()), recent=[dict(sitting=a, no=b, title=t) for a, b, t in _r17[:15]], claim_id="CLM-17-laq-addressed", source="SRC-EAS-LAQ-ALL")
+    _b26, _t26, _r26 = _stat[26]; _r26.sort(reverse=True)
+    src_note26 = "Questions are matched to this minister by the archive's QuestionToMember code 26; matched because the titles fall in his departments (transport, industries, panchayats), not from a published key."
+    claim("CLM-26-laq-addressed", 26, "Assembly questions addressed to this minister's departments, 8th Assembly (archive titles)", sum(_b26.values()), ["SRC-EAS-LAQ-ALL"], "Single-source reported", "2026-12-22",
+          desc="Count of archive question records whose addressed minister code is 26", note="These are questions put to his departments by members; he did not table them. " + src_note26 + " Treat the count as approximate.")
+    CLAIMS[-1].update(origin="researcher_pipeline")
+    DEPTQ[26] = dict(total=sum(_b26.values()), by_year=dict(sorted(_b26.items())), topics=dict(_t26.most_common()), recent=[dict(sitting=a, no=b, title=t) for a, b, t in _r26[:15]], claim_id="CLM-26-laq-addressed", source="SRC-EAS-LAQ-ALL")
 AFF_ONLY[19]["earlier"] = [dict(year=a["year"], party=a["party"], assets=a["total_assets"], liabilities=a["total_liabilities"], cases=a["declared_cases"], case_detail=a.get("case_detail"), source=a["source"]) for a in sorted((x for x in AFF if AC_OF[x["candidate_id"]] == 19), key=lambda x: x["year"])]
 _rane = AFF_ONLY[19]
 _rane["party_history"] = dict(changed=True, events=[
@@ -1111,6 +1124,8 @@ _by[16]["corporate"]["registry_note"] = "A director search under the full name P
 
 exec(compile(open(ROOT / "pipeline/light_profiles.py", encoding="utf8").read(), "light_profiles.py", "exec"))
 json.dump(dict(sources=SOURCES, claims=CLAIMS), open(ROOT / "backend/claims_seed.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
+for _ac_, _dq_ in DEPTQ.items():
+    if _ac_ in AFF_ONLY: AFF_ONLY[_ac_].setdefault("dept_questions", _dq_)
 PAYLOAD = dict(prs=PRS, legislature=LEG, events=EVENTS, directory=DIRECTORY, council=COUNCIL, built="2026-12-22", sources=SOURCES, constituencies=CONSTS, geometry=feats,
                completeness=COMPLETENESS, map_source="SRC-GEO-MARMA", affidavit_only=AFF_ONLY, dept_questions=DEPTQ)
 (ROOT / "web/data.js").write_text("window.GN_DATA = " + json.dumps(PAYLOAD, indent=1, ensure_ascii=False) + ";", encoding="utf8")

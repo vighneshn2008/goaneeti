@@ -23330,7 +23330,103 @@ window.GN_DATA = {
      "The affidavit declares partnerships and proprietary concerns and listed shares, not private companies; no registry check was needed in this pass."
     ]
    ],
-   "questions_note": "No question is recorded under him as a member: he has been a Cabinet Minister since April 2017 (Wikipedia), and ministers answer rather than table questions. Questions put to his departments have not been collected in this pass."
+   "questions_note": "No question is recorded under him as a member: he has been a Cabinet Minister since April 2017 (Wikipedia), and ministers answer rather than table questions. Questions put to his departments have not been collected in this pass.",
+   "dept_questions": {
+    "total": 1512,
+    "by_year": {
+     "2022": 258,
+     "2023": 358,
+     "2024": 320,
+     "2025": 418,
+     "2026": 158
+    },
+    "topics": {
+     "Transport: buses, taxis, vehicles": 444,
+     "Other": 392,
+     "Industries, estates and investment": 314,
+     "Panchayats and village administration": 311,
+     "Protocol, legislative affairs and events": 51
+    },
+    "recent": [
+     {
+      "sitting": 296,
+      "no": "120",
+      "title": "Public Transport And Mobility In Goa"
+     },
+     {
+      "sitting": 296,
+      "no": "118",
+      "title": "Investment Promotion Projects And Investment Promotion Areas"
+     },
+     {
+      "sitting": 296,
+      "no": "109",
+      "title": "Guidelines Introduced By The Department Of Transport"
+     },
+     {
+      "sitting": 296,
+      "no": "108",
+      "title": "Mud Excavated And Transported In The Industrial Estate"
+     },
+     {
+      "sitting": 296,
+      "no": "107",
+      "title": "Plots Allotted In Panchwadi Industrial Estate"
+     },
+     {
+      "sitting": 296,
+      "no": "106",
+      "title": "Encroachments On Gidc Land By Allottees/Third Parties"
+     },
+     {
+      "sitting": 296,
+      "no": "105",
+      "title": "Financial Management Of Gidc"
+     },
+     {
+      "sitting": 296,
+      "no": "098",
+      "title": "Accident Blackspots"
+     },
+     {
+      "sitting": 296,
+      "no": "081",
+      "title": "Waiver Of Conversion Sanad"
+     },
+     {
+      "sitting": 296,
+      "no": "067",
+      "title": "Latambarcem Industrial Estate"
+     },
+     {
+      "sitting": 296,
+      "no": "063",
+      "title": "Developmental Works Undertaken In Bicholim Constituency By Industries Dept."
+     },
+     {
+      "sitting": 296,
+      "no": "045",
+      "title": "Waste Management Machines And Equipments"
+     },
+     {
+      "sitting": 296,
+      "no": "044",
+      "title": "Panchayat-Wise Details Of The Cases/Files Approved By The Bdo"
+     },
+     {
+      "sitting": 296,
+      "no": "037",
+      "title": "Attendance Of  Zp Members"
+     },
+     {
+      "sitting": 296,
+      "no": "028",
+      "title": "App Based Taxi Aggregators And Protest By Taxi Operators"
+     }
+    ],
+    "claim_id": "CLM-26-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   },
   "30": {
    "ac": 30,
@@ -24095,6 +24191,102 @@ window.GN_DATA = {
     }
    ],
    "claim_id": "CLM-17-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "26": {
+   "total": 1512,
+   "by_year": {
+    "2022": 258,
+    "2023": 358,
+    "2024": 320,
+    "2025": 418,
+    "2026": 158
+   },
+   "topics": {
+    "Transport: buses, taxis, vehicles": 444,
+    "Other": 392,
+    "Industries, estates and investment": 314,
+    "Panchayats and village administration": 311,
+    "Protocol, legislative affairs and events": 51
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "120",
+     "title": "Public Transport And Mobility In Goa"
+    },
+    {
+     "sitting": 296,
+     "no": "118",
+     "title": "Investment Promotion Projects And Investment Promotion Areas"
+    },
+    {
+     "sitting": 296,
+     "no": "109",
+     "title": "Guidelines Introduced By The Department Of Transport"
+    },
+    {
+     "sitting": 296,
+     "no": "108",
+     "title": "Mud Excavated And Transported In The Industrial Estate"
+    },
+    {
+     "sitting": 296,
+     "no": "107",
+     "title": "Plots Allotted In Panchwadi Industrial Estate"
+    },
+    {
+     "sitting": 296,
+     "no": "106",
+     "title": "Encroachments On Gidc Land By Allottees/Third Parties"
+    },
+    {
+     "sitting": 296,
+     "no": "105",
+     "title": "Financial Management Of Gidc"
+    },
+    {
+     "sitting": 296,
+     "no": "098",
+     "title": "Accident Blackspots"
+    },
+    {
+     "sitting": 296,
+     "no": "081",
+     "title": "Waiver Of Conversion Sanad"
+    },
+    {
+     "sitting": 296,
+     "no": "067",
+     "title": "Latambarcem Industrial Estate"
+    },
+    {
+     "sitting": 296,
+     "no": "063",
+     "title": "Developmental Works Undertaken In Bicholim Constituency By Industries Dept."
+    },
+    {
+     "sitting": 296,
+     "no": "045",
+     "title": "Waste Management Machines And Equipments"
+    },
+    {
+     "sitting": 296,
+     "no": "044",
+     "title": "Panchayat-Wise Details Of The Cases/Files Approved By The Bdo"
+    },
+    {
+     "sitting": 296,
+     "no": "037",
+     "title": "Attendance Of  Zp Members"
+    },
+    {
+     "sitting": 296,
+     "no": "028",
+     "title": "App Based Taxi Aggregators And Protest By Taxi Operators"
+    }
+   ],
+   "claim_id": "CLM-26-laq-addressed",
    "source": "SRC-EAS-LAQ-ALL"
   }
  }
