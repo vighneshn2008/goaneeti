@@ -1826,9 +1826,9 @@
    "url": "https://www.zaubacorp.com/companysearchresults/BIENVENUE-BEACH-VILLA-HOSPITALITY",
    "tier": 3,
    "category": "Aggregator",
-   "retrieved": "2026-12-22T09:09:24Z",
+   "retrieved": "2026-12-22T09:18:54Z",
    "published": null,
-   "content_hash": "f61d6ba6b54032de716c9819368eaa13221a773a9e6e5d53c5ecd60478b71a7a",
+   "content_hash": "791ee6366c41c98903be8c973949bf220cce618234ba74db54c7cf5fd3054370",
    "archive": "archive/corp/zauba_valpoi_calangute.txt",
    "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
    "locator": "Search results and company pages",
@@ -10176,6 +10176,22 @@
    "valid_from": null,
    "alternatives": null,
    "note": "Identified as the MLA by the project's editor because the same director number is attached to several Goa government companies; no document confirms it. Roles and dates were read only for the LLP. The 2022 affidavit states values as at 31 Mar 2021, before the LLP existed, so its absence from the affidavit is not an omission. Being listed is not a finding about anyone.",
+   "claim_description": "Result of a public company-data lookup",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-19-corp-registry-fullname",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC19",
+   "attribute_name": "Company-registry director search under the MLA's full name",
+   "original_value": "Three listings under director number 02478004: Karapur Estates Pvt Ltd (director from 1998), Hawk Agro Pvt Ltd (director from 2006) and Karapur Agro Pvt Ltd (director from 2014; managing director 1995 to 2013). Hawk Agro is not among the firms named in the affidavit rows read for this profile.",
+   "sources": [
+    "SRC-ZAUBA-VC"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Name match on the full name; company pages for these three were not read. Being listed as a director is not a finding about anyone.",
    "claim_description": "Result of a public company-data lookup",
    "origin": "researcher_pipeline"
   }

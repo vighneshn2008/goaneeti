@@ -3143,9 +3143,9 @@ window.GN_DATA = {
    "url": "https://www.zaubacorp.com/companysearchresults/BIENVENUE-BEACH-VILLA-HOSPITALITY",
    "tier": 3,
    "category": "Aggregator",
-   "retrieved": "2026-12-22T09:09:24Z",
+   "retrieved": "2026-12-22T09:18:54Z",
    "published": null,
-   "content_hash": "f61d6ba6b54032de716c9819368eaa13221a773a9e6e5d53c5ecd60478b71a7a",
+   "content_hash": "791ee6366c41c98903be8c973949bf220cce618234ba74db54c7cf5fd3054370",
    "archive": "archive/corp/zauba_valpoi_calangute.txt",
    "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
    "locator": "Search results and company pages",
@@ -4610,7 +4610,8 @@ window.GN_DATA = {
       ],
       "note": "Stated by Wikipedia only. No business link between them is documented in the sources checked."
      }
-    ]
+    ],
+    "registry_note": "A director search under the full name Premendra Vishnu Shet (ZaubaCorp, 22 Dec 2026) returned 0 records; searches under a shorter spelling were not run."
    },
    "finance_detail": {
     "loans": [
@@ -16912,6 +16913,17 @@ window.GN_DATA = {
       ],
       "kids": [
        {
+        "t": "Vishwajit Pratapsingh Rane",
+        "s": "Director from 2014; MD 1995 to 2013",
+        "k": "mla",
+        "info": [
+         "Found by the full-name director search (name match; the MLA).",
+         "Director from 30 Sep 2014; managing director 11 Sep 1995 to 1 Jul 2013; additional director 4 to 6 Sep 2013."
+        ],
+        "kids": [],
+        "cap": 4
+       },
+       {
         "t": "Deviya Vishwajit Rane",
         "s": "Director from 2015",
         "k": "pub",
@@ -16942,11 +16954,44 @@ window.GN_DATA = {
       ],
       "kids": [
        {
+        "t": "Vishwajit Pratapsingh Rane",
+        "s": "Director from 1998",
+        "k": "mla",
+        "info": [
+         "Found by the full-name director search (name match; the MLA).",
+         "Director from 1 Jan 1998."
+        ],
+        "kids": [],
+        "cap": 4
+       },
+       {
         "t": "Deviya Vishwajit Rane",
         "s": "Director from 2021",
         "k": "pub",
         "info": [
          "Public representative by name match."
+        ],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 4
+     },
+     {
+      "t": "Hawk Agro Pvt. Ltd.",
+      "s": "Listed · found by director search",
+      "k": "co",
+      "info": [
+       "Found by the full-name director search; not named in the affidavit rows read for this profile.",
+       "Company page not read (bot check)."
+      ],
+      "kids": [
+       {
+        "t": "Vishwajit Pratapsingh Rane",
+        "s": "Director from 2006",
+        "k": "mla",
+        "info": [
+         "Director from 14 Aug 2006 (name match; the MLA)."
         ],
         "kids": [],
         "cap": 4
@@ -17446,7 +17491,7 @@ window.GN_DATA = {
     "source": "SRC-ECI-DR-XLSX",
     "electors": 25632
    },
-   "registry_note": "Company-registry check: ZaubaCorp public pages (opened in the browser pane) were searched by name; the official MCA portal was not used. Results are name matches only. Firms not listed in the check above have not been searched; use the links to search by hand.",
+   "registry_note": "Company-registry check: ZaubaCorp public pages (opened in the browser pane) were searched by name; the official MCA portal was not used. Results are name matches only. Firms not listed in the check above have not been searched; use the links to search by hand. A director search under his full name (ZaubaCorp, 22 Dec 2026) returned 0 records.",
    "own_questions": {
     "total": 206,
     "by_year": {
@@ -18060,16 +18105,17 @@ window.GN_DATA = {
      "None documented yet."
     ],
     [
-     "Company registry check",
-     "Not yet researched",
-     "ZaubaCorp refused automated access; the MCA portal is not used."
-    ],
-    [
      "Earlier affidavits (2017, 2012)",
      "Not yet researched",
      "ADR links only the 2022 profile; earlier ones were not found."
+    ],
+    [
+     "Company registry check",
+     "Researched",
+     "Director search under the full name: 0 records; no private firm declared."
     ]
-   ]
+   ],
+   "registry_note": "Company-registry check: the only declared holding is Cipla Ltd, a listed company held by the spouse, so there is no private firm to search. A director search under his full name (ZaubaCorp, 22 Dec 2026) returned 0 records. Name searches only; the MCA portal was not used."
   },
   "32": {
    "ac": 32,
