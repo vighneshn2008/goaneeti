@@ -358,7 +358,7 @@
     };
     box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
   }
-  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=99").then((r) => r.json()).catch(() => ({})));
+  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=100").then((r) => r.json()).catch(() => ({})));
   function corpIssueCard(ac) {
     const p = PROFILED[ac], o = AFFO()[ac]; let names = [], flagged = [];
     if (p && p.corporate) { names = [...new Set(p.corporate.entries.map((e) => e.name))]; flagged = [...new Set(p.corporate.entries.filter((e) => SECT_RANK[e.sector]).map((e) => e.name + " (" + e.sector.toLowerCase() + ")"))]; }
@@ -380,7 +380,7 @@
         ${sec("Works and positions reported", "work", "Headlines of work, announcements or positions linked to the MLA or the constituency. Announcements are not completions.")}${sec("Criticism reported", "critic", "Headlines of opponents, residents or rivals criticising the government or the MLA. Allegations and statements, not findings.")}`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading the issue timeline…</p></div>`;
   }
-  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=99").then((r) => r.json()).catch(() => null));
+  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=100").then((r) => r.json()).catch(() => null));
   function xPanel(filterAc) {
     const id = "xp" + (filterAc || "all"); AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const X = await xAcc(); if (!X) { box.innerHTML = ""; return; }
       const row = (n, sub, h, src, url) => `<div class="proj"><b>${esc(n)}</b>${sub ? " · " + esc(sub) : ""}<br>${h ? `<a href="https://x.com/${esc(h)}" target="_blank" rel="noopener noreferrer">@${esc(h)} on X ↗</a>` : `<span class="chip">Handle not confirmed</span>`} <small>· ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(src)}</a>` : esc(src)}</small></div>`;
@@ -416,7 +416,7 @@
       box.innerHTML = (crit.length || open.length) ? `<h3 style="margin:0 0 4px">Opposition reported</h3><p class="sub" style="margin:0 0 10px">What opponents, residents and rival parties have said, and problems still reported open, from news headlines (newest first). Statements are allegations or opinions, not findings; the MLA's replies are not collected here unless a headline carries them. Headlines only.</p>${crit.length ? `<h4 style="margin:14px 0 6px">Opposition statements and criticism</h4><div class="plist">${crit.map(blk).join("")}</div>` : `<p class="sub">No opposition statements about this MLA found in the headlines collected so far.</p>`}${open.length ? `<h4 style="margin:18px 0 6px">Problems still reported open</h4><div class="plist">${open.map(blk).join("")}</div>` : ""}` : `<div class="empty">No opposition statements found in the headlines collected so far. This is not evidence that there is none; this constituency's news has not been fully researched.</div>`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading…</p></div>`;
   }
-  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=99").then((r) => r.json()).catch(() => ({})));
+  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=100").then((r) => r.json()).catch(() => ({})));
   const dayFmt = (d) => (d ? fdate(d) : "date not stated");
   const DEVTP = ["Roads & transport", "Water & sanitation", "Health", "Power & energy", "Land & housing", "Agriculture & fisheries", "Education & skills", "Mining & environment"];
   function devQuestions(only) {
@@ -741,12 +741,25 @@
   };
 
   const stub = (title, intro, body) => `<div class="pagehead"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › ${esc(title)}</div><h1>${esc(title)}</h1><p>${intro}</p></div></div><section class="s"><div class="wrap">${body}</div></section>`;
-  pages.development = () => stub("Development tracker", "Projects appear only with a source, and a photograph only if it genuinely shows that project.", `
-    <div class="ins">${insCard(String(allProjects().length), "projects documented in 3 constituencies, each from a single news report.", "")}${insCard("0", "verified project photographs. None is shown until one genuinely shows the project; no stock or AI images are used.", "")}${insCard(String(allProjects().filter((x) => /inaugurated|Completed/i.test(x.status)).length), "reported as inaugurated or completed (as of the report's date).", "")}</div>
-    ${devNews()}${devQuestions()}<h3 style="margin:22px 0 10px">Map of works, issues and questions</h3>${mapPanel("mapdev", { kinds: ["work", "issue", "answer", "laq", "assembly"], on: ["work", "issue", "answer", "laq"], zoom: 10 })}<p class="sub" style="margin-top:8px">Place names and coordinates come from OpenStreetMap contributors. Question titles of all MLAs are available as a layer; the three researched constituencies also have full question text and answers.</p>
-    ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)}: projects with sources</h3>${projList(c.projects)}`).join("")}
-    
+  const tabbed = (id, tabs) => { AFTER.push(() => { const root = document.getElementById(id); if (!root) return; const bs = root.querySelectorAll(".dtb button"), ps = root.querySelectorAll(".dtp"); bs.forEach((b, i) => (b.onclick = () => { bs.forEach((x, j) => x.classList.toggle("on", i === j)); ps.forEach((p, j) => (p.hidden = i !== j)); })); });
+    return `<div id="${id}"><div class="dtb">${tabs.map((t, i) => `<button class="${i ? "" : "on"}">${t[0]}</button>`).join("")}</div>${tabs.map((t, i) => `<div class="dtp"${i ? " hidden" : ""}>${t[1]}</div>`).join("")}</div>`; };
+  pages.development = () => stub("Development tracker", "Works, projects and Assembly questions, each with a source. An announcement is not a completion.", `
+    <div class="ins">${insCard(String(allProjects().length), "sourced projects (single news reports each).", "")}${insCard(String(allProjects().filter((x) => /inaugurated|Completed/i.test(x.status)).length), "reported inaugurated or completed.", "")}${insCard("0", "verified project photographs; none is shown unless it genuinely shows the project.", "")}</div>
+    ${tabbed("devtabs", [["Map", mapPanel("mapdev", { kinds: ["work", "issue", "answer", "laq", "assembly"], on: ["work", "issue", "answer", "laq"], zoom: 10 }) + `<p class="sub" style="margin-top:8px">Place names and coordinates: OpenStreetMap contributors.</p>`], ["Works in the news", devNews()], ["Assembly questions", devQuestions()], ["Sourced projects", D.constituencies.map((c) => `<h4 style="margin:14px 0 6px">${esc(c.name)}</h4>${projList(c.projects)}`).join("")]])}
     <details class="more"><summary>How a project gets published</summary><table class="t"><tr><th style="width:36px">1</th><td>Source collected (work order, tender, department release or credible report)</td></tr><tr><th>2</th><td>MLA's role classified: initiated, proposed, facilitated, supported, or government-implemented</td></tr><tr><th>3</th><td>Status backed by a dated document</td></tr><tr><th>4</th><td>Photograph checked: original publication, name, location, date, reverse-image check</td></tr></table><p>Being present at an inauguration is not ownership: each project records the MLA's <i>documented</i> involvement separately.</p></details>`);
+  function problemsBody() {
+    AFTER.push(async () => { const box = document.getElementById("probs"); if (!box) return; const T = await issuesTL(); const hl = (x) => `<li><a href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">${esc(x.t)}</a><small> · ${esc(x.s)} · ${esc(fdate(x.d))}</small></li>`;
+      const all = []; Object.entries(T).forEach(([ac, l]) => l.forEach((t) => { if (t.kind === "issue" || t.kind === "critic") all.push({ ac: +ac, t }); }));
+      let f = "", k = ""; const sel = box.querySelector("[data-pc]"), kd = box.querySelector("[data-pk]"), out = box.querySelector(".pout");
+      sel.innerHTML = `<option value="">All constituencies</option>` + [...new Set(all.map((x) => x.ac))].map((a) => `<option value="${a}">${esc((dirBy[a] || {}).ac)}</option>`).join("");
+      const draw = () => { const m = all.filter((x) => (!f || x.ac === +f) && (!k || (k === "open" ? x.t.kind === "issue" && /open$/i.test(x.t.status) : k === "crit" ? x.t.kind === "critic" : x.t.kind === "issue" && !/open$/i.test(x.t.status)))).sort((p, q) => (q.t.items[q.t.items.length - 1] || {}).d > (p.t.items[p.t.items.length - 1] || {}).d ? 1 : -1);
+        box.querySelector(".pc").textContent = m.length + " threads"; out.innerHTML = m.map((x) => `<div class="proj"><b>${esc(x.t.topic)}</b> <span class="chip">${esc((dirBy[x.ac] || {}).ac)}</span> <span class="chip">${esc(x.t.status)}</span><br><small>${esc(x.t.basis)}</small><details class="more" style="margin-top:4px"><summary>Headlines (${x.t.items.length})</summary><ul class="plain">${x.t.items.slice().reverse().map(hl).join("")}</ul></details></div>`).join("") || `<p class="sub">Nothing matches.</p>`; };
+      sel.onchange = () => { f = sel.value; draw(); }; kd.onchange = () => { k = kd.value; draw(); }; draw(); });
+    return `<div id="probs"><div class="lfilters"><select data-pc></select><select data-pk><option value="">All kinds</option><option value="open">Still reported open</option><option value="prog">Other issue threads</option><option value="crit">Criticism and opposition</option></select><span class="pc sub"></span></div><div class="pout plist"></div></div>`;
+  }
+  pages.problems = () => stub("Problems", "Problems people and the press report in researched constituencies, from dated news headlines. These are reports and allegations, not findings; a missing later headline does not mean a problem is solved or unresolved.", `
+    ${mapPanel("mapprob", { kinds: ["issue", "work", "answer", "laq", "assembly"], on: ["issue"], zoom: 10 })}<div style="height:18px"></div>${problemsBody()}
+    <details class="more"><summary>About this page</summary><p>Each thread groups headlines on one topic. Status is what the latest headline found says and when. Headlines only; articles are not summarised, and opposition statements are opinions or allegations.</p></details>`);
   pages.map = () => { location.replace("#/development"); return ""; };
   pages.issues = () => stub("Constituency issues", "Public issues as described in news reports, with the MLA's response where one was reported.", `
     <div class="ins">${insCard(String(allIssues().length), "issues documented across 3 constituencies, each from a single news report.", "")}${insCard(String(new Set(allIssues().map((x) => x.theme)).size), "themes: " + [...new Set(allIssues().map((x) => x.theme))].join(", ") + ".", "")}</div>
@@ -755,7 +768,7 @@
   pages.corporate = () => stub("Corporate interests", "Firms, companies and shareholdings that the researched MLAs declared in their 2022 election affidavits. Company-registry (MCA) data is not included.", `
     <div class="ins">${insCard(String(D.constituencies.reduce((s, c) => s + ((c.corporate || { entries: [] }).entries.length), 0) + Object.values(AFFO()).reduce((s, o) => s + new Set([...Object.keys(o.shares), ...Object.keys(o.loan_lenders.self), ...Object.keys(o.loan_lenders.spouse), ...(o.extra_entities || []).map((e) => e.name)]).size, 0)), "declared business interests across the researched MLAs.", "")}${insCard("0", "government contracts declared by any of them.", "")}</div>
     ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)} · ${esc(strip(c.mla))}</h3>${corpBlock(c)}`).join("")}${Object.keys(AFFO()).map((ac) => `<h3 style="margin:22px 0 10px">${esc(dirBy[ac].ac)} · ${esc(strip(dirBy[ac].mla))}</h3>${affCorporate(+ac)}`).join("")}`);
-  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=99").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
+  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=100").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
   function newsIndex() {
     AFTER.push(async () => { const box = document.getElementById("nfx"); if (!box) return; const F = await newsFeed(), it = F.items, inp = box.querySelector("input"), ac = box.querySelector("[data-ac]"), yr = box.querySelector("[data-yr]"), list = box.querySelector(".nlist"), cnt = box.querySelector(".ncount"), more = box.querySelector("button.more"); let shown = 50; const cnts = {}; it.forEach((x) => x.acs.forEach((c) => (cnts[c] = (cnts[c] || 0) + 1))); ac.innerHTML = `<option value="">All constituencies</option>` + Object.keys(cnts).map(Number).sort((p, q) => cnts[q] - cnts[p]).map((c) => `<option value="${c}">${esc((dirBy[c] || {}).ac || c)} (${cnts[c]})</option>`).join("");
       const draw = () => { const t = inp.value.toLowerCase(), m = it.filter((x) => (!ac.value || x.acs.includes(+ac.value)) && (!yr.value || x.d.startsWith(yr.value)) && (!t || (x.t + " " + x.s).toLowerCase().includes(t))); cnt.textContent = m.length + " of " + it.length + " headlines";
