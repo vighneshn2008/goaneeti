@@ -268,6 +268,8 @@
     if (ac === 17) { /* the Chief Minister tables no questions: no card */ }
     else if (false) {}
     const pj = (p.projects || []).length;
+    { const h = p.party_history, sw = h && h.changed ? Math.max(1, (h.events || []).length - 1) : 0, rl = ((p.corporate || {}).relatives || []).length;
+      if (sw || rl) T.push(tile("cream", "talk", "Party changes and relatives", `<div class="flexrow">${sw ? `<p class="big2">${sw}<small> time${sw > 1 ? "s" : ""} changed party</small></p>` : ""}${rl ? `<p class="big2">${rl}<small> relative${rl > 1 ? "s" : ""} in politics</small></p>` : ""}</div>`, "Counts from the party history and relatives listed below, each with its source.", "")); }
     T.push(tile("white", "build", "Projects in the news", `<p class="mult dk">${pj}</p>${houses(pj)}`, pj ? "Each from a single news report; none independently verified." : "None researched yet.", pj ? cb("", "Project news reports", [...new Set(p.projects.map((x) => x.src))]) : ""));
     if (a) T.push(tile("white", "shield", "Declared criminal cases", `<p class="mult dk">${a.declared_cases === 0 ? "0" : a.declared_cases}</p>`, a.declared_cases === 0 ? "None declared in the 2022 affidavit." : "Declared accusations only, not findings.", cb(a.claims.assets, "Affidavit", [a.source])));
     const roles = [...myEv.map((e) => `${esc(e.text)} (${fdate(e.date)})`), `${p.committees.length} committee membership${p.committees.length === 1 ? "" : "s"} ${cb("", "Committee memberships (Assembly member page)", [p.committees_source])}`];
@@ -351,7 +353,7 @@
     };
     box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
   }
-  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=57").then((r) => r.json()).catch(() => ({})));
+  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=58").then((r) => r.json()).catch(() => ({})));
   function issueTimeline(ac) {
     const id = "itl" + ac; AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const T = (await issuesTL())[ac] || [];
       if (!T.length) { box.innerHTML = ""; return; }
@@ -366,7 +368,7 @@
         ${sec("Works and positions reported", "work", "Headlines of work, announcements or positions linked to the MLA or the constituency. Announcements are not completions.")}${sec("Criticism reported", "critic", "Headlines of opponents, residents or rivals criticising the government or the MLA. Allegations and statements, not findings.")}`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading the issue timeline…</p></div>`;
   }
-  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=57").then((r) => r.json()).catch(() => null));
+  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=58").then((r) => r.json()).catch(() => null));
   function xPanel(filterAc) {
     const id = "xp" + (filterAc || "all"); AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const X = await xAcc(); if (!X) { box.innerHTML = ""; return; }
       const row = (n, sub, h, src, url) => `<div class="proj"><b>${esc(n)}</b>${sub ? " · " + esc(sub) : ""}<br>${h ? `<a href="https://x.com/${esc(h)}" target="_blank" rel="noopener noreferrer">@${esc(h)} on X ↗</a>` : `<span class="chip">Handle not confirmed</span>`} <small>· ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(src)}</a>` : esc(src)}</small></div>`;
@@ -402,7 +404,7 @@
       box.innerHTML = (crit.length || open.length) ? `<h3 style="margin:0 0 4px">Opposition reported</h3><p class="sub" style="margin:0 0 10px">What opponents, residents and rival parties have said, and problems still reported open, from news headlines (newest first). Statements are allegations or opinions, not findings; the MLA's replies are not collected here unless a headline carries them. Headlines only.</p>${crit.length ? `<h4 style="margin:14px 0 6px">Opposition statements and criticism</h4><div class="plist">${crit.map(blk).join("")}</div>` : `<p class="sub">No opposition statements about this MLA found in the headlines collected so far.</p>`}${open.length ? `<h4 style="margin:18px 0 6px">Problems still reported open</h4><div class="plist">${open.map(blk).join("")}</div>` : ""}` : `<div class="empty">No opposition statements found in the headlines collected so far. This is not evidence that there is none; this constituency's news has not been fully researched.</div>`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading…</p></div>`;
   }
-  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=57").then((r) => r.json()).catch(() => ({})));
+  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=58").then((r) => r.json()).catch(() => ({})));
   const dayFmt = (d) => (d ? fdate(d) : "date not stated");
   const DEVTP = ["Roads & transport", "Water & sanitation", "Health", "Power & energy", "Land & housing", "Agriculture & fisheries", "Education & skills", "Mining & environment"];
   function devQuestions(only) {
@@ -545,7 +547,7 @@
     const nr = (t) => empty("Not yet researched", `${esc(t)} for ${esc(d.ac)} has not been researched. Absence of records here is not evidence that nothing exists.`);
     let body = "";
     if (tab === "overview") {
-      body = p ? (() => { TC = []; const rest = overview(p, d, myEv); doesPanel(ac, p, d); const ORD = ["2022 election", "Declared wealth", "Income in tax", "Declared criminal", "Attendance", "What he does", "Who he asks", "Questions in the", "In the Assembly", "What he asks about", "Places in his", "Projects in the news"], rk = (h) => { const m = (h.match(/<h4[^>]*>([^<]*)/) || [])[1] || ""; const i = ORD.findIndex((o) => m.includes(o)); return i < 0 ? 50 : i; }; const tiles = TC.filter(Boolean).sort((x, y) => rk(x) - rk(y)); TC = null; return summaryCard(p, d) + `<div class="tiles">${tiles.join("")}</div>` + partyHistory(p) + relativesBlock(p) + rest; })()
+      body = p ? (() => { TC = []; const rest = overview(p, d, myEv); doesPanel(ac, p, d); const ORD = ["2022 election", "Declared wealth", "Income in tax", "Declared criminal", "Attendance", "Party changes", "What he does", "Who he asks", "Questions in the", "In the Assembly", "What he asks about", "Places in his", "Projects in the news"], rk = (h) => { const m = (h.match(/<h4[^>]*>([^<]*)/) || [])[1] || ""; const i = ORD.findIndex((o) => m.includes(o)); return i < 0 ? 50 : i; }; const tiles = TC.filter(Boolean).sort((x, y) => rk(x) - rk(y)); TC = null; return summaryCard(p, d) + `<div class="tiles">${tiles.join("")}</div>` + partyHistory(p) + relativesBlock(p) + rest; })()
       : `<div class="two"><div><table class="t"><tr><th>MLA</th><td>${esc(d.mla)} ${cb(d.mla_claim, "MLA")}</td></tr><tr><th>Constituency</th><td>${d.ac_no} · ${esc(d.ac)}</td></tr><tr><th>Party</th><td>${par ? esc(par) + cb(councilClaim(d), "Council entry") : "<i>not yet researched</i>"}</td></tr>
         <tr><th>2022 victory margin</th><td>${fmt(d.won)} votes ${cb(d.mla_claim.replace("-mla", "-margin"), "Victory margin")} ${chip("Single-source reported")}<div class="alt-box" style="border-color:#c9bfa8;background:#faf6ec;color:#4c5a63">Stated on the Assembly member page; ECI results not yet cross-checked for this constituency.</div></td></tr>
         ${d.office ? `<tr><th>Office (Assembly page)</th><td>${esc(d.office)} ${cb("", "Assembly page", [d.source])}</td></tr>` : ""}${myEv.length ? myEv.map((e) => `<tr><th>${fdate(e.date)}</th><td>${esc(e.text)}</td></tr>`).join("") : ""}${d.council ? `<tr><th>Portfolios</th><td>${esc(d.council.portfolios_text)} ${cb(councilClaim(d), "Council of Ministers")}</td></tr>` : ""}</table></div>
@@ -623,7 +625,7 @@
   pages.corporate = () => stub("Corporate interests", "Firms, companies and shareholdings that the three researched MLAs declared in their 2022 election affidavits. Company-registry (MCA) data is not included.", `
     <div class="ins">${insCard(String(D.constituencies.reduce((s, c) => s + ((c.corporate || { entries: [] }).entries.length), 0)), "declared business interests across the three MLAs.", "")}${insCard("0", "government contracts declared by any of the three.", "")}</div>
     ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)} · ${esc(strip(c.mla))}</h3>${corpBlock(c)}`).join("")}`);
-  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=57").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
+  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=58").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
   function newsIndex() {
     AFTER.push(async () => { const box = document.getElementById("nfx"); if (!box) return; const F = await newsFeed(), it = F.items, inp = box.querySelector("input"), ac = box.querySelector("[data-ac]"), yr = box.querySelector("[data-yr]"), list = box.querySelector(".nlist"), cnt = box.querySelector(".ncount"), more = box.querySelector("button.more"); let shown = 50; const cnts = {}; it.forEach((x) => x.acs.forEach((c) => (cnts[c] = (cnts[c] || 0) + 1))); ac.innerHTML = `<option value="">All constituencies</option>` + Object.keys(cnts).map(Number).sort((p, q) => cnts[q] - cnts[p]).map((c) => `<option value="${c}">${esc((dirBy[c] || {}).ac || c)} (${cnts[c]})</option>`).join("");
       const draw = () => { const t = inp.value.toLowerCase(), m = it.filter((x) => (!ac.value || x.acs.includes(+ac.value)) && (!yr.value || x.d.startsWith(yr.value)) && (!t || (x.t + " " + x.s).toLowerCase().includes(t))); cnt.textContent = m.length + " of " + it.length + " headlines";
