@@ -57,3 +57,8 @@ Per-constituency checklist (copy into the report): [ ] result + margin [ ] affid
 
 ## Generic affidavit-only route (used for Calangute, AC 8)
 For a new constituency, write `pipeline/data/<name>_affidavit_2022.json` (rows with key, label, value, excerpt, page; totals; income; loan_lenders; shares; extra_entities for firms named only in annexures; cases_count and cases_text; finance_keys; loans_ref) and call `affidavit_generic(...)` in `pipeline/build_data.py`; then add party history, relatives (name only public representatives), the ECI result, `own_questions` (find the eAssembly OwnerId from a tabling text, then harvest it), `completeness`, and headline threads in `pipeline/issue_timeline.py`. Check every date in a thread's status text against its items before publishing.
+
+## After every constituency (standing rule from the user)
+1. Update every other page that mentions counts or lists of researched constituencies: Home (blurb, tiles, glance), Explore, Representatives, Legislature, Development, Issues, Corporate, News, Evidence (completeness), Representatives table, and any "N constituencies" wording. Prefer computed counts (`PROFILED`, `AFFO()`) over typed numbers.
+2. Rebuild, re-ingest, re-export, run pytest, bump `?v=`, then check Home, Explore, Reps, Legislature, Development, Issues, Corporate, News and Evidence in the browser for stale text, `undefined`, overflow and Taleigao/Ponda.
+3. Never show photo placeholders. If no verified photo exists, show nothing in that spot.
