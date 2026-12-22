@@ -609,7 +609,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-250",
    "mla_claim": "CLM-01-dir-mla"
   },
@@ -624,7 +624,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-251",
    "mla_claim": "CLM-02-dir-mla"
   },
@@ -639,7 +639,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": true,
+   "profiled": true,
    "source": "SRC-GLA-252",
    "mla_claim": "CLM-03-mla"
   },
@@ -659,7 +659,7 @@ window.GN_DATA = {
     "party": "Bharatiya Janata Party",
     "portfolios_text": "Fisheries Animal Husbandry and Veterinary Services Factories and Boilers"
    },
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-70",
    "council_claim": "CLM-04-dir-council",
    "mla_claim": "CLM-04-dir-mla"
@@ -675,7 +675,7 @@ window.GN_DATA = {
    "office": "Deputy Speaker (Since 22 Jul 2022)",
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-249",
    "mla_claim": "CLM-05-dir-mla"
   },
@@ -690,7 +690,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-253",
    "mla_claim": "CLM-06-dir-mla"
   },
@@ -705,7 +705,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-254",
    "mla_claim": "CLM-07-dir-mla"
   },
@@ -720,7 +720,7 @@ window.GN_DATA = {
    "office": "Leader of Opposition (4 Apr 2022 to 13 Sep 2022)",
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-51",
    "mla_claim": "CLM-08-dir-mla"
   },
@@ -740,7 +740,7 @@ window.GN_DATA = {
     "party": "Bharatiya Janata Party",
     "portfolios_text": "Tourism Information Technology Printing & Stationery"
    },
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-38",
    "council_claim": "CLM-09-dir-council",
    "mla_claim": "CLM-09-dir-mla"
@@ -756,7 +756,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-255",
    "mla_claim": "CLM-10-dir-mla"
   },
@@ -776,7 +776,7 @@ window.GN_DATA = {
     "party": "Bharatiya Janata Party",
     "portfolios_text": "Revenue Labour and Employment Waste Management"
    },
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-29",
    "council_claim": "CLM-11-dir-council",
    "mla_claim": "CLM-11-dir-mla"
@@ -792,7 +792,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-256",
    "mla_claim": "CLM-13-dir-mla"
   },
@@ -807,7 +807,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-257",
    "mla_claim": "CLM-14-dir-mla"
   },
@@ -822,7 +822,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-258",
    "mla_claim": "CLM-15-dir-mla"
   },
@@ -837,7 +837,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": true,
+   "profiled": true,
    "source": "SRC-GLA-259",
    "mla_claim": "CLM-16-mla"
   },
@@ -857,7 +857,7 @@ window.GN_DATA = {
     "party": "Bharatiya Janata Party",
     "portfolios_text": "Home Finance Personnel Vigilance Official Language"
    },
-   "pilot": true,
+   "profiled": true,
    "source": "SRC-GLA-54",
    "council_claim": "CLM-17-dir-council",
    "mla_claim": "CLM-17-mla"
@@ -873,7 +873,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-260",
    "mla_claim": "CLM-18-dir-mla"
   },
@@ -893,7 +893,7 @@ window.GN_DATA = {
     "party": "Bharatiya Janata Party",
     "portfolios_text": "Public Health Urban Development Town & Country Planning Women & Child Development Forest Ayush"
    },
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-32",
    "council_claim": "CLM-19-dir-council",
    "mla_claim": "CLM-19-dir-mla"
@@ -909,7 +909,7 @@ window.GN_DATA = {
    "office": "Cabinet Minister (28 Mar 2022 to 18 Jun 2025)",
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-243",
    "mla_claim": "CLM-20-dir-mla"
   },
@@ -929,7 +929,7 @@ window.GN_DATA = {
     "party": "Bharatiya Janata Party",
     "portfolios_text": "Water Resources Co-operation Institute of Public Assistance (Provedoria)"
    },
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-94",
    "council_claim": "CLM-22-dir-council",
    "mla_claim": "CLM-22-dir-mla"
@@ -950,7 +950,7 @@ window.GN_DATA = {
     "party": "Maharashtrawadi Gomantak Party",
     "portfolios_text": "Power New and Renewable Energy Museum Goa Gazetteer Historical Records"
    },
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-43",
    "council_claim": "CLM-23-dir-council",
    "mla_claim": "CLM-23-dir-mla"
@@ -971,7 +971,7 @@ window.GN_DATA = {
     "party": "Bharatiya Janata Party",
     "portfolios_text": "Agriculture Civil Supplies and Consumer Affairs Handicrafts Textile and Coir"
    },
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-261",
    "council_claim": "CLM-24-dir-council",
    "mla_claim": "CLM-24-dir-mla"
@@ -987,7 +987,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-262",
    "mla_claim": "CLM-25-dir-mla"
   },
@@ -1007,7 +1007,7 @@ window.GN_DATA = {
     "party": "Bharatiya Janata Party",
     "portfolios_text": "Transport Industries, Trade and Commerce Panchayati Raj Protocol Legislative Affairs"
    },
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-26",
    "council_claim": "CLM-26-dir-council",
    "mla_claim": "CLM-26-dir-mla"
@@ -1023,7 +1023,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-263",
    "mla_claim": "CLM-27-dir-mla"
   },
@@ -1038,7 +1038,7 @@ window.GN_DATA = {
    "office": "Cabinet Minister (19 Nov 2023 to 20 Aug 2025) Fifth Legislative Assembly 2007 Cabinet Minister Fifth Legislative Assembly 2007 Pro Term Spea",
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-68",
    "mla_claim": "CLM-28-dir-mla"
   },
@@ -1053,7 +1053,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-39",
    "mla_claim": "CLM-29-dir-mla"
   },
@@ -1068,7 +1068,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-33",
    "mla_claim": "CLM-30-dir-mla"
   },
@@ -1088,7 +1088,7 @@ window.GN_DATA = {
     "party": "Bharatiya Janata Party",
     "portfolios_text": "Public Works Captain of Ports Legal Metrology"
    },
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-25",
    "council_claim": "CLM-31-dir-council",
    "mla_claim": "CLM-31-dir-mla"
@@ -1104,7 +1104,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-264",
    "mla_claim": "CLM-32-dir-mla"
   },
@@ -1119,7 +1119,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-265",
    "mla_claim": "CLM-33-dir-mla"
   },
@@ -1134,7 +1134,7 @@ window.GN_DATA = {
    "office": "Leader of Opposition (Since 30 Sep 2022)",
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-266",
    "mla_claim": "CLM-34-dir-mla"
   },
@@ -1149,7 +1149,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-267",
    "mla_claim": "CLM-35-dir-mla"
   },
@@ -1164,7 +1164,7 @@ window.GN_DATA = {
    "office": null,
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-268",
    "mla_claim": "CLM-36-dir-mla"
   },
@@ -1179,7 +1179,7 @@ window.GN_DATA = {
    "office": "Cabinet Minister (28 Mar 2022 to 19 Nov 2023)",
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-56",
    "mla_claim": "CLM-37-dir-mla"
   },
@@ -1194,7 +1194,7 @@ window.GN_DATA = {
    "office": "Pro Term Speaker (23 Mar 2022 to 29 Mar 2022) Eighth Legislative Assembly 2022 Speaker (Since 25 Sep 2025)",
    "notice": null,
    "council": null,
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-36",
    "mla_claim": "CLM-38-dir-mla"
   },
@@ -1214,7 +1214,7 @@ window.GN_DATA = {
     "party": "Bharatiya Janata Party",
     "portfolios_text": "Social Welfare Drinking Water Empowerment of Persons with Disabilities River Navigation"
    },
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-40",
    "council_claim": "CLM-39-dir-council",
    "mla_claim": "CLM-39-dir-mla"
@@ -1235,7 +1235,7 @@ window.GN_DATA = {
     "party": "Bharatiya Janata Party",
     "portfolios_text": "Art and Culture Tribal Welfare Sports"
    },
-   "pilot": false,
+   "profiled": false,
    "source": "SRC-GLA-34",
    "council_claim": "CLM-40-dir-council",
    "mla_claim": "CLM-40-dir-mla"
@@ -2756,6 +2756,118 @@ window.GN_DATA = {
    "reliability": "Community-edited reference work; the relationship is stated but not independently confirmed here.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-SHET-MGP": {
+   "title": "Big blow to BJP as Premendra Shet joins MGP",
+   "publisher": "Prudent Media",
+   "url": "https://www.prudentmedia.in/politics/big-blow-to-bjp-as-premendra-shet-joins-mgp/19449.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T03:29:32Z",
+   "published": "2021-11-11",
+   "content_hash": "f33a276f150a59969efb7c1c3896ea8e6ac1ca9027d4147e6fddeb8dae194b52",
+   "archive": "archive/party/prudent_shet.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Article text",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-SHET-TALKS": {
+   "title": "MGP leader Premendra Shet, another senior politician likely to join BJP",
+   "publisher": "Goa News Hub",
+   "url": "https://goanewshub.com/mgp-leader-premendra-shet-another-senior-politician-likely-to-join-bjp/",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T03:29:03Z",
+   "published": "2021-12-06",
+   "content_hash": "0866595d6e7410e2620d9a2a8332443a0aeb8bdbb869a2ca856bc1806bf49007",
+   "archive": "archive/party/goanewshub_shet.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Article text",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-SHET-BJP": {
+   "title": "Mayem MLA Praveen Zantye to quit BJP, set to join MGP",
+   "publisher": "Gomantak Times",
+   "url": "https://www.gomantaktimes.com/news/elections-2022/mayem-mla-praveen-zantye-to-quit-bjp-set-to-join-mgp",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T03:29:32Z",
+   "published": null,
+   "content_hash": "8eea3fce389a25b89a2ce220feee5cb3a91ad2a52db07e5cf9bb1dba0b94be83",
+   "archive": "archive/party/gomantak_zantye.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Article text, first paragraph",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-MAEM": {
+   "title": "Maem Assembly constituency (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maem_Assembly_constituency",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T03:29:06Z",
+   "published": null,
+   "content_hash": "7de21c05427a6844d51f6824bdffa978caed64f7af2a94dad96770a094ee543c",
+   "archive": "archive/party/wiki_maem.html",
+   "method": "HTTP fetch of public page",
+   "locator": "2022 election table",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-BICHOLIM": {
+   "title": "Bicholim Assembly constituency (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bicholim_Assembly_constituency",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T03:29:05Z",
+   "published": null,
+   "content_hash": "33104ad2222da53d6f3deff7abfb23d824950766286534a6eaac24b556d9912c",
+   "archive": "archive/party/wiki_bicholim.html",
+   "method": "HTTP fetch of public page",
+   "locator": "2022 election table",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-SAWANT": {
+   "title": "Pramod Sawant (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pramod_Sawant",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T03:29:05Z",
+   "published": null,
+   "content_hash": "c63c080d6ec24d44f30afeccdaffe04943961ab29f64d19d9cdbf1a38ee8fb00",
+   "archive": "archive/party/wiki_sawant.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Infobox and Political career",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-SHETYE": {
+   "title": "Chandrakant Shetye (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chandrakant_Shetye",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T03:29:04Z",
+   "published": null,
+   "content_hash": "955fe97c0d0c4613ab84eae1eaf3312fa72f12ac2439105e96e6a4688e5cf1aa",
+   "archive": "archive/party/wiki_shetye.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Lead paragraph",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -3448,6 +3560,23 @@ window.GN_DATA = {
      }
     ],
     "relatives": []
+   },
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2022-03-10",
+      "party": "Independent",
+      "event": "Won Bicholim as an Independent in 2022; this is the first contest in the constituency's published result tables, and AAP supported him",
+      "claim_id": "CLM-03-party-ind",
+      "sources": [
+       "SRC-WIKI-BICHOLIM",
+       "SRC-WIKI-SHETYE"
+      ],
+      "note": null
+     }
+    ],
+    "note": "No change of party is documented in the sources checked. Any earlier affiliation was not found; that is not proof there was none."
    }
   },
   {
@@ -4123,6 +4252,52 @@ window.GN_DATA = {
       "note": "Stated by Wikipedia only. No business link between them is documented in the sources checked."
      }
     ]
+   },
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2021-11-11",
+      "party": "MGP",
+      "event": "Reported as a BJP youth leader and Mayem panch who joined the Maharashtrawadi Gomantak Party (MGP)",
+      "claim_id": "CLM-16-party-mgp",
+      "sources": [
+       "SRC-NEWS-SHET-MGP"
+      ],
+      "note": null
+     },
+     {
+      "date": "2021-12-06",
+      "party": "MGP",
+      "event": "Described as an MGP leader shortlisted as its candidate, saying he was in talks with the BJP",
+      "claim_id": "CLM-16-party-talks",
+      "sources": [
+       "SRC-NEWS-SHET-TALKS"
+      ],
+      "note": null
+     },
+     {
+      "date": "2021-12",
+      "party": "BJP",
+      "event": "Inducted into the BJP as MGP's probable Mayem candidate",
+      "claim_id": "CLM-16-party-bjp",
+      "sources": [
+       "SRC-NEWS-SHET-BJP"
+      ],
+      "note": "The report gives the month only."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Maem on a BJP ticket in the 2022 election",
+      "claim_id": "CLM-16-party-win",
+      "sources": [
+       "SRC-WIKI-MAEM"
+      ],
+      "note": null
+     }
+    ],
+    "note": "Earlier party membership (before the 2021 report) was not found in the sources checked. His brother Anant Shet represented Maem for the BJP (2007 and 2012, per Wikipedia)."
    }
   },
   {
@@ -4841,6 +5016,22 @@ window.GN_DATA = {
      "page": 10
     },
     "relatives": []
+   },
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2008",
+      "party": "BJP",
+      "event": "Listed as a BJP member since 2008; first contest was the 2008 Pale by-election on a BJP ticket",
+      "claim_id": "CLM-17-party-bjp",
+      "sources": [
+       "SRC-WIKI-SAWANT"
+      ],
+      "note": "Wikipedia also says he has been associated with the RSS since his youth. Party membership has been continuous in the sources checked."
+     }
+    ],
+    "note": "No change of party is documented in the sources checked."
    }
   }
  ],

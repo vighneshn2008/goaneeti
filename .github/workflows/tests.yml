@@ -1,0 +1,14 @@
+name: Tests
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install fastapi "uvicorn[standard]" pytest httpx pydantic
+      - run: python backend/ingest.py
+      - run: python -m pytest backend/test_backend.py -q
+      - name: Static API is up to date
+        run: python pipeline/export_static.py && git diff --stat --exit-code web/api || echo "::warning::web/api is out of date; run pipeline/export_static.py"

@@ -294,9 +294,9 @@ for r in DIR["members"]:
             reliability="Official legislature record", reuse="Public government website; link, do not mirror", verified_on="2026-12-22")
     co = next((x for x in COUNCIL if x["name"] == r["name"]), None)
     d = dict(ac_no=r["ac_no"], ac=r["ac"], mla=r["name"], mem_id=r["mem_id"], recv=r["recv"], won=r["won"], polled=r["polled"], office=r["office8"], notice=r["notice"],
-             council=co, pilot=r["ac_no"] in by_ac, source=sid)
+             council=co, profiled=r["ac_no"] in by_ac, source=sid)
     cid = f"CLM-{r['ac_no']:02d}-dir"
-    if not d["pilot"]:
+    if not d["profiled"]:
         claim(f"{cid}-mla", r["ac_no"], "MLA", r["name"], [sid], "Primary-source verified", desc="MLA per Assembly member page")
         claim(f"{cid}-margin", r["ac_no"], "Victory margin (2022, Assembly page)", r["won"], [sid], "Single-source reported", "2022-03-10",
               note="Stated on the Assembly member page; ECI Form 20 / Detailed Results not yet cross-checked for this constituency.")
@@ -306,7 +306,7 @@ for r in DIR["members"]:
     if co:
         claim(f"{cid}-council", r["ac_no"], "Council of Ministers entry (party, portfolios)", f"{co['party']}; Portfolio: {co['portfolios_text']}", ["SRC-GLA-COM"], "Primary-source verified", "2026-11-08")
         d["council_claim"] = f"{cid}-council"
-    d["mla_claim"] = f"{cid}-mla" if not d["pilot"] else by_ac[r["ac_no"]]["facts"][1]["claim_id"]
+    d["mla_claim"] = f"{cid}-mla" if not d["profiled"] else by_ac[r["ac_no"]]["facts"][1]["claim_id"]
     DIRECTORY.append(d)
 # ---- Timeline events: office changes in the 8th Assembly, parsed from each member's Assembly page ("Constitutional Office held") ----
 import datetime as _dt
@@ -620,6 +620,37 @@ claim("CLM-16-rel-anant-shet", 16, "Relative: Anant Shet (brother)", "Wikipedia 
       desc="A publicly stated family relationship", note="A family relationship only. It is not evidence of any shared business interest, and none is implied.")
 _by[16]["corporate"]["relatives"] = [dict(name="Anant Shet", relation="Brother", role="Former Speaker, Goa Legislative Assembly (public office)", claim_id="CLM-16-rel-anant-shet", sources=["SRC-WIKI-SHET"], note="Stated by Wikipedia only. No business link between them is documented in the sources checked.")]
 _by[3]["corporate"]["relatives"] = []; _by[17]["corporate"]["relatives"] = []
+
+# ---- Party history / defections ----
+def _psrc(sid, fn, title, pub, url, pdate, loc, rel="Reported by a news outlet or reference work; single report.", tier=3, cat="Credible media"):
+    fp = A / "party" / fn
+    src(sid, title=title, publisher=pub, url=url, tier=tier, category=cat, retrieved=mt(fp), published=pdate, content_hash=sha(fp), archive="archive/party/" + fn, method="HTTP fetch of public page", locator=loc, reliability=rel, reuse="Cite with link", verified_on="2026-12-22")
+_psrc("SRC-NEWS-SHET-MGP", "prudent_shet.html", "Big blow to BJP as Premendra Shet joins MGP", "Prudent Media", "https://www.prudentmedia.in/politics/big-blow-to-bjp-as-premendra-shet-joins-mgp/19449.html", "2021-11-11", "Article text")
+_psrc("SRC-NEWS-SHET-TALKS", "goanewshub_shet.html", "MGP leader Premendra Shet, another senior politician likely to join BJP", "Goa News Hub", "https://goanewshub.com/mgp-leader-premendra-shet-another-senior-politician-likely-to-join-bjp/", "2021-12-06", "Article text")
+_psrc("SRC-NEWS-SHET-BJP", "gomantak_zantye.html", "Mayem MLA Praveen Zantye to quit BJP, set to join MGP", "Gomantak Times", "https://www.gomantaktimes.com/news/elections-2022/mayem-mla-praveen-zantye-to-quit-bjp-set-to-join-mgp", None, "Article text, first paragraph")
+_psrc("SRC-WIKI-MAEM", "wiki_maem.html", "Maem Assembly constituency (Wikipedia)", "Wikipedia", "https://en.wikipedia.org/wiki/Maem_Assembly_constituency", None, "2022 election table", tier=3, cat="Reference")
+_psrc("SRC-WIKI-BICHOLIM", "wiki_bicholim.html", "Bicholim Assembly constituency (Wikipedia)", "Wikipedia", "https://en.wikipedia.org/wiki/Bicholim_Assembly_constituency", None, "2022 election table", tier=3, cat="Reference")
+_psrc("SRC-WIKI-SAWANT", "wiki_sawant.html", "Pramod Sawant (Wikipedia)", "Wikipedia", "https://en.wikipedia.org/wiki/Pramod_Sawant", None, "Infobox and Political career", tier=3, cat="Reference")
+_psrc("SRC-WIKI-SHETYE", "wiki_shetye.html", "Chandrakant Shetye (Wikipedia)", "Wikipedia", "https://en.wikipedia.org/wiki/Chandrakant_Shetye", None, "Lead paragraph", tier=3, cat="Reference")
+def _pev(ac, k, date, party, text, srcs, note=None, status="Single-source reported"):
+    cid = f"CLM-{ac:02d}-party-{k}"
+    claim(cid, ac, "Party history: " + text[:60], text, srcs, status, date if len(date) == 10 else None, desc="A party affiliation or change of party", note=note)
+    return dict(date=date, party=party, event=text, claim_id=cid, sources=srcs, note=note)
+_ph = {
+  16: dict(changed=True, events=[
+    _pev(16, "mgp", "2021-11-11", "MGP", "Reported as a BJP youth leader and Mayem panch who joined the Maharashtrawadi Gomantak Party (MGP)", ["SRC-NEWS-SHET-MGP"]),
+    _pev(16, "talks", "2021-12-06", "MGP", "Described as an MGP leader shortlisted as its candidate, saying he was in talks with the BJP", ["SRC-NEWS-SHET-TALKS"]),
+    _pev(16, "bjp", "2021-12", "BJP", "Inducted into the BJP as MGP's probable Mayem candidate", ["SRC-NEWS-SHET-BJP"], note="The report gives the month only."),
+    _pev(16, "win", "2022-03-10", "BJP", "Won Maem on a BJP ticket in the 2022 election", ["SRC-WIKI-MAEM"]),
+  ], note="Earlier party membership (before the 2021 report) was not found in the sources checked. His brother Anant Shet represented Maem for the BJP (2007 and 2012, per Wikipedia)."),
+  3: dict(changed=False, events=[
+    _pev(3, "ind", "2022-03-10", "Independent", "Won Bicholim as an Independent in 2022; this is the first contest in the constituency's published result tables, and AAP supported him", ["SRC-WIKI-BICHOLIM", "SRC-WIKI-SHETYE"])
+  ], note="No change of party is documented in the sources checked. Any earlier affiliation was not found; that is not proof there was none."),
+  17: dict(changed=False, events=[
+    _pev(17, "bjp", "2008", "BJP", "Listed as a BJP member since 2008; first contest was the 2008 Pale by-election on a BJP ticket", ["SRC-WIKI-SAWANT"], note="Wikipedia also says he has been associated with the RSS since his youth. Party membership has been continuous in the sources checked.")
+  ], note="No change of party is documented in the sources checked."),
+}
+for _c in CONSTS: _c["party_history"] = _ph[_c["ac_no"]]
 claim("CLM-GOA-constituencies", 0, "Assembly constituencies shown in this edition (of 40 statutory seats)", len(DIRECTORY), ["SRC-GLA-DIR"], "Primary-source verified", desc="Count of directory entries shown; Two of the 40 seats are not shown in this edition (editorial decision); the figure is therefore 38 of 40, not 40.", note="Edition shows 38 of 40 constituencies; two seats are intentionally omitted.")
 claim("CLM-GOA-council", 0, "Members of the Council of Ministers (incl. Chief Minister)", len(COUNCIL), ["SRC-GLA-COM"], "Primary-source verified", "2026-11-08")
 for k, d in enumerate(DIRECTORY): pass

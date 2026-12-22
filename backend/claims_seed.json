@@ -1439,6 +1439,118 @@
    "reliability": "Community-edited reference work; the relationship is stated but not independently confirmed here.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-SHET-MGP": {
+   "title": "Big blow to BJP as Premendra Shet joins MGP",
+   "publisher": "Prudent Media",
+   "url": "https://www.prudentmedia.in/politics/big-blow-to-bjp-as-premendra-shet-joins-mgp/19449.html",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T03:29:32Z",
+   "published": "2021-11-11",
+   "content_hash": "f33a276f150a59969efb7c1c3896ea8e6ac1ca9027d4147e6fddeb8dae194b52",
+   "archive": "archive/party/prudent_shet.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Article text",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-SHET-TALKS": {
+   "title": "MGP leader Premendra Shet, another senior politician likely to join BJP",
+   "publisher": "Goa News Hub",
+   "url": "https://goanewshub.com/mgp-leader-premendra-shet-another-senior-politician-likely-to-join-bjp/",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T03:29:03Z",
+   "published": "2021-12-06",
+   "content_hash": "0866595d6e7410e2620d9a2a8332443a0aeb8bdbb869a2ca856bc1806bf49007",
+   "archive": "archive/party/goanewshub_shet.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Article text",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-NEWS-SHET-BJP": {
+   "title": "Mayem MLA Praveen Zantye to quit BJP, set to join MGP",
+   "publisher": "Gomantak Times",
+   "url": "https://www.gomantaktimes.com/news/elections-2022/mayem-mla-praveen-zantye-to-quit-bjp-set-to-join-mgp",
+   "tier": 3,
+   "category": "Credible media",
+   "retrieved": "2026-12-22T03:29:32Z",
+   "published": null,
+   "content_hash": "8eea3fce389a25b89a2ce220feee5cb3a91ad2a52db07e5cf9bb1dba0b94be83",
+   "archive": "archive/party/gomantak_zantye.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Article text, first paragraph",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-MAEM": {
+   "title": "Maem Assembly constituency (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maem_Assembly_constituency",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T03:29:06Z",
+   "published": null,
+   "content_hash": "7de21c05427a6844d51f6824bdffa978caed64f7af2a94dad96770a094ee543c",
+   "archive": "archive/party/wiki_maem.html",
+   "method": "HTTP fetch of public page",
+   "locator": "2022 election table",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-BICHOLIM": {
+   "title": "Bicholim Assembly constituency (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bicholim_Assembly_constituency",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T03:29:05Z",
+   "published": null,
+   "content_hash": "33104ad2222da53d6f3deff7abfb23d824950766286534a6eaac24b556d9912c",
+   "archive": "archive/party/wiki_bicholim.html",
+   "method": "HTTP fetch of public page",
+   "locator": "2022 election table",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-SAWANT": {
+   "title": "Pramod Sawant (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pramod_Sawant",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T03:29:05Z",
+   "published": null,
+   "content_hash": "c63c080d6ec24d44f30afeccdaffe04943961ab29f64d19d9cdbf1a38ee8fb00",
+   "archive": "archive/party/wiki_sawant.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Infobox and Political career",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-SHETYE": {
+   "title": "Chandrakant Shetye (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chandrakant_Shetye",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T03:29:04Z",
+   "published": null,
+   "content_hash": "955fe97c0d0c4613ab84eae1eaf3312fa72f12ac2439105e96e6a4688e5cf1aa",
+   "archive": "archive/party/wiki_shetye.html",
+   "method": "HTTP fetch of public page",
+   "locator": "Lead paragraph",
+   "reliability": "Reported by a news outlet or reference work; single report.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "claims": [
@@ -6488,6 +6600,103 @@
    "alternatives": null,
    "note": "A family relationship only. It is not evidence of any shared business interest, and none is implied.",
    "claim_description": "A publicly stated family relationship",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-16-party-mgp",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Party history: Reported as a BJP youth leader and Mayem panch who joined th",
+   "original_value": "Reported as a BJP youth leader and Mayem panch who joined the Maharashtrawadi Gomantak Party (MGP)",
+   "sources": [
+    "SRC-NEWS-SHET-MGP"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2021-11-11",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-16-party-talks",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Party history: Described as an MGP leader shortlisted as its candidate, say",
+   "original_value": "Described as an MGP leader shortlisted as its candidate, saying he was in talks with the BJP",
+   "sources": [
+    "SRC-NEWS-SHET-TALKS"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2021-12-06",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-16-party-bjp",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Party history: Inducted into the BJP as MGP's probable Mayem candidate",
+   "original_value": "Inducted into the BJP as MGP's probable Mayem candidate",
+   "sources": [
+    "SRC-NEWS-SHET-BJP"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "The report gives the month only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-16-party-win",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Party history: Won Maem on a BJP ticket in the 2022 election",
+   "original_value": "Won Maem on a BJP ticket in the 2022 election",
+   "sources": [
+    "SRC-WIKI-MAEM"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-03-party-ind",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC03",
+   "attribute_name": "Party history: Won Bicholim as an Independent in 2022; this is the first co",
+   "original_value": "Won Bicholim as an Independent in 2022; this is the first contest in the constituency's published result tables, and AAP supported him",
+   "sources": [
+    "SRC-WIKI-BICHOLIM",
+    "SRC-WIKI-SHETYE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-17-party-bjp",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Party history: Listed as a BJP member since 2008; first contest was the 200",
+   "original_value": "Listed as a BJP member since 2008; first contest was the 2008 Pale by-election on a BJP ticket",
+   "sources": [
+    "SRC-WIKI-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": null,
+   "alternatives": null,
+   "note": "Wikipedia also says he has been associated with the RSS since his youth. Party membership has been continuous in the sources checked.",
+   "claim_description": "A party affiliation or change of party",
    "origin": "researcher_pipeline"
   },
   {

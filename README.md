@@ -1,32 +1,43 @@
-# GoaNeeti — pilot: Bicholim taluka (Bicholim, Maem, Sanquelim)
+# GoaNeeti
 
-Run (rebuild data, load claims DB, serve API + UI at http://127.0.0.1:8765):
-    pip install fastapi "uvicorn[standard]" openpyxl pypdf pytest httpx
-    python pipeline/build_data.py && python backend/ingest.py
-    python -m uvicorn backend.app:app --port 8765
-Tests: `python -m pytest backend/test_backend.py -q` · QA: `python backend/qa.py` or http://127.0.0.1:8765/qa.html
-Writes to the API are disabled unless `GN_ADMIN_TOKEN` is set.
+**An evidence-first public record of Goa's elected representatives.** Every figure on the site links to the document it came from. Where something is not yet researched, the site says so.
 
-Model: Entity -> Claim -> Evidence -> Source (backend/db.py). `backend/validation.py` rejects unsupported claims server-side;
-audit_event is hash-chained and immutable; corrections create new versions, never overwrite.
-Archive: `archive/` (Assembly pages, ECI Statistical Report files, MyNeta pages, Wikipedia text, GeoJSON) with SHA-256 in the registry.
+Coverage today: Goa's 2022–27 Legislative Assembly (38 of 40 constituencies in the directory), with full profiles for **Bicholim, Maem and Sanquelim**: election results, declared assets and liabilities, questions asked in the Assembly, development works, local issues, declared business interests, party history and a map.
 
-Known gaps: MyNeta affidavit figures are not yet checked against original ECI affidavit PDFs; Maem margin (ECI 3,136 vs Assembly 3,134)
-and Bicholim votes polled (ECI-derived 25,545 vs Assembly 25,936) are open conflicts shown to users; boundaries are unverified simplified
-polygons; no human reviewer sign-off yet (every claim is "published_pending_human_review"); 37 constituencies and all other modules not started.
+Live site: served from GitHub Pages (see the repository's *Environments* tab for the address).
 
-## Redesigned interface (Dec 2026)
-`web/` is now an editorial single-page app (hash routes: `#/`, `#/explore`, `#/reps`, `#/rep/<ac>/<tab>`, `#/legislature`, `#/development`, `#/issues`, `#/corporate`, `#/news`, `#/evidence`, `#/search?q=`).
-- Shows **38 of 40** constituencies; AC 12 and AC 21 are excluded in `pipeline/build_data.py` (`EXCLUDED_AC`) and appear nowhere in the data, claims or UI.
-- Every figure carries a "Sources" button that opens the claim/evidence drawer (live API).
-- No photographs are shown unless verified: placeholders say "Photograph unavailable — documentary records available". A licensed hero image can be added via `web/assets/hero.json` (`file`, `credit`, `license`, `url`).
-- Map: real polygons for 3 constituencies only until the other boundaries are fetched.
-- Rebuild after harvest: `python pipeline/build_data.py && python backend/ingest.py`.
+## Principles
+1. **No fabrication.** Nothing is invented or inferred. A fact without a traceable source is not published.
+2. **Claim → Evidence → Source.** Each fact is a *claim* with excerpts from registered *sources*, a verification status and a version history (`db/schema.sql`, `backend/`).
+3. **Neutrality.** An allegation is not a fact, an association is not a conflict, and a shared sector is a thing to look at, not a finding. Conflicting evidence is kept side by side.
+4. **Honest gaps.** Missing data shows as "not yet researched". "Not found" never means "does not exist".
+5. **Privacy.** No private addresses, phone numbers, e-mails, bank details or tax IDs are republished.
+6. **AI-read figures.** Figures read from scanned documents by an AI model are labelled, can never be marked verified, and keep their page and excerpt. They may contain errors; check the source.
 
-## Policy note: AI-read claims
-Figures transcribed from scanned documents by an AI model (e.g. the ECI affidavit pages) are stored with `origin="ai"`, may never carry a verified/corroborated status, must have a transcribed excerpt and page, and are shown with an "AI-read, awaiting human check" badge. The validator now accepts `review_state="published_pending_human_review"` for these (previously a reviewer was required). Reverting that line in `backend/validation.py` makes them unpublishable until a person signs them off.
+## Open data
+The same records are published as static files: [`web/api/claims.json`](web/api/claims.json) (all claims with evidence), `web/api/claims/<id>.json` (one claim with its sources and history), `web/api/export/<ac>.csv` (per constituency) and `web/api/qa.json` (automated provenance checks).
 
-## What is not in this repository
-The `archive/` folder (saved news pages, ECI affidavit PDFs, Assembly answer PDFs, ADR/MyNeta pages, GeoJSON boundaries) is not committed: it holds third-party copies and is large. The scripts in `pipeline/` download it again, and every source record keeps its SHA-256 hash so a re-download can be checked. `backend/goaneeti.db` is rebuilt by `python backend/ingest.py`.
+## Run it locally
+```
+pip install fastapi "uvicorn[standard]" pytest httpx pydantic pymupdf
+python pipeline/build_data.py      # build web/data.js and the claim seed
+python backend/ingest.py           # validate and load claims into SQLite
+python pipeline/export_static.py   # write web/api/*
+python -m uvicorn backend.app:app --port 8765   # optional API + site at http://127.0.0.1:8765
+python -m pytest backend/test_backend.py -q
+```
+`web/` is a plain static site (no build step); open `web/index.html` through any static server.
 
-Map places come from OpenStreetMap contributors (ODbL). Base map tiles: OpenStreetMap.
+## Deploy on GitHub Pages
+Settings → Pages → Source: **GitHub Actions**. The workflow in `.github/workflows/pages.yml` publishes `web/` on every push to `main`. All paths are relative, so it works under `https://<user>.github.io/<repo>/`.
+
+## Repository layout
+`pipeline/` research harvesters and the data builder · `backend/` validator, SQLite store, API, QA · `db/schema.sql` PostgreSQL schema · `web/` the site and its static API · `archive/` local copies of source documents (not committed: third-party material, large; the scripts re-create it).
+
+## Corrections and right of reply
+Spot an error or want to respond to something published about you? [Open an issue](../../issues/new) with the page, the claim and a link to a better source. Corrections create a new version of a claim; history is never overwritten.
+
+## Licence and data terms
+Code: [MIT](LICENSE). The compiled dataset is offered under **CC BY 4.0** (credit "GoaNeeti" and link back). Underlying documents belong to their publishers: the Goa Legislative Assembly, Election Commission of India, ADR/MyNeta, PRS Legislative Research, news outlets and Wikipedia (CC BY-SA). Map data © OpenStreetMap contributors (ODbL). The home-page image is credited in `web/assets/hero.json`.
+
+Versions: see [CHANGELOG](CHANGELOG.md).
