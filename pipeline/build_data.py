@@ -592,6 +592,64 @@ for c in CONSTS:
     claim(cid, ac, "Contracts with the Government or public companies declared in the 2022 affidavit", "None declared (Nil / Not applicable)", [sid], "Single-source reported", "2022-01-27", desc="Government contracts declared by the candidate", note="What the candidate declared; not independently checked against government contract records.")
     CLAIMS[-1].update(origin="ai", excerpt=ex, page=str(pg), excerpt_source=sid); c["corporate"]["contracts"] = dict(claim_id=cid, page=pg)
 
+
+# ---- Loans, liabilities and immovable property DECLARED in the 2022 affidavits (read from the scanned pages; amounts are outstanding balances; EMI is not declared) ----
+FIN = {
+ 3: dict(loans=[
+   dict(who="Candidate", lender="An individual (Krishna Shetye)", nature="Loan from an individual", amount=900000, page=28, ex="Loan or dues to any other individuals/entity: Rs. 900,000 to Krishna Shetye"),
+   dict(who="Candidate", lender="Creditors", nature="Other liability (creditors)", amount=9239363, page=28, ex="Any other liability: Creditors Rs. 92,39,363/-"),
+   dict(who="Spouse", lender="Creditors", nature="Other liability (creditors)", amount=24216227, page=28, ex="Any other liability: Creditors Rs. 2,42,16,227/-")],
+   props=[dict(who="Candidate", what="All immovable property (agricultural and non-agricultural land, buildings), current market value", amount=150778000, page=28, ex="Total of current market value of (i) to (v) above Rs. 15,07,78,000"),
+          dict(who="Spouse", what="All immovable property, current market value", amount=203248350, page=28, ex="Total of current market value Rs. 20,32,48,350")],
+   totals=dict(candidate=10139363, spouse=24216227), bank="The affidavit declares no loan from a bank or financial institution (Nil) for the candidate or spouse."),
+ 16: dict(loans=[
+   dict(who="Candidate", lender="Bank of India, Bicholim", nature="Loan (nature not stated in the row)", amount=988375.56, page=22, ex="Bank of India, Bicholim Branch Rs. 9,88,375.56 Out standing Balance"),
+   dict(who="Candidate", lender="Canara Bank, Sanquelim", nature="Personal loan", amount=1000000, page=22, ex="Canara Bank, Sanquelim Branch Personnel Loan Rs. 10,00,000.00"),
+   dict(who="Candidate", lender="Loan against an LIC endowment policy", nature="Loan against LIC policy", amount=500000, page=22, ex="Loan against LIC Policy (endowment Policy) Rs. 5,00,000.00"),
+   dict(who="Candidate", lender="Mayem Gramvikas Multi-Purpose Co-operative Society", nature="Co-operative society loan", amount=575221, page=22, ex="Mayem Gramvikas Multi-Purpose Co.-Operative Society Rs. 5,75,221.00"),
+   dict(who="Spouse", lender="Bank of India, Bicholim", nature="Commercial loan for JCB", amount=1462583, page=22, ex="Commercial Loan - for JCB Rs. 14,62,583.00"),
+   dict(who="Spouse", lender="Bank of India, Bicholim", nature="Loan against fixed deposit (Shree Sateri Painters)", amount=176482.21, page=22, ex="Loan against FD SHREE SATERI PAINTERS Rs. 1,76,482.21"),
+   dict(who="Spouse", lender="Bank of India, Bicholim", nature="Gold loan", amount=467300, page=22, ex="Gold Loan Rs. 4,67,300.00"),
+   dict(who="Spouse", lender="Bank of India, Bicholim", nature="COVID personal loan", amount=174000, page=22, ex="COVID PERSONAL LOAN Rs. 1,74,000.00"),
+   dict(who="Spouse", lender="Bank of India, Bicholim", nature="COVID personal loan", amount=987000, page=22, ex="COVID PERSONAL LOAN Rs. 9,87,000.00"),
+   dict(who="Spouse", lender="Bank of India, Bicholim", nature="Loan against overdraft (Shree Sateri Painters)", amount=1264549.67, page=22, ex="Loan against OD SHREE SATERI PAINTERS Rs. 12,64,549.67"),
+   dict(who="Spouse", lender="Bank of India, Bicholim", nature="Commercial loan (Shree Sateri Painters)", amount=1179975, page=23, ex="Commercial Loan SHREE SATERI PAINTERS Rs. 11,79,975.00"),
+   dict(who="Spouse", lender="Bank of India, Bicholim", nature="Commercial loan (Shree Sateri Painters)", amount=1505271, page=23, ex="Commercial Loan SHREE SATERI PAINTERS Rs. 15,05,271.00"),
+   dict(who="Spouse", lender="IndusInd Bank, Panaji", nature="Commercial loan (Shree Sateri Painters)", amount=490000, page=23, ex="Commercial Loan SHREE SATERI PAINTERS Rs. 4,90,000.00"),
+   dict(who="Spouse", lender="IndusInd Bank, Panaji", nature="Commercial loan (Shree Sateri Painters)", amount=2525000, page=23, ex="Commercial Loan SHREE SATERI PAINTERS Rs. 25,25,000.00"),
+   dict(who="Spouse", lender="IndusInd Bank, Panaji", nature="Commercial loan (Shree Sateri Painters)", amount=2500000, page=24, ex="Commercial Loan SHREE SATERI PAINTERS Rs. 25,00,000.00"),
+   dict(who="Spouse", lender="Mayem Gramvikas Multi-Purpose Co-operative Society", nature="Co-operative society loan", amount=286635, page=24, ex="Loan Account No.: 8/LTS/14 Rs. 2,86,635.00"),
+   dict(who="Spouse", lender="Mayem Gramvikas Multi-Purpose Co-operative Society", nature="Co-operative society loan against deposit", amount=53742, page=24, ex="Loan Account No.: 8/FDL/12 Rs. 53,742.00")],
+   props=[dict(who="Spouse", what="Four agricultural plots at Mayem (about 9.38 acres, jointly), bought 2015-16 for about Rs 1.69 crore; declared current value about Rs 2.00 crore", amount=20000000, page=19, ex="Approximately 9.38125 acres (jointly) ... Approximately Total Rs. 1,68,62,000.00/- ... Approximately Rs. 2,00,00,000.00/- (Jointly)"),
+          dict(who="Candidate", what="Agricultural land at Dodamarg, Sindhudurg (about 1 acre), bought 11 Nov 2019 for Rs 4,00,000", amount=450000, page=19, ex="Dodamarg, Sindhudurg ... Approximately 01 acres ... 11/11/2019 ... Rs. 4,50,000.00/-"),
+          dict(who="Candidate", what="Share (1/3) of an ancestral 2BHK house, 1,270 sq ft, Bicholim", amount=1000000, page=21, ex="2BHK RCC House (Inherent Property) ... Rs. 30,00,000.00/- (1/3 Share) = Rs. 10,00,000/-")],
+   totals=dict(candidate=3063596.56, spouse=13072537.88), bank="The affidavit gives outstanding balances only; EMI amounts are not declared."),
+ 17: dict(loans=[
+   dict(who="Candidate", lender="State Bank of India", nature="Housing loan", amount=1498779.10, page=22, ex="Housing Loan- State Bank of India Rs. 14,98,779.10/-"),
+   dict(who="Candidate", lender="State Bank of India", nature="Housing loan top-up", amount=4272958.21, page=22, ex="Housing Loan- Top-up State Bank of India Rs. 42,72,958.21/-"),
+   dict(who="Candidate", lender="State Bank of India", nature="Kisan Credit Card long-term loan", amount=95843.36, page=22, ex="KCC LONG TERM LOAN Rs. 95,843.36/- State Bank of India"),
+   dict(who="Candidate", lender="Directorate of Accounts (Government of Goa)", nature="Car advance", amount=954000, page=22, ex="Car Advance- Directorate of Accounts Rs. 9,54,000/-"),
+   dict(who="Candidate", lender="Directorate of Accounts (Government of Goa)", nature="House building advance", amount=1695000, page=22, ex="House Building Advance- Directorate of Accounts Rs. 16,95,000/-"),
+   dict(who="Candidate", lender="Individual (Bhausaheb Suryaji Rane)", nature="Loan from an individual", amount=800000, page=22, ex="1. Bhausaheb Suryaji Rane- Rs. 8,00,000/-"),
+   dict(who="Candidate", lender="Individual (Pratibha Bhausaheb Rane)", nature="Loan from an individual", amount=2400000, page=22, ex="2. Pratibha Bhausaheb Rane- Rs. 24,00,000/-"),
+   dict(who="Candidate", lender="Individual (Rupesh Thanekar)", nature="Loan from an individual", amount=200000, page=22, ex="3. Rupesh Thanekar- Rs. 2,00,000/-"),
+   dict(who="Candidate", lender="Sannavarya Seth Enterprises (firm)", nature="Loan from a firm", amount=2600000, page=22, ex="4. Sannavarya Seth Enterprises- Rs. 26,00,000/-"),
+   dict(who="Spouse", lender="Shree Shantadurga Higher Secondary Staff Co-op. Society, Bicholim", nature="Co-operative society loan", amount=497427, page=22, ex="Shree Shantadurga Higher Secondary School Staff Coop. Society Ltd. Bicholim Rs. 4,97,427/-")],
+   props=[dict(who="Candidate", what="All immovable property (land at Mayem, Talekhol-Dodamarg and Poriem-Sattari; a plot at Harvalem; a flat), current market value, including about Rs 15 lakh as a share of ancestral property", amount=42900000, page=21, ex="Rs. 4,29,00,000/- Total of current market value of (i) to (v) above ... Proportionate share of Approx. Rs. 15,00,000/- in Ancestral undivided residential property"),
+          dict(who="Spouse", what="Immovable property, current market value", amount=900000, page=20, ex="Rs. 9,00,000/-")],
+   totals=dict(candidate=14516580.67, spouse=497427), bank="The affidavit gives outstanding balances only; EMI amounts are not declared. The candidate's loans include housing, vehicle and house-building advances."),
+}
+for c in CONSTS:
+    ac = c["ac_no"]; sid = ECI_FILES[ac][0]; f = FIN[ac]; f["source"] = sid
+    for k, e in enumerate(f["loans"]):
+        cid = f"CLM-{ac:02d}-loan-{k+1}"; e["claim_id"] = cid
+        claim(cid, ac, f"Declared liability ({e['who']}): {e['nature']}, {e['lender']}", _inr(e["amount"]) + " outstanding", [sid], "Single-source reported", "2022-01-27", desc="Loan or liability declared in the 2022 ECI affidavit", note="Outstanding balance as declared. EMI or instalment is not stated.")
+        CLAIMS[-1].update(origin="ai", excerpt=e["ex"], page=str(e["page"]), excerpt_source=sid)
+    for k, e in enumerate(f["props"]):
+        cid = f"CLM-{ac:02d}-prop-{k+1}"; e["claim_id"] = cid
+        claim(cid, ac, f"Declared immovable property ({e['who']})", e["what"] + ": " + _inr(e["amount"]), [sid], "Single-source reported", "2022-01-27", desc="Immovable property declared in the 2022 ECI affidavit", note="Values are the candidate's own declared figures, not independently valued.")
+        CLAIMS[-1].update(origin="ai", excerpt=e["ex"], page=str(e["page"]), excerpt_source=sid)
+    c["finance_detail"] = f
 # ---- Public-sector appointment and company-registry lookups ----
 _dip = A / "corp/dip_gshc.html"
 src("SRC-GOA-DIP-GSHCL", title="iGOOD official directory: Goa State Horticultural Corporation Ltd. (contacts)", publisher="Department of Information & Publicity, Government of Goa", url="https://dip.goa.gov.in/igood/viewSubCategoryOneDetails/MTE1",

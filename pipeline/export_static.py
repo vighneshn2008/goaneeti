@@ -3,7 +3,8 @@ Run after backend/ingest.py:  python pipeline/export_static.py"""
 import sys, json, csv, io, pathlib, shutil
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "backend"))
-import db, qa, app as api  # noqa: E402
+import os, db, qa, app as api  # noqa: E402
+if os.environ.get("GN_DB"): db.DB_PATH = pathlib.Path(os.environ["GN_DB"])  # build from a scratch database when the main one is locked by a running server
 OUT = ROOT / "web" / "api"
 if OUT.exists(): shutil.rmtree(OUT)
 (OUT / "claims").mkdir(parents=True); (OUT / "export").mkdir()

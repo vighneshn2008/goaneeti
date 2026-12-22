@@ -6528,6 +6528,709 @@
    "excerpt_source": "SRC-ECI-AFF-SAWANT"
   },
   {
+   "claim_id": "CLM-03-loan-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC03",
+   "attribute_name": "Declared liability (Candidate): Loan from an individual, An individual (Krishna Shetye)",
+   "original_value": "₹900,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHETYE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan or dues to any other individuals/entity: Rs. 900,000 to Krishna Shetye",
+   "page": "28",
+   "excerpt_source": "SRC-ECI-AFF-SHETYE"
+  },
+  {
+   "claim_id": "CLM-03-loan-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC03",
+   "attribute_name": "Declared liability (Candidate): Other liability (creditors), Creditors",
+   "original_value": "₹9,239,363 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHETYE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Any other liability: Creditors Rs. 92,39,363/-",
+   "page": "28",
+   "excerpt_source": "SRC-ECI-AFF-SHETYE"
+  },
+  {
+   "claim_id": "CLM-03-loan-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC03",
+   "attribute_name": "Declared liability (Spouse): Other liability (creditors), Creditors",
+   "original_value": "₹24,216,227 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHETYE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Any other liability: Creditors Rs. 2,42,16,227/-",
+   "page": "28",
+   "excerpt_source": "SRC-ECI-AFF-SHETYE"
+  },
+  {
+   "claim_id": "CLM-03-prop-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC03",
+   "attribute_name": "Declared immovable property (Candidate)",
+   "original_value": "All immovable property (agricultural and non-agricultural land, buildings), current market value: ₹150,778,000",
+   "sources": [
+    "SRC-ECI-AFF-SHETYE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Values are the candidate's own declared figures, not independently valued.",
+   "claim_description": "Immovable property declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total of current market value of (i) to (v) above Rs. 15,07,78,000",
+   "page": "28",
+   "excerpt_source": "SRC-ECI-AFF-SHETYE"
+  },
+  {
+   "claim_id": "CLM-03-prop-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC03",
+   "attribute_name": "Declared immovable property (Spouse)",
+   "original_value": "All immovable property, current market value: ₹203,248,350",
+   "sources": [
+    "SRC-ECI-AFF-SHETYE"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Values are the candidate's own declared figures, not independently valued.",
+   "claim_description": "Immovable property declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Total of current market value Rs. 20,32,48,350",
+   "page": "28",
+   "excerpt_source": "SRC-ECI-AFF-SHETYE"
+  },
+  {
+   "claim_id": "CLM-16-loan-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Candidate): Loan (nature not stated in the row), Bank of India, Bicholim",
+   "original_value": "₹988,375.56 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Bank of India, Bicholim Branch Rs. 9,88,375.56 Out standing Balance",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Candidate): Personal loan, Canara Bank, Sanquelim",
+   "original_value": "₹1,000,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Canara Bank, Sanquelim Branch Personnel Loan Rs. 10,00,000.00",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Candidate): Loan against LIC policy, Loan against an LIC endowment policy",
+   "original_value": "₹500,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan against LIC Policy (endowment Policy) Rs. 5,00,000.00",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Candidate): Co-operative society loan, Mayem Gramvikas Multi-Purpose Co-operative Society",
+   "original_value": "₹575,221 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Mayem Gramvikas Multi-Purpose Co.-Operative Society Rs. 5,75,221.00",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): Commercial loan for JCB, Bank of India, Bicholim",
+   "original_value": "₹1,462,583 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Commercial Loan - for JCB Rs. 14,62,583.00",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): Loan against fixed deposit (Shree Sateri Painters), Bank of India, Bicholim",
+   "original_value": "₹176,482.21 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan against FD SHREE SATERI PAINTERS Rs. 1,76,482.21",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): Gold loan, Bank of India, Bicholim",
+   "original_value": "₹467,300 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Gold Loan Rs. 4,67,300.00",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): COVID personal loan, Bank of India, Bicholim",
+   "original_value": "₹174,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "COVID PERSONAL LOAN Rs. 1,74,000.00",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-9",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): COVID personal loan, Bank of India, Bicholim",
+   "original_value": "₹987,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "COVID PERSONAL LOAN Rs. 9,87,000.00",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-10",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): Loan against overdraft (Shree Sateri Painters), Bank of India, Bicholim",
+   "original_value": "₹1,264,549.67 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan against OD SHREE SATERI PAINTERS Rs. 12,64,549.67",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-11",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): Commercial loan (Shree Sateri Painters), Bank of India, Bicholim",
+   "original_value": "₹1,179,975 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Commercial Loan SHREE SATERI PAINTERS Rs. 11,79,975.00",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-12",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): Commercial loan (Shree Sateri Painters), Bank of India, Bicholim",
+   "original_value": "₹1,505,271 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Commercial Loan SHREE SATERI PAINTERS Rs. 15,05,271.00",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-13",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): Commercial loan (Shree Sateri Painters), IndusInd Bank, Panaji",
+   "original_value": "₹490,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Commercial Loan SHREE SATERI PAINTERS Rs. 4,90,000.00",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-14",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): Commercial loan (Shree Sateri Painters), IndusInd Bank, Panaji",
+   "original_value": "₹2,525,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Commercial Loan SHREE SATERI PAINTERS Rs. 25,25,000.00",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-15",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): Commercial loan (Shree Sateri Painters), IndusInd Bank, Panaji",
+   "original_value": "₹2,500,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Commercial Loan SHREE SATERI PAINTERS Rs. 25,00,000.00",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-16",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): Co-operative society loan, Mayem Gramvikas Multi-Purpose Co-operative Society",
+   "original_value": "₹286,635 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan Account No.: 8/LTS/14 Rs. 2,86,635.00",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-loan-17",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared liability (Spouse): Co-operative society loan against deposit, Mayem Gramvikas Multi-Purpose Co-operative Society",
+   "original_value": "₹53,742 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Loan Account No.: 8/FDL/12 Rs. 53,742.00",
+   "page": "24",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-prop-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared immovable property (Spouse)",
+   "original_value": "Four agricultural plots at Mayem (about 9.38 acres, jointly), bought 2015-16 for about Rs 1.69 crore; declared current value about Rs 2.00 crore: ₹20,000,000",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Values are the candidate's own declared figures, not independently valued.",
+   "claim_description": "Immovable property declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Approximately 9.38125 acres (jointly) ... Approximately Total Rs. 1,68,62,000.00/- ... Approximately Rs. 2,00,00,000.00/- (Jointly)",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-prop-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared immovable property (Candidate)",
+   "original_value": "Agricultural land at Dodamarg, Sindhudurg (about 1 acre), bought 11 Nov 2019 for Rs 4,00,000: ₹450,000",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Values are the candidate's own declared figures, not independently valued.",
+   "claim_description": "Immovable property declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Dodamarg, Sindhudurg ... Approximately 01 acres ... 11/11/2019 ... Rs. 4,50,000.00/-",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-16-prop-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC16",
+   "attribute_name": "Declared immovable property (Candidate)",
+   "original_value": "Share (1/3) of an ancestral 2BHK house, 1,270 sq ft, Bicholim: ₹1,000,000",
+   "sources": [
+    "SRC-ECI-AFF-SHET"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Values are the candidate's own declared figures, not independently valued.",
+   "claim_description": "Immovable property declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "2BHK RCC House (Inherent Property) ... Rs. 30,00,000.00/- (1/3 Share) = Rs. 10,00,000/-",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-SHET"
+  },
+  {
+   "claim_id": "CLM-17-loan-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared liability (Candidate): Housing loan, State Bank of India",
+   "original_value": "₹1,498,779.1 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Housing Loan- State Bank of India Rs. 14,98,779.10/-",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
+   "claim_id": "CLM-17-loan-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared liability (Candidate): Housing loan top-up, State Bank of India",
+   "original_value": "₹4,272,958.21 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Housing Loan- Top-up State Bank of India Rs. 42,72,958.21/-",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
+   "claim_id": "CLM-17-loan-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared liability (Candidate): Kisan Credit Card long-term loan, State Bank of India",
+   "original_value": "₹95,843.36 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "KCC LONG TERM LOAN Rs. 95,843.36/- State Bank of India",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
+   "claim_id": "CLM-17-loan-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared liability (Candidate): Car advance, Directorate of Accounts (Government of Goa)",
+   "original_value": "₹954,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Car Advance- Directorate of Accounts Rs. 9,54,000/-",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
+   "claim_id": "CLM-17-loan-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared liability (Candidate): House building advance, Directorate of Accounts (Government of Goa)",
+   "original_value": "₹1,695,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "House Building Advance- Directorate of Accounts Rs. 16,95,000/-",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
+   "claim_id": "CLM-17-loan-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared liability (Candidate): Loan from an individual, Individual (Bhausaheb Suryaji Rane)",
+   "original_value": "₹800,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "1. Bhausaheb Suryaji Rane- Rs. 8,00,000/-",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
+   "claim_id": "CLM-17-loan-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared liability (Candidate): Loan from an individual, Individual (Pratibha Bhausaheb Rane)",
+   "original_value": "₹2,400,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "2. Pratibha Bhausaheb Rane- Rs. 24,00,000/-",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
+   "claim_id": "CLM-17-loan-8",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared liability (Candidate): Loan from an individual, Individual (Rupesh Thanekar)",
+   "original_value": "₹200,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "3. Rupesh Thanekar- Rs. 2,00,000/-",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
+   "claim_id": "CLM-17-loan-9",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared liability (Candidate): Loan from a firm, Sannavarya Seth Enterprises (firm)",
+   "original_value": "₹2,600,000 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "4. Sannavarya Seth Enterprises- Rs. 26,00,000/-",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
+   "claim_id": "CLM-17-loan-10",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared liability (Spouse): Co-operative society loan, Shree Shantadurga Higher Secondary Staff Co-op. Society, Bicholim",
+   "original_value": "₹497,427 outstanding",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Outstanding balance as declared. EMI or instalment is not stated.",
+   "claim_description": "Loan or liability declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Shree Shantadurga Higher Secondary School Staff Coop. Society Ltd. Bicholim Rs. 4,97,427/-",
+   "page": "22",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
+   "claim_id": "CLM-17-prop-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared immovable property (Candidate)",
+   "original_value": "All immovable property (land at Mayem, Talekhol-Dodamarg and Poriem-Sattari; a plot at Harvalem; a flat), current market value, including about Rs 15 lakh as a share of ancestral property: ₹42,900,000",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Values are the candidate's own declared figures, not independently valued.",
+   "claim_description": "Immovable property declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Rs. 4,29,00,000/- Total of current market value of (i) to (v) above ... Proportionate share of Approx. Rs. 15,00,000/- in Ancestral undivided residential property",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
+   "claim_id": "CLM-17-prop-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC17",
+   "attribute_name": "Declared immovable property (Spouse)",
+   "original_value": "Immovable property, current market value: ₹900,000",
+   "sources": [
+    "SRC-ECI-AFF-SAWANT"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Values are the candidate's own declared figures, not independently valued.",
+   "claim_description": "Immovable property declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "Rs. 9,00,000/-",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-SAWANT"
+  },
+  {
    "claim_id": "CLM-16-corp-appt-gshcl",
    "entity_type": "constituency_mla",
    "entity_id": "AC16",

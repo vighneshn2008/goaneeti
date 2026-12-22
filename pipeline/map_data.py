@@ -51,20 +51,25 @@ def topic(t):
     return "Other"
 
 to17 = {}; items = []; unplaced = collections.Counter(); topics = {}; per_year = {}
+import sys; sys.path.insert(0, str(pathlib.Path(__file__).parent)); from facilities import F as FAC
+FACRX = [(f[0], re.compile(f[7], re.I)) for f in FAC]
 def add(kind, ac, owner, date, ref, title, text, extra=None):
     pl, banned = places_in(title + " " + text)
     if banned and not pl: return
     d = dict(k=kind, ac=ac, o=owner, d=date, r=ref, t=title, p=pl, tp=topic(title))
+    ft = norm(title + " " + text)
+    fl = [fid for fid, rx in FACRX if rx.search(ft)]
+    if fl: d["f"] = fl
     if extra: d.update(extra)
-    if not pl: unplaced[(kind, owner)] += 1
-    if pl or kind != "assembly": items.append(d)
+    if not fl: unplaced[(kind, owner)] += 1
+    if fl or ac or kind != "assembly": items.append(d)
 
 # ---- LAQs by the two researched MLAs (full text) ----
 own_items = {}
 for o, ac in ((249, 16), (242, 3)):
     for i in json.load(open(A / f"eassembly/laq_owner_{o}.json", encoding="utf8"))["items"]:
         d = i["detail"]; own_items[(o, i["application_id"])] = i
-        add("laq", ac, o, i["inward"][:10], ("Starred " if d.get("QuestionType") == 1 else "Unstarred ") + str(d["QuestionNo"]), d["Title"].strip(), d.get("QuestionText") or "")
+        add("laq", ac, o, i["inward"][:10], ("Starred " if d.get("QuestionType") == 1 else "Unstarred ") + str(d["QuestionNo"]), d["Title"].strip(), d.get("QuestionText") or "", dict(i=f"{o}-{i['application_id']}"))
         topics.setdefault(ac, collections.Counter())[topic(d["Title"])] += 1
         to17.setdefault(ac, collections.Counter())["cm" if d.get("QuestionToMember") == 17 else "other"] += 1
         per_year.setdefault(ac, collections.Counter())[i["inward"][:4]] += 1
@@ -95,7 +100,8 @@ places = {g["n"]: dict(lat=g["lat"], lon=g["lon"], src=g["src"]) for g in gaz.va
 stats = dict(all_topics=dict(all_topics.most_common()), to17={str(k): dict(v) for k, v in to17.items()}, topics={str(k): dict(v) for k, v in topics.items()}, per_year={str(k): dict(v) for k, v in per_year.items()}, total_all=total_all,
              to_cm=dict(total=sum(to_cm.values()), by_year={str(k): v for k, v in sorted(to_cm.items(), key=lambda kv: str(kv[0]))}, topics=dict(to_cm_topics.most_common()), recent=[dict(sitting=a, no=b, title=t, owner=o) for a, b, t, o in to_cm_recent[:8]]),
              unplaced={f"{k[0]}|{k[1]}": v for k, v in unplaced.items()}, owners=len(by_owner))
-payload = dict(built=datetime.date.today().isoformat(), places=places, items=items, stats=stats,
+facilities = {f[0]: dict(n=f[1], kind=f[2], lat=f[3], lon=f[4], osm=f[5], note=f[6]) for f in FAC if f[3] and any(f[0] in it.get("f", []) for it in items)}
+payload = dict(built=datetime.date.today().isoformat(), facilities=facilities, places=places, items=items, stats=stats,
                gazetteer="OpenStreetMap contributors (ODbL): place nodes within Goa via the Overpass API, plus individual Nominatim lookups. Base map tiles: OpenStreetMap.")
 (ROOT / "web/map.js").write_text("window.GN_MAP = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf8")
 print("items", len(items), "places pinned", len(places), "unplaced", sum(unplaced.values()), "all-assembly", total_all, "to CM", sum(to_cm.values()))

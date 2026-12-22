@@ -226,11 +226,19 @@
 
   const PCOL2 = { MGP: "#d9a21b", BJP: "#F28C28", Independent: "#747D82", INC: "#3b7ea1" };
   function partyHistory(p) {
-    const h = p.party_history; if (!h) return "";
+    const h = p.party_history; if (!h || !h.changed) return "";
     const ev = h.events.map((e) => `<li><i style="background:${PCOL2[e.party] || "#747D82"}"></i><div><b>${esc(e.date.length === 10 ? new Date(e.date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : e.date.length === 7 ? new Date(e.date + "-01").toLocaleDateString("en-GB", { month: "short", year: "numeric" }) : e.date)}</b> <span class="chip c-none">${esc(e.party)}</span>${cb(e.claim_id, "Party history", e.sources)}<p>${esc(e.event)}</p>${e.note ? `<small>${esc(e.note)}</small>` : ""}</div></li>`).join("");
-    return `<div class="phist"><h3 style="margin:0 0 4px">Party history${h.changed ? ` <span class="flag">⚑ changed party</span>` : ""}</h3><p class="sub" style="margin:0 0 10px">${esc(h.note)}</p><ol class="tl">${ev}</ol></div>`;
+    return `<div class="phist"><h3 style="margin:0 0 4px">Party history${h.changed ? ` <span class="flag">⚑ changed party</span>` : ""}</h3><p class="sub" style="margin:0 0 10px">${esc(h.note)}</p><ol class="tl h">${ev}</ol></div>`;
   }
-  const mlaPhoto = (ac, ini) => { const P = (window.GN_PHOTOS || {}).photos || {}, ph = P[ac]; return ph ? `<div class="avatar ph"><img src="${esc(ph.file)}" alt="Candidate photograph of ${esc(ph.ecl_name)}" loading="lazy"><small>Photo: Election Commission of India, 2022 nomination</small></div>` : `<div class="avatar">${esc(ini)}<small>Photograph not available</small></div>`; };
+  const mlaPhoto = (ac, ini) => { const P = (window.GN_PHOTOS || {}).photos || {}, ph = P[ac]; return ph ? `<div class="avatar ph"><img src="${esc(ph.file)}" alt="Candidate photograph of ${esc(ph.ecl_name)}" loading="lazy"></div>` : `<div class="avatar">${esc(ini)}<small>Photograph not available</small></div>`; };
+  const PSYM = { "Bharatiya Janata Party": ["BJP.png", "Lotus"], BJP: ["BJP.png", "Lotus"], "Indian National Congress": ["INC.png", "Hand"], INC: ["INC.png", "Hand"], "Maharashtrawadi Gomantak Party": ["MGP.png", "Lion"], MAG: ["MGP.png", "Lion"], MGP: ["MGP.png", "Lion"], "Aam Aadmi Party": ["AAP.png", "Broom"], "Revolutionary Goans Party": ["RGP.jpg", "Football"], "Goa Forward Party": ["GFP.png", "Coconut"] };
+  const partySym = (n, size) => { const s = PSYM[n]; return s ? `<img class="psym" src="assets/party/${s[0]}" alt="${esc(s[1])} election symbol" title="Election symbol: ${esc(s[1])}" height="${size || 28}">` : ""; };
+  function relativesBlock(p) {
+    const k = p.corporate; if (!k) return "";
+    const rel = (k.relatives || []), sp = k.entries.filter((e) => /spouse/i.test(e.who));
+    if (!rel.length && !sp.length) return "";
+    return `<div class="phist"><h3 style="margin:0 0 4px">Relatives involved</h3><p class="sub" style="margin:0 0 10px">Only relationships stated in a public source. The spouse's name is not republished.</p><div class="plist">${rel.map((r) => `<div class="proj"><b>${esc(r.name)}</b> · ${esc(r.relation)}${cb(r.claim_id, r.name, r.sources)}<br><small>${esc(r.role)}</small></div>`).join("")}${sp.map((e) => `<div class="proj"><b>Spouse</b> · ${esc(e.kind)}: ${esc(e.name)}${cb(e.claim_id, e.name, [k.source])}<br><small>Declared in the 2022 affidavit, p. ${e.page}${e.sector && SECT_RANK[e.sector] ? " · sector: " + esc(e.sector) : ""}</small></div>`).join("")}</div><p class="sub" style="margin:8px 0 0"><a href="#/rep/${p.ac_no}/corporate">Full corporate interests →</a></p></div>`;
+  }
   function overview(p, d, myEv) {
     const ac = p.ac_no, w = p.candidates[0], r = p.candidates[1], tot = p.candidates.reduce((s, x) => s + x.votes, 0), lg = LEG[ac], pr = D.prs[ac], a = p.affidavits[0], A = [...p.affidavits].sort((x, y) => x.year - y.year);
     const vm = cb(p.facts.find((f) => f.field.startsWith("Victory margin")).claim_id, "Victory margin", p.facts[0].sources) + (p.facts.some((f) => f.alternatives) ? `<span class="neq" title="Sources differ slightly">≠</span>` : "");
@@ -251,6 +259,15 @@
       <div class="rolebar"><b>Roles</b>${roles.map((x) => `<span><i>${ICON.flag}</i>${x}</span>`).join("")}${p.prior ? `<span><i>${ICON.vote}</i>Earlier: ${p.prior.map((x) => `${esc(x.year)} ${esc(x.party)}`).join(" · ")}</span>` : ""}</div>
       <details class="more"><summary>Show all election details</summary><table class="t">${facts}</table></details>
       <details class="more"><summary>Show committee list</summary><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)}</td></tr>`).join("")}</table></details>`;
+  }
+  function finDetail(p) {
+    const f = p.finance_detail; if (!f) return "";
+    const m = (n) => crore(n), by = (w) => f.loans.filter((e) => e.who === w);
+    const sum = (l) => l.reduce((s, e) => s + e.amount, 0);
+    const rows = (l) => l.map((e) => `<tr><td>${esc(e.lender)}<br><small>${esc(e.nature)}</small></td><td class="num">${m(e.amount)}</td><td>${cb(e.claim_id, e.nature + ", " + e.lender, [f.source])}</td></tr>`).join("");
+    const grp = (w, title) => by(w).length ? `<h4 style="margin:14px 0 6px">${title} · ${m(sum(by(w)))} outstanding</h4><table class="t cols">${rows(by(w))}</table>` : "";
+    return `<div class="phist"><h3 style="margin:0 0 4px">Loans and liabilities declared</h3><p class="sub" style="margin:0 0 6px">As declared in the 2022 affidavit. Amounts are the balance outstanding. ${esc(f.bank)}</p>${grp("Candidate", "Candidate")}${grp("Spouse", "Spouse (name not republished)")}
+      <h3 style="margin:22px 0 6px">Immovable property declared</h3><div class="plist">${f.props.map((e) => `<div class="proj"><b>${m(e.amount)}</b> · ${esc(e.who)}${cb(e.claim_id, "Immovable property", [f.source])}<br><small>${esc(e.what)} · affidavit p. ${e.page}</small></div>`).join("")}</div></div>`;
   }
   function finances(p) {
     const A = [...p.affidavits].sort((x, y) => x.year - y.year); if (!A.length) return empty("No affidavit loaded", "");
@@ -395,7 +412,7 @@
     const nr = (t) => empty("Not yet researched", `${esc(t)} for ${esc(d.ac)} has not been researched. Absence of records here is not evidence that nothing exists.`);
     let body = "";
     if (tab === "overview") {
-      body = p ? doesPanel(ac, p, d).replace(/<\/div>$/, attendanceTile(ac) + "</div>") + partyHistory(p) + overview(p, d, myEv)
+      body = p ? partyHistory(p) + relativesBlock(p) + overview(p, d, myEv) + `<h3 style="margin:26px 0 10px">Work in the Assembly</h3>` + doesPanel(ac, p, d).replace(/<\/div>$/, attendanceTile(ac) + "</div>")
       : `<div class="two"><div><table class="t"><tr><th>MLA</th><td>${esc(d.mla)} ${cb(d.mla_claim, "MLA")}</td></tr><tr><th>Constituency</th><td>${d.ac_no} · ${esc(d.ac)}</td></tr><tr><th>Party</th><td>${par ? esc(par) + cb(councilClaim(d), "Council entry") : "<i>not yet researched</i>"}</td></tr>
         <tr><th>2022 victory margin</th><td>${fmt(d.won)} votes ${cb(d.mla_claim.replace("-mla", "-margin"), "Victory margin")} ${chip("Single-source reported")}<div class="alt-box" style="border-color:#c9bfa8;background:#faf6ec;color:#4c5a63">Stated on the Assembly member page; ECI results not yet cross-checked for this constituency.</div></td></tr>
         ${d.office ? `<tr><th>Office (Assembly page)</th><td>${esc(d.office)} ${cb("", "Assembly page", [d.source])}</td></tr>` : ""}${myEv.length ? myEv.map((e) => `<tr><th>${fdate(e.date)}</th><td>${esc(e.text)}</td></tr>`).join("") : ""}${d.council ? `<tr><th>Portfolios</th><td>${esc(d.council.portfolios_text)} ${cb(councilClaim(d), "Council of Ministers")}</td></tr>` : ""}</table></div>
@@ -404,13 +421,13 @@
     else if (tab === "legislative") body = ac === 17 ? `${empty("Questions not applicable", esc(D.prs[17].note) + " " + cb(D.prs[17].claims.note, "PRS note", [D.prs[17].source]))}${p.committees.length ? `<h3 style="margin:24px 0 8px">Committee memberships</h3><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)} ${cb(m.claim_id, "Committee")}</td></tr>`).join("")}</table>` : ""}` : lg ? `<div class="stats"><div class="stat"><b>${fmt(lg.total)}</b><span>Questions tabled</span></div><div class="stat"><b>${lg.starred}</b><span>Starred</span></div><div class="stat"><b>${lg.unstarred}</b><span>Unstarred</span></div><div class="stat"><b>${p ? p.committees.length : "—"}</b><span>Committee entries</span></div></div>
       ${D.prs[ac] ? `<div class="hint" style="margin-bottom:16px"><b>Independent cross-check (PRS MLA Track, ${esc(D.prs[ac].window)}):</b> attendance ${esc(D.prs[ac].attendance)} ${cb(D.prs[ac].claims.attendance, "PRS attendance", [D.prs[ac].source])}; questions ${D.prs[ac].questions} ${cb(D.prs[ac].claims.questions, "PRS questions")}. The two counts differ because of cut-off dates and counting rules; both are shown rather than reconciled.</div>` : ""}
       ${attendanceTile(ac) ? `<div class="tiles" style="margin-bottom:20px">${attendanceTile(ac)}</div>` : ""}${answerList(p && p.answers)}${repMap(ac, { title: "Where his questions point", kinds: ["laq", "answer"], on: ["laq", "answer"], tag: "q" })}<div class="two" style="margin-top:22px"><div class="card"><h3>Questions per year ${cb(lg.claims.total, "Questions tabled (archive search)", [lg.source])}</h3>${stackBars(Object.keys(lg.by_year), [{ l: "Questions by year submitted", c: "#F28C28", data: lg.by_year }])}</div><div><h3 style="margin-bottom:8px">Recent questions</h3>${lg.recent.map((r) => `<div style="padding:10px 0;border-bottom:1px solid var(--line)"><b>${r.starred ? "★ " : ""}${esc(r.title)}</b><br><small style="color:#747D82">No. ${esc(r.no)} · submitted ${esc(r.submitted)} · ${esc(r.text.slice(0, 160))}…</small></div>`).join("")}<p class="sub" style="margin-top:10px">Government answers are published as PDFs in the Assembly's archive; a sample is summarised above. ${cb(lg.claims.total, "Archive search", [lg.source])}</p></div></div>` : (p ? empty("Question harvest pending", "Legislative question records for this MLA are still being collected; nothing is shown until they are verified.") + (p.committees.length ? `<h3 style="margin:24px 0 8px">Committee memberships</h3><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)} ${cb(m.claim_id, "Committee")}</td></tr>`).join("")}</table>` : "") : nr("Legislative records"));
-    else if (tab === "finances") body = p ? finances(p) : nr("Election affidavits");
+    else if (tab === "finances") body = p ? finances(p) + finDetail(p) : nr("Election affidavits");
     else if (tab === "corporate") body = (p && p.corporate ? corpBlock(p) : nr("Corporate (MCA) records"));
     else if (tab === "issues") body = issueList(p && p.issues) || nr("Public issues");
     else body = `<div id="evlist">Loading claims…</div>`;
     return `<div class="pagehead dark"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › <a href="#/reps">Representatives</a> › ${esc(d.ac)}</div>
       <div class="profhead">${mlaPhoto(d.ac_no, ini)}<div><h1>${esc(d.mla)}</h1><p style="margin:6px 0 10px">${esc(d.ac)} (AC ${d.ac_no})${p ? " · " + esc(p.taluka) + " taluka · " + esc(p.district) : ""}</p>
-        ${par ? `<span class="pill">${esc(Object.keys(ABB).find((k) => ABB[k] === par) || par)}</span> ` : `<span class="pill" style="background:rgba(255,255,255,.12);color:#c9d5db">Party not yet researched</span> `}${roleOf(d) ? `<span class="pill" style="background:rgba(255,255,255,.14);color:#fff">${roleOf(d)}</span>` : ""}
+        ${par ? `<span class="pill">${partySym(par, 18)}${esc(Object.keys(ABB).find((k) => ABB[k] === par) || par)}</span> ` : `<span class="pill" style="background:rgba(255,255,255,.12);color:#c9d5db">Party not yet researched</span> `}${roleOf(d) ? `<span class="pill" style="background:rgba(255,255,255,.14);color:#fff">${roleOf(d)}</span>` : ""}
         <p style="margin:14px 0 0;font-size:14px;color:#c9d5db">2022 victory margin <b style="color:#fff;font:600 26px var(--serif);margin:0 6px">${fmt(marginOf(d))}</b> votes</p></div></div></div></div>
       <section class="s"><div class="wrap"><div class="tabs">${tabs.map(([k, l]) => `<button class="${k === tab ? "on" : ""}" data-tab="${k}">${l}</button>`).join("")}</div>${body}</div></section>`;
   };
