@@ -254,3 +254,12 @@ _t = light_profile(24, "pipeline/data/amonkar_affidavit_2022.json", "SRC-ECI-AFF
     relatives=[], edu=("Bachelor of Arts, April 1997, Mormugao Education Society, Zuarinagar, Goa University", "Graduate", 23), owner=251, who="Sankalp Amonkar",
     registry="Company-registry check: the affidavit lists business concerns (for example Amonkar Shipping and West Coast Shipyard) as places where capital or advances are held, and names several firms as lenders or borrowers; it does not say whether any is a registered company. No director search was run on his name in this pass.",
     completeness_extra=[["Company registry check", "Not yet researched", "The affidavit names business concerns; whether any is a registered company was not checked in this pass."], ["Relatives", "Researched", "No relative is listed: the affidavit names the spouse and two dependants, who are not public representatives; the dependants are not named here."]])
+
+
+# ---- Navelim (AC 33): Ulhas Tuenkar (BJP) ----
+_t = light_profile(33, "pipeline/data/tuenkar_affidavit_2022.json", "SRC-ECI-AFF-TUENKAR",
+    dict(id="SRC-WIKI-TUENKAR", title="Ulhas Tuenkar (Wikipedia)", url="https://en.wikipedia.org/wiki/Ulhas_Tuenkar", file="corp/wiki_tuenkar.wikitext", locator="Infobox and lead"),
+    [("win22", "2022-03-10", "BJP", "Won Navelim on a Bharatiya Janata Party ticket in the 2022 election, defeating Valanka Alemao of the Trinamool Congress by 430 votes (Wikipedia)", ["SRC-ECI-DR-XLSX", "SRC-ECI-AFF-TUENKAR", "SRC-WIKI-TUENKAR"], None, "Primary-source verified")],
+    relatives=[], edu=("Fitter course, Industrial Training Institute, Farmagudi, Goa, 1982", "Others", 9), owner=256, who="Ulhas Tuenkar",
+    registry="Company-registry check: the affidavit names no private company or firm in which he or his spouse holds an interest; his declared income is salary, allowances and rent, and the spouse's is bank interest. No director search was run on his name in this pass.",
+    completeness_extra=[["Company registry check", "Not yet researched", "No private company is named in the affidavit; no director search was run in this pass."], ["Party history before 2022", "Researched", "Wikipedia gives only the 2022 BJP ticket; no earlier party membership was found in the sources checked. That is not proof that none existed."], ["Relatives", "Researched", "No relative is listed: the affidavit names the spouse, a retired bank employee, and dependants who are not public representatives; they are not named here."]])

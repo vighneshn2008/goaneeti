@@ -1,0 +1,207 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2730; uploaded 2022-01-28). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 33,
+ "ac": "Navelim",
+ "candidate": "Ulhas Tuenkar",
+ "party": "Bharatiya Janata Party",
+ "uploaded": "2022-01-28",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Navelim, 2022 (portal id 2730; uploaded 2022-01-28)",
+  "archive": "archive/eci_affidavits/tuenkar_2022_a2730.pdf",
+  "sha256": "79f510964740542859017a109f089709584c50ffa9bf4d2940a20fcfd7fc6135",
+  "pages": 48,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "The candidate declares no pending criminal case (item 5) and no conviction (item 6).",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2016-17": 246982,
+   "2017-18": 209847,
+   "2018-19": 115712,
+   "2019-20": 129860,
+   "2020-21": 38007
+  },
+  "spouse": {
+   "2016-17": 683671,
+   "2017-18": 652918,
+   "2018-19": 617778,
+   "2019-20": 509660,
+   "2020-21": 966220
+  }
+ },
+ "totals": {
+  "self_assets": 9428771,
+  "spouse_assets": 12932006,
+  "self_liab": 110000,
+  "spouse_liab": 0,
+  "movable_self": 2428771,
+  "immovable_self": 7000000
+ },
+ "loan_lenders": {
+  "self": {
+   "Canara Bank (car loan)": 110000
+  },
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [],
+ "notes": [
+  "Sworn about 27-28 Jan 2022 (BJP candidate); values as on or near the filing date.",
+  "The affidavit is a scan; the figures were read from the page images. The properties are jointly owned with the spouse and the same market value is printed in both columns, so the self and spouse figures are not additive.",
+  "The home address, telephone, e-mail, PAN, account and policy numbers, vehicle registrations and the dependants' names are omitted.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me; Abstract item 5: NIL",
+   "page": 2
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence; Abstract item 6: NIL",
+   "page": 3
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: social worker and sitting Zilla Panchayat member (Davorlim); spouse: retired bank employee. Sources: salary, allowances and rent from properties (candidate); bank interest (spouse)",
+   "excerpt": "(9) Self: Social Worker, sitting Z.P. member; Spouse: Retired Bank Employee; (9A) Self: Salary/Allowances, Rent from properties; Spouse: Bank Interest",
+   "page": 9
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 38,007; 2019-20 Rs 1,29,860; 2018-19 Rs 1,15,712; 2017-18 Rs 2,09,847; 2016-17 Rs 2,46,982",
+   "excerpt": "(4) Self: 2020-21 Rs.38007.00; 2019-20 Rs.129860.00; 2018-19 Rs.115712.00; 2017-18 Rs.209847.00; 2016-17 Rs.246982.00",
+   "page": 1
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "FY 2020-21 Rs 9,66,220; 2019-20 Rs 5,09,660; 2018-19 Rs 6,17,778; 2017-18 Rs 6,52,918; 2016-17 Rs 6,83,671",
+   "excerpt": "(4) Spouse: 2020-21 Rs.966220.00; 2019-20 Rs.509660.00; 2018-19 Rs.617778.00; 2017-18 Rs.652918.00; 2016-17 Rs.683671.00",
+   "page": 1
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 24,28,771 in total: cash, bank deposits (savings and fixed deposits in co-operative banks and societies), insurance policies, a car (2016, Rs 8,50,000), a two-wheeler (2016, Rs 70,000) and gold 75 g (Rs 7,50,000)",
+   "excerpt": "(7)A(ix) Gross total value, Self: Rs. 24,28,770.92",
+   "page": 38
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 59,32,006 in total: deposits, insurance policies and gold 280 g (Rs 28,00,000)",
+   "excerpt": "(7)A(ix) Gross total value, Spouse: Rs. 59,32,006.33",
+   "page": 38
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Three properties, owned jointly with the spouse, in Davorlim (commercial and residential buildings); purchased 2004 and 2016 (cost declared Rs 3,05,270 for one; the purchase price on the abstract is Rs 4,28,470); approximate current market value Rs 70,00,000 each for self and spouse. Not inherited",
+   "excerpt": "(7)B(vi) Total of current market value Self Rs. 70,00,000.00; Abstract: purchase price Rs. 4,28,470.00; inherited Nil",
+   "page": 42
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Same jointly owned properties: approximate current market value Rs 70,00,000; purchase price Rs 4,28,470",
+   "excerpt": "(7)B(vi) Total of current market value Spouse Rs. 70,00,000.00",
+   "page": 42
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 1,10,000 in loans from banks and financial institutions (a car loan); no government dues",
+   "excerpt": "9. Liabilities: Loans from Bank, Financial Institutions and others (Total) Rs. 1,10,000.00; Government dues NIL",
+   "page": 11
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Nil",
+   "excerpt": "Liabilities: Spouse NIL",
+   "page": 11
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "Car loan from Canara Bank (candidate), Rs 1,10,000",
+   "excerpt": "(8) Loan or dues to Bank/Financial: Car loan, Canara",
+   "page": 42
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from companies and other lenders (candidate)",
+   "value": "None declared apart from the car loan",
+   "excerpt": "(8) Loans from persons/entities other than banks: NIL",
+   "page": 43
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from companies and other lenders (spouse)",
+   "value": "None declared",
+   "excerpt": "(8) Spouse: NIL",
+   "page": 43
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities (candidate)",
+   "value": "None declared; no government dues; no liabilities in dispute",
+   "excerpt": "(8)(ii) other liabilities NIL; item 10 liabilities under dispute NIL",
+   "page": 43
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets",
+   "value": "Insurance policies (candidate: Rs 1,00,000 and Rs 2,00,000; spouse: Rs 1,00,000, Rs 5,00,000 and Rs 1,00,000) and a postal savings account (spouse); no shares or mutual funds",
+   "excerpt": "(7)A(iv) Insurance policies: SBI Life, LIC, Reliance Nippon Life; Postal Savings Bank account; (iii) NIL",
+   "page": 37
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Nil: no personal loans or advances given to any person or entity",
+   "excerpt": "(7)A(v) Personal loans/advances given to any person or entity: NIL",
+   "page": 37
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "excerpt": "(9B) contracts with appropriate Government: NOT APPLICABLE (a) to (f)",
+   "page": 9
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (pages 42 to 43)",
+ "education": {
+  "category": "Others",
+  "detail": "Fitter course, Industrial Training Institute, Farmagudi, Goa, 1982",
+  "page": 9
+ }
+}

@@ -119,7 +119,7 @@
         <p class="sub" style="margin-top:12px">Parties known from the Council of Ministers page and the researched constituencies; the rest is not yet researched. ${cb("", "Party sources", ["SRC-GLA-COM", "SRC-ECI-DR-XLSX"])}</p></div>
       <div class="card"><h3>Legislative activity</h3><p class="sub">Questions tabled by year submitted (researched MLAs only)</p>${legYears().length ? stackBars(legYears(), legSeries()) : empty("Collection in progress", "Question records are still being gathered.")}<p style="margin:8px 0 0"><a href="#/legislature">View legislative records →</a></p></div></div></div></section>
     <section class="s"><div class="wrap"><div class="sh"><div><h2>Council of Ministers${cb("CLM-GOA-council", "Council of Ministers")}</h2><p>Every minister with the portfolios listed on the Assembly's Council of Ministers page. Select a name to open the profile.</p></div></div>
-      <div class="mgrid">${DIR.filter((d) => d.council).sort((x, y) => (y.ac_no === 17) - (x.ac_no === 17)).map((d) => { const pr = partyOf(d.ac_no); return `<a class="mcard" href="#/rep/${d.ac_no}"><div class="mtop">${thumb(d.ac_no, 56)}<b>${esc(strip(d.mla))}</b>${pr ? `<span class="chip c-none">${esc(pr)}</span>` : ""}</div><small>${esc(d.ac)} (AC ${d.ac_no})${d.ac_no === 17 ? " · Chief Minister" : ""}</small><p>${esc(d.council.portfolios_text || "Portfolios not listed")}</p>${PROFILED[d.ac_no] || AFFO()[d.ac_no] ? `<span class="chip c-prim">researched profile</span>` : ""}</a>`; }).join("")}</div></div></section>
+      <div class="mgrid">${DIR.filter((d) => d.council).sort((x, y) => (y.ac_no === 17) - (x.ac_no === 17)).map((d) => { const pr = partyOf(d.ac_no); return `<a class="mcard" href="#/rep/${d.ac_no}"><div class="mtop">${thumb(d.ac_no, 56)}<b>${esc(strip(d.mla))}</b>${pr ? `<span class="chip c-none">${priorParty(d.ac_no) ? esc(priorParty(d.ac_no)) + " → " : ""}${esc(pr)}</span>` : ""}</div><small>${esc(d.ac)} (AC ${d.ac_no})${d.ac_no === 17 ? " · Chief Minister" : ""}</small><p>${esc(d.council.portfolios_text || "Portfolios not listed")}</p>${PROFILED[d.ac_no] || AFFO()[d.ac_no] ? `<span class="chip c-prim">researched profile</span>` : ""}</a>`; }).join("")}</div></div></section>
 `;
   };
 
@@ -149,7 +149,7 @@
       const l = DIR.filter((d) => !q || [d.ac, d.mla, partyOf(d.ac_no) || ""].join(" ").toLowerCase().includes(q));
       $("#hlist").innerHTML = l.map((d) => rowBtn(d, d.ac_no === sel)).join(""); $("#hlist").querySelectorAll("button").forEach((b) => (b.onclick = () => { sel = +b.dataset.ac; draw(); }));
       const d = dirBy[sel], p = PROFILED[sel], f = p ? p.facts.find((x) => x.field.startsWith("Victory margin")) : null;
-      $("#hprev").innerHTML = `<div style="padding:26px"><h3 style="font-size:26px">${esc(d.ac)}</h3><p class="sub">${esc(d.mla)} · ${esc(partyOf(sel) || "party not yet researched")}${roleOf(d) ? " · " + roleOf(d) : ""}</p>
+      $("#hprev").innerHTML = `<div style="padding:26px"><h3 style="font-size:26px">${esc(d.ac)}</h3><p class="sub">${esc(d.mla)} · ${priorParty(sel) ? esc(priorParty(sel)) + " → " : ""}${esc(partyOf(sel) || "party not yet researched")}${roleOf(d) ? " · " + roleOf(d) : ""}</p>
         ${(window.GN_PHOTOS || {}).photos && window.GN_PHOTOS.photos[sel] ? `<div class="avatar ph" style="width:96px;height:120px;margin:6px 0 10px"><img src="${esc(window.GN_PHOTOS.photos[sel].file)}" alt="Candidate photograph" loading="lazy"></div>` : ""}
         <div class="hint" style="margin-top:14px"><b>2022 victory margin:</b> ${fmt(marginOf(d))} votes ${f ? openBtn(f.claim_id, f.field, f.sources) : openBtn(d.mla_claim.replace("-mla", "-margin"), "Victory margin")}</div>
         <p style="margin:14px 0 0"><a class="btn pri sm" href="#/rep/${sel}">Open constituency →</a></p></div>`;
@@ -235,6 +235,8 @@
   const mlaPhoto = (ac, ini) => { const P = (window.GN_PHOTOS || {}).photos || {}, ph = P[ac]; return ph ? `<div class="avatar ph"><img src="${esc(ph.file)}" alt="Candidate photograph of ${esc(ph.ecl_name)}" loading="lazy"></div>` : ""; };
   const PSYM = { "Bharatiya Janata Party": ["BJP.png", "Lotus"], BJP: ["BJP.png", "Lotus"], "Indian National Congress": ["INC.png", "Hand"], INC: ["INC.png", "Hand"], "Maharashtrawadi Gomantak Party": ["MGP.png", "Lion"], MAG: ["MGP.png", "Lion"], MGP: ["MGP.png", "Lion"], "Aam Aadmi Party": ["AAP.png", "Broom"], "Revolutionary Goans Party": ["RGP.jpg", "Football"], "Goa Forward Party": ["GFP.png", "Coconut"] };
   const partySym = (n, size) => { const s = PSYM[n]; return s ? `<img class="psym" src="assets/party/${s[0]}" alt="${esc(s[1])} election symbol" title="Election symbol: ${esc(s[1])}" height="${size || 28}">` : ""; };
+  const priorParty = (ac) => { const h = ((D.affidavit_only || {})[ac] || {}).party_history || ((PROFILED[ac] || {}).party_history); if (!h || !h.changed || !h.events || !h.events.length) return null; const cur = partyOf(ac), ev = h.events; for (let k = ev.length - 1; k >= 0; k--) { const e = ev[k].party; if (e && e !== cur && (ABB[e] || e) !== cur) return ABB[e] || e; } return null; };
+  const partyLabel = (ac, size) => { const cur = partyOf(ac), pr = priorParty(ac); if (!cur) return ""; const nm = (x) => esc(Object.keys(ABB).find((k) => ABB[k] === x) || x); return (pr ? `${partySym(pr, size)}${nm(pr)} <span title="Changed party">→</span> ` : "") + `${partySym(cur, size)}${nm(cur)}`; };
   function relativesBlock(p) {
     const k = p.corporate; if (!k) return "";
     const rel = (k.relatives || []);
@@ -374,7 +376,7 @@
     };
     box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
   }
-  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=160").then((r) => r.json()).catch(() => ({})));
+  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=161").then((r) => r.json()).catch(() => ({})));
   function corpIssueCard(ac) {
     const p = PROFILED[ac], o = AFFO()[ac]; let names = [], flagged = [];
     if (p && p.corporate) { names = [...new Set(p.corporate.entries.map((e) => e.name))]; flagged = [...new Set(p.corporate.entries.filter((e) => SECT_RANK[e.sector]).map((e) => e.name + " (" + e.sector.toLowerCase() + ")"))]; }
@@ -396,7 +398,7 @@
         ${sec("Works and positions reported", "work", "Headlines of work, announcements or positions linked to the MLA or the constituency. Announcements are not completions.")}${sec("Criticism reported", "critic", "Headlines of opponents, residents or rivals criticising the government or the MLA. Allegations and statements, not findings.")}`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading the issue timeline…</p></div>`;
   }
-  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=160").then((r) => r.json()).catch(() => null));
+  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=161").then((r) => r.json()).catch(() => null));
   function xPanel(filterAc) {
     const id = "xp" + (filterAc || "all"); AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const X = await xAcc(); if (!X) { box.innerHTML = ""; return; }
       const row = (n, sub, h, src, url) => `<div class="proj"><b>${esc(n)}</b>${sub ? " · " + esc(sub) : ""}<br>${h ? `<a href="https://x.com/${esc(h)}" target="_blank" rel="noopener noreferrer">@${esc(h)} on X ↗</a>` : `<span class="chip">Handle not confirmed</span>`} <small>· ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(src)}</a>` : esc(src)}</small></div>`;
@@ -433,7 +435,7 @@
       box.innerHTML = (crit.length || open.length) ? `<h3 style="margin:0 0 4px">Opposition reported</h3><p class="sub" style="margin:0 0 10px">What opponents, residents and rival parties have said, and problems still reported open, from news headlines (newest first). Statements are allegations or opinions, not findings; the MLA's replies are not collected here unless a headline carries them. Headlines only.</p>${crit.length ? `<h4 style="margin:14px 0 6px">Opposition statements and criticism</h4><div class="plist">${crit.map(blk).join("")}</div>` : `<p class="sub">No opposition statements about this MLA found in the headlines collected so far.</p>`}${open.length ? `<h4 style="margin:18px 0 6px">Problems still reported open</h4><div class="plist">${open.map(blk).join("")}</div>` : ""}` : `<div class="empty">No opposition statements found in the headlines collected so far. This is not evidence that there is none; this constituency's news has not been fully researched.</div>`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading…</p></div>`;
   }
-  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=160").then((r) => r.json()).catch(() => ({})));
+  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=161").then((r) => r.json()).catch(() => ({})));
   const dayFmt = (d) => (d ? fdate(d) : "date not stated");
   const DEVTP = ["Roads & transport", "Water & sanitation", "Health", "Power & energy", "Land & housing", "Agriculture & fisheries", "Education & skills", "Mining & environment"];
   function devQuestions(only) {
@@ -747,7 +749,7 @@
     else body = `<div id="evlist">Loading claims…</div>`;
     return `<div class="pagehead dark"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › <a href="#/reps">Representatives</a> › ${esc(d.ac)}</div>
       <div class="profhead">${mlaPhoto(d.ac_no, ini)}<div><h1>${esc(d.mla)}</h1><p style="margin:6px 0 10px"><a href="#/reps" title="Open the directory of all representatives">Directory</a> · ${esc(d.ac)} (AC ${d.ac_no})${p ? " · " + esc(p.taluka) + " taluka · " + esc(p.district) : ""}</p>
-        ${par ? `<span class="pill">${partySym(par, 18)}${esc(Object.keys(ABB).find((k) => ABB[k] === par) || par)}</span> ` : `<span class="pill" style="background:rgba(255,255,255,.12);color:#c9d5db">Party not yet researched</span> `}${roleOf(d) ? `<span class="pill" style="background:rgba(255,255,255,.14);color:#fff">${roleOf(d)}</span>` : ""}
+        ${par ? `<span class="pill">${partyLabel(ac, 18)}</span> ` : `<span class="pill" style="background:rgba(255,255,255,.12);color:#c9d5db">Party not yet researched</span> `}${roleOf(d) ? `<span class="pill" style="background:rgba(255,255,255,.14);color:#fff">${roleOf(d)}</span>` : ""}
         <p style="margin:14px 0 0;font-size:14px;color:#c9d5db">2022 victory margin <b style="color:#fff;font:600 26px var(--serif);margin:0 6px">${fmt(marginOf(d))}</b> votes</p></div></div></div></div>
       <section class="s"><div class="wrap"><div class="tabs">${tabs.map(([k, l]) => `<button class="${k === tab ? "on" : ""}" data-tab="${k}">${l}</button>`).join("")}</div>${body}</div></section>`;
   };
@@ -823,7 +825,7 @@
   pages.corporate = () => stub("Corporate interests", "Firms, companies and shareholdings that the researched MLAs declared in their 2022 election affidavits. Company-registry (MCA) data is not included.", `
     <div class="ins">${insCard(String(D.constituencies.reduce((s, c) => s + ((c.corporate || { entries: [] }).entries.length), 0) + Object.values(AFFO()).reduce((s, o) => s + new Set([...Object.keys(o.shares), ...Object.keys(o.loan_lenders.self), ...Object.keys(o.loan_lenders.spouse), ...(o.extra_entities || []).map((e) => e.name)]).size, 0)), "declared business interests across the researched MLAs.", "")}${insCard("0", "government contracts declared by any of them.", "")}</div>
     ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)} · ${esc(strip(c.mla))}</h3>${corpBlock(c)}`).join("")}${Object.keys(AFFO()).map((ac) => `<h3 style="margin:22px 0 10px">${esc(dirBy[ac].ac)} · ${esc(strip(dirBy[ac].mla))}</h3>${affCorporate(+ac)}`).join("")}`);
-  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=160").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
+  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=161").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
   function newsIndex() {
     AFTER.push(async () => { const box = document.getElementById("nfx"); if (!box) return; const F = await newsFeed(), it = F.items, inp = box.querySelector("input"), ac = box.querySelector("[data-ac]"), yr = box.querySelector("[data-yr]"), list = box.querySelector(".nlist"), cnt = box.querySelector(".ncount"), more = box.querySelector("button.more"); let shown = 50; const cnts = {}; it.forEach((x) => x.acs.forEach((c) => (cnts[c] = (cnts[c] || 0) + 1))); ac.innerHTML = `<option value="">All constituencies</option>` + Object.keys(cnts).map(Number).sort((p, q) => cnts[q] - cnts[p]).map((c) => `<option value="${c}">${esc((dirBy[c] || {}).ac || c)} (${cnts[c]})</option>`).join("");
       const draw = () => { const t = inp.value.toLowerCase(), m = it.filter((x) => (!ac.value || x.acs.includes(+ac.value)) && (!yr.value || x.d.startsWith(yr.value)) && (!t || (x.t + " " + x.s).toLowerCase().includes(t))); cnt.textContent = m.length + " of " + it.length + " headlines";
@@ -912,6 +914,6 @@
   async function heroPhoto() { try { const j = await fetch("assets/hero.json").then((r) => { if (!r.ok) throw 0; return r.json(); }); const h = $("#hero"); h.classList.add("photo"); h.style.backgroundImage = `url(${j.file})`; $("#credit").innerHTML = `Photo: ${esc(j.title)} · ${esc(j.credit)} · <a style="color:#fff" href="${esc(j.license_url)}">${esc(j.license)}</a> · <a style="color:#fff" href="${esc(j.url)}">Wikimedia Commons</a>`; } catch (e) { $("#credit").textContent = "Hero photograph: a licensed, attributed Goa photograph can be added at assets/hero.json."; } }
   $("#sform").onsubmit = (e) => { e.preventDefault(); const v = $("#gq").value.trim(); if (v) location.hash = "#/search?q=" + encodeURIComponent(v); };
   $("#burger").onclick = () => $("#links").classList.toggle("open");
-  (async () => { try { const j = await fetch("news_outlets.json?v=160").then((r) => r.json()); const el = $("#outlets"); if (!el || !j.outlets) return; const o = j.outlets.filter((x) => !/^(MSN|Indiatimes|India)$/.test(x.name)).slice(0, 9); el.innerHTML = "<b>References:</b> Goa Assembly and Election Commission records, plus headlines from " + o.map((x) => esc(x.name) + (x.youtube ? " (YouTube channel)" : "")).join(", ") + " and others."; } catch (e) {} })();
+  (async () => { try { const j = await fetch("news_outlets.json?v=161").then((r) => r.json()); const el = $("#outlets"); if (!el || !j.outlets) return; const o = j.outlets.filter((x) => !/^(MSN|Indiatimes|India)$/.test(x.name)).slice(0, 9); el.innerHTML = "<b>References:</b> Goa Assembly and Election Commission records, plus headlines from " + o.map((x) => esc(x.name) + (x.youtube ? " (YouTube channel)" : "")).join(", ") + " and others."; } catch (e) {} })();
   window.addEventListener("hashchange", route); route();
 })();

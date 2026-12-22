@@ -3856,6 +3856,54 @@ window.GN_DATA = {
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-TUENKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Navelim, 2022 (portal id 2730; uploaded 2022-01-28)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T15:13:39Z",
+   "published": "2022-01-28",
+   "content_hash": "79f510964740542859017a109f089709584c50ffa9bf4d2940a20fcfd7fc6135",
+   "archive": "archive/eci_affidavits/tuenkar_2022_a2730.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-TUENKAR": {
+   "title": "Ulhas Tuenkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ulhas_Tuenkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T15:12:55Z",
+   "published": null,
+   "content_hash": "968928d5c75614ef1255210b142fc082193142685d94ffee284cdb76bca44ea9",
+   "archive": "archive/corp/wiki_tuenkar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-33": {
+   "title": "eAssembly archive search: questions tabled by Ulhas Tuenkar, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "862d59cdb155c559e13ecef2fa6913631dec63262eb9b0a242d427268e505907",
+   "archive": "archive/eassembly/laq_owner_256.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=256, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=256",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -26891,6 +26939,496 @@ window.GN_DATA = {
     "claim_id": "CLM-24-laq-addressed",
     "source": "SRC-EAS-LAQ-ALL"
    }
+  },
+  "33": {
+   "ac": 33,
+   "candidate": "Ulhas Tuenkar",
+   "source": "SRC-ECI-AFF-TUENKAR",
+   "uploaded": "2022-01-28",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-33-aff-cases-pending",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-33-aff-cases-convicted",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: social worker and sitting Zilla Panchayat member (Davorlim); spouse: retired bank employee. Sources: salary, allowances and rent from properties (candidate); bank interest (spouse)",
+     "claim_id": "CLM-33-aff-profession",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 38,007; 2019-20 Rs 1,29,860; 2018-19 Rs 1,15,712; 2017-18 Rs 2,09,847; 2016-17 Rs 2,46,982",
+     "claim_id": "CLM-33-aff-income-self",
+     "page": 1,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21 Rs 9,66,220; 2019-20 Rs 5,09,660; 2018-19 Rs 6,17,778; 2017-18 Rs 6,52,918; 2016-17 Rs 6,83,671",
+     "claim_id": "CLM-33-aff-income-spouse",
+     "page": 1,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 24,28,771 in total: cash, bank deposits (savings and fixed deposits in co-operative banks and societies), insurance policies, a car (2016, Rs 8,50,000), a two-wheeler (2016, Rs 70,000) and gold 75 g (Rs 7,50,000)",
+     "claim_id": "CLM-33-aff-movable-self",
+     "page": 38,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 59,32,006 in total: deposits, insurance policies and gold 280 g (Rs 28,00,000)",
+     "claim_id": "CLM-33-aff-movable-spouse",
+     "page": 38,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Three properties, owned jointly with the spouse, in Davorlim (commercial and residential buildings); purchased 2004 and 2016 (cost declared Rs 3,05,270 for one; the purchase price on the abstract is Rs 4,28,470); approximate current market value Rs 70,00,000 each for self and spouse. Not inherited",
+     "claim_id": "CLM-33-aff-immovable-self",
+     "page": 42,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Same jointly owned properties: approximate current market value Rs 70,00,000; purchase price Rs 4,28,470",
+     "claim_id": "CLM-33-aff-immovable-spouse",
+     "page": 42,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 1,10,000 in loans from banks and financial institutions (a car loan); no government dues",
+     "claim_id": "CLM-33-aff-liab-self",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-33-aff-liab-spouse",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "Car loan from Canara Bank (candidate), Rs 1,10,000",
+     "claim_id": "CLM-33-aff-bank-loan",
+     "page": 42,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from companies and other lenders (candidate)",
+     "value": "None declared apart from the car loan",
+     "claim_id": "CLM-33-aff-loans-self",
+     "page": 43,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from companies and other lenders (spouse)",
+     "value": "None declared",
+     "claim_id": "CLM-33-aff-loans-spouse",
+     "page": 43,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities (candidate)",
+     "value": "None declared; no government dues; no liabilities in dispute",
+     "claim_id": "CLM-33-aff-other-liab",
+     "page": 43,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets",
+     "value": "Insurance policies (candidate: Rs 1,00,000 and Rs 2,00,000; spouse: Rs 1,00,000, Rs 5,00,000 and Rs 1,00,000) and a postal savings account (spouse); no shares or mutual funds",
+     "claim_id": "CLM-33-aff-other-assets",
+     "page": 37,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Nil: no personal loans or advances given to any person or entity",
+     "claim_id": "CLM-33-aff-debtors",
+     "page": 37,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-33-aff-contracts",
+     "page": 9,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 9428771,
+    "spouse_assets": 12932006,
+    "self_liab": 110000,
+    "spouse_liab": 0,
+    "movable_self": 2428771,
+    "immovable_self": 7000000
+   },
+   "income": {
+    "self": {
+     "2016-17": 246982,
+     "2017-18": 209847,
+     "2018-19": 115712,
+     "2019-20": 129860,
+     "2020-21": 38007
+    },
+    "spouse": {
+     "2016-17": 683671,
+     "2017-18": 652918,
+     "2018-19": 617778,
+     "2019-20": 509660,
+     "2020-21": 966220
+    }
+   },
+   "notes": [
+    "Sworn about 27-28 Jan 2022 (BJP candidate); values as on or near the filing date.",
+    "The affidavit is a scan; the figures were read from the page images. The properties are jointly owned with the spouse and the same market value is printed in both columns, so the self and spouse figures are not additive.",
+    "The home address, telephone, e-mail, PAN, account and policy numbers, vehicle registrations and the dependants' names are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {
+     "Canara Bank (car loan)": 110000
+    },
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "The candidate declares no pending criminal case (item 5) and no conviction (item 6).",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (pages 42 to 43)",
+   "case_types": [],
+   "extra_entities": [],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Navelim on a Bharatiya Janata Party ticket in the 2022 election, defeating Valanka Alemao of the Trinamool Congress by 430 votes (Wikipedia)",
+      "claim_id": "CLM-33-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-TUENKAR",
+       "SRC-WIKI-TUENKAR"
+      ],
+      "note": null
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Others",
+    "detail": "Fitter course, Industrial Training Institute, Farmagudi, Goa, 1982",
+    "claim_id": "CLM-33-education",
+    "source": "SRC-ECI-AFF-TUENKAR",
+    "page": 9
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Ulhas Tuenkar",
+      "party": "BJP",
+      "votes": 5168,
+      "pct": 24.23,
+      "electors": 28892,
+      "claim_id": "CLM-33-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Valanka Natasha Alemao",
+      "party": "AITC",
+      "votes": 4738,
+      "pct": 22.21,
+      "electors": 28892,
+      "claim_id": "CLM-33-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Avertano Furtado",
+      "party": "INC",
+      "votes": 3806,
+      "pct": 17.84,
+      "electors": 28892,
+      "claim_id": "CLM-33-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Mohammad Rehan Mujawar",
+      "party": "NCP",
+      "votes": 2622,
+      "pct": 12.29,
+      "electors": 28892,
+      "claim_id": "CLM-33-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Pratima Betsy Coutinho",
+      "party": "AAAP",
+      "votes": 2327,
+      "pct": 10.91,
+      "electors": 28892,
+      "claim_id": "CLM-33-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Bento Da Silva",
+      "party": "RVLTGONP",
+      "votes": 2086,
+      "pct": 9.78,
+      "electors": 28892,
+      "claim_id": "CLM-33-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Digvijit Chavan",
+      "party": "IND",
+      "votes": 187,
+      "pct": 0.88,
+      "electors": 28892,
+      "claim_id": "CLM-33-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 168,
+      "pct": 0.79,
+      "electors": 28892,
+      "claim_id": "CLM-33-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Antonio Alvares",
+      "party": "IND",
+      "votes": 161,
+      "pct": 0.75,
+      "electors": 28892,
+      "claim_id": "CLM-33-cand-9"
+     },
+     {
+      "rank": 10,
+      "name": "Francisco Andre Colaco",
+      "party": "IND",
+      "votes": 69,
+      "pct": 0.32,
+      "electors": 28892,
+      "claim_id": "CLM-33-cand-10"
+     }
+    ],
+    "margin": 430,
+    "margin_claim": "CLM-33-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 28892
+   },
+   "own_questions": {
+    "total": 140,
+    "by_year": {
+     "2022": 8,
+     "2023": 31,
+     "2024": 26,
+     "2025": 50,
+     "2026": 25
+    },
+    "topics": {
+     "Other": 49,
+     "Education & skills": 18,
+     "Land & housing": 13,
+     "Roads & transport": 12,
+     "Law, police & courts": 11,
+     "Health": 10,
+     "Water & sanitation": 8,
+     "Jobs & welfare": 8,
+     "Tourism, sports & culture": 4,
+     "Power & energy": 4,
+     "Mining & environment": 2,
+     "Agriculture & fisheries": 1
+    },
+    "recent": [
+     {
+      "date": "2026-11-25",
+      "no": "007A",
+      "title": "Pendency Of Sewerage Work In Navelim Constituency"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "173",
+      "title": "New Initiatives Introduced By Education Department"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "172",
+      "title": "Details Of Passengers Arriving In Goa At Both Air Ports,Dabolim (Goi) And Mopa (Gox)"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "171",
+      "title": "The Vegetables And Fruits Procured From Local Farmers By Goa Horticulture Corporation Limited"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "170",
+      "title": "Details Of All New Industrial Units Established In Goa"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "169",
+      "title": "Details Of Free Ivf Treatment Scheme Implemented At Gmc"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "168",
+      "title": "Pomotion Campaigns Undertaken By Directorate Of Health Services And Directorate Of Ayush"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "167",
+      "title": "Details Of Health Check-Ups Under The \"Checked By Doctor\" Initiative"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "161",
+      "title": "Claims Received Under Scheduled Tribes And Other Traditional Forest Dwellers Act"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "132",
+      "title": "Construction Of New Overhead Water Tanks/Reservoirs"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "005B",
+      "title": "Development Of Open Space For General Public Use"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "005A",
+      "title": "Anganwadis In Navelim Constituency"
+     },
+     {
+      "date": "2026-02-16",
+      "no": "108",
+      "title": "The Contract Workers In Various Govt Departments , Corporations Autonomous Bodies"
+     },
+     {
+      "date": "2026-02-16",
+      "no": "097",
+      "title": "Police Population Ratio In The State"
+     },
+     {
+      "date": "2026-02-16",
+      "no": "096",
+      "title": "Details Of Ppp Projects In The State"
+     }
+    ],
+    "claim_id": "CLM-33-laq-tabled",
+    "source": "SRC-EAS-LAQ-33"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "No private company is named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Party history before 2022",
+     "Researched",
+     "Wikipedia gives only the 2022 BJP ticket; no earlier party membership was found in the sources checked. That is not proof that none existed."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative is listed: the affidavit names the spouse, a retired bank employee, and dependants who are not public representatives; they are not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names no private company or firm in which he or his spouse holds an interest; his declared income is salary, allowances and rent, and the spouse's is bank interest. No director search was run on his name in this pass."
   }
  },
  "dept_questions": {
