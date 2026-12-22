@@ -202,3 +202,7 @@ table.t.cols{display:table;height:auto;padding-top:0;gap:0}
 .hero .wrap>div,.s .tiles .tile{animation:rise .6s ease both}
 .s .tiles .tile:nth-child(2){animation-delay:.08s}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:18px}
+.mcard{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #e9e3d4;border-radius:18px;padding:16px 18px;color:var(--navy);text-decoration:none;box-shadow:0 8px 22px rgba(16,40,58,.07);transition:transform .2s,box-shadow .2s}
+.mcard:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(16,40,58,.14)}
+.mcard .mtop{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.mcard b{font:600 17px var(--serif)}.mcard small{color:var(--grey)}.mcard p{margin:0;font-size:13.5px;line-height:1.5;color:#3f4d55}.mcard .chip{align-self:flex-start}
