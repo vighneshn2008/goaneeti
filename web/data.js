@@ -3113,7 +3113,7 @@ window.GN_DATA = {
    "category": "Primary official",
    "retrieved": "2026-12-22",
    "published": null,
-   "content_hash": "3f24b8e429a81667d9a761aac2fbad524f5561efb1fd745abac9d68606f717b6",
+   "content_hash": "7bdc83bd3c21f14d10a6806bb49c82edc885c40b5cf35f6261b2e05068b9eb84",
    "archive": "archive/eassembly/laq_owner_255.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=255, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=255",
@@ -3127,9 +3127,9 @@ window.GN_DATA = {
    "url": "https://www.zaubacorp.com/MARINE-INTEGRATED-SERVICES-PRIVATE-LIMITED-U50102GA2015PTC007639",
    "tier": 3,
    "category": "Aggregator",
-   "retrieved": "2026-12-22T08:57:51Z",
+   "retrieved": "2026-12-22T09:06:25Z",
    "published": null,
-   "content_hash": "f6d0c58b60516ba39a2b1bccf76b5b1d43b2ad1221d4fb3a3dd1346bebcd8832",
+   "content_hash": "60c82ba55c0b51e857cb5a263ca8020ef266185e0ddc263a2e561b46e27dc970",
    "archive": "archive/corp/zauba_marine_integrated.txt",
    "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved, email and address omitted",
    "locator": "Company information; directors table; search results",
@@ -3143,9 +3143,9 @@ window.GN_DATA = {
    "url": "https://www.zaubacorp.com/companysearchresults/BIENVENUE-BEACH-VILLA-HOSPITALITY",
    "tier": 3,
    "category": "Aggregator",
-   "retrieved": "2026-12-22T08:59:01Z",
+   "retrieved": "2026-12-22T09:09:24Z",
    "published": null,
-   "content_hash": "f2337bd116a0ba46a1ccf53b56e3c947959daafbb3333ced1aa7c283eea41f7f",
+   "content_hash": "f61d6ba6b54032de716c9819368eaa13221a773a9e6e5d53c5ecd60478b71a7a",
    "archive": "archive/corp/zauba_valpoi_calangute.txt",
    "method": "Public pages opened in the browser pane (no login, no CAPTCHA); text extract saved",
    "locator": "Search results and company pages",
@@ -5565,7 +5565,8 @@ window.GN_DATA = {
      "claim_id": "CLM-17-corp-contracts",
      "page": 10
     },
-    "relatives": []
+    "relatives": [],
+    "registry_note": "Nothing to look up: the affidavit declares a dairy co-operative society, a co-operative bank, a securities account and mutual funds, and no privately held company or firm. A company-registry (ZaubaCorp) search was therefore not run for this profile; if a company interest is found later it will be checked."
    },
    "finance_detail": {
     "loans": [
@@ -16169,21 +16170,779 @@ window.GN_DATA = {
     "source": "SRC-MN-2022-177",
     "page": null
    },
+   "completeness": [],
+   "registry_graph": {
+    "source": "SRC-ZAUBA-VC",
+    "claim_id": "CLM-19-corp-registry",
+    "root": [
+     {
+      "t": "Bienvenue Beach Villa Hospitality Pvt. Ltd.",
+      "s": "Active · Mumbai registrar",
+      "k": "co",
+      "info": [
+       "Private company, registrar of companies Mumbai, incorporated 22 May 2015.",
+       "Status: Active."
+      ],
+      "kids": [
+       {
+        "t": "Deviya Vishwajit Rane",
+        "s": "Director since 2020 · public representative",
+        "k": "pub",
+        "info": [
+         "Listed as a director since 25 Jul 2020.",
+         "Shown as a public representative by name match only (the relative named on this profile)."
+        ],
+        "kids": [
+         {
+          "t": "Karapur Estates Pvt. Ltd.",
+          "s": "Director from 2021",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Karapur Agro Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Fit Agro India Pvt. Ltd.",
+          "s": "Director from 2012",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Devaa Fortune Villas Pvt. Ltd.",
+          "s": "Director from 2020",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Bio-Tech Agro Pvt. Ltd.",
+          "s": "Director, ceased 2019",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 5
+       },
+       {
+        "t": "Sushma Vilan Sawant",
+        "s": "Director since 2015",
+        "k": "pe",
+        "info": [
+         "Listed as a director since 14 Dec 2015."
+        ],
+        "kids": [
+         {
+          "t": "Devyang Realty Holdings Pvt. Ltd.",
+          "s": "Director, ceased 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "NSS Real Estate Developers Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Mannah Logistics and Warehousing Pvt. Ltd.",
+          "s": "Director from 2020",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Ascharya Investments and Trading Co. Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Suvi Financial Services Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Prathmesh Technology Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Perabola Financial Advisory Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Bio-Tech Agro Pvt. Ltd.",
+          "s": "Director, ceased 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 3
+       },
+       {
+        "t": "Satyendra Vithaldas Nagwekar",
+        "s": "Past director, to 2020",
+        "k": "pe",
+        "info": [
+         "Ceased on 3 Aug 2020."
+        ],
+        "kids": [
+         {
+          "t": "Fit Agro India Pvt. Ltd.",
+          "s": "Director from 2014",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Karapur Agro Pvt. Ltd.",
+          "s": "Director from 2014",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "NSS Real Estate Developers Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Mannah Logistics and Warehousing Pvt. Ltd.",
+          "s": "Director from 2020",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Ascharya Investments and Trading Co. Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Suvi Financial Services Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Prathmesh Technology Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Perabola Financial Advisory Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 3
+       },
+       {
+        "t": "Nitin Chunilal Shah",
+        "s": "Past director, to 2015",
+        "k": "pe",
+        "info": [
+         "Ceased on 16 Dec 2015."
+        ],
+        "kids": [
+         {
+          "t": "Rachita Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Anixs Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Superstar Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Richway Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Unity Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Aarti Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Bonanza Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Samruddhi Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Devaa Fortune Villas Pvt. Ltd.",
+          "s": "Director, ceased 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 3
+       },
+       {
+        "t": "Heer Nitin Shah",
+        "s": "Past director, to 2015",
+        "k": "pe",
+        "info": [
+         "Ceased on 16 Dec 2015."
+        ],
+        "kids": [
+         {
+          "t": "Rachita Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Anixs Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Superstar Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Richway Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Unity Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Aarti Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Bonanza Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Samruddhi Mining Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Devaa Fortune Villas Pvt. Ltd.",
+          "s": "Director, ceased 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 3
+       }
+      ],
+      "cap": 5
+     },
+     {
+      "t": "Devaa Fortune Villas Pvt. Ltd.",
+      "s": "Active · Mumbai registrar",
+      "k": "co",
+      "info": [
+       "Private company, registrar of companies Mumbai, incorporated 22 May 2015.",
+       "Status: Active.",
+       "Declared in the 2022 affidavit."
+      ],
+      "kids": [
+       {
+        "t": "Deviya Vishwajit Rane",
+        "s": "Director since 2020 · public representative",
+        "k": "pub",
+        "info": [
+         "Listed as a director since 25 Jul 2020 (name match only). Her other companies are shown under Bienvenue."
+        ],
+        "kids": [],
+        "cap": 4
+       },
+       {
+        "t": "Vandana Sainath Chari",
+        "s": "Director since 2015",
+        "k": "pe",
+        "info": [
+         "Listed as a director since 7 Dec 2015."
+        ],
+        "kids": [
+         {
+          "t": "Action Agro (India) Pvt. Ltd.",
+          "s": "Director from 2019",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Bio-Tech Agro Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Caphealthy Pharma Pvt. Ltd.",
+          "s": "Director from 2020",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Vedas Realtors Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 4
+       },
+       {
+        "t": "Surendrakumar Radheshyam Soni",
+        "s": "Past director, to 2018",
+        "k": "pe",
+        "info": [
+         "Ceased on 20 Mar 2018."
+        ],
+        "kids": [
+         {
+          "t": "Vedas Realtors Pvt. Ltd.",
+          "s": "Director from 2015",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Venturepoint Realty Pvt. Ltd.",
+          "s": "Director from 2024",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 4
+       },
+       {
+        "t": "Clemex Torres",
+        "s": "Past director, to 2020",
+        "k": "pe",
+        "info": [
+         "Additional director until 29 Sep 2018, then director until 3 Aug 2020."
+        ],
+        "kids": [
+         {
+          "t": "Devyang Realty Holdings Pvt. Ltd.",
+          "s": "Director from 2007",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Meridian Estates Pvt. Ltd.",
+          "s": "Director from 2006",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Palmyra Realtors Pvt. Ltd.",
+          "s": "Director from 2006",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Marco Polo Investments and Realtors Pvt. Ltd.",
+          "s": "Director from 2006",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Princess Real Estates Pvt. Ltd.",
+          "s": "Director from 2006",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Sea View Estates Pvt. Ltd.",
+          "s": "Director from 2006",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Golden View Realtors Pvt. Ltd.",
+          "s": "Director from 2006",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Marco Polo Estates Pvt. Ltd.",
+          "s": "Director from 2006",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Vedas Realtors Pvt. Ltd.",
+          "s": "Director, ceased 2014",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Mitzvah Warehousing Pvt. Ltd.",
+          "s": "Director, ceased 2020",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         },
+         {
+          "t": "Malhar Realtors Pvt. Ltd.",
+          "s": "Director, ceased 2010",
+          "k": "co",
+          "info": [],
+          "kids": [],
+          "cap": 4
+         }
+        ],
+        "cap": 5
+       },
+       {
+        "t": "Nitin Chunilal Shah",
+        "s": "Past director, to 2015",
+        "k": "pe",
+        "info": [
+         "Ceased on 11 Dec 2015. His other companies are shown under Bienvenue."
+        ],
+        "kids": [],
+        "cap": 4
+       },
+       {
+        "t": "Heer Nitin Shah",
+        "s": "Past director, to 2015",
+        "k": "pe",
+        "info": [
+         "Ceased on 11 Dec 2015. His other companies are shown under Bienvenue."
+        ],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 6
+     },
+     {
+      "t": "Devyang Realty Holdings Pvt. Ltd.",
+      "s": "Listed · Maharashtra",
+      "k": "co",
+      "info": [
+       "Declared in the 2022 affidavit.",
+       "Company page not read. Found through the directors' tables on other registry pages."
+      ],
+      "kids": [
+       {
+        "t": "Clemex Torres",
+        "s": "Director from 2007",
+        "k": "pe",
+        "info": [
+         "Listed as a director since 26 Mar 2007 (his other companies are shown under Devaa)."
+        ],
+        "kids": [],
+        "cap": 4
+       },
+       {
+        "t": "Sushma Vilan Sawant",
+        "s": "Director, ceased 2007",
+        "k": "pe",
+        "info": [
+         "Other companies are shown under Bienvenue."
+        ],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 4
+     },
+     {
+      "t": "Karapur Agro Pvt. Ltd.",
+      "s": "Listed",
+      "k": "co",
+      "info": [
+       "Declared in the 2022 affidavit.",
+       "Company page not read. Found through the directors' tables on other registry pages."
+      ],
+      "kids": [
+       {
+        "t": "Deviya Vishwajit Rane",
+        "s": "Director from 2015",
+        "k": "pub",
+        "info": [
+         "Public representative by name match."
+        ],
+        "kids": [],
+        "cap": 4
+       },
+       {
+        "t": "Satyendra Vithaldas Nagwekar",
+        "s": "Director from 2014",
+        "k": "pe",
+        "info": [],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 4
+     },
+     {
+      "t": "Karapur Estates Pvt. Ltd.",
+      "s": "Listed",
+      "k": "co",
+      "info": [
+       "Declared in the 2022 affidavit.",
+       "Company page not read. Found through the directors' tables on other registry pages."
+      ],
+      "kids": [
+       {
+        "t": "Deviya Vishwajit Rane",
+        "s": "Director from 2021",
+        "k": "pub",
+        "info": [
+         "Public representative by name match."
+        ],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 4
+     },
+     {
+      "t": "Meridian Estates Pvt. Ltd.",
+      "s": "Listed",
+      "k": "co",
+      "info": [
+       "Declared in the 2022 affidavit (also spelled Meridian Estate).",
+       "Company page not read. Found through the directors' tables on other registry pages."
+      ],
+      "kids": [
+       {
+        "t": "Clemex Torres",
+        "s": "Director from 2006",
+        "k": "pe",
+        "info": [],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 4
+     },
+     {
+      "t": "Palmyra Realtors Pvt. Ltd.",
+      "s": "Listed",
+      "k": "co",
+      "info": [
+       "Declared in the 2022 affidavit.",
+       "Company page not read. Found through the directors' tables on other registry pages."
+      ],
+      "kids": [
+       {
+        "t": "Clemex Torres",
+        "s": "Director from 2006",
+        "k": "pe",
+        "info": [],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 4
+     },
+     {
+      "t": "Vedas Realtors Pvt. Ltd.",
+      "s": "Listed",
+      "k": "co",
+      "info": [
+       "Declared in the 2022 affidavit.",
+       "Company page not read. Found through the directors' tables on other registry pages."
+      ],
+      "kids": [
+       {
+        "t": "Vandana Sainath Chari",
+        "s": "Director from 2015",
+        "k": "pe",
+        "info": [],
+        "kids": [],
+        "cap": 4
+       },
+       {
+        "t": "Surendrakumar Radheshyam Soni",
+        "s": "Director from 2015",
+        "k": "pe",
+        "info": [],
+        "kids": [],
+        "cap": 4
+       },
+       {
+        "t": "Clemex Torres",
+        "s": "Director, ceased 2014",
+        "k": "pe",
+        "info": [],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 4
+     }
+    ]
+   },
    "registry": [
     {
-     "entity": "Bienvenue Beach Villa Hospitality; Devaa Fortune Villas; Devyang Realty Holdings",
-     "result": "Each listed once (Maharashtra); Bienvenue names Deviya Vishwajit Rane among its directors",
+     "entity": "Bienvenue Beach Villa Hospitality; Devaa Fortune Villas; Devyang Realty Holdings; Karapur Agro; Karapur Estates",
+     "result": "Listed. Deviya Vishwajit Rane (public representative, by name) is among the directors of most of them",
      "claim_id": "CLM-19-corp-registry",
      "source": "SRC-ZAUBA-VC"
     },
     {
-     "entity": "Karapur Agro; Karapur Estates; Meridian Estates; Palmyra Realtors; Vedas Realtors",
+     "entity": "Meridian Estates; Palmyra Realtors; Vedas Realtors",
      "result": "No record found in name searches",
      "claim_id": "CLM-19-corp-registry",
      "source": "SRC-ZAUBA-VC"
     }
-   ],
-   "completeness": []
+   ]
   },
   "8": {
    "ac": 8,
@@ -16727,7 +17486,7 @@ window.GN_DATA = {
     [
      "Company registry check",
      "Researched",
-     "ZaubaCorp name searches; MCA portal not used."
+     "ZaubaCorp pages read for the declared firms and their directors; not searched: Oracle Builders and the directors of the further companies. MCA portal not used."
     ]
    ],
    "education": {
@@ -17532,26 +18291,8 @@ window.GN_DATA = {
     "by_year": {
      "2022": 229,
      "2023": 382,
-     "2024": 130,
-     "236": 1,
-     "238": 1,
-     "239": 16,
-     "240": 17,
-     "241": 13,
-     "242": 18,
-     "243": 16,
-     "244": 14,
-     "245": 16,
-     "246": 16,
-     "247": 12,
-     "248": 17,
-     "249": 15,
-     "250": 14,
-     "251": 15,
-     "252": 16,
-     "253": 16,
-     "255": 15,
-     "256": 11
+     "2024": 363,
+     "2025": 26
     },
     "topics": {
      "Other": 466,
@@ -17569,79 +18310,79 @@ window.GN_DATA = {
     },
     "recent": [
      {
-      "date": "256",
+      "date": "2025-03-03",
       "no": "172",
       "title": "Sub-Division Scheme And 17A Noc"
      },
      {
-      "date": "256",
+      "date": "2025-03-03",
       "no": "171",
       "title": "Waste Management In Village Panchayats"
      },
      {
-      "date": "256",
+      "date": "2025-03-03",
       "no": "170",
       "title": "Seniority Of Staff"
      },
      {
-      "date": "256",
+      "date": "2025-03-03",
       "no": "169",
       "title": "Tcp Board And Far Committee Under The Tcp Act"
      },
      {
-      "date": "256",
+      "date": "2025-03-03",
       "no": "168",
       "title": "Hill Cutting Details"
      },
      {
-      "date": "256",
+      "date": "2025-03-03",
       "no": "167",
       "title": "Land Use Change In Regional Plan 2021"
      },
      {
-      "date": "256",
+      "date": "2025-03-03",
       "no": "166",
       "title": "Issue Of Zoning Certificate By Tcp Offices"
      },
      {
-      "date": "256",
+      "date": "2025-03-03",
       "no": "165",
       "title": "Appointment Of Staff"
      },
      {
-      "date": "256",
+      "date": "2025-03-03",
       "no": "164",
       "title": "Review Of Private Forest"
      },
      {
-      "date": "256",
+      "date": "2025-03-03",
       "no": "163",
       "title": "Completion Certificate"
      },
      {
-      "date": "256",
+      "date": "2025-03-03",
       "no": "010B",
       "title": "Repair Licenses By Panchayats"
      },
      {
-      "date": "255",
+      "date": "2025-01-10",
       "no": "147",
       "title": "Sections 17 A And B And 17(2) Of The Tcp Act"
      },
      {
-      "date": "255",
+      "date": "2025-01-10",
+      "no": "015A",
+      "title": "Commercial Activities In The Crz Area"
+     },
+     {
+      "date": "2025-01-09",
       "no": "145",
       "title": "Homestay And Bed And Breakfast Policy Implementation"
      },
      {
-      "date": "255",
+      "date": "2025-01-09",
       "no": "144",
       "title": "Application Under Section(S) 17 (2) And 39A Of The Tcp Act"
-     },
-     {
-      "date": "255",
-      "no": "143",
-      "title": "Construction Licenses And Illegal Constructions"
      }
     ],
     "claim_id": "CLM-32-laq-tabled",
@@ -17702,7 +18443,272 @@ window.GN_DATA = {
      "claim_id": "CLM-32-corp-registry-other",
      "source": "SRC-ZAUBA-MIS"
     }
-   ]
+   ],
+   "registry_graph": {
+    "source": "SRC-ZAUBA-MIS",
+    "claim_id": "CLM-32-corp-registry-mis",
+    "root": [
+     {
+      "t": "Marine Integrated Services Pvt. Ltd.",
+      "s": "Active · Goa registrar",
+      "k": "co",
+      "info": [
+       "Private company, registrar of companies Goa, incorporated 24 Apr 2015.",
+       "Status: Active. Paid-up capital Rs 5,00,000. Last annual meeting 30 Sep 2023; last balance sheet filed to 31 Mar 2023.",
+       "Declared in the 2022 affidavit as a shareholding of Rs 3,75,000."
+      ],
+      "kids": [
+       {
+        "t": "Venzy Viegas",
+        "s": "Director since 2015",
+        "k": "mla",
+        "info": [
+         "Listed as a director since 24 Apr 2015.",
+         "Shown as the MLA by name match only."
+        ],
+        "kids": [
+         {
+          "t": "VMAX Marine Projects Pvt. Ltd.",
+          "s": "Mumbai · status: Strike",
+          "k": "co",
+          "info": [
+           "Private company, registrar of companies Mumbai, incorporated 16 Nov 2015.",
+           "Registry status on the page: Strike.",
+           "A director of this name (matching the MLA) is shown from 16 Nov 2015 until 29 Sep 2017."
+          ],
+          "kids": [
+           {
+            "t": "Tushar Ranjan Mohapatra",
+            "s": "Director (current)",
+            "k": "pe",
+            "info": [
+             "Listed as a current director of VMAX Marine Projects."
+            ],
+            "kids": [
+             {
+              "t": "Smart Maritime LLP",
+              "s": "Partner from 2016",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Udya Agro Ventures Pvt. Ltd.",
+              "s": "Director from 2022",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Udya Shipping Services Pvt. Ltd.",
+              "s": "Director from 2001",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Lacare Infra Pvt. Ltd.",
+              "s": "Director, ceased 2019",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             }
+            ],
+            "cap": 4
+           },
+           {
+            "t": "Durga Saran Pandey",
+            "s": "Director (current)",
+            "k": "pe",
+            "info": [
+             "Listed as a current director of VMAX Marine Projects.",
+             "No other company listed."
+            ],
+            "kids": [],
+            "cap": 4
+           },
+           {
+            "t": "Rajagopal Panigrahi",
+            "s": "Past director, to 2018",
+            "k": "pe",
+            "info": [
+             "Ceased as director of VMAX Marine Projects on 20 Jan 2018."
+            ],
+            "kids": [
+             {
+              "t": "Mahib Shipping Pvt. Ltd.",
+              "s": "Director from 2008",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Invincible Infratech Pvt. Ltd.",
+              "s": "Director from 2009",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "IPSRC Foundation",
+              "s": "Additional director from 2022",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Spice Projects Engineering (India) Pvt. Ltd.",
+              "s": "Managing director, to 2010",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Vighnahar Ship Management and Services Pvt. Ltd.",
+              "s": "Director, ceased 2016",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Integrated-Quality Assessment Services Pvt. Ltd.",
+              "s": "Director, ceased 2012",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             }
+            ],
+            "cap": 4
+           },
+           {
+            "t": "Ashok Kumar Sahu",
+            "s": "Past director, to 2017",
+            "k": "pe",
+            "info": [
+             "Ceased as director of VMAX Marine Projects on 29 Sep 2017."
+            ],
+            "kids": [
+             {
+              "t": "Norsea Shipping and Logistics Pvt. Ltd.",
+              "s": "Director from 2007",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Pragati Seaways Pvt. Ltd.",
+              "s": "Director from 2011",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Oiloind Global Business Pvt. Ltd.",
+              "s": "Director from 2022",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Essphar Pvt. Ltd.",
+              "s": "Director from 2022",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Niyama Pharmaceuticals Pvt. Ltd.",
+              "s": "Additional director from 2022",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Rapti Gangasagar Infrastructure Pvt. Ltd.",
+              "s": "Director from 2022",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             }
+            ],
+            "cap": 4
+           },
+           {
+            "t": "Lakshmi Narayana Behera",
+            "s": "Past director, to 2017",
+            "k": "pe",
+            "info": [
+             "Ceased as director of VMAX Marine Projects on 29 Sep 2017."
+            ],
+            "kids": [
+             {
+              "t": "Global Marine Infratech Pvt. Ltd.",
+              "s": "Director, ceased 2010",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             },
+             {
+              "t": "Laameer Marine Services Pvt. Ltd.",
+              "s": "Director, ceased 2015",
+              "k": "co",
+              "info": [],
+              "kids": [],
+              "cap": 4
+             }
+            ],
+            "cap": 4
+           }
+          ],
+          "cap": 5
+         }
+        ],
+        "cap": 3
+       },
+       {
+        "t": "Shaji Ummer",
+        "s": "Director since 2015",
+        "k": "pe",
+        "info": [
+         "Listed as a director since 24 Apr 2015.",
+         "No other company listed."
+        ],
+        "kids": [],
+        "cap": 4
+       },
+       {
+        "t": "Joselan Savio Pereira",
+        "s": "Director since 2015",
+        "k": "pe",
+        "info": [
+         "Listed as a director from 1 Jun 2015 (additional director 1 Jun 2015 to 30 Dec 2016).",
+         "No other company listed."
+        ],
+        "kids": [],
+        "cap": 4
+       }
+      ],
+      "cap": 4
+     }
+    ]
+   }
   }
  },
  "dept_questions": {

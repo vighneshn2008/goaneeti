@@ -364,7 +364,7 @@
     };
     box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
   }
-  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=105").then((r) => r.json()).catch(() => ({})));
+  let IT_P = null; const issuesTL = () => (IT_P = IT_P || fetch("issues_timeline.json?v=114").then((r) => r.json()).catch(() => ({})));
   function corpIssueCard(ac) {
     const p = PROFILED[ac], o = AFFO()[ac]; let names = [], flagged = [];
     if (p && p.corporate) { names = [...new Set(p.corporate.entries.map((e) => e.name))]; flagged = [...new Set(p.corporate.entries.filter((e) => SECT_RANK[e.sector]).map((e) => e.name + " (" + e.sector.toLowerCase() + ")"))]; }
@@ -386,7 +386,7 @@
         ${sec("Works and positions reported", "work", "Headlines of work, announcements or positions linked to the MLA or the constituency. Announcements are not completions.")}${sec("Criticism reported", "critic", "Headlines of opponents, residents or rivals criticising the government or the MLA. Allegations and statements, not findings.")}`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading the issue timeline…</p></div>`;
   }
-  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=105").then((r) => r.json()).catch(() => null));
+  let XA_P = null; const xAcc = () => (XA_P = XA_P || fetch("x_accounts.json?v=114").then((r) => r.json()).catch(() => null));
   function xPanel(filterAc) {
     const id = "xp" + (filterAc || "all"); AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const X = await xAcc(); if (!X) { box.innerHTML = ""; return; }
       const row = (n, sub, h, src, url) => `<div class="proj"><b>${esc(n)}</b>${sub ? " · " + esc(sub) : ""}<br>${h ? `<a href="https://x.com/${esc(h)}" target="_blank" rel="noopener noreferrer">@${esc(h)} on X ↗</a>` : `<span class="chip">Handle not confirmed</span>`} <small>· ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(src)}</a>` : esc(src)}</small></div>`;
@@ -423,7 +423,7 @@
       box.innerHTML = (crit.length || open.length) ? `<h3 style="margin:0 0 4px">Opposition reported</h3><p class="sub" style="margin:0 0 10px">What opponents, residents and rival parties have said, and problems still reported open, from news headlines (newest first). Statements are allegations or opinions, not findings; the MLA's replies are not collected here unless a headline carries them. Headlines only.</p>${crit.length ? `<h4 style="margin:14px 0 6px">Opposition statements and criticism</h4><div class="plist">${crit.map(blk).join("")}</div>` : `<p class="sub">No opposition statements about this MLA found in the headlines collected so far.</p>`}${open.length ? `<h4 style="margin:18px 0 6px">Problems still reported open</h4><div class="plist">${open.map(blk).join("")}</div>` : ""}` : `<div class="empty">No opposition statements found in the headlines collected so far. This is not evidence that there is none; this constituency's news has not been fully researched.</div>`; });
     return `<div class="phist" id="${id}"><p class="sub">Loading…</p></div>`;
   }
-  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=105").then((r) => r.json()).catch(() => ({})));
+  let LD_P = null; const laqDetail = () => (LD_P = LD_P || fetch("laq_detail.json?v=114").then((r) => r.json()).catch(() => ({})));
   const dayFmt = (d) => (d ? fdate(d) : "date not stated");
   const DEVTP = ["Roads & transport", "Water & sanitation", "Health", "Power & energy", "Land & housing", "Agriculture & fisheries", "Education & skills", "Mining & environment"];
   function devQuestions(only) {
@@ -515,29 +515,17 @@
   const SECT_COL = { "Real estate": "#F28C28", "Healthcare services": "#B4533A", "Construction & equipment": "#C98A1B", "Public-sector appointment": "#164B3B" };
   function netGraph(c) {
     const k = c.corporate; if (!k) return "";
-    const L = [], R = [];
-    const rg = Object.fromEntries((k.registry || []).map((r) => [r.entity, r]));
-    k.entries.forEach((e) => ((/spouse/i.test(e.who) ? R : L).push({ t: e.name, s: e.sector, kind: e.kind, c: e.claim_id, src: [k.source], rg: rg[e.name] })));
-    (k.appointments || []).forEach((p) => L.unshift({ t: p.post, s: p.sector, kind: "Appointment", c: p.claim_id, src: p.sources, sq: 1 }));
-    const rel = k.relatives || [], rows = Math.max(L.length, R.length, 2), H = 70 + rows * 46 + (rel.length ? 90 : 0), W = 900, cx = W / 2, cy = (H - (rel.length ? 90 : 0)) / 2;
-    const clip = (s, n) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
-    const node = (n, i, cnt, side) => {
-      const y = 50 + (H - 100 - (rel.length ? 90 : 0)) * (cnt === 1 ? 0.5 : i / (cnt - 1)), x = side < 0 ? 40 : W - 40, col = SECT_COL[n.s] || "#747D82", hl = SECT_COL[n.s] ? 2.6 : 1.4;
-      const ex = side < 0 ? 270 : W - 270, tx = side < 0 ? x + 14 : x - 14, an = side < 0 ? "start" : "end", mx = (cx + ex) / 2;
-      return `<path d="M${cx - side * -0 + (side < 0 ? -62 : 62)} ${cy} C ${mx} ${cy}, ${mx} ${y}, ${side < 0 ? ex + 0 : ex} ${y}" fill="none" stroke="${col}" stroke-width="${hl}" ${side > 0 ? 'stroke-dasharray="5 4"' : ""} opacity=".75"/>
-        <line x1="${ex}" y1="${y}" x2="${x}" y2="${y}" stroke="${col}" stroke-width="${hl}" ${side > 0 ? 'stroke-dasharray="5 4"' : ""} opacity=".75"/>
-        <g class="gn" data-c="${esc(n.c)}" style="cursor:pointer">${n.rg ? `<circle cx="${x}" cy="${y}" r="12" fill="none" stroke="#747D82" stroke-width="2" stroke-dasharray="3 3"/>` : ""}${n.sq ? `<rect x="${x - 7}" y="${y - 7}" width="14" height="14" fill="${col}"/>` : `<circle cx="${x}" cy="${y}" r="7" fill="${col}"/>`}
-        <text x="${tx + (side < 0 ? 0 : 0)}" y="${y - 6}" text-anchor="${an}" font-size="12.5" font-weight="600" fill="#10283A">${esc(clip(n.t, 34))}</text>
-        <text x="${tx}" y="${y + 9}" text-anchor="${an}" font-size="11" fill="#5b6870">${esc(clip(n.kind + (n.s ? " · " + n.s : "") + (n.rg ? " · MCA data: no match" : ""), 52))}</text></g>`;
-    };
-    const legend = Object.entries(SECT_COL).map(([s, col]) => `<span><i style="background:${col}"></i>${esc(s)}</span>`).join("") + `<span><i style="background:#747D82"></i>Other</span><span><i style="background:#3b7ea1"></i>Relative (public source)</span><span><i style="background:#fff;border:2px dashed #747D82;box-sizing:border-box"></i>Checked against MCA-sourced company data</span><span>Solid line = declared by the candidate · dashed = declared for the spouse</span>`;
-    return `<div class="netg"><h3 style="margin:0 0 4px">Network of declared interests</h3><p class="sub" style="margin:0 0 8px">Every line is something the candidate's own 2022 affidavit declares. ${(k.registry || []).length ? "Dashed grey rings mark entities checked against public company data that republishes Ministry of Corporate Affairs records (ZaubaCorp); where a record is found its directors are added here, with that source. " : "No company-registry check has been done for these entities yet, so no directors are shown. "}No link between firms, and no director or partner outside a cited record, is inferred.${(k.registry || []).length ? " Checked so far: no matching company record was found, so no directors could be added." : ""}</p>
-      <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Network of declared interests for ${esc(c.mla)}" style="width:100%;height:auto;max-height:640px">
-      ${L.map((n, i) => node(n, i, L.length, -1)).join("")}${R.map((n, i) => node(n, i, R.length, 1)).join("")}
-      <circle cx="${cx}" cy="${cy}" r="62" fill="#10283A"/>${(() => { const w = strip(c.mla).split(" "), l2 = w.pop(), l1 = w.join(" "); return `<text x="${cx}" y="${cy - 10}" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">${esc(l1)}</text><text x="${cx}" y="${cy + 5}" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">${esc(l2)}</text><text x="${cx}" y="${cy + 22}" text-anchor="middle" fill="#cfd6db" font-size="10.5">MLA, ${esc(c.name)}</text>`; })()}
-      ${rel.map((r, i) => { const x = cx + (i - (rel.length - 1) / 2) * 260, y = H - 40; return `<path d="M${cx} ${cy + 62} L${x} ${y - 9}" stroke="#3b7ea1" stroke-width="2" stroke-dasharray="2 4" fill="none"/><g class="gn" data-c="${esc(r.claim_id)}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="8" fill="#3b7ea1"/><text x="${x}" y="${y + 24}" text-anchor="middle" font-size="12.5" font-weight="600" fill="#10283A">${esc(r.name)} (${esc(r.relation.toLowerCase())})</text></g>`; }).join("")}
-      <text x="40" y="22" font-size="11" fill="#747D82" font-weight="700">CANDIDATE</text><text x="${W - 40}" y="22" text-anchor="end" font-size="11" fill="#747D82" font-weight="700">SPOUSE</text></svg>
-      <div class="netleg">${legend}</div></div>`;
+    const G = k.graph || { root: [], claim_id: "", source: k.source };
+    const norm = (s) => String(s).toLowerCase().replace(/m\/s|pvt\.?|ltd\.?|private|limited|[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+    const used = new Set(), roots = [];
+    const regFor = (name) => { const nn = norm(name); if (!nn) return null; return G.root.find((r, i) => { const rn = norm(r.t); return !used.has(i) && rn && (rn === nn || rn.startsWith(nn) || nn.startsWith(rn)) && (used.add(i), true); }); };
+    const SC = { "Real estate": "#F28C28", "Healthcare services": "#B4533A", "Construction & equipment": "#C98A1B", "Public-sector appointment": "#164B3B" };
+    (k.appointments || []).forEach((p) => roots.push({ t: p.post, s: "Appointment", k: "decl", sq: 1, col: SC[p.sector] || "#164B3B", info: ["Public-sector appointment declared or reported.", p.sector ? "Sector: " + p.sector : ""].filter(Boolean), claim: p.claim_id, src: p.sources, kids: [] }));
+    k.entries.forEach((e) => { const sp = /spouse/i.test(e.who), g = regFor(e.name); roots.push({ t: e.name, s: (sp ? "Spouse · " : "") + (e.kind || "").split("(")[0].trim(), k: "decl", sq: !!g, col: SC[e.sector] || "#747D82", info: [(sp ? "Declared for the spouse" : "Declared by the candidate") + (e.kind ? " · " + e.kind : ""), e.sector ? "Sector: " + e.sector + " (a sector worth a closer look, not a finding)" : ""].filter(Boolean).concat(g ? ["Found in the company registry: " + g.s].concat(g.info || []) : (k.hasGraph ? ["No registry match was searched or found for this entry."] : [])), claim: e.claim_id, src: [k.source], kids: g ? g.kids : [], cap: g ? g.cap : 4 }); });
+    G.root.forEach((r, i) => { if (!used.has(i)) roots.push({ ...r, s: r.s, k: "decl", sq: 1, col: "#164B3B", claim: G.claim_id, src: [G.source] }); });
+    (k.relatives || []).forEach((r) => roots.push({ t: r.name, s: r.relation, k: "rel", info: [r.relation + (r.role ? " · " + r.role : ""), "Named in a public source."], claim: r.claim_id, src: r.sources, kids: [] }));
+    if (!roots.length) return "";
+    return treeGraph(roots, c.mla, G, !!(k.hasGraph || (k.registry || []).length));
   }
   function corpBlock(c) {
     const k = c && c.corporate; if (!k) return "";
@@ -554,7 +542,7 @@
       ${flagged.length ? `<h3 style="margin:8px 0 8px">⚑ Sectors worth a closer look</h3><p class="sub" style="margin-bottom:10px">Declared interests in sectors that also come up in public decisions, highlighted in this order: real estate, services, construction. A sector overlap is a fact to look at, not a finding.</p><div class="plist">${Object.keys(bySec).sort((x, y) => SECT_RANK[x] - SECT_RANK[y]).map((sec) => `<div class="hlgroup"><div class="hlhead"><b>${esc(sec)}</b> <span>${overlap(sec)}</span></div>${bySec[sec].map((e) => card(e, true)).join("")}</div>`).join("")}</div>` : ""}
       ${rest.length ? `<h3 style="margin:22px 0 8px">Other declared interests</h3><div class="plist">${rest.map((e) => card(e, false)).join("")}</div>` : ""}
       <h3 style="margin:22px 0 8px">Relatives and co-directors</h3><div class="plist">${(k.relatives || []).length ? k.relatives.map((r) => `<div class="proj"><b>${esc(r.name)}</b> · ${esc(r.relation)}${cb(r.claim_id, r.name, r.sources)}<br><small>${esc(r.role)}</small><p style="margin:6px 0 0;font-size:13.5px;color:#5b6870">${esc(r.note)}</p></div>`).join("") : `<div class="proj"><small>No relative or co-director is named in the sources checked: the affidavit (which names the spouse only as a role), the official assembly profile and the public company search. Not found is not the same as none exists. Names are never matched by surname or address.</small></div>`}</div>
-      ${(k.registry || []).length ? `<h3 style="margin:22px 0 8px">Company-registry check</h3><div class="plist">${k.registry.map((r) => `<div class="proj"><b>${esc(r.entity)}</b>${cb(r.claim_id, r.entity + ": registry search", [r.source])} <a href="${regUrl(r.entity)}" target="_blank" rel="noopener">View on ZaubaCorp (MCA data) ↗</a> · <a href="https://www.mca.gov.in/content/mca/global/en/mca/master-data/MDS.html" target="_blank" rel="noopener">MCA master data ↗</a><br><small>${esc(r.result)}. Other directors: none to list, as no company record was found to read them from. Searched in ZaubaCorp's public company data; the official MCA portal needs a login or CAPTCHA and was not used.</small></div>`).join("")}</div>` : ""}`;
+      ${!(k.registry || []).length && k.registry_note ? `<div class="hint" style="margin-top:14px"><b>Company-registry check.</b> ${esc(k.registry_note)}</div>` : ""}${(k.registry || []).length ? `<h3 style="margin:22px 0 8px">Company-registry check</h3><div class="plist">${k.registry.map((r) => `<div class="proj"><b>${esc(r.entity)}</b>${cb(r.claim_id, r.entity + ": registry search", [r.source])} <a href="${regUrl(r.entity)}" target="_blank" rel="noopener">View on ZaubaCorp (MCA data) ↗</a> · <a href="https://www.mca.gov.in/content/mca/global/en/mca/master-data/MDS.html" target="_blank" rel="noopener">MCA master data ↗</a><br><small>${esc(r.result)}. Other directors: none to list, as no company record was found to read them from. Searched in ZaubaCorp's public company data; the official MCA portal needs a login or CAPTCHA and was not used.</small></div>`).join("")}</div>` : ""}`;
   }
   const AFFO = () => (D.affidavit_only || {});
   function affTiles(ac, inner) {
@@ -606,6 +594,43 @@
     return `${affTiles(ac)}${eT}<h3 style="margin:22px 0 8px">Assets, income and liabilities declared</h3><table class="t">${(o.finance_keys || ["income-self", "income-spouse", "movable-self", "movable-spouse", "immovable-self", "immovable-spouse", "liab-self", "liab-spouse", "bank-loan", "loans-self", "loans-spouse", "other-liab"]).map(line).join("")}</table>
       <p class="sub">Values are as declared at 31 Mar 2021. EMI amounts are not declared in affidavits. Loans from companies are listed as declared; the affidavit gives no further detail and nothing is implied about them.</p>${loanT}`;
   }
+  const TG = [];
+  function tgRender(N) {
+    const T = TG[N], G = T.G, X = [60, 250, 450, 650, 850, 1040], W = 1120, gap = 62, nodes = [], edges = [];
+    const wrap = (s, n) => { const o = []; let c = ""; String(s).split(" ").forEach((w) => { if ((c + " " + w).trim().length > n && c) { o.push(c); c = w; } else c = (c + " " + w).trim(); }); if (c) o.push(c); return o.slice(0, 3); };
+    let y = 56;
+    function place(n, d, parent, path) {
+      const rec = { n, d, path, y: 0, parent }; nodes.push(rec); if (parent) edges.push([parent, rec]);
+      const open = T.open.has(path), all = n.kids || [], lim = T.all.has(path) ? all.length : n.cap || 4, shown = open ? all.slice(0, lim) : [], hidden = open ? all.length - shown.length : 0;
+      const list = shown.map((k, i) => ({ n: k, p: path + "/" + i })); if (hidden > 0) list.push({ n: { t: "+" + hidden + " more", s: "tap to show all", k: "more", info: [], kids: [], more: path }, p: path + "/more" });
+      if (!list.length) { rec.y = y; y += gap; } else { const ys = list.map((k) => place(k.n, d + 1, rec, k.p)); rec.y = (ys[0] + ys[ys.length - 1]) / 2; }
+      return rec.y;
+    }
+    const rootY = T.roots.map((r, i) => place(r, 1, null, "r" + i)), cyM = (rootY[0] + rootY[rootY.length - 1]) / 2, H = Math.max(y + 10, 120);
+    const maxD = Math.max(...nodes.map((q) => q.d));
+    const col = { co: "#164B3B", pe: "#747D82", mla: "#F28C28", pub: "#3b7ea1", more: "#c9cfd2", rel: "#3b7ea1", decl: "#747D82" };
+    const path = (x1, y1, x2, y2) => `<path d="M${x1} ${y1} C ${(x1 + x2) / 2} ${y1}, ${(x1 + x2) / 2} ${y2}, ${x2} ${y2}" fill="none" stroke="#b3bcc1" stroke-width="1.4"/>`;
+    T.nodes = nodes;
+    const heads = ["", "Declared interest", "Directors listed", "Their other companies", "Directors listed", "Their other companies"];
+    const svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Network of declared interests for ${esc(T.mla)}" style="width:100%;height:auto;min-width:${Math.min(maxD, 5) * 170 + 120}px">
+      ${nodes.filter((q) => q.d === 1).map((q) => path(X[0], cyM, X[1], q.y)).join("")}${edges.map(([p, c]) => path(X[p.d], p.y, X[c.d], c.y)).join("")}
+      <circle cx="${X[0]}" cy="${cyM}" r="11" fill="#F28C28"/><text x="${X[0]}" y="${cyM - 18}" text-anchor="middle" font-size="12" font-weight="700" fill="#10283A">${esc(T.mla.length > 16 ? T.mla.split(" ").slice(-2).join(" ") : T.mla)}</text>
+      ${nodes.map((r, qi) => { const x = X[r.d], c = r.n.col || col[r.n.k] || "#747D82", L = wrap(r.n.t, 21), more = r.n.k === "more", exp = T.open.has(r.path), can = (r.n.kids || []).length > 0; return `<g class="rgn" data-g="${N}" data-q="${qi}" style="cursor:pointer" tabindex="0" role="button" aria-label="${esc(r.n.t)}">${r.n.k === "co" || r.n.sq ? `<rect x="${x - 8}" y="${r.y - 8}" width="16" height="16" fill="${c}"/>` : `<circle cx="${x}" cy="${r.y}" r="${more ? 5 : r.n.k === "pe" ? 6 : 8}" fill="${c}"/>`}${can && !more ? `<text x="${x}" y="${r.y + 4}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" style="pointer-events:none">${exp ? "−" : "+"}</text>` : ""}${L.map((t, j) => `<text x="${x}" y="${r.y - 13 - (L.length - 1 - j) * 12}" text-anchor="middle" font-size="11" font-weight="${more ? 400 : 600}" fill="#10283A">${esc(t)}</text>`).join("")}${r.n.s ? `<text x="${x}" y="${r.y + 22}" text-anchor="middle" font-size="9.5" fill="#5b6870">${esc(wrap(r.n.s, 26)[0])}</text>` : ""}</g>`; }).join("")}
+      <g font-size="10.5" font-weight="700" fill="#747D82" text-anchor="middle"><text x="${X[0]}" y="16">MLA</text>${[1, 2, 3, 4, 5].filter((d) => d <= maxD).map((d) => `<text x="${X[d]}" y="16">${heads[d]}</text>`).join("")}</g></svg>`;
+    const sel = T.selPath ? nodes.find((q) => q.path === T.selPath) : null;
+    const det = sel ? (() => { const n = sel.n, kind = { co: "Company", pe: "Director listed", mla: "Director listed (matches the MLA's name)", pub: "Director listed (matches a public representative's name)", more: "More entries", rel: "Relative named in a public source", decl: "Declared in the affidavit" }[n.k] || ""; const lst = (n.kids || []).map((k) => `<li>${esc(k.t)}${k.s ? ` <small>· ${esc(k.s)}</small>` : ""}</li>`).join(""); let r = sel; while (r.parent) r = r.parent; const cl = r.n.k === "decl" || r.d === 1 ? r.n : r.n; const claim = sel.d === 1 ? n.claim : G.claim_id || cl.claim, src = sel.d === 1 ? n.src : G.claim_id ? [G.source] : cl.src;
+      return `<div class="sc" style="margin-top:10px"><b>${esc(n.t)}</b><p class="sub" style="margin:2px 0 6px">${esc(kind)}${n.s && n.k !== "more" ? " · " + esc(n.s) : ""}</p>${(n.info || []).length ? `<ul class="plain">${n.info.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${lst ? `<p class="sub" style="margin:8px 0 2px"><b>${n.k === "co" ? "Directors listed" : "Companies listed"}</b> (${(n.kids || []).length}) <small>· tap the name in the graph to open or close them</small></p><ul class="plain">${lst}</ul>` : ""}${claim ? `<p class="sub">${cb(claim, n.t, src || [])} Source and evidence</p>` : ""}<p class="sub">Name match only; being listed together is not evidence of any wrongdoing or relationship.</p></div>`; })() : `<p class="sub" style="margin-top:8px">Tap a name to open its sub-graph (directors, then their other companies) and see its details here.</p>`;
+    return `<div style="overflow-x:auto">${svg}</div>${det}`;
+  }
+  function treeGraph(roots, mla, G, withReg) {
+    const N = TG.push({ roots, mla, G, withReg, open: new Set(), all: new Set(), selPath: null }) - 1;
+    return `<div class="netg"><h3 style="margin:22px 0 4px">Network of declared interests${withReg ? " and company-registry links" : ""}</h3><p class="sub" style="margin:0 0 8px">Left: what the candidate's own affidavit declares (shares, firms, spouse's holdings) and relatives named in public sources. ${withReg ? `Beyond that: directors and other companies read from ZaubaCorp pages that republish Ministry of Corporate Affairs records ${cb(G.claim_id, "Registry network", [G.source])}. ` : "No company-registry check has been done for these entries, so no directors are shown. "}<b>Tap a name with a + to open its sub-graph</b>; tap again to close it. No link between firms, and no director outside a cited record, is inferred; a person is shown as the MLA or a public representative by name match only, and being listed together as directors is not evidence of wrongdoing or of any other relationship.</p><div class="tg" data-g="${N}">${tgRender(N)}</div><div class="netleg"><span><i style="background:#164B3B"></i>Company found in the registry</span><span><i style="background:#F28C28"></i>Real estate / named like the MLA</span><span><i style="background:#C98A1B"></i>Construction</span><span><i style="background:#3b7ea1"></i>Relative or public representative</span><span><i style="background:#747D82"></i>Other declared interest or listed director</span></div></div>`;
+  }
+  function tgClick(g) {
+    const N = +g.dataset.g, T = TG[N]; if (!T) return; const r = T.nodes[+g.dataset.q]; if (!r) return;
+    if (r.n.k === "more") { T.all.add(r.n.more); T.selPath = r.n.more; } else { if ((r.n.kids || []).length) T.open.has(r.path) ? T.open.delete(r.path) : T.open.add(r.path); T.selPath = r.path; }
+    g.closest(".tg").innerHTML = tgRender(N);
+  }
   function affCorporate(ac) {
     const o = AFFO()[ac]; if (!o) return null;
     const S = [o.source], R = (k) => o.rows.find((r) => r.key === k), d = dirBy[ac];
@@ -616,7 +641,7 @@
     Object.entries(o.loan_lenders.self).forEach(([n, v]) => push(n, "Unsecured loan taken from this company", "Candidate", "loans-self", "loan outstanding " + inr(v)));
     Object.entries(o.loan_lenders.spouse).forEach(([n, v]) => push(n, "Unsecured loan taken from this company", "Spouse", "loans-spouse", "loan outstanding " + inr(v)));
     (o.extra_entities || []).forEach((e) => push(e.name, e.kind, e.who, e.key, e.val));
-    const c = { ac_no: ac, mla: d.mla, corporate: { source: o.source, entries: E, relatives: o.relatives || [], registry: o.registry || [], appointments: [] } };
+    const c = { ac_no: ac, mla: d.mla, corporate: { source: o.source, entries: E, relatives: o.relatives || [], registry: o.registry || [], hasGraph: !!o.registry_graph, graph: o.registry_graph, appointments: [] } };
     const flagged = E.filter((e) => e.sector !== "Other"), rest = E.filter((e) => e.sector === "Other");
     const card = (e, hl) => `<div class="proj${hl ? " hl" : ""}"><div>${hl ? `<span class="flag">⚑ ${esc(e.sector)}</span> ` : `<span class="chip c-none">${esc(e.sector)}</span> `}<b>${esc(e.name)}</b>${cb(e.claim_id, e.name, S)}</div><small>${esc(e.who)} · ${esc(e.kind)}${e.val ? " · " + esc(e.val) : ""}${e.page ? " · affidavit p. " + e.page : ""}</small></div>`;
     const names = [...new Set(E.map((e) => e.name))], ct = R("contracts");
@@ -626,7 +651,7 @@
       ${flagged.length ? `<h3 style="margin:8px 0 8px">⚑ Sectors worth a closer look</h3><p class="sub" style="margin-bottom:10px">Companies whose names contain real-estate or construction words. Sector is read from the name only; the affidavit gives no more detail, and no wrongdoing or conflict is implied. A company-registry check has not been done.</p><div class="plist">${flagged.map((e) => card(e, true)).join("")}</div>` : ""}
       ${rest.length ? `<h3 style="margin:22px 0 8px">Other declared interests</h3><div class="plist">${rest.map((e) => card(e, false)).join("")}</div>` : ""}
       <h3 style="margin:22px 0 8px">Relatives and co-directors</h3><div class="plist">${(o.relatives || []).map((r) => `<div class="proj"><b>${esc(r.name)}</b> · ${esc(r.relation)}${cb(r.claim_id, r.name, r.sources)}<br><small>${esc(r.role)}. A family relationship only; no shared interest is implied.</small></div>`).join("")}</div>
-      <p class="sub">Co-directors of the companies named have not been checked: that needs company-registry data, which is not available to this project yet.</p>
+      <p class="sub">${o.registry_graph ? "Co-directors were read only for the companies found in the registry check (see the registry network below); the other firms have not been checked." : "Co-directors of the companies named have not been checked: that needs company-registry data, which is not available to this project yet."}</p>
       ${(o.notes || []).map((n) => `<p class="sub">${esc(n)}</p>`).join("")}${(o.registry || []).length ? `<h3 style="margin:22px 0 8px">Company-registry check</h3><div class="plist">${o.registry.map((r) => `<div class="proj"><b>${esc(r.entity)}</b>${cb(r.claim_id, "Registry check", [r.source])}<p class="sub" style="margin:4px 0 0">${esc(r.result)}</p></div>`).join("")}</div>` : ""}${o.registry_note ? `<div class="hint" style="margin-top:12px">${esc(o.registry_note)}<br>${names.filter((n) => /pvt|ltd|resorts|holdings|builders|comforts/i.test(n)).map((n) => `<a href="${esc(regUrl(n))}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>`).join(" · ")}</div>` : ""}`;
   }
   function newsPanel(ac, mode) {
@@ -787,7 +812,7 @@
   pages.corporate = () => stub("Corporate interests", "Firms, companies and shareholdings that the researched MLAs declared in their 2022 election affidavits. Company-registry (MCA) data is not included.", `
     <div class="ins">${insCard(String(D.constituencies.reduce((s, c) => s + ((c.corporate || { entries: [] }).entries.length), 0) + Object.values(AFFO()).reduce((s, o) => s + new Set([...Object.keys(o.shares), ...Object.keys(o.loan_lenders.self), ...Object.keys(o.loan_lenders.spouse), ...(o.extra_entities || []).map((e) => e.name)]).size, 0)), "declared business interests across the researched MLAs.", "")}${insCard("0", "government contracts declared by any of them.", "")}</div>
     ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)} · ${esc(strip(c.mla))}</h3>${corpBlock(c)}`).join("")}${Object.keys(AFFO()).map((ac) => `<h3 style="margin:22px 0 10px">${esc(dirBy[ac].ac)} · ${esc(strip(dirBy[ac].mla))}</h3>${affCorporate(+ac)}`).join("")}`);
-  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=105").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
+  let NF_P = null; const newsFeed = () => (NF_P = NF_P || fetch("newsfeed.json?v=114").then((r) => r.json()).catch(() => ({ items: [], n: 0 })));
   function newsIndex() {
     AFTER.push(async () => { const box = document.getElementById("nfx"); if (!box) return; const F = await newsFeed(), it = F.items, inp = box.querySelector("input"), ac = box.querySelector("[data-ac]"), yr = box.querySelector("[data-yr]"), list = box.querySelector(".nlist"), cnt = box.querySelector(".ncount"), more = box.querySelector("button.more"); let shown = 50; const cnts = {}; it.forEach((x) => x.acs.forEach((c) => (cnts[c] = (cnts[c] || 0) + 1))); ac.innerHTML = `<option value="">All constituencies</option>` + Object.keys(cnts).map(Number).sort((p, q) => cnts[q] - cnts[p]).map((c) => `<option value="${c}">${esc((dirBy[c] || {}).ac || c)} (${cnts[c]})</option>`).join("");
       const draw = () => { const t = inp.value.toLowerCase(), m = it.filter((x) => (!ac.value || x.acs.includes(+ac.value)) && (!yr.value || x.d.startsWith(yr.value)) && (!t || (x.t + " " + x.s).toLowerCase().includes(t))); cnt.textContent = m.length + " of " + it.length + " headlines";
@@ -835,8 +860,8 @@
   const notFound = () => `<div class="pagehead"><div class="wrap"><h1>Not found</h1></div></div><section class="s"><div class="wrap"><a href="#/">Back home</a></div></section>`;
 
   // ---------- evidence drawer ----------
-  async function openDrawer(claim, label, srcIds) {
-    const L = $("#layer"); L.innerHTML = `<div class="scrim"></div><aside class="drawer" role="dialog" aria-label="Evidence"><div style="display:flex;justify-content:space-between;align-items:center"><h3>Evidence</h3><button class="btn ghost sm" id="dx">Close ✕</button></div><p class="sub">${esc(label)}</p><div id="db">Loading…</div></aside>`;
+  async function openDrawer(claim, label, srcIds, intro) {
+    const L = $("#layer"); L.innerHTML = `<div class="scrim"></div><aside class="drawer" role="dialog" aria-label="Evidence"><div style="display:flex;justify-content:space-between;align-items:center"><h3>Evidence</h3><button class="btn ghost sm" id="dx">Close ✕</button></div><p class="sub">${esc(label)}</p>${intro || ""}<div id="db">Loading…</div></aside>`;
     const close = () => (L.innerHTML = ""); $(".scrim").onclick = close; $("#dx").onclick = close;
     const card = (s, id, e) => `<div class="sc"><b>${esc(s.title)}</b><dl><dt>Source ID</dt><dd>${esc(id)}</dd><dt>Publisher</dt><dd>${esc(s.publisher)}</dd><dt>Tier</dt><dd>Tier ${s.tier} · ${esc(s.category)}</dd><dt>Original</dt><dd><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.url)}</a></dd>
       <dt>Published</dt><dd>${esc(s.published || "not stated")}</dd><dt>Retrieved</dt><dd>${esc(s.retrieved)}</dd>${e ? `<dt>Location</dt><dd>${esc(e.document_location || "—")}${e.document_page ? " · page " + esc(e.document_page) : ""}</dd><dt>Excerpt</dt><dd>${e.evidence_excerpt ? `<q>${esc(e.evidence_excerpt)}</q>` : `<i>No excerpt auto-located (derived value or non-text source). A reviewer must check the source.</i>`}</dd>` : ""}
@@ -847,7 +872,8 @@
         ${c.alternatives ? `<div class="alt-box"><b>Conflicting values preserved</b>${c.alternatives.map((a) => `<div>• ${esc(fmt(a.value))} — ${esc(a.label)}</div>`).join("")}</div>` : ""}${c.note ? `<p class="sub">${esc(c.note)}</p>` : ""}<a href="api/claims/${encodeURIComponent(c.claim_id)}.json" target="_blank">Machine-readable record</a></div>`; } catch (e) { head = `<div class="hint">Live claim record unavailable (API not running). Showing source metadata only.</div>`; } }
     $("#db").innerHTML = head + (ids.filter((i) => S[i]).map((i) => card(S[i], i, em[i])).join("") || "<p>No sources attached.</p>");
   }
-  document.addEventListener("click", (e) => { const f = e.target.closest(".fn,.fnopen"); if (f) { e.preventDefault(); const n = FN[+f.dataset.fn]; if (n) openDrawer(n.claim, n.label, n.sources); return; } const b = e.target.closest("button[data-c],button[data-s]"); if (b) { e.preventDefault(); openDrawer(b.dataset.c, b.dataset.l, (b.dataset.s || "").split(",").filter(Boolean)); } });
+  document.addEventListener("keydown", (e) => { if (e.key === "Enter") { const g = e.target.closest && e.target.closest(".rgn"); if (g) tgClick(g); } });
+  document.addEventListener("click", (e) => { const g0 = e.target.closest(".rgn"); if (g0) { tgClick(g0); return; } const f = e.target.closest(".fn,.fnopen"); if (f) { e.preventDefault(); const n = FN[+f.dataset.fn]; if (n) openDrawer(n.claim, n.label, n.sources); return; } const b = e.target.closest("button[data-c],button[data-s]"); if (b) { e.preventDefault(); openDrawer(b.dataset.c, b.dataset.l, (b.dataset.s || "").split(",").filter(Boolean)); } });
 
   // ---------- router ----------
   function route() {
