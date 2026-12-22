@@ -1,0 +1,601 @@
+"""Builds web/data.js from archived raw sources.
+
+Every fact carries source_ids. Nothing here is typed in from memory: values come from
+the archived Assembly pages (archive/assembly) and archived Wikipedia wikitext
+(archive/wikipedia). Anything not yet researched is declared in COMPLETENESS, not invented.
+"""
+import json, re, hashlib, pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+A = ROOT / "archive"
+members = {m["mem_id"]: m for m in json.load(open(A / "assembly/all_members_index.json"))}
+wiki = json.load(open(A / "wikipedia/index.json"))
+RETRIEVED_GEO = "2026-12-22"
+
+
+def page_text(mem_id):
+    h = (A / f"assembly/member_{mem_id}.html").read_text(encoding="utf8", errors="ignore")
+    h = re.sub(r"<(script|style)[\s\S]*?</\1>", "", h)
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h))
+
+
+def sha(p):
+    return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
+
+
+# ---------------- Source registry ----------------
+SOURCES = {}
+
+
+def src(id, **kw):
+    SOURCES[id] = kw
+
+
+for mid, ac in (("252", "Bicholim"), ("259", "Maem"), ("54", "Sanquelim")):
+    m = members[mid]
+    src(f"SRC-GLA-{mid}", title=f"Member detail: {m.get('name') or ''} (mem_id {mid})".replace(" :", ":"),
+        publisher="Goa Legislative Assembly", url=m["url"], tier=1, category="Primary official",
+        retrieved=m["retrieved"], published=None, content_hash=m["sha256"],
+        archive=f"archive/assembly/member_{mid}.html", method="HTTP fetch + HTML text extraction",
+        reliability="Official legislature record", reuse="Public government website; link, do not mirror",
+        verified_on="2026-12-22")
+for p, ac in (("Bicholim_Assembly_constituency", "Bicholim"), ("Maem_Assembly_constituency", "Maem"),
+              ("Sanquelim_Assembly_constituency", "Sanquelim")):
+    src(f"SRC-WP-{ac.upper()}", title=f"{ac} Assembly constituency (wikitext)", publisher="Wikipedia (community-edited)",
+        url=f"https://en.wikipedia.org/wiki/{p}", tier=3, category="Supplementary (tertiary)",
+        retrieved=wiki[p]["retrieved"], published=None, content_hash=wiki[p]["sha256"],
+        archive=f"archive/wikipedia/{p}.wikitext", method="MediaWiki raw export",
+        reliability="Tertiary compilation; cites ECI but not itself an official record",
+        reuse="CC BY-SA 4.0 - used for party label and runner-up figures only", verified_on="2026-12-22")
+EXCLUDED_AC = {12, 21}   # omitted from this edition at the editor's instruction
+GEO_ACS = sorted(int(x.stem[2:]) for x in (A / "geo").glob("ac*.geojson") if int(x.stem[2:]) not in EXCLUDED_AC)
+src("SRC-GEO-MARMA", title="india-electoral-boundaries: Goa assembly constituency polygons (Goa ACs shown)",
+    publisher="Marma-Fintech-Organization / Whistling Citizen (aggregating DataMeet / ECI / LGD derived data)",
+    url="https://github.com/Marma-Fintech-Organization/india-electoral-boundaries/tree/main/data/states/ga/ac",
+    tier=3, category="Supplementary (geospatial)", retrieved=RETRIEVED_GEO + "T01:47:00Z", published=None,
+    content_hash="; ".join(f"ac{n}={sha(A / f'geo/ac{n}.geojson')[:16]}" for n in GEO_ACS),
+    archive="archive/geo/", method="HTTP fetch of GeoJSON",
+    reliability="Upstream marked quality='unverified', sources='TBD'. Simplified polygons (58-106 vertices). Not the official ECI delimitation shapefile.",
+    reuse="CC BY-SA 4.0 (dataset licence)", verified_on=RETRIEVED_GEO)
+
+# ---------------- Entities ----------------
+SPEC = [
+    # ac_no, name, mem_id, wiki key, party, runner-up (name, party, votes)
+    (3, "Bicholim", "252", "BICHOLIM", "Independent", ("Naresh Sawal", "Maharashtrawadi Gomantak Party", 9290)),
+    (16, "Maem", "259", "MAEM", "Bharatiya Janata Party", ("Santosh Kumar Sawant", "Goa Forward Party", 4738)),
+    (17, "Sanquelim", "54", "SANQUELIM", "Bharatiya Janata Party", ("Dharmesh Saglani", "Indian National Congress", 11584)),
+]
+CONSTS = []
+for ac_no, ac, mid, wk, party, ru in SPEC:
+    t = page_text(mid)
+    m = re.search(r"Home The Legislature M\.L\.A's (.+?) Constituency No/Name: (\d+) - (\w+)", t)
+    g = m.group(1)
+    name = next(g[i:] for i in range(1, len(g)) if g.startswith(g[i:]) and g[i:].startswith(("Shri.", "Smt.")))
+    assert int(m.group(2)) == ac_no and m.group(3) == ac, (m.groups(), ac_no)
+    v = re.search(r"Votes Polled : (\d+) Votes Received : (\d+) Won By : (\d+)", t)
+    polled, recv, won = map(int, v.groups())
+    cm = t[t.find("Committee Memberships"):]
+    cm = cm.split("Resolutions associated")[0].split("Bills Associated")[0].split("Calling Attention")[0]
+    comms = re.findall(r"Eighth Legislative Assembly 2022 (MEMBER|CHAIRMAN) (.+?)(?= Eighth Legislative| Seventh| Sixth|$)", cm)
+    comms = [dict(role=r.title(), committee=c.strip()) for r, c in comms]
+    gla, wp = f"SRC-GLA-{mid}", f"SRC-WP-{ac.upper()}"
+    SOURCES[gla]["title"] = f"Member detail: {name} ({ac}, mem_id {mid})"
+    wp_margin = recv - ru[2]
+    margin_status = "Primary-source verified" if wp_margin == won else "Conflicting evidence"
+    facts = [
+        dict(field="Constituency", value=f"{ac_no} - {ac}", sources=[gla], status="Primary-source verified"),
+        dict(field="MLA", value=name, sources=[gla], status="Primary-source verified"),
+        dict(field="Party (2022 contest)", value=party, sources=[wp], status="Single-source reported",
+             note="Assembly member page does not state party for 2022. Pending cross-check against ECI Form 20 / affidavit."),
+        dict(field="Votes polled (2022, as stated by Assembly)", value=polled, sources=[gla], status="Primary-source verified"),
+        dict(field="Votes received (2022)", value=recv, sources=[gla], status="Primary-source verified"),
+        dict(field="Victory margin (2022)", value=won, sources=[gla] + ([wp] if margin_status != "Primary-source verified" else [wp]),
+             status=margin_status,
+             note=(None if margin_status == "Primary-source verified" else
+                   f"Assembly record states margin {won}. Wikipedia's vote table implies {recv} - {ru[2]} = {wp_margin}. "
+                   "Assembly record treated as more authoritative; ECI Form 20 not yet checked. Both values preserved.")),
+        dict(field="Runner-up (2022)", value=f"{ru[0]} ({ru[1]}) - {ru[2]:,} votes", sources=[wp], status="Single-source reported"),
+    ]
+    prior = None
+    if mid == "54":
+        prior = [dict(year=2017, party="Bharatiya Janata Party", polled=19938, recv=10058, won=2131, sources=[gla]),
+                 dict(year=2012, party="Bharatiya Janata Party", polled=21301, recv=14255, won=6918, sources=[gla])]
+        facts.append(dict(field="Constitutional office (8th Assembly)", value="Chief Minister (since 28 Mar 2022)",
+                          sources=[gla], status="Primary-source verified"))
+        facts.append(dict(field="Constitutional office (7th Assembly)",
+                          value="Speaker (22 Mar 2017 to 18 Mar 2019); Chief Minister (19 Mar 2019 to 12 Mar 2022)",
+                          sources=[gla], status="Primary-source verified"))
+    CONSTS.append(dict(ac_no=ac_no, name=ac, district="North Goa", taluka="Bicholim", mla=name, party=party,
+                       margin=won, recv=recv, polled=polled, minister=(mid == "54"), facts=facts,
+                       committees=comms, committees_source=gla, prior=prior, mem_id=mid))
+
+# ---------------- Affidavits (MyNeta / ADR summaries of ECI affidavits) ----------------
+AFF = json.load(open(A / "archive_myneta_parsed.json")) if False else json.load(open(A / "myneta/parsed.json"))
+MN_URL = {2022: "https://www.myneta.info/goa2022/candidate.php?candidate_id=%d",
+          2017: "https://www.myneta.info/goa2017/candidate.php?candidate_id=%d",
+          2012: "https://www.myneta.info/goa2012/candidate.php?candidate_id=%d"}
+AC_OF = {227: 3, 44: 16, 157: 17, 35: 17, 22: 17}
+for a in AFF:
+    sid = f"SRC-MN-{a['year']}-{a['candidate_id']}"
+    a["source"] = sid
+    src(sid, title=f"MyNeta: {a['name']} - affidavit information, Goa {a['year']}", publisher="Association for Democratic Reforms (ADR) / MyNeta.info",
+        url=MN_URL[a["year"]] % a["candidate_id"], tier=3, category="Secondary (documented civil-society research)",
+        retrieved="2026-12-22T01:55:00Z", published=None, content_hash=a["sha256"], archive=a["file"],
+        method="HTTP fetch + HTML text parse (pipeline/affidavits.py)",
+        reliability="ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. Original ECI affidavit PDF NOT yet retrieved, so figures are not primary-source verified. Values are as declared; ADR notes current status may differ.",
+        reuse="Cite and link; do not mirror full pages", verified_on="2026-12-22")
+src("SRC-MN-2022-WINNERS", title="MyNeta: Goa 2022 winners list (party, assets, liabilities)", publisher="Association for Democratic Reforms (ADR) / MyNeta.info",
+    url="https://www.myneta.info/goa2022/index.php?action=show_winners&sort=default", tier=3, category="Secondary (documented civil-society research)",
+    retrieved="2026-12-22T01:50:00Z", published=None, content_hash=sha(A / "myneta/goa2022_winners_list.html"), archive="archive/myneta/goa2022_winners_list.html",
+    method="HTTP fetch + HTML parse", reliability="ADR compilation; party label as listed by ADR", reuse="Cite and link", verified_on="2026-12-22")
+for c in CONSTS:
+    c["affidavits"] = sorted([a for a in AFF if AC_OF[a["candidate_id"]] == c["ac_no"]], key=lambda a: a["year"], reverse=True)
+    # party: now supported by two independent secondary/tertiary compilations (neither is the ECI primary record)
+    for f in c["facts"]:
+        if f["field"].startswith("Party"):
+            f["sources"] = f["sources"] + ["SRC-MN-2022-WINNERS"]
+            f["status"] = "Multiple-source supported"
+            f["note"] = "Wikipedia and ADR/MyNeta agree. Both are secondary compilations; the ECI Form 20 / result record has not yet been retrieved."
+    c["earlier_affidavits_note"] = (
+        "Earlier affidavits (2012, 2017) for this MLA were found on MyNeta and are compared above." if len(c["affidavits"]) > 1 else
+        "No earlier-election affidavit for this person was found in the MyNeta Bicholim/Maem/Sanquelim 2012 and 2017 candidate lists. "
+        "That does not mean none exists (they may have contested elsewhere under another spelling); no comparison is shown.")
+    for a in c["affidavits"]:
+        a.pop("sha256", None)
+
+# ---------------- ECI 2022 Statistical Report (primary official result record) ----------------
+import openpyxl, os, datetime
+ECI_PAGE = "https://old.eci.gov.in/files/file/14168-goa-general-legislative-election-2022/"
+ECI_RAW = A / "eci/raw"
+def mt(f): return datetime.datetime.utcfromtimestamp(os.path.getmtime(f)).strftime("%Y-%m-%dT%H:%M:%SZ")
+for sid, fn, title, loc in (
+    ("SRC-ECI-DR-XLSX", "10_Detailed_Results.xlsx", "Goa General Legislative Election 2022 - Statistical Report: 10. Detailed Results (xlsx)", "Sheet 'Worksheet', rows for AC 3, 16, 17"),
+    ("SRC-ECI-DR-PDF", "10_Detailed_Results.pdf", "Goa General Legislative Election 2022 - Statistical Report: 10. Detailed Results (pdf)", "PDF, per-constituency tables (page refs not yet extracted)"),
+    ("SRC-ECI-SUCC", "02_List_of_Successful_Candidates.xlsx", "Goa General Legislative Election 2022 - Statistical Report: 2. List of Successful Candidates (xlsx)", "Rows: Bicholim, Maem, Sanquelim")):
+    src(sid, title=title, publisher="Election Commission of India", url=ECI_PAGE, tier=1, category="Primary official",
+        retrieved=mt(ECI_RAW / fn), published="2022-05-11", content_hash=sha(ECI_RAW / fn), archive=f"archive/eci/raw/{fn}",
+        method="Authorised download from ECI archive page + openpyxl parse", locator=loc,
+        reliability="Official ECI statistical report built from Returning Officers' index-card data (ECI disclaimer: statutory forms prevail in a dispute)",
+        reuse="Public government record; link to ECI page", verified_on="2026-12-22")
+wsx = openpyxl.load_workbook(ECI_RAW / "10_Detailed_Results.xlsx", data_only=True).active
+ECI = {}
+for r in wsx.iter_rows(values_only=True):
+    if r[1] in (3, 16, 17):
+        nm = re.sub(r"^\d+\s+", "", str(r[3]).strip())
+        ECI.setdefault(r[1], []).append(dict(rank=int(str(r[3]).split()[0]), name=nm, party=r[7] if r[7] != "NOTA" else "NOTA",
+            votes=int(r[11]), general=int(r[9]), postal=int(r[10]), pct=float(r[12]), electors=int(r[13]), nota=(nm == "NOTA")))
+PARTY_FULL = {"IND": "Independent", "BJP": "Bharatiya Janata Party", "INC": "Indian National Congress", "MAG": "Maharashtrawadi Gomantak Party",
+              "GFP": "Goa Forward Party", "RVLTGONP": "Revolutionary Goans Party", "AAAP": "Aam Aadmi Party", "SHS": "Shiv Sena", "JMBP": "Jan Man Ki Baat Party"}
+ES = ["SRC-ECI-DR-XLSX", "SRC-ECI-DR-PDF"]
+for c in CONSTS:
+    rows = sorted(ECI[c["ac_no"]], key=lambda x: x["rank"]); cand = [x for x in rows if not x["nota"]]
+    cand.sort(key=lambda x: -x["votes"]); w, ru = cand[0], cand[1]
+    gla = f"SRC-GLA-{c['mem_id']}"; old = {f["field"]: f for f in c["facts"]}
+    asm_margin = old["Victory margin (2022)"]["value"]; asm_polled = old["Votes polled (2022, as stated by Assembly)"]["value"]
+    eci_margin = w["votes"] - ru["votes"]; eci_polled = sum(x["votes"] for x in cand)
+    assert w["votes"] == c["recv"], (c["name"], w["votes"], c["recv"])
+    def conflict(label, eci_v, asm_v):
+        return dict(status="Conflicting evidence", alternatives=[
+            dict(value=eci_v, label="ECI Detailed Results (displayed; authoritative result record)", sources=ES),
+            dict(value=asm_v, label="Goa Legislative Assembly member page", sources=[gla])],
+            note=f"Two official records disagree on {label}: ECI {eci_v:,} vs Assembly page {asm_v:,}. Both preserved. ECI's constituency result table is treated as more authoritative for election results; cause of the difference not established.")
+    nf = []
+    for f in c["facts"]:
+        fd = f["field"]
+        if fd.startswith("Party"):
+            f.update(value=PARTY_FULL[w["party"]], sources=ES + ["SRC-ECI-SUCC", "SRC-WP-" + c["name"].upper(), "SRC-MN-2022-WINNERS"], status="Primary-source verified",
+                     note=f"ECI lists the winner's party as {w['party']}; Wikipedia and ADR/MyNeta agree (corroborating).")
+        elif fd.startswith("Votes received"):
+            f.update(sources=ES + [gla], status="Primary-source verified", note="ECI and Assembly page agree.")
+        elif fd.startswith("Votes polled"):
+            f["field"] = "Votes polled (2022, valid votes for candidates, excl. NOTA)"
+            if eci_polled == asm_polled:
+                f.update(value=eci_polled, sources=ES + [gla], status="Primary-source verified",
+                         note="Computed as the sum of candidate totals in the ECI table (formula: Σ candidate votes, NOTA excluded); equals the Assembly page figure.")
+            else:
+                f.update(value=eci_polled, sources=ES + [gla], **conflict("votes polled", eci_polled, asm_polled))
+                f["note"] += " ECI figure is computed as Σ candidate votes excluding NOTA."
+        elif fd.startswith("Victory margin"):
+            if eci_margin == asm_margin:
+                f.update(value=eci_margin, sources=ES + [gla], status="Primary-source verified",
+                         note=f"ECI: {w['votes']:,} - {ru['votes']:,} = {eci_margin:,}; matches Assembly page.")
+            else:
+                f.update(value=eci_margin, sources=ES + [gla, "SRC-WP-" + c["name"].upper()], **conflict("victory margin", eci_margin, asm_margin))
+                f["alternatives"][0]["sources"] = ES + ["SRC-WP-" + c["name"].upper()]   # Wikipedia's margin-of-victory row also gives this value (checked in archive)
+                f["note"] += f" ECI arithmetic: {w['votes']:,} - {ru['votes']:,}."
+            c["margin"] = eci_margin
+        elif fd.startswith("Runner-up"):
+            f.update(value=f"{ru['name'].title()} ({PARTY_FULL.get(ru['party'], ru['party'])}) - {ru['votes']:,} votes", sources=ES, status="Primary-source verified", note=None)
+        nf.append(f)
+    nota = next((x for x in rows if x["nota"]), None)
+    nf.append(dict(field="Registered electors (ECI)", value=w["electors"], sources=ES, status="Primary-source verified"))
+    if nota: nf.append(dict(field="NOTA votes (2022)", value=nota["votes"], sources=ES, status="Primary-source verified"))
+    c["facts"] = nf; c["polled"] = eci_polled
+    c["candidates"] = [dict(rank=x["rank"], name=x["name"].title() if x["name"].isupper() else x["name"], party=PARTY_FULL.get(x["party"], x["party"]), votes=x["votes"], pct=x["pct"], postal=x["postal"], nota=x["nota"]) for x in rows]
+    c["candidates_sources"] = ES
+
+# ---------------- Geometry ----------------
+feats = []
+for n in GEO_ACS:
+    d = json.load(open(A / f"geo/ac{n}.geojson"))
+    f = d["features"][0] if "features" in d else d
+    g = f["geometry"]; polys = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
+    feats.append(dict(ac_no=n, ring=polys[0][0], rings=[pl[0] for pl in polys], props=f["properties"]))
+
+COMPLETENESS = [
+    ("Identity and 2022 result", "Researched", "ECI Detailed Results + Assembly record; discrepancies shown, not resolved"),
+    ("Committee memberships", "Researched", "Assembly record"),
+    ("Election affidavits (assets / liabilities)", "Partially researched", "2022 original ECI affidavits read from page images (read from page images, cross-checked vs ADR/MyNeta); 2012/2017 originals not on the ECI portal"),
+    ("Legislative questions", "Researched", "Assembly archive (Bicholim 821, Maem 625; Chief Minister asks none) + PRS cross-check for Bicholim; answers/PDFs not read"),
+    ("Development projects", "Partially researched", "8 projects from single news reports (Apr 2025 to Jun 2026); no government work orders or photographs"),
+    ("Constituency issues", "Partially researched", "6 issues from single news reports across the three constituencies; no systematic issue survey, no government-response records"),
+    ("Promises", "Not yet researched", "Manifestos / statements not yet collected"),
+    ("Corporate interests (MCA)", "Not yet researched", "No MCA lookups done; absence is not evidence of absence"),
+    ("Political history / defections", "Partially researched", "Only prior election results (Sanquelim, from Assembly record)"),
+    ("News archive", "Not yet researched", "Ingestion pipeline not built"),
+]
+
+# ---------------- Claim seed (every displayed factual value becomes an independently traceable claim) ----------------
+def slug(x): return re.sub(r"[^a-z0-9]+", "-", x.lower()).strip("-")[:48]
+CLAIMS = []
+def claim(cid, ac, attr, value, sources, status, valid_from=None, alternatives=None, note=None, desc=None):
+    CLAIMS.append(dict(claim_id=cid, entity_type="constituency_mla", entity_id=f"AC{ac:02d}", attribute_name=attr, original_value=value,
+                       sources=sources, verification_status=status, valid_from=valid_from, alternatives=alternatives, note=note,
+                       claim_description=desc or attr, origin="researcher_pipeline"))
+for c in CONSTS:
+    ac = c["ac_no"]
+    for f in c["facts"]:
+        f["claim_id"] = f"CLM-{ac:02d}-{slug(f['field'])}"
+        claim(f["claim_id"], ac, f["field"], f["value"], f["sources"], f["status"], "2022-03-10" if "2022" in f["field"] else None, f.get("alternatives"), f.get("note"))
+    for i, m in enumerate(c["committees"]):
+        m["claim_id"] = f"CLM-{ac:02d}-committee-{i+1}"
+        claim(m["claim_id"], ac, "Committee membership (8th Assembly)", f"{m['role']}: {m['committee']}", [c["committees_source"]], "Primary-source verified")
+    for p in (c["prior"] or []):
+        p["claim_id"] = f"CLM-{ac:02d}-election-{p['year']}"
+        claim(p["claim_id"], ac, f"Election {p['year']} result", f"{p['party']}; received {p['recv']}; polled {p['polled']}; margin {p['won']}", p["sources"], "Primary-source verified")
+    for k, cd in enumerate(c["candidates"]):
+        cd["claim_id"] = f"CLM-{ac:02d}-cand-{k+1}"
+        claim(cd["claim_id"], ac, "2022 candidate result", f"{cd['name']} ({cd['party']}): {cd['votes']} votes", c["candidates_sources"], "Primary-source verified", "2022-03-10")
+    for a in c["affidavits"]:
+        a["claims"] = {}
+        for key, label, val in (("assets", "Declared total assets", a["total_assets"]), ("liabilities", "Declared total liabilities", a["total_liabilities"]),
+                                ("cases", "Declared criminal cases (affidavit)", a["declared_cases"]),
+                                ("movable", "Declared movable assets total", a["movable"] and a["movable"]["total"]),
+                                ("immovable", "Declared immovable assets total", a["immovable"] and a["immovable"]["total"])):
+            if val is None: continue
+            cid = f"CLM-{ac:02d}-aff{a['year']}-{key}"; a["claims"][key] = cid
+            claim(cid, ac, f"{label} ({a['year']} affidavit)", val, [a["source"]], "Single-source reported", f"{a['year']}-01-01",
+                  note="ADR/MyNeta summary of a self-declared affidavit; the 2022 original ECI affidavit has since been retrieved and compared; 2012 and 2017 originals are not on the ECI portal.")
+# ---------------- Statewide directory (all 40 Assembly member pages) + Council of Ministers ----------------
+DIR = json.load(open(A / "assembly/directory_40.json", encoding="utf8"))
+src("SRC-GLA-DIR", title="Goa Legislative Assembly: M.L.A's directory (mlas.php) - 40 members", publisher="Goa Legislative Assembly", url="https://goavidhansabha.gov.in/mlas.php",
+    tier=1, category="Primary official", retrieved=DIR["retrieved"], published=None, content_hash=DIR["directory_sha256"], archive="archive/assembly/mlas_directory.html",
+    method="HTTP fetch + link extraction (40 distinct member pages, constituency numbers 1-40)", locator="Member listing", reliability="Official legislature directory",
+    reuse="Public government website; link, do not mirror", verified_on="2026-12-22")
+cm_bytes = (A / "assembly/council_of_ministers.html").read_bytes()
+src("SRC-GLA-COM", title="Goa Legislative Assembly: Council of Ministers (notification dated 08-Nov-2026 as stated on page)", publisher="Goa Legislative Assembly / Government of Goa",
+    url="https://goavidhansabha.gov.in/council-of-ministers.php", tier=1, category="Primary official", retrieved=mt(A / "assembly/council_of_ministers.html"), published="2026-11-08",
+    content_hash=hashlib.sha256(cm_bytes).hexdigest(), archive="archive/assembly/council_of_ministers.html", method="HTTP fetch + text parse", locator="Council of Ministers table",
+    reliability="Official listing of ministers, parties and portfolios", reuse="Public government website; link, do not mirror", verified_on="2026-12-22")
+cm_t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[\s\S]*?</\1>", "", cm_bytes.decode("utf8", "ignore")))).replace("&amp;", "&")
+cm_t = cm_t[cm_t.find("looked after by the Chief Minister"):]
+COUNCIL = []
+for m in re.finditer(r"((?:Shri|Smt|Dr)\. [A-Za-z .]+?) ([A-Z][A-Za-z]+) (Bharatiya Janata Party|Maharashtrawadi Gomantak Party|Indian National Congress|Independent|Goa Forward Party) Portfolio: (.+?)(?= (?:Shri|Smt|Dr)\. [A-Z]| (?:&#8593;|\u2191)? ?Quick Links)", cm_t):
+    COUNCIL.append(dict(name=m.group(1).replace("Chief Minister ", "").strip(), ac=m.group(2), party=m.group(3), portfolios_text=m.group(4).strip()))
+assert len(COUNCIL) == 12, len(COUNCIL)
+by_ac = {c["ac_no"]: c for c in CONSTS}
+DIRECTORY = []
+for r in DIR["members"]:
+    if r["ac_no"] in EXCLUDED_AC: continue
+    sid = f"SRC-GLA-{r['mem_id']}"
+    if sid not in SOURCES:
+        src(sid, title=f"Member detail: {r['name']} ({r['ac']}, mem_id {r['mem_id']})", publisher="Goa Legislative Assembly", url=r["url"], tier=1, category="Primary official",
+            retrieved=DIR["retrieved"], published=None, content_hash=r["sha256"], archive=f"archive/assembly/member_{r['mem_id']}.html", method="HTTP fetch + HTML text extraction",
+            reliability="Official legislature record", reuse="Public government website; link, do not mirror", verified_on="2026-12-22")
+    co = next((x for x in COUNCIL if x["name"] == r["name"]), None)
+    d = dict(ac_no=r["ac_no"], ac=r["ac"], mla=r["name"], mem_id=r["mem_id"], recv=r["recv"], won=r["won"], polled=r["polled"], office=r["office8"], notice=r["notice"],
+             council=co, pilot=r["ac_no"] in by_ac, source=sid)
+    cid = f"CLM-{r['ac_no']:02d}-dir"
+    if not d["pilot"]:
+        claim(f"{cid}-mla", r["ac_no"], "MLA", r["name"], [sid], "Primary-source verified", desc="MLA per Assembly member page")
+        claim(f"{cid}-margin", r["ac_no"], "Victory margin (2022, Assembly page)", r["won"], [sid], "Single-source reported", "2022-03-10",
+              note="Stated on the Assembly member page; ECI Form 20 / Detailed Results not yet cross-checked for this constituency.")
+    if r["notice"]:
+        claim(f"{cid}-notice", r["ac_no"], "Assembly notice on member page", r["notice"], [sid], "Primary-source verified", desc="Notice published on the member's Assembly page; resulting seat status not yet researched")
+        d["notice_claim"] = f"{cid}-notice"
+    if co:
+        claim(f"{cid}-council", r["ac_no"], "Council of Ministers entry (party, portfolios)", f"{co['party']}; Portfolio: {co['portfolios_text']}", ["SRC-GLA-COM"], "Primary-source verified", "2026-11-08")
+        d["council_claim"] = f"{cid}-council"
+    d["mla_claim"] = f"{cid}-mla" if not d["pilot"] else by_ac[r["ac_no"]]["facts"][1]["claim_id"]
+    DIRECTORY.append(d)
+# ---- Timeline events: office changes in the 8th Assembly, parsed from each member's Assembly page ("Constitutional Office held") ----
+import datetime as _dt
+def _d(x): return _dt.datetime.strptime(x.strip(), "%d %b %Y").strftime("%Y-%m-%d")
+EVENTS = []
+for r in DIR["members"]:
+    if r["ac_no"] in EXCLUDED_AC: continue
+    raw = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[\s\S]*?</\1>", "", (A / f"assembly/member_{r['mem_id']}.html").read_text(encoding="utf8", errors="ignore"))))
+    seg = raw[raw.find("Constitutional Office held"):] if "Constitutional Office held" in raw else ""
+    seg = re.split(r"Committee Memberships|Bills Associated|Resolutions associated|Calling Attention associated", seg)[0]
+    cur = None
+    for tok in re.finditer(r"(Eighth|Seventh|Sixth|Fifth|Fourth|Third|Second|First) Legislative Assembly[^()]*?\d{4}|((?:Chief Minister|Cabinet Minister|Deputy Speaker|Pro Term Speaker|Speaker|Leader of Opposition)) \(([^)]+)\)", seg):
+        if tok.group(1): cur = tok.group(1); continue
+        if cur != "Eighth": continue
+        role, span = tok.group(2), tok.group(3)
+        m1 = re.match(r"Since (\d+ \w+ \d{4})$", span); m2 = re.match(r"(\d+ \w+ \d{4}) to (\d+ \w+ \d{4})$", span)
+        sid = f"SRC-GLA-{r['mem_id']}"
+        if m1: EVENTS.append(dict(date=_d(m1.group(1)), ac_no=r["ac_no"], who=r["name"], text=f"{role} (started)", role=role, kind="start", source=sid))
+        elif m2:
+            EVENTS.append(dict(date=_d(m2.group(1)), ac_no=r["ac_no"], who=r["name"], text=f"{role} (started)", role=role, kind="start", source=sid))
+            EVENTS.append(dict(date=_d(m2.group(2)), ac_no=r["ac_no"], who=r["name"], text=f"{role} (ended)", role=role, kind="end", source=sid))
+EVENTS.sort(key=lambda e: (e["date"], e["ac_no"]))
+for k, e in enumerate(EVENTS):
+    e["claim_id"] = f"CLM-EVT-{k+1:03d}"
+    claim(e["claim_id"], 0, "Office held in the 8th Assembly", f"{e['who']}: {e['text']} on {e['date']}", [e["source"]], "Primary-source verified", e["date"], desc="Constitutional office entry on the member's Assembly page")
+    CLAIMS[-1]["entity_id"] = "GOA"
+# ---- Legislative questions (eAssembly public archive harvest) ----
+LEG = {}
+OWNERS = {249: 16, 242: 3, 17: 17}   # eAssembly OwnerId -> constituency number (verified below against the tabling text)
+for oid, ac in OWNERS.items():
+    fp = A / f"eassembly/laq_owner_{oid}.json"
+    if not fp.exists(): continue
+    raw = json.load(open(fp, encoding="utf8")); items = raw["items"]
+    _alias = {16: ("maem", "mayem"), 3: ("bicholim",), 17: ("sanquelim", "sankhali", "sanquelim")}[ac]
+    _txt = lambda i: re.sub(r"<[^>]+>", " ", ((i["detail"] or {}).get("QuestionText") or "")).lower()
+    named = [i for i in items if any(w in _txt(i) for w in _alias)]
+    bad = [i for i in items if i not in named]
+    sid = f"SRC-EAS-LAQ-{oid}"
+    src(sid, title=f"eAssembly archive search: Legislative Assembly Questions tabled by owner {oid} (8th Assembly)", publisher="Goa Legislative Assembly (eAssembly public archive)",
+        url="https://eassemblygoa.gov.in/#/publicSearchArchives", tier=1, category="Primary official", retrieved=raw["retrieved"], published=None,
+        content_hash=sha(fp), archive=f"archive/eassembly/laq_owner_{oid}.json", method="Public search API (WS_SearchArchives + WS_PublicGetApplicationDetail), harvested politely",
+        locator=f"OwnerId={oid}, AssemblyId=3", reliability=f"Official archive. Owner-to-MLA mapping rests on the archive's OwnerId; as a plausibility check, {len(named)} of {len(items)} question texts name the constituency (most questions do not, so this is a weak check).", reuse="Public government record; link to archive", verified_on="2026-12-22")
+    yr, typ, secs = {}, {1: 0, 2: 0}, {}
+    for i in items:
+        y = (i["inward"] or "")[:4] or "unknown"; yr[y] = yr.get(y, 0) + 1; typ[i["summary"]["QuestionType"]] = typ.get(i["summary"]["QuestionType"], 0) + 1
+        secs[i["summary"]["SessionId"]] = secs.get(i["summary"]["SessionId"], 0) + 1
+    recent = sorted(items, key=lambda i: i["inward"] or "", reverse=True)[:12]
+    LEG[ac] = dict(owner=oid, total=len(items), starred=typ.get(1, 0), unstarred=typ.get(2, 0), by_year=dict(sorted(yr.items())), source=sid, constituency_named=len(named),
+        recent=[dict(no=i["summary"]["QuestionNo"], title=(i["summary"]["Title"] or "").strip().title(), submitted=(i["inward"] or "")[:10], starred=i["summary"]["QuestionType"] == 1, app_id=i["application_id"],
+                     text=re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", (i["detail"] or {}).get("QuestionText") or "")).replace("&nbsp;", " ").strip()[:420],
+                     answer_pdf=((i["detail"] or {}).get("AnswerUpload") or [{}])[0].get("fileName")) for i in recent])
+    claim(f"CLM-{ac:02d}-laq-total", ac, "Legislative questions tabled, 8th Assembly (archive search)", len(items), [sid], "Primary-source verified", desc="Count of LAQ records with this member as owner in AssemblyId=3",
+          note="Count of records returned by the Assembly's public archive search; the archive may omit withdrawn or unlisted items.")
+    claim(f"CLM-{ac:02d}-laq-starred", ac, "Starred questions tabled (8th Assembly)", typ.get(1, 0), [sid], "Primary-source verified")
+    claim(f"CLM-{ac:02d}-laq-unstarred", ac, "Unstarred questions tabled (8th Assembly)", typ.get(2, 0), [sid], "Primary-source verified")
+    LEG[ac]["claims"] = dict(total=f"CLM-{ac:02d}-laq-total", starred=f"CLM-{ac:02d}-laq-starred", unstarred=f"CLM-{ac:02d}-laq-unstarred")
+# ---- Projects & PRS activity (news and PRS pages archived under archive/news) ----
+NEWS = {  # file: (source id, headline, publisher, url, published)
+ "hotmix.html": ("SRC-NEWS-HOTMIX", "Hot mixing road works launched in Bicholim", "The Goan", "https://www.thegoan.net/goa-news/hot-mixing-road-works-launched-in-bicholim/146163.html", "2026-04-06"),
+ "dports.html": ("SRC-NEWS-ADVALPAL", "Rs 10 crore mega sports ground to come up at Latambarcem under Khelo India: Shetye", "The Goan", "https://new.thegoan.net/sports/10-crore-mega-dports-ground-to-come-up-at-latambarase-under-khelo-india-shetye/148787.html", "2026-05-27"),
+ "cmpraise.html": ("SRC-NEWS-BICHBDAY", "CM praises Bicholim MLA as a leader in development", "The Goan", "https://www.thegoan.net/goa-news/cm-praises-bicholim-mla-as-a-leader-in-development/133625.html", "2025-07-23"),
+ "fort.html": ("SRC-NEWS-SQFORT", "Sanquelim fort to emerge as cultural, tourism hub: CM", "The Goan", "https://www.thegoan.net/goa-news/sanquelim-fort-to-emerge-as-cultural-tourism-hub-cm/149156.html", "2026-06-04"),
+ "roadsq.html": ("SRC-NEWS-SQROAD", "CM reviews road widening work in Sanquelim", "The Goan", "https://www.thegoan.net/goa-news/cm-reviews-road-widening-work-in-sanquelim/149709.html", "2026-06-16"),
+ "fourlane.html": ("SRC-NEWS-SQMASTER", "Four-lane roads in Sanquelim master plan, says Sawant", "The Goan", "https://thegoan.net/goa-news/fourlane-roads-in-sanquelim-master-plan-says-sawant/129001.html", "2025-04-16"),
+ "mayemlake.html": ("SRC-NEWS-MAYEMLAKE", "Mayem Lake gets tourism booster; new kayaking facility inaugurated", "The Goan", "https://www.thegoan.net/goa-news/mayem-lake-gets-tourism-booster-new-kayaking-facility-inaugurated/149694.html", "2026-06-16"),
+ "mayem_ore22.html": ("SRC-NEWS-ORE22", "Mayem BJP MLA Premendra Shet backs panchayat resolution against ore transportation", "Prudent Media", "https://www.prudentmedia.in/politics/mayem-bjp-mla-premendra-shet-backs-panchayat-resolution-against-ore-transportation/20968.html", "2022-03-19"),
+ "mayem_vedanta.html": ("SRC-NEWS-VISL", "Maem MLA stops mining transportation at Pilgao-Sarmanas over agricultural damage", "Prudent Media", "https://prudentmedia.in/politics/maem-mla-stops-mining-transportation-at-pilgaosarmanas-over-agricultural-damage/37874.html", "2026-08-22"),
+ "bic_fpj.html": ("SRC-NEWS-GRIEV23", "Goa: Sanitation, water, power issues raised in Bicholim", "Free Press Journal (The Goan Network)", "https://www.freepressjournal.in/goa/goa-sanitation-water-power-issues-raised-in-bicholim", "2023-03-18"),
+ "bic_delim.html": ("SRC-NEWS-DELIM", "Residents oppose delimitation changes ahead of Bicholim municipal polls", "Goemkarponn", "https://goemkarponn.com/residents-oppose-delimitation-changes-ahead-of-bicholim-municipal-polls", "2026-04-06"),
+ "sq_mining.html": ("SRC-NEWS-SQMINING", "Mining restart, need of the hour for unemployed Sanquelim locals", "O Heraldo (Herald Goa)", "https://www.heraldgoa.in/goa/mining-restart-need-of-the-hour-for-unemployed-sanquelim-locals/420598", "2022-01-29"),
+ "tailoring.html": ("SRC-NEWS-MAYEMSKILL", "Tailoring, computer training centres open at Mayem", "The Goan", "https://www.thegoan.net/goa-news/tailoring-computer-training-centres-open-at-mayem/138499.html", "2025-11-04"),
+}
+for fn, (sid, head, pub, url, pdate) in NEWS.items():
+    fp = A / "news" / fn
+    src(sid, title=head, publisher=pub, url=url, tier=3, category="Credible media", retrieved=mt(fp), published=pdate, content_hash=sha(fp), archive=f"archive/news/{fn}",
+        method="HTTP fetch; article text read from archived HTML", locator="Article body", reliability="Single news outlet report; statements are attributed to speakers in the article. Page header dates on this site can differ from the publication date, so the article's own 'Published' stamp is used.",
+        reuse="Headline and link only; article text not republished", verified_on="2026-12-22")
+for key, name, fn in (("SHETYE", "Chandrakant Shetye", "prs_chandrakant-shetye.html"), ("SAWANT", "Pramod Sawant", "prs_sawant.html")):
+    fp = A / "news" / fn
+    src(f"SRC-PRS-{key}", title=f"PRS Legislative Research MLA Track: {name} (data 10-03-2022 to 02-09-2026)", publisher="PRS Legislative Research", url=f"https://prsindia.org/mlatrack/{'chandrakant-shetye' if key == 'SHETYE' else 'pramod-sawant-1'}",
+        tier=2, category="Independent research institution", retrieved=mt(fp), published="2026-09-02", content_hash=sha(fp), archive=f"archive/news/{fn}", method="HTTP fetch of public page",
+        locator="Legislative Assembly Activity panel", reliability="Independent non-profit; counting rules and cut-off date differ from the Assembly archive, so figures may not match exactly.", reuse="Cite with link", verified_on="2026-12-22")
+claim("CLM-03-prs-attendance", 3, "Assembly attendance, 2022 to 2 Sep 2026 (PRS MLA Track)", "97.9%", ["SRC-PRS-SHETYE"], "Single-source reported", desc="PRS-reported attendance of the MLA", note="Reported by PRS; not independently recomputed from the attendance register.")
+claim("CLM-03-prs-questions", 3, "Questions asked, 2022 to 2 Sep 2026 (PRS MLA Track)", 796, ["SRC-PRS-SHETYE", "SRC-EAS-LAQ-242"], "Conflicting evidence", desc="PRS count of questions",
+      alternatives=[dict(value=796, label="PRS MLA Track, data to 2 Sep 2026", sources=["SRC-PRS-SHETYE"]), dict(value=LEG.get(3, {}).get("total"), label="Assembly eAssembly archive search (owner 242), harvested Dec 2026, includes later sessions", sources=["SRC-EAS-LAQ-242"])],
+      note="The two counts use different cut-off dates and counting rules; the difference is not treated as an error by either source.")
+claim("CLM-17-prs-note", 17, "Legislative activity metrics for Chief Minister (PRS)", "Not reported: ministers do not sign the attendance register, ask questions or introduce private member bills", ["SRC-PRS-SAWANT"], "Single-source reported")
+
+# ---- PRS page for Maem (slug found via PRS state listing) ----
+_fp = A / "news" / "prs_shet.html"
+src("SRC-PRS-SHET", title="PRS Legislative Research MLA Track: Premendra Vishnu Shet (data 10-03-2022 to 02-09-2026)", publisher="PRS Legislative Research", url="https://prsindia.org/mlatrack/premendra-vishnu-shet",
+    tier=2, category="Independent research institution", retrieved=mt(_fp), published="2026-09-02", content_hash=sha(_fp), archive="archive/news/prs_shet.html", method="HTTP fetch of public page",
+    locator="Legislative Assembly Activity panel", reliability="Independent non-profit; counting rules and cut-off date differ from the Assembly archive, so figures may not match exactly.", reuse="Cite with link", verified_on="2026-12-22")
+claim("CLM-16-prs-attendance", 16, "Assembly attendance, 2022 to 2 Sep 2026 (PRS MLA Track)", "100%", ["SRC-PRS-SHET"], "Single-source reported", desc="PRS-reported attendance of the MLA", note="Reported by PRS; not independently recomputed from the attendance register.")
+claim("CLM-16-prs-questions", 16, "Questions asked, 2022 to 2 Sep 2026 (PRS MLA Track)", 622, ["SRC-PRS-SHET", "SRC-EAS-LAQ-249"], "Conflicting evidence", desc="PRS count of questions",
+      alternatives=[dict(value=622, label="PRS MLA Track, data to 2 Sep 2026", sources=["SRC-PRS-SHET"]), dict(value=LEG.get(16, {}).get("total"), label="Assembly eAssembly archive search (owner 249), harvested Dec 2026, includes later sessions", sources=["SRC-EAS-LAQ-249"])],
+      note="Different cut-off dates and counting rules; the small gap is not treated as an error by either source.")
+
+# ---- Public issues as reported in the news (each from one report; paraphrased, not quoted at length) ----
+ISSUES = [
+ dict(ac=16, id="ore", title="Ore trucks on village roads", date="2022-03-19", src="SRC-NEWS-ORE22", theme="Mining & transport",
+      summary="Mayem panchayat passed a resolution against ore being transported on village roads. The newly elected MLA said he stood with the villagers and asked the government to repair roads and the water pipeline first.",
+      mla="Publicly backed the villagers' resolution (as reported)."),
+ dict(ac=16, id="visl", title="Mineral transport dust and soil damaging farmland", date="2026-08-22", src="SRC-NEWS-VISL", theme="Mining & transport",
+      summary="Farmers and plantation owners at Pilgao-Sarmanas complained that dust and soil from mineral transport washed into fields during rain, damaging crops. The MLA halted the company's transport there, per the report.",
+      mla="Halted the transport at the site (as reported); the report does not say whether it later resumed."),
+ dict(ac=16, id="griev23", title="Sanitation, water, power and service complaints at a grievance meeting", date="2023-03-18", src="SRC-NEWS-GRIEV23", theme="Civic services",
+      summary="At the 'Prashasan Tumchya Dari' meeting in Bicholim, people from Bicholim, Mayem and Sankhali raised problems with sanitation, water, power, government facilities and staff service. Both local MLAs attended and spoke.",
+      mla="Attended and spoke (as reported); the report does not list follow-up actions."),
+ dict(ac=3, id="griev23", title="Sanitation, water, power and service complaints at a grievance meeting", date="2023-03-18", src="SRC-NEWS-GRIEV23", theme="Civic services",
+      summary="At the 'Prashasan Tumchya Dari' meeting in Bicholim, people from Bicholim, Mayem and Sankhali raised problems with sanitation, water, power, government facilities and staff service. Both local MLAs attended and spoke.",
+      mla="Attended and spoke (as reported); the report does not list follow-up actions."),
+ dict(ac=3, id="delim", title="Objection to ward delimitation and voter-list changes (Varchawada, Borde)", date="2026-04-06", src="SRC-NEWS-DELIM", theme="Local governance",
+      summary="Residents said the new delimitation and voter-list changes ahead of the Bicholim municipal polls were unfair and could affect voting rights, and asked for a review. The MLA replied that election authorities carry out delimitation under the rules and that he did not interfere.",
+      mla="Responded that the process is run by election authorities (as reported). This is his stated position, not a finding."),
+ dict(ac=17, id="mining", title="Livelihoods lost after the mining closure (Pale, Surla and nearby)", date="2022-01-29", src="SRC-NEWS-SQMINING", theme="Mining & jobs",
+      summary="Before the 2022 election, a report said the main open issue in Sanquelim was mining: many people in Pale, Surla and nearby areas lost work after mining stopped and were asking for it to restart, including through a mining corporation.",
+      mla="Not stated in the report. Published before the 2022 term began, so it describes the situation at election time, not the MLA's later actions."),
+]
+for it in ISSUES:
+    cid = f"CLM-{it['ac']:02d}-issue-{it['id']}"; it["claim_id"] = cid
+    claim(cid, it["ac"], "Public issue reported: " + it["title"], it["summary"], [it["src"]], "Single-source reported", it["date"], desc="Public issue as described in one news report",
+          note="One news report. It records what residents or officials said, not an independently verified fact. " + it["mla"])
+for c in CONSTS: c["issues"] = [i for i in ISSUES if i["ac"] == c["ac_no"]]
+
+# ---- Government answers to questions asked by the MLAs (sample of 10 answer PDFs from the Assembly's public archive) ----
+# Summaries are written from the answer text (the solar answer is a scan, read from page images). The answers are the Government's own statements, not independently checked.
+ANSWERS = [
+ dict(ac=16, key="shet_2022-12-28_002A", no="Starred 002A", subject="Resumption of mining activities in Goa", answered="2023-01-18", by="Pramod Sawant, Minister for Mines & Geology",
+      points=["The Government said it is keen on resuming mining and has begun auctioning mining blocks under the central auction rules.", "The first auction (notice issued 30 Sep 2022) finished on 21 Dec 2022: 4 blocks sold, to Vedanta Ltd (Bicholim block, 63.55% premium), Salgaocar Shipping (99.25%), Rajaram Bandekar (Shirigao) Mines (111.28%) and Fomento Resources (86.40%).", "Mining starts only after the winning bidder gets statutory approvals; no date was given.", "The tender requires winners to give preference in jobs to local residents, subject to availability and suitability."],
+      excerpt="The Department has successfully completed the auction of 04 Mining Blocks", page="1"),
+ dict(ac=16, key="shet_2024-01-07_168", no="Unstarred 168", subject="Re-construction of the primary school at Ona, Mayem constituency", answered="2024-02-05", by="Pramod Sawant, Minister for Education",
+      points=["A revised drawing for rebuilding the Government Primary School at Ona (Maulinguem) has been prepared.", "The estimate was still being prepared through the PWD at the time.", "Promised timeline: 360 days after the work order is issued."],
+      excerpt="Estimate is under preparation through Public Works Department", page="1"),
+ dict(ac=16, key="shet_2025-02-28_116", no="Unstarred 116", subject="Aided schools governed by administrators", answered="2025-03-24", by="Pramod Sawant, Minister for Education",
+      points=["Three aided schools in Goa were run by government-appointed authorised officers: Rauji Rane Memorial High School (Maulinguem, Bicholim) since June 2009; Shri Ganesh Vidyalaya (Harvale, Sankhali) since May 2016; St. Thomas Boys High School (Aldona) since May 2023.", "Reason given: conflict between factions of the management.", "Government said action will follow the rules, and that rules to derecognise schools already exist."],
+      excerpt="There are 03 Schools wherein authorized officers have been appointed.", page="1"),
+ dict(ac=16, key="shet_2025-07-11_009C", no="Starred 009C", subject="Stray cattle menace on public roads", answered="2025-08-06", by="Nilkanth Halarnkar, Minister for Animal Husbandry & Veterinary Services",
+      points=["Government said managing stray cattle is the job of municipal councils (in towns) and panchayats (in villages), and that it funds impounding through a state scheme.", "Under that scheme 8,944 cattle were impounded, and ₹21,62,50,135 was released as grant-in-aid in 2024-25.", "Asked whether it has a policy to build cattle farms, the Government answered: No."],
+      excerpt="8,944 cattle were impounded", page="1"),
+ dict(ac=16, key="shet_2026-02-14_080", no="Unstarred 080", subject="Replacement of old and corroded water pipelines", answered="2026-03-12", by="Subhash Phal Dessai, Minister for Drinking Water",
+      points=["The reply gives taluka-wise pipeline burst and leakage figures for 2024-25, and the replacement work orders, only in two annexures.", "The archived PDF does not include those annexures, so no figures are shown here."],
+      excerpt="Details are enclosed as per Annexure II.", page="1"),
+ dict(ac=3, key="shetye_2022-06-15_016A", no="Starred 016A", subject="Condition of government primary school buildings", answered="2022-07-11", by="Pramod Sawant, Minister for Education",
+      points=["Government agreed three school buildings (Sal, Mulgao, Vadaval) were in poor condition.", "Punarvasan school, Sal: repair started, to finish within 120 days after formalities.", "Manasbaag school, Mulgao: work completed and handed over in January 2020, now functioning.", "Naik Wada school, Vadaval: described as a closed school."],
+      excerpt="Government Primary School, Naik Wada at Vadaval. Closed School.", page="1"),
+ dict(ac=3, key="shetye_2023-06-27_010C", no="Starred 010C", subject="Contractual labourers in the Forest Department", answered="2023-07-27", by="Vishwajit Rane, Minister for Forests",
+      points=["Daily-wage workers are engaged for seasonal forestry work, for no more than 240 days in a calendar year.", "The Government confirmed it had received representations from daily wagers asking for temporary status.", "A proposal to regularise them or give them priority in permanent recruitment was moved and is under examination."],
+      excerpt="A proposal in this regard is moved and the same is under examination.", page="1"),
+ dict(ac=3, key="shetye_2024-01-12_065", no="Unstarred 065", subject="ESI hospital at Mulgao, Bicholim", answered="2024-02-09", by="Atanasio Monserrate, Minister for Labour & Employment",
+      points=["The Employees' State Insurance Corporation (a central body) will build a 150-bed model hospital at Mulgao.", "About 20,235 sq. m of land has been acquired, and the sale deed is signed; ESIC has asked the Goa Housing Board to hand over possession.", "ESIC paid ₹14,16,45,000 to the Goa Housing Board for the land in 2023-24. There is no state budget allocation for building it."],
+      excerpt="Sale Deed of the proposed land has been executed.", page="1"),
+ dict(ac=3, key="shetye_2025-01-10_054", no="Unstarred 054", subject="Solar electricity generation", answered="2025-02-07", by="Ramkrishna Dhavlikar, Minister for New & Renewable Energy",
+      points=["State-wide (not specific to Bicholim): 50% state subsidy for rooftop solar; a tender for 30 MW of rooftop solar on 383 government buildings was awarded.", "Feasibility approvals of 35 MW of ground-mounted solar on farmland under PM-KUSUM; 336 MW identified on irrigation canals, with an MoU with IOCL.", "SJVN studied floating solar on 4 dams (Amthane 7.23 MW, Anjune 27.6, Chapoli 27.6, Salaulim 134.8; 197.23 MW in all), and an expression of interest was invited for 100 MW of vertical-axis wind power.", "The taluka-wise list of beneficiaries is in Annexure B, which is not in the archived PDF."],
+      excerpt="The tender for the installation of 30MW rooftop solar power plant on 383 numbers of Government Buildings has been awarded.", page="1", scan=True),
+ dict(ac=3, key="shetye_2025-12-23_008A", no="Starred 008A", subject="Road works in Bicholim constituency", answered="2026-01-14", by="Digambar Kamat, Minister for Public Works",
+      points=["Asked whether many Bicholim roads are in poor condition, the Government said most roads are in traffic-worthy condition, and that potholes are being fixed under routine maintenance.", "The list of works of the last five years (road, cost, dates) is in Annexure A, which is not in the archived PDF.", "The archived reply text does not answer the parts on percentage progress or action against contractors."],
+      excerpt="Most of the roads are in traffic worthy condition", page="1"),
+]
+import json as _j
+_idx = {x["file"][:-4]: x for x in _j.load(open(A / "eassembly/answers/index.json", encoding="utf8"))}
+for an in ANSWERS:
+    fp = A / "eassembly/answers" / (an["key"] + ".pdf"); sid = "SRC-EAS-ANS-" + an["key"].upper().replace("_", "-"); an["src"] = sid
+    src(sid, title=f"Assembly question {an['no']}: {an['subject']} (answer PDF)", publisher="Goa Legislative Assembly (eAssembly public archive)", url="https://eassemblygoa.gov.in/", tier=1, category="Primary official",
+        retrieved=mt(fp), published=an["answered"], content_hash=sha(fp), archive=f"archive/eassembly/answers/{an['key']}.pdf", method="Public archive download of the answer file (one of a 10-file sample)",
+        locator="Question and answer table", reliability="The Government's own written reply. It is the Government's statement, not an independently checked fact." + (" The file is a scan and was read from page images." if an.get("scan") else ""),
+        reuse="Public record", verified_on="2026-12-22")
+    an["claim_id"] = f"CLM-{an['ac']:02d}-ans-{an['key'].split('_')[-1].lower()}"
+    claim(an["claim_id"], an["ac"], f"Government answer to {an['no']} LAQ: {an['subject']}", " ".join(an["points"][:2]), [sid], "Single-source reported", an["answered"], desc="Summary of the Government's written reply to an MLA's question",
+          note="Summary written from the answer PDF. It is the Government's own statement.")
+    CLAIMS[-1].update(origin="ai", excerpt=an["excerpt"], page=an["page"], excerpt_source=sid)
+for c in CONSTS: c["answers"] = [x for x in ANSWERS if x["ac"] == c["ac_no"]]
+PROJECTS = [
+ dict(ac=3, id="hotmix", name="Hot-mix asphalt road works, Koteshwar to Bicholim bus stand", cat="Roads", status="Work inaugurated (reported 6 Apr 2026); completion not verified", cost="about ₹80 lakh (1 km stretch, per officials quoted)", role="MLA inaugurated the works (as reported)", src="SRC-NEWS-HOTMIX", date="2026-04-06", note="MLA is quoted saying most municipal road projects are tendered and delays stem from pending NOCs and technical issues."),
+ dict(ac=3, id="advalpal", name="Advalpal sports complex (Goa Sports Department)", cat="Sports", status="Completed and inaugurated (reported 27 May 2026); about ₹2 crore more planned for electrical works", cost="nearly ₹4 crore (per report)", role="MLA inaugurated the facility (as reported)", src="SRC-NEWS-ADVALPAL", date="2026-05-27", note="Implemented by the Goa Sports Department."),
+ dict(ac=3, id="latambarcem", name="Sports ground at Latambarcem under Khelo India", cat="Sports", status="Announced only (27 May 2026); no work order seen", cost="₹10 crore (announced)", role="Announced by MLA", src="SRC-NEWS-ADVALPAL", date="2026-05-27", note="An announcement is not evidence of sanction or progress."),
+ dict(ac=17, id="sqfort", name="Sanquelim Fort restoration", cat="Heritage / tourism", status="Restoration completed and inaugurated by the Chief Minister (reported 4 Jun 2026)", cost="₹3.25 crore (Dept of Archaeology, per report)", role="Inaugurated by the CM, who is the constituency's MLA", src="SRC-NEWS-SQFORT", date="2026-06-04", note="Plans for a cultural hub and a renaming were announced; these are announcements."),
+ dict(ac=17, id="sqroad", name="Four-lane concrete road, Supachipud-Harvalem to Sanquelim Hospital Junction (Sanquelim Master Plan)", cat="Roads", status="Ongoing: CM said about 80% complete (reported 16 Jun 2026)", cost="about ₹31 crore for about 3 km (per CM)", role="Reviewed by the CM on site", src="SRC-NEWS-SQROAD", date="2026-06-16", note="Includes an integrated utility duct; sewerage pipeline work in town was also described as under way."),
+ dict(ac=17, id="sqmaster", name="Sanquelim road widening under the Master Plan (bus stand to Shivaji statue first)", cat="Roads", status="Work launched (reported 16 Apr 2025); about two years was the stated timeline", cost="not stated", role="Launched by the CM", src="SRC-NEWS-SQMASTER", date="2025-04-16", note="Earlier stage of the same road programme as the item above; the reports do not say whether they are the same contract."),
+ dict(ac=16, id="mayemlake", name="Kayaking facility, Mayem Lake tourism complex (GTDC)", cat="Tourism", status="Facility inaugurated (reported 16 Jun 2026)", cost="not stated", role="MLA attended and spoke; inaugurated by GTDC chair and a Rajya Sabha MP's presence (as reported)", src="SRC-NEWS-MAYEMLAKE", date="2026-06-16", note="Implemented by the GTDC. The MLA is quoted saying continuous efforts have been made on the lake since he took office; that is his statement, not a verified role."),
+ dict(ac=16, id="mayemskill", name="Tailoring training centre and relocated computer training centre, Mayem", cat="Skills", status="Inaugurated (reported 4 Nov 2025)", cost="not stated", role="MLA inaugurated; set up by Vedanta Sesa Goa under its CSR (private-sector funding)", src="SRC-NEWS-MAYEMSKILL", date="2025-11-04", note="A corporate programme, not a government project."),
+]
+for pr in PROJECTS:
+    pr["claim_id"] = f"CLM-{pr['ac']:02d}-proj-{pr['id']}"
+    claim(pr["claim_id"], pr["ac"], "Project: " + pr["name"], f"{pr['status']}. Cost: {pr['cost']}. Role: {pr['role']}.", [pr["src"]], "Single-source reported", pr["date"], note=pr["note"], desc="Project record from a single news report")
+for c in CONSTS: c["projects"] = [p for p in PROJECTS if p["ac"] == c["ac_no"]]
+# ---- Original ECI affidavits (portal PDFs). Figures below were READ FROM THE PAGE IMAGES by an AI model (Claude), so they are
+# labelled AI-read / single-source until a person checks them; names, PANs, phone numbers, e-mails and property locations are deliberately omitted. ----
+def _inr(n): return "₹{:,}".format(n)
+ECI_FILES = {3: ("SRC-ECI-AFF-SHETYE", "shetye_2022_a2749.pdf", "Dr. Chandrakant Shetye: Form 26 affidavit, 2022 (portal id 2749; uploaded 27 Jan 2022)"),
+             16: ("SRC-ECI-AFF-SHET", "shet_2022_a3815.pdf", "Premendra Vishnu Shet: Form 26 affidavit, 2022 (portal id 3815, uploaded 28 Jan 2022; a second accepted upload, id 3805, is also archived and not yet compared line by line)"),
+             17: ("SRC-ECI-AFF-SAWANT", "sawant_2022_a2523.pdf", "Dr. Pramod Sawant: Form 26 affidavit, 2022 (portal id 2523; uploaded 27 Jan 2022)")}
+ITR = lambda d: "; ".join(f"{k}: {_inr(v)}" for k, v in d)
+ECI_READ = {
+ 3: [("Income-tax returns, last 5 years, self", ITR([("2020-21", 40538250), ("2019-20", 30155850), ("2018-19", 37247940), ("2017-18", 28325020), ("2016-17", 27184640)]), 2, "Table (4): Dr. Chandrakant Shetye, total income shown in ITR", ("itr", "self"), None, None),
+     ("Income-tax returns, last 5 years, spouse", ITR([("2020-21", 40538250), ("2019-20", 30155850), ("2018-19", 37247940), ("2017-18", 28325020), ("2016-17", 27184640)]), 2, "Table (4): spouse row", ("itr", "spouse"), None, "The affidavit states the same figures for the candidate and the spouse in every year; reproduced as written."),
+     ("Pending criminal cases declared", "None (alternative (i) 'no pending criminal case'; Table shows Not Applicable)", 3, "(5) Pending criminal cases (ii): NOT APPLICABLE", None, None, None),
+     ("Movable assets, gross total, self", _inr(174092927), 23, "(ix) Gross Total value Rs. 17,40,92,927/-", ("movable", "self"), None, None),
+     ("Movable assets, gross total, spouse", _inr(54212723), 23, "(ix) Gross Total value ... Rs. 5,42,12,723/-", ("movable", "spouse"), None, None),
+     ("Immovable assets, total current market value, self", _inr(150778000), 28, "(vi) Total of current market value of (i) to (v) above: Rs. 15,07,78,000", ("immovable", "self"), None, None),
+     ("Immovable assets, total current market value, spouse", _inr(203248350), 28, "(vi) ... Rs. 20,32,48,350", ("immovable", "spouse"), None, None),
+     ("Liabilities, grand total, self", _inr(10139363), 28, "Grand total of liabilities: Rs. 1,01,39,363/-", ("liabilities", "self"), None, None),
+     ("Liabilities, grand total, spouse", _inr(24216227), 28, "Grand total of liabilities ... Rs. 2,42,16,227/-", ("liabilities", "spouse"), None, None)],
+ 16: [("Income-tax returns, last 5 years, self", ITR([("2021-22", 769170), ("2020-21", 873040), ("2019-20", 569010), ("2018-19", 543440), ("2017-18", 462500)]), 2, "Table (4): Self-Premendra Vishnu Shet", ("itr", "self"), None, None),
+      ("Income-tax returns, last 5 years, spouse", ITR([("2021-22", 651930), ("2020-21", 497720), ("2019-20", 587404), ("2018-19", 536270), ("2017-18", 424570)]), 2, "Table (4): Spouse row", ("itr", "spouse"), None, None),
+      ("Pending criminal cases declared", "None (alternative (i); Table shows Not Applicable)", 2, "Pending criminal cases: I declare that there is no pending criminal case against me", None, None, None),
+      ("Movable assets, gross total, self", "₹28,47,724.25", 5, "(ix) Gross Total value Rs 28,47,724.25", ("movable", "self"), None, "Annexure A (page 18) totals self at ₹27,86,724.00 and spouse at ₹1,77,71,585.56 (vs ₹1,78,13,585.56 on page 5). The gaps (₹61,000 and ₹42,000) look like the declared cash-in-hand figures, which Annexure A does not list; this is an inference, not stated in the document."),
+      ("Movable assets, gross total, spouse", "₹1,78,13,585.56", 5, "(ix) Gross Total value ... Rs. 1,78,13,585.56", ("movable", "spouse"), None, None),
+      ("Immovable assets, total current market value, self", _inr(1450000), 21, "(vi) Total of current market value of (i) to (v) above: Rs. 14,50,000", ("immovable", "self"), None, None),
+      ("Immovable assets, total current market value, spouse", _inr(21320000), 21, "(vi) ... Rs. 2,13,20,000.00 (Jointly)", ("immovable", "spouse"), None, "The spouse's agricultural land is declared as jointly held with an approximate value of ₹2,00,00,000 for the joint holding; the total is as written, without apportionment."),
+      ("Liabilities, grand total, self", "₹30,63,596.56", 7, "Grand total of liabilities Rs. 3063596.56", ("liabilities", "self"), None, None),
+      ("Liabilities, grand total, spouse", "₹1,30,72,537.88", 7, "Grand total of liabilities ... Rs. 13072537.88", ("liabilities", "spouse"), None, None)],
+ 17: [("Income-tax returns, last 5 years, self", ITR([("2020-21", 635470), ("2019-20", 876010), ("2018-19", 1536850), ("2017-18", 590650), ("2016-17", 549160)]), 2, "Table (v): Self-Dr. Pramod Sawant", ("itr", "self"), None, None),
+      ("Income-tax returns, last 5 years, spouse", ITR([("2020-21", 1280840), ("2019-20", 1494470), ("2018-19", 1512140), ("2017-18", 1149500), ("2016-17", 909680)]), 2, "Table (v): Spouse row", ("itr", "spouse"), None, None),
+      ("Pending criminal cases declared", "None (alternative (i); Table shows NOT APPLICABLE)", 2, "I declare that there is no pending criminal case against me", None, None, None),
+      ("Convictions declared", "None (Table shows NOT APPLICABLE)", 3, "Cases of conviction: Table, all rows NOT APPLICABLE", None, None, None),
+      ("Movable assets, gross total, self", _inr(34679728), 5, "(ix) Gross Total value Rs. 3,46,79,728/-", ("movable", "self"), None, None),
+      ("Movable assets, gross total, spouse", _inr(15065462), 5, "(ix) Gross Total value ... Rs. 1,50,65,462/-", ("movable", "spouse"), None, None),
+      ("Immovable assets, total current market value, self", _inr(42900000), 21, "Annexure B, (vi) Total of current market value of (i) to (v) above: Rs. 4,29,00,000/-", ("immovable", "self"),
+         [dict(value="₹3,68,00,000", label="Main affidavit, page 8, item (vi): 'Rs. 3,68,00,000/-'"), dict(value="₹4,29,00,000", label="Annexure B, page 21, item (vi): 'Rs. 4,29,00,000/-' (equals the sum of the annexure line items; ADR/MyNeta uses this figure)")],
+         "The affidavit contains two different totals for the candidate's immovable assets. Both are preserved; the difference (₹61,00,000) is not explained in the document, and no inference is drawn."),
+      ("Immovable assets, total current market value, spouse", _inr(900000), 21, "Annexure B, (vi): Rs. 9,00,000/-", ("immovable", "spouse"), None, None),
+      ("Liabilities, grand total, self", "₹1,45,16,580.67", 9, "Grand total of liabilities Rs. 1,45,16,580.67/-", ("liabilities", "self"), None, None),
+      ("Liabilities, grand total, spouse", "₹4,97,427", 9, "Grand total of liabilities Rs. 4,97,427/-", ("liabilities", "spouse"), None, None)],
+}
+def _num(v): 
+    import re as _r
+    m = _r.sub(r"[^0-9.]", "", v.split(";")[0] if isinstance(v, str) else str(v)); return int(float(m)) if m and not isinstance(v, str) or (isinstance(v, str) and "20" not in v[:3] and m) else None
+for c in CONSTS:
+    ac = c["ac_no"]; sid, fn, label = ECI_FILES[ac]; fp = A / "eci_affidavits" / fn
+    src(sid, title=f"ECI Candidate Affidavit portal: {label}", publisher="Election Commission of India", url="https://affidavit.eci.gov.in/candidate-affidavit", tier=1, category="Primary official",
+        retrieved=mt(fp), published="2022-01-27", content_hash=sha(fp), archive=f"archive/eci_affidavits/{fn}", method="Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+        locator="Form 26 (page numbers given per claim)", reliability="Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images and cross-checked against the ADR/MyNeta summary; a person has not yet verified them.",
+        reuse="Public record", verified_on="2026-12-22")
+    mn = c["affidavits"][0] if c["affidavits"] else None
+    c["eci_affidavit"] = dict(source=sid, label=label, rows=[])
+    for k, (lab, val, page, exc, mpath, alts, note) in enumerate(ECI_READ[ac]):
+        cid = f"CLM-{ac:02d}-eciaff-{k+1}"
+        agree = None
+        if mn and mpath:
+            if mpath[0] == "itr":
+                mm = mn["itr_income"][mpath[1]]; agree = all(("{:,}".format(v) in val) for v in mm.values())
+            else:
+                mv = mn[mpath[0]][mpath[1]]; agree = (str(mv) in re.sub(r"[^0-9.]", "", val).split(".")[0]) 
+        st = "Conflicting evidence" if alts else "Single-source reported"
+        nt = ("Read from the scanned page image. " + ("Matches the ADR/MyNeta summary (which derives from this affidavit). " if agree else ("Does NOT match the ADR/MyNeta summary. " if agree is False else ""))) + (note or "")
+        claim(cid, ac, "ECI affidavit 2022: " + lab, val, [sid], st, "2022-01-27", alternatives=([dict(value=a["value"], label=a["label"], sources=[sid]) for a in alts] if alts else None), note=nt.strip())
+        CLAIMS[-1].update(origin="ai", excerpt=exc, page=str(page), excerpt_source=sid)
+        c["eci_affidavit"]["rows"].append(dict(label=lab, value=val, page=page, claim_id=cid, status=st, agrees_with_myneta=agree, alternatives=alts, note=note))
+
+# ---- Business and corporate interests DECLARED in the 2022 affidavits (public sources only; MCA registry data is behind login/CAPTCHA and is not used).
+# Each entry is what the candidate declared. No ownership, control or conflict of interest is inferred from any entry. ----
+CORP = {
+ 3: [dict(kind="Partnership firm", name="Vision Healthcare Holdings", who="Candidate", value=20400000, page=22, ex="Partnership Firms 1) Vision Healthcare Holdings Rs. 2,04,00,000/-", note="Declared under 'any other assets such as value of claims/interest'."),
+     dict(kind="Partnership firm", name="Vision Super Speciality Eye Hospital, Kudal", who="Candidate", value=1921097, page=23, ex="4) Vision super Speciality Eye Hospital Kudal Rs. 19,21,097/-", note="Listed in the same declaration as the partnership firm above."),
+     dict(kind="Partnership firm", name="Vision Retina Clinic", who="Candidate", value=428949, page=23, ex="5) Vision Retina Clinic Rs. 4,28,949/-", note="Listed in the same declaration as the partnership firm above."),
+     dict(kind="Partnership firm", name="Care Imaging Centre", who="Candidate", value=-355974, page=23, ex="3) Care Imaging Cente Rs. -355,974/-", note="Shown as a negative figure in the affidavit."),
+     dict(kind="Partnership firm", name="Care CT Scan", who="Candidate", value=-24481, page=23, ex="2) Care CT Scan Rs. -24,481/-", note="Shown as a negative figure in the affidavit."),
+     dict(kind="Company", name="Vivid Realty Group", who="Candidate", value=3900000, page=23, ex="6) Vivid Realty Group Rs. 39,00,000/- Company", note="Labelled 'Company' in the affidavit."),
+     dict(kind="Company", name="Shetye Vision Hospital Pvt. Ltd.", who="Candidate", value=100000, page=23, ex="7) Shetye Vision Hospital Pvt. Ltd. Rs. 1,00,000/-", note=None),
+     dict(kind="Proprietorship (occupation)", name="Vision Multispecialty Hospital & Vision Eye Care", who="Candidate", value=None, page=30, ex="Proprietor of M/s. vision Multi specialty Hospital & Vision EYe Care", note="Declared as part of the candidate's occupation (ophthalmologist)."),
+     dict(kind="Proprietorship (occupation)", name="Vision Hospital & Vision Clinic", who="Spouse", value=None, page=30, ex="Proprietor of M/s Vision Hospital & vision clinic", note="Declared as part of the spouse's occupation (anaesthetist).")],
+ 16: [dict(kind="Proprietorship (business)", name="Shree Sateri Painters", who="Spouse", value=None, page=11, ex="SHREE SATERI PAINTERS (Proprietor- [spouse name omitted])", note="The affidavit gives the spouse's source of income as business and names the spouse as proprietor of this firm. It also lists construction equipment (JCB earth movers, a sewage tanker) in the firm's name and commercial loans taken for the firm."),
+      dict(kind="Co-operative society", name="Mayem Gramvikas Multi-Purpose Co-operative Society Ltd.", who="Spouse / firm", value=None, page=24, ex="Mayem Gramvikas Multi Purpose Co-operative Society Limited., Mayem Loan Account", note="Appears in the loan and deposit tables; the affidavit lists a loan account with this society.")],
+ 17: [dict(kind="Co-operative society (shares)", name="Gomanchal Dairy Farming Co-op. Society", who="Candidate", value=300000, page=16, ex="SHARES Gomanchal Dairy Farming Coop. Society Rs. 3,00,000/-", note="Declared under investments in shares."),
+      dict(kind="Shares", name="HDFC Securities", who="Candidate", value=347034, page=16, ex="HDFC Securities Rs. 3,47,034/-", note="Declared under investments in shares."),
+      dict(kind="Co-operative bank (shares)", name="Bicholim Urban Co-op. Bank Ltd.", who="Spouse", value=15100, page=16, ex="Bicholim Urban Coop. Bank Ltd. Rs. 15,100/-", note="Declared under investments in shares."),
+      dict(kind="Mutual funds", name="Aditya Birla SL Frontline Equity, ICICI Pru Multicap, UTI Regular Savings", who="Spouse", value=650000, page=16, ex="Aditya Birla SL Frontline Equity Fund Rs. 2,60,000/- ICICI Pru. Multicap Fund Rs. 2,60,000/- UTI Regular Savings Fund Rs. 1,30,000/-", note="Three funds, ₹6,50,000 in total.")],
+}
+CONTRACTS = {3: (31, "Contracts with appropriate Government and any public company or companies (a) Details of contracts entered by the candidate Nil"), 16: (8, "Contracts with appropriate Government and any public company or companies: NOT APPLICABLE"), 17: (10, "Contracts with appropriate Government and any public company or companies: (a) Details of contracts entered by the candidate NIL")}
+for c in CONSTS:
+    ac = c["ac_no"]; sid = ECI_FILES[ac][0]; c["corporate"] = dict(source=sid, entries=[], contracts=None)
+    for k, e in enumerate(CORP[ac]):
+        cid = f"CLM-{ac:02d}-corp-{k+1}"; e["claim_id"] = cid
+        claim(cid, ac, f"Declared business interest ({e['kind']}): {e['name']}", (e["who"] + ": " + (_inr(e["value"]) if e["value"] is not None else "no value stated")), [sid], "Single-source reported", "2022-01-27",
+              desc="Business or corporate interest declared in the 2022 ECI affidavit", note="Declared by the candidate in the affidavit; no ownership, control or conflict of interest is inferred. " + (e["note"] or ""))
+        CLAIMS[-1].update(origin="ai", excerpt=e["ex"], page=str(e["page"]), excerpt_source=sid); c["corporate"]["entries"].append(e)
+    pg, ex = CONTRACTS[ac]; cid = f"CLM-{ac:02d}-corp-contracts"
+    claim(cid, ac, "Contracts with the Government or public companies declared in the 2022 affidavit", "None declared (Nil / Not applicable)", [sid], "Single-source reported", "2022-01-27", desc="Government contracts declared by the candidate", note="What the candidate declared; not independently checked against government contract records.")
+    CLAIMS[-1].update(origin="ai", excerpt=ex, page=str(pg), excerpt_source=sid); c["corporate"]["contracts"] = dict(claim_id=cid, page=pg)
+claim("CLM-GOA-constituencies", 0, "Assembly constituencies shown in this edition (of 40 statutory seats)", len(DIRECTORY), ["SRC-GLA-DIR"], "Primary-source verified", desc="Count of directory entries shown; Two of the 40 seats are not shown in this edition (editorial decision); the figure is therefore 38 of 40, not 40.", note="Edition shows 38 of 40 constituencies; two seats are intentionally omitted.")
+claim("CLM-GOA-council", 0, "Members of the Council of Ministers (incl. Chief Minister)", len(COUNCIL), ["SRC-GLA-COM"], "Primary-source verified", "2026-11-08")
+for k, d in enumerate(DIRECTORY): pass
+CLAIMS[:] = [dict(c, entity_id="GOA") if c["claim_id"].startswith("CLM-GOA") else c for c in CLAIMS]
+json.dump(dict(sources=SOURCES, claims=CLAIMS), open(ROOT / "backend/claims_seed.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
+
+PRS = {16: dict(attendance="100%", questions=622, window="10 Mar 2022 to 2 Sep 2026", source="SRC-PRS-SHET", claims=dict(attendance="CLM-16-prs-attendance", questions="CLM-16-prs-questions")), 3: dict(attendance="97.9%", questions=796, window="10 Mar 2022 to 2 Sep 2026", source="SRC-PRS-SHETYE", claims=dict(attendance="CLM-03-prs-attendance", questions="CLM-03-prs-questions")), 17: dict(note="PRS does not report legislative activity for the Chief Minister: ministers do not sign the attendance register, ask questions or introduce private member bills.", source="SRC-PRS-SAWANT", claims=dict(note="CLM-17-prs-note"))}
+PAYLOAD = dict(prs=PRS, legislature=LEG, events=EVENTS, directory=DIRECTORY, council=COUNCIL, built="2026-12-22", sources=SOURCES, constituencies=CONSTS, geometry=feats,
+               completeness=COMPLETENESS, map_source="SRC-GEO-MARMA")
+(ROOT / "web/data.js").write_text("window.GN_DATA = " + json.dumps(PAYLOAD, indent=1, ensure_ascii=False) + ";", encoding="utf8")
+for c in CONSTS:
+    print(c["ac_no"], c["name"], c["mla"], c["party"], c["recv"], c["margin"], [f["status"] for f in c["facts"]][5], len(c["committees"]))
