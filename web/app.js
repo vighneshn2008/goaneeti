@@ -1,0 +1,494 @@
+(function () {
+  "use strict";
+  const D = window.GN_DATA, S = D.sources, DIR = D.directory, PILOT = Object.fromEntries(D.constituencies.map((c) => [c.ac_no, c])), LEG = D.legislature || {};
+  const dirBy = Object.fromEntries(DIR.map((d) => [d.ac_no, d]));
+  const $ = (s, r = document) => r.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fmt = (n) => (typeof n === "number" ? n.toLocaleString("en-IN") : n);
+  const inr = (n) => (n == null ? "—" : "₹" + n.toLocaleString("en-IN"));
+  const cr = (n) => (n == null ? "—" : "₹" + (n / 1e7).toFixed(2) + " Cr");
+  const strip = (n) => n.replace(/^(Shri|Smt|Dr)\.\s*/, "");
+  const pad = (n) => String(n).padStart(2, "0");
+  const PCOL = { BJP: "#F28C28", INC: "#3b7ea1", MAG: "#8a5a9e", IND: "#5c6f7a", "?": "#d6cdb6" };
+  const ABB = { "Bharatiya Janata Party": "BJP", "Indian National Congress": "INC", "Maharashtrawadi Gomantak Party": "MAG", Independent: "IND" };
+  const CHIP = { "Primary-source verified": "c-prim", "Independently corroborated": "c-prim", "Multiple-source supported": "c-multi", "Single-source reported": "c-single", "Partially verified": "c-single", "Conflicting evidence": "c-conf" };
+  const chipFull = (s) => `<span class="chip ${CHIP[s] || "c-none"}">${esc(s)}</span>`;
+  const chip = () => ""; // labels live in the notes at the end of each page
+  let FN = [];
+  const cb = (claim, label, sources) => { const key = (claim || "") + "|" + (sources || []).join(","); let i = FN.findIndex((f) => f.key === key); if (i < 0) { FN.push({ key, claim: claim || "", label: label || "", sources: sources || [] }); i = FN.length - 1; } return `<sup class="fn" data-fn="${i}" tabindex="0" title="Source and notes">${i + 1}</sup>`; };
+  const openBtn = (claim, label, sources) => `<button class="src" data-c="${claim || ""}" data-l="${esc(label || "")}" data-s="${(sources || []).join(",")}">Open</button>`;
+  let CLAIMS_P = null; const claimMap = () => (CLAIMS_P = CLAIMS_P || fetch("/api/claims?limit=1000").then((r) => r.json()).then((l) => Object.fromEntries(l.map((c) => [c.claim_id, c]))).catch(() => ({})));
+  const notesHtml = () => !FN.length ? "" : `<section class="s alt notes"><div class="wrap"><h3>Sources &amp; notes</h3><p class="sub">Numbers in the page match the list below. Tap a number to open the full evidence.</p><ol>${FN.map((f, i) => `<li id="fn${i}"><b>${esc(f.label || "Source")}</b>${f.claim ? ` <span class="st" data-st="${esc(f.claim)}"></span>` : ""}<br><small>${(f.sources.length ? f.sources : []).filter((s) => S[s]).map((s) => `${esc(S[s].publisher)} · <a href="${esc(S[s].url)}" target="_blank" rel="noopener noreferrer">${esc(S[s].title.slice(0, 80))}</a> · retrieved ${esc(S[s].retrieved.slice(0, 10))}`).join("<br>") || (f.claim ? "Sources listed in the evidence view" : "")}</small> <a href="#" class="fnopen" data-fn="${i}">Evidence →</a></li>`).join("")}</ol></div></section>`;
+  async function fillNotes() { const els = document.querySelectorAll("[data-st]"); if (!els.length) return; const m = await claimMap(); els.forEach((e) => { const c = m[e.dataset.st]; if (!c) return; e.innerHTML = chipFull(c.verification_status) + (c.alternatives ? `<span class="alt-box" style="display:block"><b>Sources disagree:</b> ${c.alternatives.map((x) => `${esc(fmt(x.value))} (${esc(x.label)})`).join(" · ")}</span>` : "") + (c.note ? ` <small style="color:#747D82">${esc(c.note)}</small>` : ""); }); }
+  const councilClaim = (d) => `CLM-${pad(d.ac_no)}-dir-council`;
+
+  function partyOf(ac) {
+    const p = PILOT[ac]; if (p) return ABB[p.party] || p.party;
+    const d = dirBy[ac]; return d && d.council ? ABB[d.council.party] || d.council.party : null;
+  }
+  const roleOf = (d) => (d.council ? (d.ac_no === 17 ? "Chief Minister" : "Cabinet Minister") : null);
+  const marginOf = (d) => (PILOT[d.ac_no] ? PILOT[d.ac_no].margin : d.won);
+  const composition = () => { const c = {}; DIR.forEach((d) => { const p = partyOf(d.ac_no) || "?"; c[p] = (c[p] || 0) + 1; }); return c; };
+  const legTotal = () => Object.values(LEG).reduce((a, l) => a + l.total, 0);
+  const nLeg = () => Object.values(LEG).filter((l) => l.total).length;
+  const fdate = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+
+  // ---------- map ----------
+  const pts = D.geometry.flatMap((g) => (g.rings || [g.ring]).flat());
+  const B = { x0: Math.min(...pts.map((p) => p[0])), x1: Math.max(...pts.map((p) => p[0])), y0: Math.min(...pts.map((p) => p[1])), y1: Math.max(...pts.map((p) => p[1])) };
+  const K = Math.cos(((B.y0 + B.y1) / 2) * Math.PI / 180), MW = 560, MH = 500, PAD = 40;
+  const SC = Math.min((MW - 2 * PAD) / ((B.x1 - B.x0) * K), (MH - 2 * PAD) / (B.y1 - B.y0));
+  const prj = (p) => [PAD + (p[0] - B.x0) * K * SC, MH - PAD - (p[1] - B.y0) * SC];
+  function mapSVG(o) {
+    const paths = D.geometry.filter((g) => dirBy[g.ac_no]).map((g) => {
+      const d = dirBy[g.ac_no]; const rs = (g.rings || [g.ring]).map((r) => r.map(prj)), xs = rs.reduce((m, r) => (r.length > m.length ? r : m), []), dd = rs.map((r) => "M" + r.map((p) => p.map((v) => v.toFixed(1)).join(",")).join("L") + "Z").join("");
+      const cx = xs.reduce((a, b) => a + b[0], 0) / xs.length, cy = xs.reduce((a, b) => a + b[1], 0) / xs.length;
+      const dim = o.match && !o.match(d) ? " dim" : "";
+      return `<path class="ac${dim}${o.sel === g.ac_no ? " sel" : ""}" data-ac="${g.ac_no}" tabindex="0" d="${dd}" fill="${o.fill(d)}" aria-label="${esc(d.ac)}"/>${o.labels === false ? "" : `<text class="aclab" x="${cx.toFixed(0)}" y="${cy.toFixed(0)}">${esc(d.ac)}</text>`}`;
+    }).join("");
+    return `<svg class="map" viewBox="0 0 ${MW} ${MH}" role="img" aria-label="Constituency map">${paths}</svg><div class="maptip" hidden></div>`;
+  }
+  function bindMap(root, onSel) {
+    const tip = $(".maptip", root); if (!tip) return;
+    root.querySelectorAll("path.ac").forEach((p) => {
+      const d = dirBy[+p.dataset.ac];
+      p.onmousemove = (e) => { const r = root.getBoundingClientRect(); tip.hidden = false; tip.style.left = Math.max(0, Math.min(e.clientX - r.left + 14, r.width - 240)) + "px"; tip.style.top = e.clientY - r.top + 14 + "px";
+        tip.innerHTML = `<b>${esc(d.ac)}</b>${esc(d.mla)}<br>${esc(partyOf(d.ac_no) || "Party: not yet researched")}${roleOf(d) ? " · " + roleOf(d) : ""}<br>2022 margin: ${fmt(marginOf(d))} votes`; };
+      p.onmouseleave = () => (tip.hidden = true); p.onclick = () => onSel(+p.dataset.ac); p.onkeydown = (e) => e.key === "Enter" && onSel(+p.dataset.ac);
+    });
+  }
+  const partyFill = (d) => PCOL[partyOf(d.ac_no) || "?"];
+  const mMax = Math.max(...DIR.map(marginOf));
+  const marginFill = (d) => { const t = marginOf(d) / mMax; return `hsl(160,${30 + 30 * t}%,${80 - 44 * t}%)`; };
+
+  // ---------- charts ----------
+  function donut(sl, size, label) {
+    const tot = sl.reduce((a, s) => a + s.v, 0) || 1; let a0 = -Math.PI / 2; const R = size / 2, r = R * 0.62;
+    const P = (a, rr) => [R + rr * Math.cos(a), R + rr * Math.sin(a)];
+    const arcs = sl.filter((s) => s.v).map((s) => { const a1 = a0 + (s.v / tot) * 2 * Math.PI - 0.0001, big = a1 - a0 > Math.PI ? 1 : 0;
+      const [x0, y0] = P(a0, R), [x1, y1] = P(a1, R), [x2, y2] = P(a1, r), [x3, y3] = P(a0, r); a0 = a1 + 0.0001;
+      return `<path d="M${x0},${y0}A${R},${R} 0 ${big} 1 ${x1},${y1}L${x2},${y2}A${r},${r} 0 ${big} 0 ${x3},${y3}Z" fill="${s.c}"><title>${esc(s.l)}: ${s.v}</title></path>`; }).join("");
+    return `<svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" role="img" aria-label="${esc(label || "chart")}" style="flex:none">${arcs}<text x="${R}" y="${R + size / 18}" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="${size / 5.5}" fill="#10283A" font-weight="600">${tot}</text></svg>`;
+  }
+  function stackBars(years, series) {
+    const W = 520, H = 220, L = 34, Bt = 28, T = 10, mx = Math.max(1, ...years.map((y) => series.reduce((a, s) => a + (s.data[y] || 0), 0)));
+    const bw = (W - L) / years.length;
+    let out = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Questions by year">`;
+    [0, 0.5, 1].forEach((f) => { const y = H - Bt - f * (H - Bt - T); out += `<line x1="${L}" x2="${W}" y1="${y}" y2="${y}" stroke="#e3dccb"/><text x="${L - 6}" y="${y + 4}" text-anchor="end" font-size="10" fill="#747D82">${Math.round(mx * f)}</text>`; });
+    years.forEach((yr, i) => { let acc = 0; series.forEach((s) => { const v = s.data[yr] || 0, h = (v / mx) * (H - Bt - T); out += `<rect x="${L + i * bw + bw * 0.2}" y="${H - Bt - acc - h}" width="${bw * 0.6}" height="${h}" fill="${s.c}"><title>${esc(s.l)} ${yr}: ${v}</title></rect>`; acc += h; });
+      out += `<text x="${L + i * bw + bw / 2}" y="${H - 8}" text-anchor="middle" font-size="11" fill="#747D82">${yr}</text>`; });
+    return out + "</svg>" + `<div class="legend" style="display:flex;gap:16px;flex-wrap:wrap">${series.map((s) => `<div><i class="dot" style="background:${s.c}"></i>${esc(s.l)}</div>`).join("")}</div>`;
+  }
+  const legYears = () => { const y = new Set(); Object.values(LEG).forEach((l) => Object.keys(l.by_year).forEach((k) => y.add(k))); return [...y].sort(); };
+  const legSeries = () => Object.entries(LEG).filter(([, l]) => l.total).map(([ac, l], i) => ({ l: strip(dirBy[ac].mla), c: ["#F28C28", "#164B3B", "#3b7ea1"][i % 3], data: l.by_year }));
+  const empty = (t, m) => `<div class="empty"><b>${esc(t)}</b>${m}</div>`;
+  const ph = (t, m) => `<div class="ph"><b>${esc(t)}</b>${esc(m)}</div>`;
+  const PHN = "Photograph unavailable — documentary records available";
+
+  // ---------- pages ----------
+  const pages = {};
+  pages.home = () => {
+    const comp = composition(), known = DIR.length - (comp["?"] || 0), ev = D.events[D.events.length - 1], lt = legTotal(), e0 = D.events.slice().reverse();
+    const slices = ["BJP", "INC", "MAG", "IND", "?"].filter((k) => comp[k]).map((k) => ({ l: k === "?" ? "Party not yet researched" : k, v: comp[k], c: PCOL[k] }));
+    const sample = PILOT[3].facts.find((f) => f.field.startsWith("Victory margin")) || PILOT[3].facts[0];
+    return `
+    <section class="hero dark" id="hero"><div class="wrap">
+      <div><div class="kick">Goa · Public accountability</div><h1>Know your constituency. Follow the evidence.</h1>
+        <p class="lead">GoaNeeti collects Goa's elected representatives, results and public records in one place — and shows the source document behind every figure.</p>
+        <a class="btn saf" href="#/explore">Explore Goa Map →</a></div>
+      <div class="mapwrap"><div class="mapcol"><div class="mapcard" id="hmap">${mapSVG({ fill: partyFill, labels: false })}</div>
+        <div class="note-bar">Boundaries loaded for ${D.geometry.length} of ${DIR.length} constituencies so far. ${cb("", "Map boundaries", [D.map_source])}</div></div>
+        <div class="glance"><h4>Goa at a glance</h4>
+          <div class="g"><b>${DIR.length}</b><span>Constituencies shown (of 40) ${cb("CLM-GOA-constituencies", "Constituencies")}</span></div>
+          <div class="g">${donut(slices, 64, "party composition")}<span>Party known for ${known} of ${DIR.length} seats<br><small style="color:#747D82">Composition is partial</small></span></div>
+          <div class="g"><b>${D.council.length}</b><span>Ministers incl. Chief Minister ${cb("CLM-GOA-council", "Council of Ministers")}</span></div>
+          <div class="g"><b>${lt ? fmt(lt) : "—"}</b><span>${lt ? "Questions tabled by the " + nLeg() + " MLAs researched" : "Legislative questions: collection in progress"}</span></div></div></div>
+      <div class="credit" id="credit"></div>
+    </div></section>
+    <section class="s"><div class="wrap"><div class="tiles">
+      <a class="tile navy lnk" href="#/reps"><div class="th2"><span class="ico">${ICON.vote}</span><h4>Party map</h4></div><div class="flexrow">${ring((100 * known) / DIR.length, "#F28C28", known, "of " + DIR.length + " seats")}<div class="slegend v">${slices.filter((s) => s.l.length < 5).map((s) => `<span><i style="background:${s.c}"></i>${esc(s.l)} <b>${s.v}</b></span>`).join("")}</div></div><p class="tn">Party known so far; the rest is not yet researched.</p></a>
+      <a class="tile cream lnk" href="#/legislature"><div class="th2"><span class="ico">${ICON.talk}</span><h4>Questions in the Assembly</h4>${cb("", "Assembly question archive", Object.values(LEG).map((l) => l.source))}</div><p class="mult dk">${lt ? fmt(lt) : "—"}</p>${legYears().length ? colChart(legYears().map((y) => [y, Object.values(LEG).reduce((s, l) => s + ((l.by_year || {})[y] || 0), 0)]), fmt, "#164B3B") : ""}<p class="tn">Tabled by the ${nLeg()} MLAs researched so far.</p></a>
+      <a class="tile white lnk" href="#/development"><div class="th2"><span class="ico">${ICON.build}</span><h4>Projects documented</h4></div><p class="mult dk">${allProjects().length}</p>${houses(allProjects().length)}<p class="tn">Each from one news report; no verified photographs yet.</p></a>
+      <a class="tile saf lnk" href="#/explore"><div class="th2"><span class="ico">${ICON.chart}</span><h4>Fully researched</h4></div><p class="mult">3<small> of ${DIR.length}</small></p><p class="tn">Bicholim, Maem and Sanquelim have full profiles. The rest show Assembly-record summaries.</p></a></div></div></section>
+    <section class="s" id="explorer"><div class="wrap"><div class="explorer">
+      <div><h2 style="font-size:30px">Explore ${DIR.length} constituencies</h2><p style="color:#747D82">Select a constituency to see its representative, the 2022 result and the evidence behind each figure. Three have full research profiles; the rest show Assembly-record summaries.</p>
+        <input class="field" id="hq" placeholder="Search constituency, MLA or party…" aria-label="Search constituencies"><p style="margin-top:14px"><a class="btn pri" href="#/explore">View Goa Map →</a></p></div>
+      <div><div class="clist" id="hlist"></div></div><div id="hprev"></div></div></div></section>
+    <section class="s"><div class="wrap"><div class="two">
+      <div class="card"><h3>Goa's political landscape</h3><p class="sub">Seats with a known party (of ${DIR.length} shown)</p><div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">${donut(slices, 140, "party composition")}<div class="legend" style="flex:1;min-width:120px">${slices.map((s) => `<div><i class="dot" style="background:${s.c}"></i>${esc(s.l)}<b>${s.v}</b></div>`).join("")}</div></div>
+        <p class="sub" style="margin-top:12px">Parties known from the Council of Ministers page and the three researched constituencies; the rest is not yet researched. ${cb("", "Party sources", ["SRC-GLA-COM", "SRC-ECI-DR-XLSX"])}</p></div>
+      <div class="card"><h3>Legislative activity</h3><p class="sub">Questions tabled by year submitted (researched MLAs only)</p>${legYears().length ? stackBars(legYears(), legSeries()) : empty("Collection in progress", "Question records are still being gathered.")}<p style="margin:8px 0 0"><a href="#/legislature">View legislative records →</a></p></div></div></div></section>
+    <section class="s alt"><div class="wrap"><div><div><div class="sh"><div><h2>Latest developments${cb("", "Office records (Assembly member pages)", evSrcs())}</h2><p>Recent changes in constitutional offices, from official Assembly records. News reporting is not yet ingested.</p></div></div><div class="feed">${e0.slice(0, 5).map((e) => `<article><div class="th">no photo</div><div><h4>${esc(strip(e.who))} — ${esc(e.text)}</h4><small>${fdate(e.date)} · Goa Legislative Assembly</small></div></article>`).join("")}</div></div></div></div></section>`;
+  };
+
+  const rowBtn = (d, on) => `<button data-ac="${d.ac_no}" class="${on ? "on" : ""}"><i class="dot" style="background:${PCOL[partyOf(d.ac_no) || "?"]}"></i><span><b style="font-family:var(--serif);color:var(--navy)">${esc(d.ac)}</b><small>${esc(d.mla)}${roleOf(d) ? " · " + roleOf(d) : ""}</small></span>${PILOT[d.ac_no] ? `<span class="chip c-prim" style="margin-left:auto">full profile</span>` : `<span class="no">AC ${d.ac_no}</span>`}</button>`;
+
+  pages.explore = () => {
+    const parties = [...new Set(DIR.map((d) => partyOf(d.ac_no)).filter(Boolean))];
+    return `<div class="pagehead"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › Explore Goa</div><h1>Explore Goa</h1><p>Party and ministerial status by constituency. Boundaries are loaded for ${D.geometry.length} constituencies so far; every constituency is listed beside the map.</p></div></div>
+    <section class="s"><div class="wrap"><div class="filters"><input id="xq" placeholder="Search constituency, MLA, party" style="min-width:260px"><select id="xp"><option value="">All parties</option>${parties.map((p) => `<option>${p}</option>`).join("")}<option value="?">Party not yet researched</option></select>
+      <select id="xm"><option value="">All members</option><option value="y">Ministers (Council)</option><option value="n">Not in Council</option></select>
+      <select id="xc"><option value="party">Colour: party (where known)</option><option value="margin">Colour: 2022 victory margin</option></select></div>
+      <div class="mapside"><div class="mapbig dark"><div id="xmap" style="position:relative"></div><div class="note-bar">Boundary source: ${cb("", "Boundaries", [D.map_source])} · flagged <b>unverified</b> upstream; simplified polygons.</div></div>
+      <div><div class="card" style="padding:14px"><div class="clist" id="xlist" style="max-height:520px;margin:0"></div></div></div></div></div></section>`;
+  };
+  function bindExplore() {
+    const st = { q: "", p: "", m: "", c: "party" };
+    const match = (d) => { const par = partyOf(d.ac_no) || "?", txt = [d.ac, d.mla, par].join(" ").toLowerCase();
+      return (!st.q || txt.includes(st.q)) && (!st.p || par === st.p) && (!st.m || (st.m === "y") === !!d.council); };
+    const draw = () => { $("#xmap").innerHTML = mapSVG({ fill: st.c === "party" ? partyFill : marginFill, match }); bindMap($("#xmap"), (ac) => (location.hash = "#/rep/" + ac));
+      $("#xlist").innerHTML = DIR.filter(match).map((d) => rowBtn(d)).join("") || `<p class="sub" style="padding:10px">No match.</p>`; $("#xlist").querySelectorAll("button").forEach((b) => (b.onclick = () => (location.hash = "#/rep/" + b.dataset.ac))); };
+    $("#xq").oninput = (e) => { st.q = e.target.value.toLowerCase(); draw(); }; $("#xp").onchange = (e) => { st.p = e.target.value; draw(); }; $("#xm").onchange = (e) => { st.m = e.target.value; draw(); }; $("#xc").onchange = (e) => { st.c = e.target.value; draw(); }; draw();
+  }
+  function bindHomeExplorer() {
+    let sel = 3, q = "";
+    const draw = () => {
+      const l = DIR.filter((d) => !q || [d.ac, d.mla, partyOf(d.ac_no) || ""].join(" ").toLowerCase().includes(q));
+      $("#hlist").innerHTML = l.map((d) => rowBtn(d, d.ac_no === sel)).join(""); $("#hlist").querySelectorAll("button").forEach((b) => (b.onclick = () => { sel = +b.dataset.ac; draw(); }));
+      const d = dirBy[sel], p = PILOT[sel], f = p ? p.facts.find((x) => x.field.startsWith("Victory margin")) : null;
+      $("#hprev").innerHTML = `<div style="padding:26px"><h3 style="font-size:26px">${esc(d.ac)}</h3><p class="sub">${esc(d.mla)} · ${esc(partyOf(sel) || "party not yet researched")}${roleOf(d) ? " · " + roleOf(d) : ""}</p>
+        <div class="photos" style="grid-template-columns:repeat(2,1fr);gap:10px">${ph(PHN, "No verified project photograph yet.")}${ph(PHN, "Documentary records only.")}</div>
+        <div class="hint" style="margin-top:14px"><b>2022 victory margin:</b> ${fmt(marginOf(d))} votes ${f ? openBtn(f.claim_id, f.field, f.sources) : openBtn(d.mla_claim.replace("-mla", "-margin"), "Victory margin")}</div>
+        <p style="margin:14px 0 0"><a class="btn pri sm" href="#/rep/${sel}">Open constituency →</a></p></div>`;
+    };
+    $("#hq").oninput = (e) => { q = e.target.value.toLowerCase(); draw(); }; draw();
+  }
+
+  // ---------- profile ----------
+  function affidavit(c) {
+    const A = c.affidavits; if (!A.length) return empty("No affidavit loaded", "");
+    const a = A[0], row = (l, v, extra) => `<tr><th>${l}</th><td>${v}${extra || ""}</td></tr>`;
+    const own = (r) => (r ? ["self", "spouse", "dependent1", "dependent2", "dependent3", "huf"].filter((k) => r[k]).map((k) => `${k.replace("dependent", "dependant ")}: ${inr(r[k])}`).join("<br>") : "—");
+    const cats = Object.entries(a.immovable_by_category || {}).filter(([, v]) => v.subtotal).map(([k, v]) => row(esc(k.replace(/_/g, " ")), inr(v.subtotal) + ` <small style="color:#747D82">(${v.items} item${v.items === 1 ? "" : "s"})</small>`)).join("");
+    const itr = ["self", "spouse"].filter((w) => a.itr_income && a.itr_income[w] && Object.keys(a.itr_income[w]).length).map((w) => row("ITR income, " + w, Object.entries(a.itr_income[w]).map(([y, v]) => `${esc(y)}: ${inr(v)}`).join("<br>"))).join("");
+    let cmp = "";
+    if (A.length > 1) { const asc = [...A].sort((x, y) => x.year - y.year), mx = Math.max(...asc.map((x) => x.total_assets));
+      const rows = asc.map((x, i) => { const p = asc[i - 1], d = (k) => (p && p[k] ? `${x[k] - p[k] >= 0 ? "+" : "−"}${inr(Math.abs(x[k] - p[k]))} (${(((x[k] - p[k]) / p[k]) * 100).toFixed(0)}%)` : "—"); return row(x.year + cb("", "Affidavit " + x.year, [x.source]), `Assets ${inr(x.total_assets)} <small style="color:#747D82">${d("total_assets")}</small><br>Liabilities ${inr(x.total_liabilities)} <small style="color:#747D82">${d("total_liabilities")}</small><br>Declared cases: ${x.declared_cases}`); }).join("");
+      cmp = `<h3 style="margin:26px 0 8px">Declared assets &amp; liabilities across elections ${cb("", "Asset comparison", asc.map((x) => x.source))}</h3><table class="t">${rows}</table><div class="bars" style="margin-top:12px">${asc.map((x) => `<div class="b"><span>${x.year} assets</span><div class="t"><i style="width:${(100 * x.total_assets) / mx}%;background:#F28C28"></i></div><span>${cr(x.total_assets)}</span></div><div class="b"><span>${x.year} liabilities</span><div class="t"><i style="width:${(100 * x.total_liabilities) / mx}%;background:#164B3B"></i></div><span>${cr(x.total_liabilities)}</span></div>`).join("")}</div>
+        `; }
+    const ea = c.eci_affidavit, eciBlock = ea ? `<div class="card" style="margin-bottom:20px"><h3>Original ECI affidavit ${cb("", "ECI affidavit", [ea.source])}</h3><p class="sub">${esc(ea.label)}.</p><table class="t">${ea.rows.map((r) => `<tr><th>${esc(r.label)}<br><small style="font-weight:400">affidavit p. ${r.page}</small></th><td>${esc(typeof r.value === "number" ? inr(r.value) : r.value)} ${cb(r.claim_id, r.label)} ${chip(r.status)}${r.agrees_with_myneta === true ? ` <small style="color:#747D82">matches ADR/MyNeta</small>` : r.agrees_with_myneta === false ? ` <small style="color:var(--conf)">DIFFERS from ADR/MyNeta</small>` : ""}${r.alternatives ? `<div class="alt-box"><b>Two totals appear in the same affidavit; both preserved</b>${r.alternatives.map((x) => `<div>• ${esc(x.value)} — ${esc(x.label)}</div>`).join("")}</div>` : ""}${r.note ? `<div class="alt-box" style="border-color:#c9bfa8;background:#faf6ec;color:#4c5a63">${esc(r.note)}</div>` : ""}</td></tr>`).join("")}</table></div>` : "";
+    return eciBlock + `
+      <table class="t">${row("Total declared assets (" + a.year + ")", inr(a.total_assets), cb(a.claims.assets, "Declared assets") + chip("Single-source reported"))}${row("Total declared liabilities", inr(a.total_liabilities), cb(a.claims.liabilities, "Declared liabilities") + chip("Single-source reported"))}
+      ${row("Movable assets", inr(a.movable && a.movable.total) + `<br><small style="color:#747D82">${own(a.movable)}</small>`)}${row("Immovable assets (market value)", inr(a.immovable && a.immovable.total) + `<br><small style="color:#747D82">${own(a.immovable)}</small>`)}${cats}
+      ${row("Liabilities", inr(a.liabilities && a.liabilities.total) + `<br><small style="color:#747D82">${own(a.liabilities)}</small>`)}${itr}${row("Profession (self / spouse)", esc(a.profession_self) + " / " + esc(a.profession_spouse))}${row("Education", esc(a.education_category))}
+      ${row("Criminal cases declared", a.declared_cases === 0 ? "None declared" : a.declared_cases + " declared (accusation only" + (a.convictions_declared ? "" : "; no conviction declared") + ")")}</table>
+      <p class="sub">Property addresses and bank-account details are deliberately not republished. A locality-level property map is not yet built.</p>${cmp}<p class="sub">${esc(c.earlier_affidavits_note || "")}</p>`;
+  }
+  function projList(pr) {
+    if (!pr || !pr.length) return "";
+    return `<div class="plist">` +
+      pr.map((x) => `<div class="proj"><div><b>${esc(x.name)}</b>${cb(x.claim_id, x.name, [x.src])}<br><small>${esc(x.cat)} · ${esc(x.status)} · ${esc(x.cost)}</small></div><details><summary>Details</summary><p><b>MLA's role as reported:</b> ${esc(x.role)}<br><b>Report:</b> ${esc(S[x.src].publisher)}, ${esc(x.date)} · <a href="${esc(S[x.src].url)}" target="_blank" rel="noopener noreferrer">link</a><br><small>${esc(x.note)}</small></p></details></div>`).join("") + `</div>`;
+  }
+  // ---------- plain-language insights ----------
+  const crore = (n) => (n == null ? "—" : n >= 1e7 ? "₹" + (n / 1e7).toFixed(2) + " Cr" : n >= 1e5 ? "₹" + (n / 1e5).toFixed(1) + " lakh" : "₹" + fmt(n));
+  const times = (b, a) => (a > 0 ? (b / a >= 10 ? (b / a).toFixed(0) : (b / a).toFixed(1)) + "×" : "—");
+  const insCard = (big, text, mark, tone) => `<div class="icard ${tone || ""}"><b>${big}</b><span>${text} ${mark || ""}</span></div>`;
+  const yrKey = (k) => parseInt(String(k).slice(0, 4), 10);
+  function incomeSeries(a, who) { const m = a.itr_income && a.itr_income[who]; if (!m) return []; return Object.entries(m).map(([k, v]) => [k.replace(/\s/g, ""), v]).sort((x, y) => yrKey(x[0]) - yrKey(y[0])); }
+  function wealthCard(p) {
+    const A = [...p.affidavits].sort((x, y) => x.year - y.year); if (!A.length) return "";
+    const f = A[0], l = A[A.length - 1], mk = cb(l.claims.assets, "Declared assets", [l.source]);
+    if (A.length > 1) { const yrs = l.year - f.year, cagr = (Math.pow(l.total_assets / f.total_assets, 1 / yrs) - 1) * 100;
+      return insCard(times(l.total_assets, f.total_assets), `Declared assets grew from ${crore(f.total_assets)} (${f.year}) to ${crore(l.total_assets)} (${l.year}) — about ${cagr.toFixed(0)}% a year. Liabilities: ${crore(f.total_liabilities)} → ${crore(l.total_liabilities)}.`, mk); }
+    return insCard(crore(l.total_assets), `declared assets in ${l.year}, against ${crore(l.total_liabilities)} of declared liabilities. Only one affidavit is on file, so growth can't be shown yet.`, mk);
+  }
+  function incomeCard(p) {
+    const a = p.affidavits[0]; if (!a) return ""; const s = incomeSeries(a, "self"), sp = incomeSeries(a, "spouse"); if (s.length < 2) return "";
+    const f = s[0], l = s[s.length - 1], same = sp.length && JSON.stringify(sp) === JSON.stringify(s);
+    let t = `Income in tax returns rose from ${crore(f[1])} (${f[0]}) to ${crore(l[1])} (${l[0]}) for the candidate`;
+    if (sp.length > 1 && !same) t += `, and ${times(sp[sp.length - 1][1], sp[0][1])} for the spouse`; if (same) t += " (the affidavit lists identical figures for the spouse)";
+    return insCard(times(l[1], f[1]), t + ".", cb(`CLM-${pad(p.ac_no)}-eciaff-1`, "Income-tax figures (ECI affidavit)", [p.eci_affidavit && p.eci_affidavit.source]), "ai");
+  }
+  // ---------- infographic building blocks ----------
+  const ICON = {
+    vote: '<svg viewBox="0 0 24 24"><path d="M4 9l8-5 8 5v2H4zM6 12h2v6H6zm5 0h2v6h-2zm5 0h2v6h-2zM4 19h16v2H4z"/></svg>',
+    coin: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 9.5c0-1.2 1.3-2 3-2s3 .8 3 2-1.3 1.8-3 2-3 .8-3 2 1.3 2 3 2 3-.8 3-2M12 6v1.5m0 9V18"  fill="none" stroke="currentColor" stroke-width="1.6"/></svg>',
+    chart: '<svg viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M8 16v-4m4 4V8m4 8v-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    talk: '<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke="currentColor" stroke-width="1.8"/></svg>',
+    shield: '<svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 12l2.5 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    build: '<svg viewBox="0 0 24 24"><path d="M3 21h18M6 21V9l6-5 6 5v12M10 21v-6h4v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+    person: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4.5 3.6-7 8-7s8 2.5 8 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+    people: '<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 14.500c3 0 5.500 1.600 5.500 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+    brief: '<svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 7V5h6v2M3 13h18" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
+    flag: '<svg viewBox="0 0 24 24"><path d="M5 21V4m0 1h12l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+    up: '<svg viewBox="0 0 24 24"><path d="M5 17l5-5 3 3 6-7M14 8h5v5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  };
+  const tile = (cls, icon, title, inner, note, mark) => `<div class="tile ${cls}"><div class="th2"><span class="ico">${ICON[icon] || ""}</span><h4>${title}</h4>${mark || ""}</div>${inner}${note ? `<p class="tn">${note}</p>` : ""}</div>`;
+  const ring = (pct, color, text, sub) => { const r = 44, c = 2 * Math.PI * r; return `<div class="ringbox"><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="${r}" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="13"/><circle cx="55" cy="55" r="${r}" fill="none" stroke="${color}" stroke-width="13" stroke-linecap="round" stroke-dasharray="${((c * pct) / 100).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 55 55)"/></svg><div class="rc"><b>${text}</b><span>${sub || ""}</span></div></div>`; };
+  const colChart = (items, fmtv, color) => { const mx = Math.max(...items.map((x) => x[1]), 1); return `<div class="cols">${items.map(([l, v]) => `<div class="col"><em>${fmtv(v)}</em><i style="height:${Math.max(4, (100 * v) / mx)}%;background:${color}"></i><span>${esc(l)}</span></div>`).join("")}</div>`; };
+  const lineChart = (items, fmtv, color) => { const W = 260, H = 100, px = 14, mx = Math.max(...items.map((x) => x[1])), mn = Math.min(...items.map((x) => x[1])), rng = mx - mn || 1;
+    const pts = items.map((x, i) => [px + (i * (W - 2 * px)) / Math.max(items.length - 1, 1), H - 20 - ((x[1] - mn) / rng) * (H - 42)]);
+    return `<svg class="line" viewBox="0 0 ${W} ${H + 16}"><polygon points="${pts.map((q) => q.join(",")).join(" ")} ${pts[pts.length - 1][0]},${H - 12} ${pts[0][0]},${H - 12}" fill="${color}" opacity=".18"/><polyline points="${pts.map((q) => q.join(",")).join(" ")}" fill="none" stroke="${color}" stroke-width="3" stroke-linejoin="round"/>${pts.map((q, i) => `<circle cx="${q[0]}" cy="${q[1]}" r="4.5" fill="#fff" stroke="${color}" stroke-width="2.5"/>${i === 0 || i === pts.length - 1 ? `<text x="${q[0]}" y="${q[1] - 12}" text-anchor="${i ? "end" : "start"}" class="lv">${fmtv(items[i][1])}</text>` : ""}<text x="${q[0]}" y="${H + 8}" text-anchor="${i === 0 ? "start" : i === pts.length - 1 ? "end" : "middle"}" class="lx">${esc(items[i][0].replace(/^20\d\d-20(\d\d)$/, "FY$1").replace(/^20(\d\d)$/, "$1"))}</text>`).join("")}</svg>`; };
+  const stackedBar = (parts) => { const tot = parts.reduce((s, x) => s + x.v, 0) || 1; return `<div class="sbar">${parts.map((x) => `<i style="width:${(100 * x.v) / tot}%;background:${x.c}" title="${esc(x.l)}"></i>`).join("")}</div><div class="slegend">${parts.map((x) => `<span><i style="background:${x.c}"></i>${esc(x.l)} <b>${x.t || ""}</b></span>`).join("")}</div>`; };
+  const profLine = (l) => l && (l.profession_self || l.profession_spouse) ? `<div class="prof"><span><i class="pi">${ICON.brief}</i><em><small>Profession (self)</small>${esc(l.profession_self || "not stated")}</em></span><span><i class="pi">${ICON.people}</i><em><small>Profession (spouse)</small>${esc(l.profession_spouse || "not stated")}</em></span></div>` : "";
+  const houses = (n) => `<div class="houses">${Array.from({ length: n }, () => `<span>${ICON.build}</span>`).join("")}</div>`;
+
+  function overview(p, d, myEv) {
+    const ac = p.ac_no, w = p.candidates[0], r = p.candidates[1], tot = p.candidates.reduce((s, x) => s + x.votes, 0), lg = LEG[ac], pr = D.prs[ac], a = p.affidavits[0], A = [...p.affidavits].sort((x, y) => x.year - y.year);
+    const vm = cb(p.facts.find((f) => f.field.startsWith("Victory margin")).claim_id, "Victory margin", p.facts[0].sources) + (p.facts.some((f) => f.alternatives) ? `<span class="neq" title="Sources differ slightly">≠</span>` : "");
+    const T = [];
+    T.push(tile("navy", "vote", "2022 election", `<div class="flexrow">${ring(w.pct, "#F28C28", w.pct + "%", "of votes")}<p class="big2">${fmt(p.margin)}<small> vote margin</small></p></div>` + stackedBar(p.candidates.slice(0, 4).map((x, i) => ({ l: strip(x.name) + " (" + (ABB[x.party] || x.party) + ")", v: x.votes, c: PCOL[ABB[x.party]] || ["#F28C28", "#5aa088", "#9bb4c4", "#c9bfa8"][i], t: fmt(x.votes) }))), `${esc(strip(w.name))} won by ${((100 * p.margin) / tot).toFixed(1)} points over ${esc(strip(r.name))}.`, vm));
+    if (A.length) { const f = A[0], l = A[A.length - 1];
+      T.push(tile("saf", "coin", "Declared wealth", `<p class="mult">${A.length > 1 ? times(l.total_assets, f.total_assets) : crore(l.total_assets)}</p>` + (A.length > 1 ? colChart(A.map((x) => [String(x.year), x.total_assets]), crore, "rgba(255,255,255,.9)") : "") + profLine(l), A.length > 1 ? `Declared assets, ${f.year} → ${l.year}. Liabilities now ${crore(l.total_liabilities)}.` : `Declared assets in ${l.year}; liabilities ${crore(l.total_liabilities)}. One affidavit only, so no growth shown.`, cb(l.claims.assets, "Declared assets", [l.source])));
+      const s = incomeSeries(a, "self");
+      if (s.length > 1) T.push(tile("forest", "up", "Income in tax returns", `<p class="mult">${times(s[s.length - 1][1], s[0][1])}</p>` + lineChart(s, crore, "#F28C28"), `Candidate's reported income, ${s[0][0]} → ${s[s.length - 1][0]}.`, cb(`CLM-${pad(ac)}-eciaff-1`, "Income-tax figures (ECI affidavit)", [p.eci_affidavit && p.eci_affidavit.source]))); }
+    if (ac === 17) T.push(tile("cream", "talk", "In the Assembly", `<p class="mult dk">0</p>`, "questions asked: as Chief Minister he answers rather than asks.", cb(D.prs[17].claims.note, "PRS note", [D.prs[17].source])));
+    else if (lg && lg.total) T.push(tile("cream", "talk", "Questions in the Assembly", `<p class="mult dk">${fmt(lg.total)}</p>` + colChart(Object.entries(lg.by_year).map(([y, v]) => [y, v]), fmt, "#164B3B"), `${lg.starred} starred, ${lg.unstarred} unstarred.${pr ? ` Attendance ${pr.attendance} (PRS).` : ""}`, cb(lg.claims.total, "Questions tabled", [lg.source])));
+    const pj = (p.projects || []).length;
+    T.push(tile("white", "build", "Projects in the news", `<p class="mult dk">${pj}</p>${houses(pj)}`, pj ? "Each from a single news report; none independently verified." : "None researched yet.", pj ? cb("", "Project news reports", [...new Set(p.projects.map((x) => x.src))]) : ""));
+    if (a) T.push(tile("white", "shield", "Declared criminal cases", `<p class="mult dk">${a.declared_cases === 0 ? "0" : a.declared_cases}</p>`, a.declared_cases === 0 ? "None declared in the 2022 affidavit." : "Declared accusations only, not findings.", cb(a.claims.assets, "Affidavit", [a.source])));
+    const roles = [...myEv.map((e) => `${esc(e.text)} (${fdate(e.date)})`), `${p.committees.length} committee membership${p.committees.length === 1 ? "" : "s"} ${cb("", "Committee memberships (Assembly member page)", [p.committees_source])}`];
+    const facts = p.facts.map((f) => `<tr><th>${esc(f.field)}</th><td>${esc(fmt(f.value))} ${cb(f.claim_id, f.field, f.sources)}${f.alternatives ? `<span class="neq" title="Sources differ">≠</span>` : ""}</td></tr>`).join("");
+    return `<div class="tiles">${T.join("")}</div>
+      <div class="rolebar"><b>Roles</b>${roles.map((x) => `<span><i>${ICON.flag}</i>${x}</span>`).join("")}${p.prior ? `<span><i>${ICON.vote}</i>Earlier: ${p.prior.map((x) => `${esc(x.year)} ${esc(x.party)}`).join(" · ")}</span>` : ""}</div>
+      <details class="more"><summary>Show all election details</summary><table class="t">${facts}</table></details>
+      <details class="more"><summary>Show committee list</summary><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)}</td></tr>`).join("")}</table></details>`;
+  }
+  function finances(p) {
+    const A = [...p.affidavits].sort((x, y) => x.year - y.year); if (!A.length) return empty("No affidavit loaded", "");
+    const f = A[0], l = A[A.length - 1], s = incomeSeries(l, "self"), sp = incomeSeries(l, "spouse"), conf = p.eci_affidavit && p.eci_affidavit.rows.find((r) => r.alternatives), mk = cb(l.claims.assets, "Declared assets", [l.source]);
+    const T = [];
+    T.push(tile("saf", "coin", "Declared assets", `<p class="mult">${A.length > 1 ? times(l.total_assets, f.total_assets) : crore(l.total_assets)}</p>` + (A.length > 1 ? colChart(A.map((x) => [String(x.year), x.total_assets]), crore, "rgba(255,255,255,.9)") : "") + profLine(l), A.length > 1 ? `Grew from ${crore(f.total_assets)} to ${crore(l.total_assets)} between ${f.year} and ${l.year}.` : `Only the ${l.year} affidavit is on file.`, mk));
+    T.push(tile("navy", "chart", `What it is made of (${l.year})`, stackedBar([{ l: "Movable (cash, vehicles, investments)", v: (l.movable && l.movable.total) || 0, c: "#F28C28", t: crore(l.movable && l.movable.total) }, { l: "Immovable (land, buildings)", v: (l.immovable && l.immovable.total) || 0, c: "#5aa088", t: crore(l.immovable && l.immovable.total) }]), `Total ${crore(l.total_assets)}. Liabilities: ${crore(l.total_liabilities)} (${((100 * l.total_liabilities) / Math.max(l.total_assets, 1)).toFixed(0)}% of assets).`, mk));
+    if (s.length > 1) T.push(tile("forest", "up", "Income in tax returns", `<p class="mult">${times(s[s.length - 1][1], s[0][1])}</p>` + lineChart(s, crore, "#F28C28"), `Candidate${sp.length > 1 && JSON.stringify(sp) !== JSON.stringify(s) ? `; spouse ${times(sp[sp.length - 1][1], sp[0][1])}` : sp.length ? "; the affidavit gives the same figures for the spouse" : ""}.`, cb(`CLM-${pad(p.ac_no)}-eciaff-1`, "Income-tax figures (ECI affidavit)", [p.eci_affidavit && p.eci_affidavit.source])));
+    T.push(tile("white", "shield", "Declared criminal cases", `<p class="mult dk">${l.declared_cases}</p>`, l.declared_cases === 0 ? "None declared in the 2022 affidavit." : "Declared accusations only, not findings.", cb(l.claims.assets, "Affidavit", [l.source])));
+    return `<div class="tiles">${T.join("")}</div>
+      ${conf ? `<div class="hint" style="margin-top:16px">One thing to know: the affidavit states two different totals for the candidate's immovable assets — ${conf.alternatives.map((x) => esc(x.value)).join(" and ")}. Both are kept. ${cb(conf.claim_id, "Immovable assets: two totals in one affidavit", [p.eci_affidavit.source])}</div>` : ""}
+      
+      <details class="more"><summary>Show every declared figure and the check against the original ECI affidavit</summary>${affidavit(p)}</details>`;
+  }
+  const evSrcs = () => [...new Set(D.events.map((e) => e.source))];
+  function issueList(is) {
+    if (!is || !is.length) return "";
+    return `<div class="plist">` +
+      is.map((x) => `<div class="proj"><div><span class="chip c-none">${esc(x.theme)}</span> <b>${esc(x.title)}</b>${cb(x.claim_id, x.title, [x.src])}<br><small>Reported ${esc(fdate(x.date))} · ${esc(S[x.src].publisher)}</small></div><p style="margin:8px 0 0;font-size:14.5px">${esc(x.summary)}</p><p style="margin:6px 0 0;font-size:13.5px;color:#5b6870"><b>MLA's response, as reported:</b> ${esc(x.mla)}</p></div>`).join("") + `</div>`;
+  }
+  const allIssues = () => D.constituencies.flatMap((c) => c.issues || []);
+  function answerList(an) {
+    if (!an || !an.length) return "";
+    return `<h3 style="margin:26px 0 10px">What the Government answered <small style="font-weight:400;color:#747D82">· a sample of ${an.length} replies</small></h3><div class="plist">` + an.map((x) => `<div class="proj"><div><b>${esc(x.subject)}</b>${cb(x.claim_id, x.no + ": " + x.subject, [x.src])}<br><small>${esc(x.no)} · answered ${esc(fdate(x.answered))} by ${esc(x.by)}</small></div><ul class="plain" style="font-size:14.5px;margin-top:8px">${x.points.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>`).join("") + `</div>`;
+  }
+  // ---------- real map (Leaflet + OpenStreetMap) and "what he does" overview ----------
+  const GM = window.GN_MAP || { places: {}, items: [], stats: {} };
+  let AFTER = [];
+  const KINDS = { work: ["Works & projects (news)", "#F28C28"], issue: ["Public issues (news)", "#c2410c"], answer: ["Government answers", "#7a3d8a"], laq: ["Questions by the MLAs", "#164B3B"], assembly: ["Question titles, all MLAs", "#5b7488"] };
+  const OWN = { 249: "Premendra Shet", 242: "Chandrakant Shetye" };
+  function mapPanel(id, o) {
+    o = o || {}; AFTER.push(() => initMap(id, o));
+    const kinds = o.kinds || ["work", "issue", "answer", "laq", "assembly"], on = new Set(o.on || ["work", "issue", "answer", "laq"]);
+    return `<div class="lmapbox"><div class="lfilters">${kinds.map((k) => `<label><input type="checkbox" data-k="${k}" ${on.has(k) ? "checked" : ""}><i style="background:${KINDS[k][1]}"></i>${KINDS[k][0]}</label>`).join("")}
+      <select data-topic><option value="">All topics</option>${Object.keys((GM.stats && GM.stats.all_topics) || {}).map((t) => `<option>${esc(t)}</option>`).join("")}</select></div>
+      <div id="${id}" class="lmap"></div><p class="sub" data-note></p></div>`;
+  }
+  function initMap(id, o) {
+    const el = document.getElementById(id); if (!el) return; const box = el.closest(".lmapbox"), note = box.querySelector("[data-note]");
+    if (!window.L) { el.innerHTML = `<p class="sub" style="padding:20px">The map needs an internet connection to load OpenStreetMap.</p>`; return; }
+    const map = L.map(el, { scrollWheelZoom: false }).setView(o.center || [15.38, 74.05], o.zoom || 9);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "© OpenStreetMap contributors" }).addTo(map);
+    const layer = L.layerGroup().addTo(map);
+    const draw = () => {
+      layer.clearLayers(); const ks = new Set([...box.querySelectorAll("input[data-k]:checked")].map((x) => x.dataset.k)), tp = box.querySelector("[data-topic]").value, by = {}; let nUnp = 0, nPin = 0;
+      GM.items.forEach((it) => {
+        if (!ks.has(it.k)) return; if (o.ac && it.ac && it.ac !== o.ac) return; if (o.ac && it.k === "laq" && it.ac !== o.ac) return; if (o.owner && it.k === "laq" && it.o !== o.owner) return; if (tp && it.tp !== tp) return;
+        if (!it.p.length) { nUnp++; return; } nPin++; it.p.forEach((n) => (by[n] = by[n] || []).push(it));
+      });
+      Object.entries(by).forEach(([n, its]) => {
+        const pl = GM.places[n]; if (!pl) return; const cnt = {}; its.forEach((x) => (cnt[x.k] = (cnt[x.k] || 0) + 1));
+        const dom = Object.keys(cnt).sort((a, b) => (a === "assembly") - (b === "assembly") || cnt[b] - cnt[a])[0], r = Math.min(24, 4 + Math.sqrt(its.length) * 1.3);
+        const sorted = its.slice().sort((a, b) => (a.k === "assembly") - (b.k === "assembly") || String(b.d).localeCompare(String(a.d)));
+        const pop = `<b>${esc(n)}</b><br><small>${Object.entries(cnt).map(([k, v]) => v + " " + KINDS[k][0].toLowerCase()).join(" · ")}</small><ul class="pp">${sorted.slice(0, 8).map((x) => `<li><span style="color:${KINDS[x.k][1]}">●</span> ${esc(x.t.slice(0, 90))}<small>${x.d ? " · " + esc(fdate(x.d)) : ""}${x.o && OWN[x.o] ? " · " + esc(OWN[x.o]) : ""}</small></li>`).join("")}</ul>${its.length > 8 ? `<small>+ ${its.length - 8} more</small>` : ""}`;
+        L.circleMarker([pl.lat, pl.lon], { radius: r, color: "#fff", weight: 1.5, fillColor: KINDS[dom][1], fillOpacity: dom === "assembly" ? 0.5 : 0.8 }).bindPopup(pop, { maxWidth: 320 }).addTo(layer);
+      });
+      note.textContent = `${nPin} items are pinned at the place they name; ${nUnp} selected items name no recognised place and are not pinned. A pin marks the named village or town, not the exact site of the work.`;
+    };
+    box.querySelectorAll("input,select").forEach((x) => (x.onchange = draw)); draw(); setTimeout(() => map.invalidateSize(), 200);
+  }
+  const hbars = (rows, color) => { const mx = Math.max(...rows.map((r) => r[1]), 1); return `<div class="bars">${rows.map(([n, v]) => `<div class="b"><span>${esc(n)}</span><div class="t"><i style="width:${(100 * v) / mx}%;background:${color}"></i></div><span>${fmt(v)}</span></div>`).join("")}</div>`; };
+  const topRows = (obj, n) => Object.entries(obj || {}).sort((a, b) => b[1] - a[1]).slice(0, n);
+  function doesPanel(ac, p, d) {
+    const S0 = GM.stats || {}, T = [];
+    if (ac === 17) {
+      const c = S0.to_cm || { total: 0, by_year: {}, topics: {}, recent: [] };
+      T.push(tile("navy", "vote", "What he does", `<p class="big2" style="font-size:30px">Chief Minister</p><p class="tn">${esc(d.council ? d.council.portfolios_text : "")}</p>`, "Ministers answer questions; they do not ask them.", cb("CLM-GOA-council", "Council of Ministers", ["SRC-GLA-COM"])));
+      T.push(tile("cream", "talk", "Questions put to him", `<p class="mult dk">${fmt(c.total)}</p>` + colChart(Object.entries(c.by_year).filter(([y]) => y !== "undefined").map(([y, v]) => [y, v]), fmt, "#164B3B"), "Questions in the 8th Assembly addressed to him as a minister (all departments he holds), by year of the sitting.", cb("", "Assembly question archive", Object.values(LEG).map((l) => l.source))));
+      T.push(tile("white", "chart", "What they ask him about", hbars(topRows(c.topics, 6), "#F28C28"), "Grouped by keywords in each question's title; many fit none of the groups."));
+    } else if (p) {
+      const lg = LEG[ac], st = (S0.topics || {})[ac] || {}, t17 = (S0.to17 || {})[ac] || { cm: 0, other: 0 }, plc = {};
+      GM.items.filter((x) => x.k === "laq" && x.ac === ac).forEach((x) => x.p.forEach((n) => (plc[n] = (plc[n] || 0) + 1)));
+      T.push(tile("navy", "vote", "What he does", `<ul class="plain" style="margin:0;font-size:15px">${[`Elected MLA for ${esc(d.ac)} since 2022`, `${p.committees.length} committee membership${p.committees.length === 1 ? "" : "s"}`, `Has asked ${fmt(lg ? lg.total : 0)} questions in the Assembly`].map((x) => `<li>${x}</li>`).join("")}</ul>`, "He is not a minister, so questions are asked by him, not put to him.", cb("", "Assembly member page", [d.source])));
+      T.push(tile("cream", "talk", "Who he asks", `<p class="mult dk">${fmt(lg ? lg.total : 0)}</p><div class="sbar" style="background:rgba(16,40,58,.12)"><i style="width:${(100 * t17.cm) / Math.max(t17.cm + t17.other, 1)}%;background:#F28C28"></i><i style="flex:1;background:#164B3B"></i></div><div class="slegend"><span><i style="background:#F28C28"></i>Chief Minister <b>${t17.cm}</b></span><span><i style="background:#164B3B"></i>Other ministers <b>${t17.other}</b></span></div>`, "Questions he has tabled, by the minister each was addressed to.", lg ? cb(lg.claims.total, "Questions tabled", [lg.source]) : ""));
+      T.push(tile("white", "chart", "What he asks about", hbars(topRows(st, 6), "#164B3B"), "Grouped by keywords in each question's title; many fit none of the groups."));
+      const pl = topRows(plc, 5); if (pl.length) T.push(tile("white", "flag", "Places in his questions", hbars(pl, "#F28C28"), "Villages and towns named in the text of his questions. Many questions name no place."));
+    }
+    return `<div class="tiles" style="margin-bottom:20px">${T.join("")}</div>`;
+  }
+  const repMap = (ac, o) => `<h3 style="margin:26px 0 10px">${o.title}</h3>` + mapPanel("m" + ac + (o.tag || ""), Object.assign({ ac, owner: ac === 16 ? 249 : ac === 3 ? 242 : 0, center: [15.58, 73.98], zoom: 11 }, o));
+  const pieChart = (pct, size) => { const r = 50, cx = 60, cy = 60, a = (pct / 100) * 2 * Math.PI, x = cx + r * Math.sin(a), y = cy - r * Math.cos(a), big = pct > 50 ? 1 : 0;
+    const present = pct >= 99.99 ? `<circle cx="60" cy="60" r="50" fill="#164B3B"/>` : `<path d="M60 60 L60 10 A50 50 0 ${big} 1 ${x.toFixed(2)} ${y.toFixed(2)} Z" fill="#164B3B"/>`;
+    return `<svg viewBox="0 0 120 120" width="${size || 200}" height="${size || 200}"><circle cx="60" cy="60" r="50" fill="#e3a46a"/>${present}<circle cx="60" cy="60" r="50" fill="none" stroke="#fff" stroke-width="2"/></svg>`; };
+  function attendanceTile(ac) {
+    const pr = D.prs[ac]; if (!pr || !pr.attendance) return "";
+    const pct = parseFloat(pr.attendance); if (isNaN(pct)) return "";
+    return tile("white", "person", "Attendance in the Assembly", `<div class="flexrow" style="justify-content:center">${pieChart(pct, 210)}<div><p class="mult dk">${esc(pr.attendance)}</p><div class="slegend v" style="font-size:15px"><span><i style="background:#164B3B"></i>Present ${pct.toFixed(1)}%</span><span><i style="background:#e3a46a"></i>Absent ${(100 - pct).toFixed(1)}%</span></div></div></div>`, `Share of sittings attended, ${esc(pr.window)} (PRS MLA Track).`, cb(pr.claims.attendance, "PRS attendance", [pr.source]));
+  }
+  function corpBlock(c) {
+    const k = c && c.corporate; if (!k) return "";
+    const ex = (v) => (v === null || v === undefined ? "no value stated" : (v < 0 ? "−" : "") + crore(Math.abs(v)));
+    return `<div class="tiles" style="margin-bottom:18px">${tile("navy", "brief", "Business interests declared", `<p class="mult">${k.entries.length}</p>`, "Firms, companies, societies and shareholdings listed in the 2022 affidavit.", cb("", "ECI affidavit", [k.source]))}${tile("white", "shield", "Government contracts declared", `<p class="mult dk">None</p>`, "The affidavit states Nil / Not applicable for contracts with the Government or public companies.", cb(k.contracts.claim_id, "Government contracts", [k.source]))}</div>
+      <div class="plist">${k.entries.map((e) => `<div class="proj"><div><span class="chip c-none">${esc(e.kind)}</span> <b>${esc(e.name)}</b>${cb(e.claim_id, e.name, [k.source])}<br><small>${esc(e.who)} · declared value: ${ex(e.value)} · affidavit p. ${e.page}</small></div>${e.note ? `<p style="margin:6px 0 0;font-size:13.5px;color:#5b6870">${esc(e.note)}</p>` : ""}</div>`).join("")}</div>`;
+  }
+  const allProjects = () => D.constituencies.flatMap((c) => c.projects || []);
+  pages.rep = (ac, tab) => {
+    ac = +ac; const d = dirBy[ac]; if (!d) return notFound();
+    const p = PILOT[ac], par = partyOf(ac), ini = strip(d.mla).split(" ").map((w) => w[0]).slice(0, 2).join("");
+    const myEv = D.events.filter((e) => e.ac_no === ac), lg = LEG[ac];
+    const tabs = [["overview", "Overview"], ["development", "Development"], ["legislative", "Legislative"], ["finances", "Finances"], ["corporate", "Corporate"], ["issues", "Issues"], ["evidence", "Evidence"]];
+    tab = tab || "overview";
+    const nr = (t) => empty("Not yet researched", `${esc(t)} for ${esc(d.ac)} has not been researched. Absence of records here is not evidence that nothing exists.`);
+    let body = "";
+    if (tab === "overview") {
+      body = p ? doesPanel(ac, p, d).replace(/<\/div>$/, attendanceTile(ac) + "</div>") + overview(p, d, myEv)
+      : `<div class="two"><div><table class="t"><tr><th>MLA</th><td>${esc(d.mla)} ${cb(d.mla_claim, "MLA")}</td></tr><tr><th>Constituency</th><td>${d.ac_no} · ${esc(d.ac)}</td></tr><tr><th>Party</th><td>${par ? esc(par) + cb(councilClaim(d), "Council entry") : "<i>not yet researched</i>"}</td></tr>
+        <tr><th>2022 victory margin</th><td>${fmt(d.won)} votes ${cb(d.mla_claim.replace("-mla", "-margin"), "Victory margin")} ${chip("Single-source reported")}<div class="alt-box" style="border-color:#c9bfa8;background:#faf6ec;color:#4c5a63">Stated on the Assembly member page; ECI results not yet cross-checked for this constituency.</div></td></tr>
+        ${d.office ? `<tr><th>Office (Assembly page)</th><td>${esc(d.office)} ${cb("", "Assembly page", [d.source])}</td></tr>` : ""}${myEv.length ? myEv.map((e) => `<tr><th>${fdate(e.date)}</th><td>${esc(e.text)}</td></tr>`).join("") : ""}${d.council ? `<tr><th>Portfolios</th><td>${esc(d.council.portfolios_text)} ${cb(councilClaim(d), "Council of Ministers")}</td></tr>` : ""}</table></div>
+        <div>${empty("Summary profile", "This constituency has an Assembly-record summary only. Election results, affidavits, legislative and corporate research have not started.")}</div></div>`;
+    } else if (tab === "development") body = (projList(p ? p.projects : []) || nr("Development projects")) + (p ? repMap(ac, { title: "Works, issues and questions on the map", kinds: ["work", "issue", "answer", "laq"], on: ["work", "issue", "answer", "laq"], tag: "d" }) : "");
+    else if (tab === "legislative") body = ac === 17 ? `${empty("Questions not applicable", esc(D.prs[17].note) + " " + cb(D.prs[17].claims.note, "PRS note", [D.prs[17].source]))}${p.committees.length ? `<h3 style="margin:24px 0 8px">Committee memberships</h3><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)} ${cb(m.claim_id, "Committee")}</td></tr>`).join("")}</table>` : ""}` : lg ? `<div class="stats"><div class="stat"><b>${fmt(lg.total)}</b><span>Questions tabled</span></div><div class="stat"><b>${lg.starred}</b><span>Starred</span></div><div class="stat"><b>${lg.unstarred}</b><span>Unstarred</span></div><div class="stat"><b>${p ? p.committees.length : "—"}</b><span>Committee entries</span></div></div>
+      ${D.prs[ac] ? `<div class="hint" style="margin-bottom:16px"><b>Independent cross-check (PRS MLA Track, ${esc(D.prs[ac].window)}):</b> attendance ${esc(D.prs[ac].attendance)} ${cb(D.prs[ac].claims.attendance, "PRS attendance", [D.prs[ac].source])}; questions ${D.prs[ac].questions} ${cb(D.prs[ac].claims.questions, "PRS questions")}. The two counts differ because of cut-off dates and counting rules; both are shown rather than reconciled.</div>` : ""}
+      ${attendanceTile(ac) ? `<div class="tiles" style="margin-bottom:20px">${attendanceTile(ac)}</div>` : ""}${answerList(p && p.answers)}${repMap(ac, { title: "Where his questions point", kinds: ["laq", "answer"], on: ["laq", "answer"], tag: "q" })}<div class="two" style="margin-top:22px"><div class="card"><h3>Questions per year ${cb(lg.claims.total, "Questions tabled (archive search)", [lg.source])}</h3>${stackBars(Object.keys(lg.by_year), [{ l: "Questions by year submitted", c: "#F28C28", data: lg.by_year }])}</div><div><h3 style="margin-bottom:8px">Recent questions</h3>${lg.recent.map((r) => `<div style="padding:10px 0;border-bottom:1px solid var(--line)"><b>${r.starred ? "★ " : ""}${esc(r.title)}</b><br><small style="color:#747D82">No. ${esc(r.no)} · submitted ${esc(r.submitted)} · ${esc(r.text.slice(0, 160))}…</small></div>`).join("")}<p class="sub" style="margin-top:10px">Government answers are published as PDFs in the Assembly's archive; a sample is summarised above. ${cb(lg.claims.total, "Archive search", [lg.source])}</p></div></div>` : (p ? empty("Question harvest pending", "Legislative question records for this MLA are still being collected; nothing is shown until they are verified.") + (p.committees.length ? `<h3 style="margin:24px 0 8px">Committee memberships</h3><table class="t">${p.committees.map((m) => `<tr><th>${esc(m.role)}</th><td>${esc(m.committee)} ${cb(m.claim_id, "Committee")}</td></tr>`).join("")}</table>` : "") : nr("Legislative records"));
+    else if (tab === "finances") body = p ? finances(p) : nr("Election affidavits");
+    else if (tab === "corporate") body = (p && p.corporate ? corpBlock(p) : nr("Corporate (MCA) records"));
+    else if (tab === "issues") body = issueList(p && p.issues) || nr("Public issues");
+    else body = `<div id="evlist">Loading claims…</div>`;
+    return `<div class="pagehead dark"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › <a href="#/reps">Representatives</a> › ${esc(d.ac)}</div>
+      <div class="profhead"><div class="avatar">${esc(ini)}<small>Verified portrait not yet available</small></div><div><h1>${esc(d.mla)}</h1><p style="margin:6px 0 10px">${esc(d.ac)} (AC ${d.ac_no})${p ? " · " + esc(p.taluka) + " taluka · " + esc(p.district) : ""}</p>
+        ${par ? `<span class="pill">${esc(Object.keys(ABB).find((k) => ABB[k] === par) || par)}</span> ` : `<span class="pill" style="background:rgba(255,255,255,.12);color:#c9d5db">Party not yet researched</span> `}${roleOf(d) ? `<span class="pill" style="background:rgba(255,255,255,.14);color:#fff">${roleOf(d)}</span>` : ""}
+        <p style="margin:14px 0 0;font-size:14px;color:#c9d5db">2022 victory margin <b style="color:#fff;font:600 26px var(--serif);margin:0 6px">${fmt(marginOf(d))}</b> votes</p></div></div></div></div>
+      <section class="s"><div class="wrap"><div class="tabs">${tabs.map(([k, l]) => `<button class="${k === tab ? "on" : ""}" data-tab="${k}">${l}</button>`).join("")}</div>${body}</div></section>`;
+  };
+  async function bindRep(ac) {
+    document.querySelectorAll(".tabs button").forEach((b) => (b.onclick = () => (location.hash = `#/rep/${ac}/${b.dataset.tab}`)));
+    const el = $("#evlist"); if (!el) return;
+    try { const cl = await fetch("/api/claims?entity_id=AC" + pad(ac) + "&limit=500").then((r) => r.json());
+      el.innerHTML = `<p class="sub">${cl.length} claims on record for this constituency · <a href="/api/export/${ac}.csv">Download evidence CSV</a> · <a href="/api/export/${ac}.json" target="_blank">JSON</a></p><table class="t cols"><tr><th>Claim</th><th>Value</th><th>Status</th><th></th></tr>${cl.map((c) => `<tr><td>${esc(c.attribute_name)}</td><td>${esc(String(c.original_value).slice(0, 70))}</td><td>${chipFull(c.verification_status)}</td><td>${openBtn(c.claim_id, c.attribute_name)}</td></tr>`).join("")}</table>
+      ${PILOT[ac] ? `<h3 style="margin:26px 0 8px">Research completeness</h3><div class="bars">${D.completeness.map(([s, st, n]) => `<div class="b" style="grid-template-columns:230px 1fr"><span>${esc(s)}</span><span><span class="chip ${st === "Researched" ? "c-prim" : st.startsWith("Partially") ? "c-single" : "c-none"}">${esc(st)}</span> <small style="color:#747D82">${esc(n)}</small></span></div>`).join("")}</div>` : ""}`;
+    } catch (e) { el.innerHTML = empty("API not reachable", "Start the server: <code>python -m uvicorn backend.app:app --port 8765</code>"); }
+  }
+
+  pages.reps = () => `<div class="pagehead"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › Representatives</div><h1>Representatives</h1><p>All ${DIR.length} shown MLAs, side by side. This is a reference table, not a ranking: columns are raw records with their coverage, and no composite score is computed.</p></div></div>
+    <section class="s"><div class="wrap"><div class="filters"><input id="rq" placeholder="Filter by name, constituency, party" style="min-width:280px"></div><div class="card" style="padding:6px 18px;overflow:auto"><table class="t cols" id="rt"></table></div>
+    </div></section>`;
+  function bindReps() {
+    let key = "ac", dir = 1, q = "";
+    const rows = DIR.map((d) => ({ d, par: partyOf(d.ac_no), role: roleOf(d), margin: marginOf(d), q: LEG[d.ac_no] ? LEG[d.ac_no].total : null }));
+    const val = { ac: (r) => r.d.ac_no, mla: (r) => r.d.ac, party: (r) => r.par || "zz", role: (r) => r.role || "zz", margin: (r) => r.margin, q: (r) => (r.q == null ? -1 : r.q) };
+    const draw = () => { const l = rows.filter((r) => !q || [r.d.ac, r.d.mla, r.par || ""].join(" ").toLowerCase().includes(q)).sort((a, b) => (val[key](a) > val[key](b) ? 1 : -1) * dir);
+      $("#rt").innerHTML = `<tr><th data-k="ac">AC</th><th data-k="mla">Constituency · MLA</th><th data-k="party">Party</th><th data-k="role">Office</th><th data-k="margin">2022 margin</th><th data-k="q">Questions</th><th></th></tr>` +
+        l.map((r) => `<tr><td>${r.d.ac_no}</td><td><a href="#/rep/${r.d.ac_no}"><b>${esc(r.d.ac)}</b></a><br><small style="color:#747D82">${esc(r.d.mla)}</small></td><td>${r.par ? `<i class="dot" style="display:inline-block;background:${PCOL[r.par] || "#999"}"></i> ${esc(r.par)}` : `<small style="color:#747D82">not yet researched</small>`}</td><td>${esc(r.role || "—")}</td><td>${fmt(r.margin)}</td><td>${r.q == null ? `<small style="color:#747D82">not collected</small>` : fmt(r.q)}</td><td>${PILOT[r.d.ac_no] ? `<span class="chip c-prim">full profile</span>` : ""}</td></tr>`).join("");
+      $("#rt").querySelectorAll("th[data-k]").forEach((t) => (t.onclick = () => { dir = key === t.dataset.k ? -dir : 1; key = t.dataset.k; draw(); })); };
+    $("#rq").oninput = (e) => { q = e.target.value.toLowerCase(); draw(); }; draw();
+  }
+
+  pages.legislature = () => {
+    const rows = Object.keys(LEG).map((k) => ({ ac: +k, d: dirBy[k], l: LEG[k] })).filter((r) => r.l.total).sort((x, y) => y.l.total - x.l.total);
+    const best = legYears().length ? Object.entries(Object.fromEntries(legYears().map((y) => [y, Object.values(LEG).reduce((s, l) => s + ((l.by_year || {})[y] || 0), 0)]))).sort((x, y) => y[1] - x[1])[0] : null;
+    return `<div class="pagehead"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › Legislature</div><h1>Legislative activity</h1><p>Questions tabled in the 8th Goa Assembly by the MLAs researched so far, and who holds office.</p></div></div>
+    <section class="s"><div class="wrap"><div class="ins">
+      ${insCard(legTotal() ? fmt(legTotal()) : "—", `questions tabled by ${nLeg()} researched MLAs${best ? `; busiest year ${best[0]} (${best[1]})` : ""}.`, cb("", "Assembly question archive", Object.values(LEG).map((l) => l.source)))}
+      ${insCard(String(D.council.length), "members in the Council of Ministers, including the Chief Minister.", cb("CLM-GOA-council", "Council of Ministers", ["SRC-GLA-COM"]))}
+      ${insCard(String(D.events.length), "dated changes in offices held on record (Speaker, ministers, and similar).", cb("", "Office records (Assembly member pages)", evSrcs()))}</div>
+    <div class="tiles" style="margin-bottom:20px">
+      ${tile("navy", "talk", "Questions in the 8th Assembly", `<p class="mult">${fmt((GM.stats || {}).total_all || 0)}</p>`, "Question titles collected from the Assembly's public archive, all members.", cb("", "Assembly question archive", Object.values(LEG).map((l) => l.source)))}
+      ${tile("cream", "vote", "Put to the Chief Minister", `<p class="mult dk">${fmt(((GM.stats || {}).to_cm || {}).total || 0)}</p>` + colChart(Object.entries(((GM.stats || {}).to_cm || {}).by_year || {}).filter(([y]) => y !== "undefined"), fmt, "#164B3B"), "Questions addressed to Dr Pramod Sawant as a minister, by year.")}
+      ${tile("white", "chart", "What the Assembly asks about", hbars(topRows((GM.stats || {}).all_topics, 7), "#F28C28"), "Grouped by keywords in each question's title.")}
+      ${attendanceTile(3)}${attendanceTile(16)}</div>
+    <h3 style="margin:6px 0 10px">Where questions and works point</h3>${mapPanel("maplg", { kinds: ["laq", "assembly", "work", "answer"], on: ["laq", "assembly"], zoom: 10 })}
+    <div class="two" style="margin-top:22px"><div class="card"><h3>Questions by year</h3>${legYears().length ? stackBars(legYears(), legSeries()) : empty("Collection in progress", "Nothing is shown until records are gathered.")}</div>
+      <div class="card"><h3>Who asked how much</h3><table class="t">${rows.map((r) => `<tr><th><a href="#/rep/${r.ac}">${esc(strip(r.d.mla))}</a><br><small style="font-weight:400">${esc(r.d.ac)}</small></th><td><b>${fmt(r.l.total)}</b> <small>(${r.l.starred} starred)</small></td></tr>`).join("")}<tr><th>${esc(strip(dirBy[17].mla))}<br><small style="font-weight:400">Chief Minister</small></th><td><small>answers questions rather than asking them</small></td></tr></table></div></div>
+    <details class="more"><summary>Show the Council of Ministers</summary><table class="t">${D.council.map((m) => `<tr><th style="width:42%">${esc(strip(m.name))}<br><small style="font-weight:400">${esc(m.ac)} · ${esc(ABB[m.party] || m.party)}</small></th><td><small>${esc(m.portfolios_text)}</small></td></tr>`).join("")}</table></details>
+    <details class="more"><summary>Show offices held, 8th Assembly</summary><div class="timeline" style="padding:10px 0">${D.events.map((e) => `<div class="tl"><div class="d">${fdate(e.date)}</div><div class="bar"></div><b>${esc(strip(e.who))}</b><span>${esc(e.text)}</span></div>`).join("")}</div></details></div></section>`;
+  };
+
+  const stub = (title, intro, body) => `<div class="pagehead"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › ${esc(title)}</div><h1>${esc(title)}</h1><p>${intro}</p></div></div><section class="s"><div class="wrap">${body}</div></section>`;
+  pages.development = () => stub("Development tracker", "Projects appear only with a source, and a photograph only if it genuinely shows that project.", `
+    <div class="ins">${insCard(String(allProjects().length), "projects documented in 3 constituencies, each from a single news report.", "")}${insCard("0", "verified project photographs. A neutral placeholder is shown instead; no stock or AI images are used.", "")}${insCard(String(allProjects().filter((x) => /inaugurated|Completed/i.test(x.status)).length), "reported as inaugurated or completed (as of the report's date).", "")}</div>
+    <h3 style="margin:6px 0 10px">Works and development questions across Goa</h3>${mapPanel("mapdev", { kinds: ["work", "answer", "laq", "assembly"], on: ["work", "answer", "laq"], zoom: 10 })}
+    ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)}</h3>${projList(c.projects)}`).join("")}
+    
+    <details class="more"><summary>How a project gets published</summary><table class="t"><tr><th style="width:36px">1</th><td>Source collected (work order, tender, department release or credible report)</td></tr><tr><th>2</th><td>MLA's role classified: initiated, proposed, facilitated, supported, or government-implemented</td></tr><tr><th>3</th><td>Status backed by a dated document</td></tr><tr><th>4</th><td>Photograph checked: original publication, name, location, date, reverse-image check</td></tr></table><p>Being present at an inauguration is not ownership: each project records the MLA's <i>documented</i> involvement separately.</p></details>`);
+  pages.map = () => stub("Map of works and questions", "Works, issues, government answers and Assembly questions placed on a real map of Goa, only where the text names a village or town.", `${mapPanel("mapall", { kinds: ["work", "issue", "answer", "laq", "assembly"], on: ["work", "issue", "answer", "laq"], zoom: 10 })}
+    <p class="sub" style="margin-top:10px">Place names and coordinates come from OpenStreetMap contributors. Question titles of all MLAs are available as a layer; the three researched constituencies also have full question text and answers.</p>`);
+  pages.issues = () => stub("Constituency issues", "Public issues as described in news reports, with the MLA's response where one was reported.", `
+    <div class="ins">${insCard(String(allIssues().length), "issues documented across 3 constituencies, each from a single news report.", "")}${insCard(String(new Set(allIssues().map((x) => x.theme)).size), "themes: " + [...new Set(allIssues().map((x) => x.theme))].join(", ") + ".", "")}</div>
+    ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)}</h3>${issueList(c.issues) || ""}`).join("")}
+    `);
+  pages.corporate = () => stub("Corporate interests", "Firms, companies and shareholdings that the three researched MLAs declared in their 2022 election affidavits. Company-registry (MCA) data is not included.", `
+    <div class="ins">${insCard(String(D.constituencies.reduce((s, c) => s + ((c.corporate || { entries: [] }).entries.length), 0)), "declared business interests across the three MLAs.", "")}${insCard("0", "government contracts declared by any of the three.", "")}</div>
+    ${D.constituencies.map((c) => `<h3 style="margin:22px 0 10px">${esc(c.name)} · ${esc(strip(c.mla))}</h3>${corpBlock(c)}`).join("")}`);
+  pages.news = () => {
+    const tag = {}; D.constituencies.forEach((c) => [...(c.projects || []).map((x) => x.src), ...(c.issues || []).map((x) => x.src)].forEach((s) => ((tag[s] = tag[s] || new Set()).add(c.name)))); 
+    const items = Object.entries(S).map(([id, s]) => ({ ...s, source_id: id })).filter((s) => s.category === "Credible media").sort((x, y) => (y.published || "").localeCompare(x.published || ""));
+    return stub("News archive", "Headlines, publishers and original links only. Articles are archived for verification but never republished.", `
+    <div class="ins">${insCard(String(items.length), "news reports archived so far, used as sources for projects and issues in the three researched constituencies.", "")}</div>
+    <div class="plist">${items.map((s) => `<div class="proj"><div><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(s.title)}</b></a><br><small>${esc(s.publisher)} · ${esc(fdate(s.published))}${tag[s.source_id] ? " · " + [...tag[s.source_id]].map(esc).join(", ") : ""}</small></div></div>`).join("")}</div>
+    `);
+  };
+
+  pages.evidence = () => `<div class="pagehead"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › Evidence</div><h1>Evidence explorer</h1><p>Every published value is a claim backed by evidence from a registered source. Search them, open the original, download the audit trail.</p></div></div>
+    <section class="s"><div class="wrap"><div id="qa" class="stats"></div><div class="filters"><input id="eq" placeholder="Search claims…" style="min-width:260px"><select id="es"><option value="">All statuses</option><option>Primary-source verified</option><option>Multiple-source supported</option><option>Single-source reported</option><option>Conflicting evidence</option></select><a class="btn ghost sm" href="qa.html">Full QA dashboard →</a></div><div class="card" style="padding:6px 18px;overflow:auto"><table class="t cols" id="et"><tr><td>Loading…</td></tr></table></div></div></section>`;
+  async function bindEvidence() {
+    try {
+      const [cl, qa] = await Promise.all([fetch("/api/claims?limit=1000").then((r) => r.json()), fetch("/api/qa").then((r) => r.json())]);
+      const err = qa.results.filter((r) => r.severity === "error" && r.failed).length, warn = qa.results.filter((r) => r.severity === "warning" && r.failed).length;
+      $("#qa").innerHTML = `<div class="stat"><b>${cl.length}</b><span>Claims on record</span></div><div class="stat"><b>${Object.keys(S).length}</b><span>Registered sources</span></div><div class="stat"><b>${err}</b><span>QA error checks failing</span></div><div class="stat"><b>${warn}</b><span>QA warnings (human review)</span></div>`;
+      let q = "", st = ""; const draw = () => { const l = cl.filter((c) => (!st || c.verification_status === st) && (!q || (c.attribute_name + " " + c.original_value + " " + c.entity_id).toLowerCase().includes(q)));
+        $("#et").innerHTML = `<tr><th>Entity</th><th>Claim</th><th>Value</th><th>Status</th><th>Evidence</th></tr>` + l.slice(0, 60).map((c) => `<tr><td>${esc(c.entity_id)}</td><td>${esc(c.attribute_name)}</td><td>${esc(String(c.original_value).slice(0, 60))}</td><td>${chipFull(c.verification_status)}</td><td>${openBtn(c.claim_id, c.attribute_name)} <small style="color:#747D82">${c.evidence.length} src</small></td></tr>`).join("") + (l.length > 400 ? `<tr><td colspan=5>Showing the first 60 of ${l.length}: refine the search to narrow down</td></tr>` : ""); };
+      $("#eq").oninput = (e) => { q = e.target.value.toLowerCase(); draw(); }; $("#es").onchange = (e) => { st = e.target.value; draw(); }; draw();
+    } catch (e) { $("#et").innerHTML = `<tr><td>${empty("API not reachable", "Run <code>python -m uvicorn backend.app:app --port 8765</code>")}</td></tr>`; }
+  }
+
+  pages.search = (q) => {
+    q = decodeURIComponent(q || "").trim(); const ql = q.toLowerCase();
+    const acs = DIR.filter((d) => [d.ac, d.mla, partyOf(d.ac_no) || "", d.council ? d.council.portfolios_text : ""].join(" ").toLowerCase().includes(ql));
+    const srcs = Object.entries(S).filter(([, s]) => (s.title + s.publisher).toLowerCase().includes(ql));
+    return `<div class="pagehead"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › Search</div><h1>Results for “${esc(q)}”</h1></div></div><section class="s"><div class="wrap"><div class="two"><div><h3 style="margin-bottom:8px">Constituencies &amp; representatives (${acs.length})</h3><div class="card" style="padding:6px 16px">${acs.length ? `<div class="clist" style="max-height:none;margin:0">${acs.map((d) => rowBtn(d)).join("")}</div>` : `<p class="sub" style="padding:12px">No match.</p>`}</div>
+      <h3 style="margin:24px 0 8px">Sources (${srcs.length})</h3><div class="card">${srcs.slice(0, 12).map(([id, s]) => `<p style="margin:6px 0">${esc(s.title)} ${cb("", s.title, [id])}</p>`).join("") || `<p class="sub">No match.</p>`}</div></div>
+      <div><h3 style="margin-bottom:8px">Claims</h3><div class="card" id="sclaims">Searching…</div></div></div></div></section>`;
+  };
+  async function bindSearch(q) {
+    document.querySelectorAll("#view .clist button").forEach((b) => (b.onclick = () => (location.hash = "#/rep/" + b.dataset.ac)));
+    try { const cl = await fetch("/api/claims?q=" + encodeURIComponent(decodeURIComponent(q || "")) + "&limit=25").then((r) => r.json());
+      $("#sclaims").innerHTML = cl.length ? cl.map((c) => `<p style="margin:8px 0">${esc(c.attribute_name)}: <b>${esc(String(c.original_value).slice(0, 60))}</b> ${chipFull(c.verification_status)} ${openBtn(c.claim_id, c.attribute_name)}</p>`).join("") : `<p class="sub">No claims match.</p>`; } catch (e) { $("#sclaims").textContent = "Claim search needs the API server."; }
+  }
+  const notFound = () => `<div class="pagehead"><div class="wrap"><h1>Not found</h1></div></div><section class="s"><div class="wrap"><a href="#/">Back home</a></div></section>`;
+
+  // ---------- evidence drawer ----------
+  async function openDrawer(claim, label, srcIds) {
+    const L = $("#layer"); L.innerHTML = `<div class="scrim"></div><aside class="drawer" role="dialog" aria-label="Evidence"><div style="display:flex;justify-content:space-between;align-items:center"><h3>Evidence</h3><button class="btn ghost sm" id="dx">Close ✕</button></div><p class="sub">${esc(label)}</p><div id="db">Loading…</div></aside>`;
+    const close = () => (L.innerHTML = ""); $(".scrim").onclick = close; $("#dx").onclick = close;
+    const card = (s, id, e) => `<div class="sc"><b>${esc(s.title)}</b><dl><dt>Source ID</dt><dd>${esc(id)}</dd><dt>Publisher</dt><dd>${esc(s.publisher)}</dd><dt>Tier</dt><dd>Tier ${s.tier} · ${esc(s.category)}</dd><dt>Original</dt><dd><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.url)}</a></dd>
+      <dt>Published</dt><dd>${esc(s.published || "not stated")}</dd><dt>Retrieved</dt><dd>${esc(s.retrieved)}</dd>${e ? `<dt>Location</dt><dd>${esc(e.document_location || "—")}${e.document_page ? " · page " + esc(e.document_page) : ""}</dd><dt>Excerpt</dt><dd>${e.evidence_excerpt ? `<q>${esc(e.evidence_excerpt)}</q>` : `<i>No excerpt auto-located (derived value or non-text source). A reviewer must check the source.</i>`}</dd>` : ""}
+      <dt>Reliability</dt><dd>${esc(s.reliability)}</dd><dt>Archived copy</dt><dd><code>${esc(s.archive)}</code></dd><dt>SHA-256</dt><dd><code style="word-break:break-all">${esc(s.content_hash)}</code></dd></dl></div>`;
+    let head = "", ids = srcIds || [], em = {};
+    if (claim) { try { const c = await fetch("/api/claims/" + encodeURIComponent(claim)).then((r) => { if (!r.ok) throw 0; return r.json(); }); c.evidence.forEach((e) => (em[e.source_id] = e)); ids = c.evidence.map((e) => e.source_id);
+      head = `<div class="sc cl"><b>Claim ${esc(c.claim_id)}</b> ${chipFull(c.verification_status)}<dl><dt>Value</dt><dd>${esc(JSON.stringify(c.original_value))}</dd><dt>Valid from</dt><dd>${esc(c.valid_from || "—")}</dd><dt>Version</dt><dd>v${c.version}${(c.history || []).map((h) => " · " + esc(h.changed_at.slice(0, 10) + " " + h.reason)).join("")}</dd></dl>
+        ${c.alternatives ? `<div class="alt-box"><b>Conflicting values preserved</b>${c.alternatives.map((a) => `<div>• ${esc(fmt(a.value))} — ${esc(a.label)}</div>`).join("")}</div>` : ""}${c.note ? `<p class="sub">${esc(c.note)}</p>` : ""}<a href="/api/claims/${encodeURIComponent(c.claim_id)}" target="_blank">Machine-readable record</a></div>`; } catch (e) { head = `<div class="hint">Live claim record unavailable (API not running). Showing source metadata only.</div>`; } }
+    $("#db").innerHTML = head + (ids.filter((i) => S[i]).map((i) => card(S[i], i, em[i])).join("") || "<p>No sources attached.</p>");
+  }
+  document.addEventListener("click", (e) => { const f = e.target.closest(".fn,.fnopen"); if (f) { e.preventDefault(); const n = FN[+f.dataset.fn]; if (n) openDrawer(n.claim, n.label, n.sources); return; } const b = e.target.closest("button[data-c],button[data-s]"); if (b) { e.preventDefault(); openDrawer(b.dataset.c, b.dataset.l, (b.dataset.s || "").split(",").filter(Boolean)); } });
+
+  // ---------- router ----------
+  function route() {
+    FN = []; AFTER = []; const h = location.hash.replace(/^#\/?/, ""), [path, qs] = h.split("?"), seg = path.split("/"), r = seg[0] || "home"; let html;
+    if (r === "rep" || r === "c") html = pages.rep(seg[1], seg[2]); else if (r === "search") html = pages.search((qs || "").replace(/^q=/, "")); else html = (pages[r] || notFound)();
+    $("#view").innerHTML = html + notesHtml(); fillNotes(); window.scrollTo(0, 0); $("#links").classList.remove("open");
+    document.querySelectorAll(".links a").forEach((a) => a.classList.toggle("on", a.dataset.r === (r === "rep" || r === "c" ? "reps" : r)));
+    if (r === "home") { bindMap($("#hmap"), (ac) => (location.hash = "#/rep/" + ac)); bindHomeExplorer(); heroPhoto(); } else if (r === "explore") bindExplore(); else if (r === "reps") bindReps(); else if (r === "evidence") bindEvidence();
+    else if (r === "rep" || r === "c") bindRep(+seg[1]); else if (r === "search") bindSearch((qs || "").replace(/^q=/, ""));
+    AFTER.forEach((f) => { try { f(); } catch (e) { console.error(e); } }); document.title = "GoaNeeti · " + (r === "home" ? "Public accountability, Goa" : r[0].toUpperCase() + r.slice(1));
+  }
+  async function heroPhoto() { try { const j = await fetch("assets/hero.json").then((r) => { if (!r.ok) throw 0; return r.json(); }); const h = $("#hero"); h.classList.add("photo"); h.style.backgroundImage = `url(${j.file})`; $("#credit").innerHTML = `Photo: ${esc(j.title)} · ${esc(j.credit)} · <a style="color:#fff" href="${esc(j.license_url)}">${esc(j.license)}</a> · <a style="color:#fff" href="${esc(j.url)}">Wikimedia Commons</a>`; } catch (e) { $("#credit").textContent = "Hero photograph: a licensed, attributed Goa photograph can be added at assets/hero.json."; } }
+  $("#sform").onsubmit = (e) => { e.preventDefault(); const v = $("#gq").value.trim(); if (v) location.hash = "#/search?q=" + encodeURIComponent(v); };
+  $("#burger").onclick = () => $("#links").classList.toggle("open");
+  window.addEventListener("hashchange", route); route();
+})();
