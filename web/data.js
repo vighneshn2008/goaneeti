@@ -3025,6 +3025,36 @@ window.GN_DATA = {
    "reuse": "Cite and link; do not mirror full pages",
    "verified_on": "2026-12-22"
   },
+  "SRC-MN-2012-64": {
+   "title": "MyNeta: Michael Lobo - affidavit information, Goa 2012",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2012/candidate.php?candidate_id=64",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-23T04:53:45Z",
+   "published": null,
+   "content_hash": "614f3772aaf74883b42d50b02c3a32476b095e1dafda6a2cfee14f71a09a7bfa",
+   "archive": "archive/myneta/goa2012_cand64.html",
+   "method": "HTTP fetch of the public candidate page (read as text)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. The ECI affidavit PDF for this year was not retrieved, so figures are not primary-source verified. Same name and constituency (Calangute) as the 2022 winner; identity by name and constituency only.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-23"
+  },
+  "SRC-MN-2017-29": {
+   "title": "MyNeta: Michael Lobo - affidavit information, Goa 2017",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2017/candidate.php?candidate_id=29",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-23T04:53:40Z",
+   "published": null,
+   "content_hash": "25348bc1fab3e08062567b0030c5dde7cb2e6e6a2fad94449a704e54a9e24430",
+   "archive": "archive/myneta/goa2017_cand29.html",
+   "method": "HTTP fetch of the public candidate page (read as text)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. The ECI affidavit PDF for this year was not retrieved, so figures are not primary-source verified. Same name and constituency (Calangute) as the 2022 winner; identity by name and constituency only.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-23"
+  },
   "SRC-ECI-AFF-FERREIRA": {
    "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Aldona, 2022 (portal id 3669; uploaded 28 Jan 2022)",
    "publisher": "Election Commission of India",
@@ -19339,6 +19369,56 @@ window.GN_DATA = {
     "source": "SRC-MN-2022-61",
     "page": null
    },
+   "earlier": [
+    {
+     "year": 2012,
+     "party": "Bharatiya Janata Party",
+     "assets": 206961603,
+     "liabilities": 43226571,
+     "cases": 1,
+     "declared_cases": 1,
+     "case_detail": {
+      "types": [
+       "town and country planning offence"
+      ],
+      "accused": "One case under section 17A of the Town and Country Planning Act (JMFC Mapusa, cognizance taken); no conviction declared",
+      "charges": []
+     },
+     "source": "SRC-MN-2012-64"
+    },
+    {
+     "year": 2017,
+     "party": "Bharatiya Janata Party",
+     "assets": 545981558,
+     "liabilities": 100972703,
+     "cases": 2,
+     "declared_cases": 2,
+     "case_detail": {
+      "types": [
+       "criminal intimidation",
+       "theft",
+       "forgery and use of a forged document",
+       "unlawful assembly and rioting",
+       "mischief",
+       "causing hurt",
+       "causing disappearance of evidence"
+      ],
+      "accused": "Two cases at the cognizance stage (Calangute police station; JMFC Mapusa), no charges framed, no conviction declared",
+      "charges": []
+     },
+     "source": "SRC-MN-2017-29"
+    },
+    {
+     "year": 2022,
+     "party": "Indian National Congress",
+     "assets": 929101865,
+     "liabilities": 288735436,
+     "cases": 3,
+     "declared_cases": 3,
+     "case_detail": null,
+     "source": "SRC-MN-2022-61"
+    }
+   ],
    "registry": [
     {
      "entity": "Elite Builders; De Baga Deck Comforts; Dream Space Builders",

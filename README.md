@@ -5,12 +5,12 @@
 **Live site: https://vighneshn2008.github.io/goaneeti/**
 
 ## What it covers
-Goa's 2022–27 Legislative Assembly: 38 of the 40 constituencies are in the directory, and research profiles are being added one constituency at a time (alphabetical order after the first three).
+Goa's 2022–27 Legislative Assembly: 38 of the 40 constituencies are in the directory, and all 38 have a researched profile. Full-tier research (replies read, registry checks, earlier affidavits) is being extended constituency by constituency, in alphabetical order; the rest stay at light tier and say so on the page.
 
 | Tier | Constituencies | What the profile holds |
 |---|---|---|
-| **Full** | Bicholim, Maem, Sanquelim | Election result, sworn affidavits (assets, liabilities, income, criminal cases), questions asked and the government's replies, development works, local issues, declared business interests checked against the company registry, relatives who are themselves public representatives, party history, map |
-| **Light** | Valpoi, Calangute, Aldona, Benaulim, Canacona, Cortalim, Cumbarjua, Cuncolim, Curchorem, Curtorim, Dabolim, Fatorda | The 2022 affidavit, result, party history, education, titles and counts of Assembly questions, dated news headlines grouped into works, problems and criticism, a map, and a registry check of any private company declared |
+| **Full** | Aldona, Benaulim, Bicholim, Calangute, Maem, Sanquelim, Valpoi | Election result, sworn affidavits (assets, liabilities, income, criminal cases and their types), earlier-election declarations where found, questions asked and the government's replies (reply PDFs read, with labelled AI-written summaries of a sample), development works, local issues, company-registry checks where the affidavit names a firm, relatives in politics, party history and a news timeline |
+| **Light** | The other 31 constituencies in the directory (every one except Taleigao and Ponda, which are not covered) | The 2022 affidavit, result, party history, education, titles and counts of the MLA's questions (replies not read), at least eight news threads with dated headlines, a map item. Registry checks are marked "not yet researched". Ministers and the Speaker also have a **Ministry** tab: portfolios, questions put to their departments, and portfolio news threads |
 | **Not yet researched** | the rest | Directory entry and Assembly-record summaries only; the site says so on the page |
 
 Every profile has the same tabs: Overview, Development, Legislative, Finances, Corporate, Issues, Opposition and Evidence. The Development page's map pins projects at named facilities, and shows one pin per named place for questions about actual projects. News headlines are balanced across 2022 to 2026 and are headlines only; articles are not summarised, and an announcement is not treated as a completion.

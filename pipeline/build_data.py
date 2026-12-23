@@ -1002,6 +1002,26 @@ def aff_education(ac, cand_id=None, text=None, cat=None, sid=None, page=None):
     return dict(category=cat, detail=text, claim_id=cid, source=sid, page=page)
 
 AFF_ONLY[8]["education"] = aff_education(8, cand_id=61); AFF_ONLY[19]["education"] = aff_education(19, cand_id=177)
+# Calangute: earlier-election affidavits (MyNeta 2012 and 2017 pages for Michael Lobo; same name and constituency) beside the 2022 MyNeta page
+def _mn_page(fl):
+    t = open(ROOT / fl, encoding="utf8", errors="ignore").read(); x = re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>", "", t, flags=re.S)); x = re.sub(r"<[^>]+>", " ", x).replace("&nbsp;", " "); x = re.sub(r"\s+", " ", x)
+    m = re.search(r"Criminal Cases: (\d+) Assets & Liabilities Assets: Rs ([\d,]+).*?Liabilities: Rs ([\d,]+)", x); return int(m.group(1)), int(m.group(2).replace(",", "")), int(m.group(3).replace(",", "")), t
+_lb = []
+for _y, _cid, _party in ((2012, 64, "Bharatiya Janata Party"), (2017, 29, "Bharatiya Janata Party"), (2022, 61, None)):
+    _fl = f"archive/myneta/goa{_y}_cand{_cid}.html"
+    if not (ROOT / _fl).exists(): continue
+    _nc, _as, _li, _raw_t = _mn_page(_fl); _sid = f"SRC-MN-{_y}-{_cid}"
+    if _y != 2022:
+        src(_sid, title=f"MyNeta: Michael Lobo - affidavit information, Goa {_y}", publisher="Association for Democratic Reforms (ADR) / MyNeta.info", url=MN_URL[_y] % _cid, tier=3, category="Secondary (documented civil-society research)",
+            retrieved=mt(ROOT / _fl), published=None, content_hash=sha(ROOT / _fl), archive=_fl, method="HTTP fetch of the public candidate page (read as text)",
+            reliability="ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. The ECI affidavit PDF for this year was not retrieved, so figures are not primary-source verified. Same name and constituency (Calangute) as the 2022 winner; identity by name and constituency only.", reuse="Cite and link; do not mirror full pages", verified_on="2026-12-23")
+    _cd = None
+    if _y == 2017: _cd = dict(types=["criminal intimidation", "theft", "forgery and use of a forged document", "unlawful assembly and rioting", "mischief", "causing hurt", "causing disappearance of evidence"], accused="Two cases at the cognizance stage (Calangute police station; JMFC Mapusa), no charges framed, no conviction declared", charges=[])
+    if _y == 2012: _cd = dict(types=["town and country planning offence"], accused="One case under section 17A of the Town and Country Planning Act (JMFC Mapusa, cognizance taken); no conviction declared", charges=[])
+    _lb.append(dict(year=_y, party=_party or "Indian National Congress", assets=_as, liabilities=_li, cases=_nc, declared_cases=_nc, case_detail=_cd, source=_sid))
+AFF_ONLY[8]["earlier"] = _lb
+claim("CLM-08-earlier-affidavits", 8, "Earlier declared wealth, liabilities and cases (2012, 2017) from MyNeta", "; ".join(f"{e['year']}: assets Rs {e['assets']:,}, liabilities Rs {e['liabilities']:,}, {e['cases']} declared case(s)" for e in _lb), [e["source"] for e in _lb if e["year"] != 2022], "Single-source reported", "2026-12-23", desc="Totals as shown on the MyNeta candidate pages for the 2012 and 2017 elections", note="Secondary source (ADR re-keying of the affidavit); the ECI PDFs for these years were not retrieved. Declared cases are accusations at the stage shown, not findings.")
+
 # ---- Aldona (AC 10): Carlos Alvares Ferreira ----
 affidavit_generic(ROOT / "pipeline/data/aldona_affidavit_2022.json", "SRC-ECI-AFF-FERREIRA")
 _wf = A / "corp/wiki_ferreira.wikitext"
