@@ -23463,7 +23463,101 @@ window.GN_DATA = {
      "source": "SRC-ZAUBA-CABRAL"
     }
    ],
-   "registry_note": "Company-registry check (ZaubaCorp name search in the browser pane; MCA portal not used): the shares worth Rs 4 crore declared in 'Fabrizio India Pvt. Ltd.' were not found by name. The firms named under advances given and deposits received (Avtani Enterprises, Royal Security Closures, Prime Minerals) are not necessarily companies and have not been searched in this pass."
+   "registry_note": "Company-registry check (ZaubaCorp name search in the browser pane; MCA portal not used): the shares worth Rs 4 crore declared in 'Fabrizio India Pvt. Ltd.' were not found by name. The firms named under advances given and deposits received (Avtani Enterprises, Royal Security Closures, Prime Minerals) are not necessarily companies and have not been searched in this pass.",
+   "dept_questions": {
+    "total": 520,
+    "by_year": {
+     "2022": 234,
+     "2023": 286
+    },
+    "topics": {
+     "Other": 181,
+     "Public works: roads, bridges and contractors": 149,
+     "Water supply, treatment and sewerage": 90,
+     "Environment, CRZ and waste": 75,
+     "Law and quasi-judicial matters": 18,
+     "Department: staff and recruitment": 7
+    },
+    "recent": [
+     {
+      "sitting": 226,
+      "no": "162",
+      "title": "Cleaning Of Nh 17B From Airport To Gandhinagar"
+     },
+     {
+      "sitting": 226,
+      "no": "161",
+      "title": "Overhead Reservoir In Pilerne Village"
+     },
+     {
+      "sitting": 226,
+      "no": "160",
+      "title": "Accidents And Speed Limits"
+     },
+     {
+      "sitting": 226,
+      "no": "157",
+      "title": "Polluting Industries In Velim Constituency"
+     },
+     {
+      "sitting": 226,
+      "no": "153",
+      "title": "Disposal Of Hazardous Waste In Cuncolim Industrial Estates"
+     },
+     {
+      "sitting": 226,
+      "no": "152",
+      "title": "Wetlands Identified & Notified In Goa"
+     },
+     {
+      "sitting": 226,
+      "no": "149",
+      "title": "Court Premises In Goa"
+     },
+     {
+      "sitting": 226,
+      "no": "148",
+      "title": "Apps Of Pwd"
+     },
+     {
+      "sitting": 226,
+      "no": "147",
+      "title": "Demand And Supply Of Water In Goa"
+     },
+     {
+      "sitting": 226,
+      "no": "146",
+      "title": "Incomplete Projects Of Pwd"
+     },
+     {
+      "sitting": 226,
+      "no": "145",
+      "title": "Jetpatchers"
+     },
+     {
+      "sitting": 226,
+      "no": "144",
+      "title": "Status & Condition Of Government Buildings, Structures, Projects, Heritage Buildings & Sites"
+     },
+     {
+      "sitting": 226,
+      "no": "143",
+      "title": "Sanctioned Technical Staff Strength"
+     },
+     {
+      "sitting": 226,
+      "no": "139",
+      "title": "Gspcb Lab Reports Of Various Rivers,Creeks And Ponds In Benaulim Constituency"
+     },
+     {
+      "sitting": 226,
+      "no": "138",
+      "title": "Sand Erosion Across The Coastal Belt"
+     }
+    ],
+    "claim_id": "CLM-37-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   },
   "29": {
    "ac": 29,
@@ -28703,7 +28797,100 @@ window.GN_DATA = {
     ]
    ],
    "registry_note": "Company-registry check: the affidavit names private companies and business concerns in which he holds shares or capital or to which he advanced money (Tonia Estates and Resorts Pvt Ltd, Ermelinda Resorts Pvt Ltd, Tonia Liquor Industries, Springfield Distilleries and two LLPs). A quick public search of a company-registry aggregator returned no usable results and no director search was completed. Being named in an affidavit is not evidence of wrongdoing.",
-   "questions_note": "Questions he tabled as a member (before he became a minister in November 2023 and after he resigned in August 2025) were not attributed to him in this pass: his member id could not be matched from question titles alone. Nothing is shown rather than a guess."
+   "questions_note": "Questions he tabled as a member (before he became a minister in November 2023 and after he resigned in August 2025) were not attributed to him in this pass: his member id could not be matched from question titles alone. Nothing is shown rather than a guess.",
+   "dept_questions": {
+    "total": 369,
+    "by_year": {
+     "2024": 191,
+     "2025": 178
+    },
+    "topics": {
+     "Other": 153,
+     "Environment, CRZ and pollution": 98,
+     "Ports, jetties, vessels and rivers": 63,
+     "Law, courts and legal services": 49,
+     "Department: staff, revenue and administration": 6
+    },
+    "recent": [
+     {
+      "sitting": 273,
+      "no": "188",
+      "title": "Traditional Fisherfolks Of River Sal"
+     },
+     {
+      "sitting": 273,
+      "no": "171",
+      "title": "Permission/ Noc Granted By The Government/Gspcb"
+     },
+     {
+      "sitting": 273,
+      "no": "168",
+      "title": "Action Plan For Climate Change"
+     },
+     {
+      "sitting": 273,
+      "no": "165",
+      "title": "Status Of Salt Pans Survey And Conservation Policy"
+     },
+     {
+      "sitting": 273,
+      "no": "164",
+      "title": "Crz Clearances And Environmental Compliance Near Aguada Jail, Fort Aguada And Sinquerim Hill"
+     },
+     {
+      "sitting": 273,
+      "no": "157",
+      "title": "Biodiversity Of Bhagwati Plateau In Loliem-Polem"
+     },
+     {
+      "sitting": 273,
+      "no": "154",
+      "title": "Environmental And Health Hazards Caused By Goa Ispat Limited"
+     },
+     {
+      "sitting": 273,
+      "no": "149",
+      "title": "Appointment Of Lawyers"
+     },
+     {
+      "sitting": 273,
+      "no": "141",
+      "title": "Complaint At Goa Pollution Control Board"
+     },
+     {
+      "sitting": 273,
+      "no": "139",
+      "title": "Environmental Clearances And Hill Restoration In Goa"
+     },
+     {
+      "sitting": 273,
+      "no": "137",
+      "title": "Enforcement Of Noise Pollution Norms Along Coastal Areas"
+     },
+     {
+      "sitting": 273,
+      "no": "136",
+      "title": "Gis Mapping And Digital Portal For Environmental Monitoring In Goa"
+     },
+     {
+      "sitting": 273,
+      "no": "126",
+      "title": "Frequently Aborted Inspection"
+     },
+     {
+      "sitting": 273,
+      "no": "125",
+      "title": "Status Of Pollution Norm Violations And Monitoring By Gspcb"
+     },
+     {
+      "sitting": 273,
+      "no": "124",
+      "title": "Landslide Task Force"
+     }
+    ],
+    "claim_id": "CLM-28-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   },
   "11": {
    "ac": 11,
@@ -31394,7 +31581,104 @@ window.GN_DATA = {
     ]
    ],
    "registry_note": "Company-registry check: the affidavit names no private company or firm in which he or his spouse holds an interest; his declared income is from business and his loans are from co-operative credit societies and the legislature secretariat. No director search was run on his name in this pass.",
-   "questions_note": "No question is recorded under him as a member in this pass: he was a Cabinet Minister from March 2022 to June 2025, and ministers answer rather than table questions; questions put to him after June 2025 were not attributed to an eAssembly owner id."
+   "questions_note": "No question is recorded under him as a member in this pass: he was a Cabinet Minister from March 2022 to June 2025, and ministers answer rather than table questions; questions put to him after June 2025 were not attributed to an eAssembly owner id.",
+   "dept_questions": {
+    "total": 774,
+    "by_year": {
+     "2022": 156,
+     "2023": 216,
+     "2024": 377,
+     "2025": 25
+    },
+    "topics": {
+     "Sports: infrastructure, grounds and associations": 265,
+     "Other": 173,
+     "Art and culture: Kala Academy and cultural institutions": 163,
+     "Rural development agencies (RDA)": 84,
+     "Grants and awards": 32,
+     "National Games 2023": 29,
+     "Department: staff and works": 28
+    },
+    "recent": [
+     {
+      "sitting": 257,
+      "no": "191",
+      "title": "Lic Sakhis"
+     },
+     {
+      "sitting": 257,
+      "no": "170",
+      "title": "Grants To Institutions / Organisations"
+     },
+     {
+      "sitting": 257,
+      "no": "132",
+      "title": "Recruitment In Sports Department"
+     },
+     {
+      "sitting": 257,
+      "no": "131",
+      "title": "Sports Projects"
+     },
+     {
+      "sitting": 257,
+      "no": "129",
+      "title": "Rda Projects"
+     },
+     {
+      "sitting": 257,
+      "no": "117",
+      "title": "International Cricket Stadium At Ona Maulinguem"
+     },
+     {
+      "sitting": 257,
+      "no": "115",
+      "title": "Goa’S Spiritual Identity"
+     },
+     {
+      "sitting": 257,
+      "no": "099",
+      "title": "Status Of Sports Infrastructure In Curchorem"
+     },
+     {
+      "sitting": 257,
+      "no": "097",
+      "title": "Status Of Taluka Library And Ravindra Bhavan In Curchorem Constituency"
+     },
+     {
+      "sitting": 257,
+      "no": "096",
+      "title": "Status Of Rural Development Projects In Curchorem Constituency"
+     },
+     {
+      "sitting": 257,
+      "no": "073",
+      "title": "Sports Infrastructure In The State"
+     },
+     {
+      "sitting": 257,
+      "no": "072",
+      "title": "Goa Football Development Council"
+     },
+     {
+      "sitting": 257,
+      "no": "071",
+      "title": "Financial Grants To Organise Programmes"
+     },
+     {
+      "sitting": 257,
+      "no": "056",
+      "title": "Research Chairs In University And Colleges"
+     },
+     {
+      "sitting": 257,
+      "no": "054",
+      "title": "Mgnrega And Other Schemes"
+     }
+    ],
+    "claim_id": "CLM-20-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   },
   "36": {
    "ac": 36,
@@ -37208,6 +37492,290 @@ window.GN_DATA = {
     }
    ],
    "claim_id": "CLM-26-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "20": {
+   "total": 774,
+   "by_year": {
+    "2022": 156,
+    "2023": 216,
+    "2024": 377,
+    "2025": 25
+   },
+   "topics": {
+    "Sports: infrastructure, grounds and associations": 265,
+    "Other": 173,
+    "Art and culture: Kala Academy and cultural institutions": 163,
+    "Rural development agencies (RDA)": 84,
+    "Grants and awards": 32,
+    "National Games 2023": 29,
+    "Department: staff and works": 28
+   },
+   "recent": [
+    {
+     "sitting": 257,
+     "no": "191",
+     "title": "Lic Sakhis"
+    },
+    {
+     "sitting": 257,
+     "no": "170",
+     "title": "Grants To Institutions / Organisations"
+    },
+    {
+     "sitting": 257,
+     "no": "132",
+     "title": "Recruitment In Sports Department"
+    },
+    {
+     "sitting": 257,
+     "no": "131",
+     "title": "Sports Projects"
+    },
+    {
+     "sitting": 257,
+     "no": "129",
+     "title": "Rda Projects"
+    },
+    {
+     "sitting": 257,
+     "no": "117",
+     "title": "International Cricket Stadium At Ona Maulinguem"
+    },
+    {
+     "sitting": 257,
+     "no": "115",
+     "title": "Goa’S Spiritual Identity"
+    },
+    {
+     "sitting": 257,
+     "no": "099",
+     "title": "Status Of Sports Infrastructure In Curchorem"
+    },
+    {
+     "sitting": 257,
+     "no": "097",
+     "title": "Status Of Taluka Library And Ravindra Bhavan In Curchorem Constituency"
+    },
+    {
+     "sitting": 257,
+     "no": "096",
+     "title": "Status Of Rural Development Projects In Curchorem Constituency"
+    },
+    {
+     "sitting": 257,
+     "no": "073",
+     "title": "Sports Infrastructure In The State"
+    },
+    {
+     "sitting": 257,
+     "no": "072",
+     "title": "Goa Football Development Council"
+    },
+    {
+     "sitting": 257,
+     "no": "071",
+     "title": "Financial Grants To Organise Programmes"
+    },
+    {
+     "sitting": 257,
+     "no": "056",
+     "title": "Research Chairs In University And Colleges"
+    },
+    {
+     "sitting": 257,
+     "no": "054",
+     "title": "Mgnrega And Other Schemes"
+    }
+   ],
+   "claim_id": "CLM-20-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "28": {
+   "total": 369,
+   "by_year": {
+    "2024": 191,
+    "2025": 178
+   },
+   "topics": {
+    "Other": 153,
+    "Environment, CRZ and pollution": 98,
+    "Ports, jetties, vessels and rivers": 63,
+    "Law, courts and legal services": 49,
+    "Department: staff, revenue and administration": 6
+   },
+   "recent": [
+    {
+     "sitting": 273,
+     "no": "188",
+     "title": "Traditional Fisherfolks Of River Sal"
+    },
+    {
+     "sitting": 273,
+     "no": "171",
+     "title": "Permission/ Noc Granted By The Government/Gspcb"
+    },
+    {
+     "sitting": 273,
+     "no": "168",
+     "title": "Action Plan For Climate Change"
+    },
+    {
+     "sitting": 273,
+     "no": "165",
+     "title": "Status Of Salt Pans Survey And Conservation Policy"
+    },
+    {
+     "sitting": 273,
+     "no": "164",
+     "title": "Crz Clearances And Environmental Compliance Near Aguada Jail, Fort Aguada And Sinquerim Hill"
+    },
+    {
+     "sitting": 273,
+     "no": "157",
+     "title": "Biodiversity Of Bhagwati Plateau In Loliem-Polem"
+    },
+    {
+     "sitting": 273,
+     "no": "154",
+     "title": "Environmental And Health Hazards Caused By Goa Ispat Limited"
+    },
+    {
+     "sitting": 273,
+     "no": "149",
+     "title": "Appointment Of Lawyers"
+    },
+    {
+     "sitting": 273,
+     "no": "141",
+     "title": "Complaint At Goa Pollution Control Board"
+    },
+    {
+     "sitting": 273,
+     "no": "139",
+     "title": "Environmental Clearances And Hill Restoration In Goa"
+    },
+    {
+     "sitting": 273,
+     "no": "137",
+     "title": "Enforcement Of Noise Pollution Norms Along Coastal Areas"
+    },
+    {
+     "sitting": 273,
+     "no": "136",
+     "title": "Gis Mapping And Digital Portal For Environmental Monitoring In Goa"
+    },
+    {
+     "sitting": 273,
+     "no": "126",
+     "title": "Frequently Aborted Inspection"
+    },
+    {
+     "sitting": 273,
+     "no": "125",
+     "title": "Status Of Pollution Norm Violations And Monitoring By Gspcb"
+    },
+    {
+     "sitting": 273,
+     "no": "124",
+     "title": "Landslide Task Force"
+    }
+   ],
+   "claim_id": "CLM-28-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "37": {
+   "total": 520,
+   "by_year": {
+    "2022": 234,
+    "2023": 286
+   },
+   "topics": {
+    "Other": 181,
+    "Public works: roads, bridges and contractors": 149,
+    "Water supply, treatment and sewerage": 90,
+    "Environment, CRZ and waste": 75,
+    "Law and quasi-judicial matters": 18,
+    "Department: staff and recruitment": 7
+   },
+   "recent": [
+    {
+     "sitting": 226,
+     "no": "162",
+     "title": "Cleaning Of Nh 17B From Airport To Gandhinagar"
+    },
+    {
+     "sitting": 226,
+     "no": "161",
+     "title": "Overhead Reservoir In Pilerne Village"
+    },
+    {
+     "sitting": 226,
+     "no": "160",
+     "title": "Accidents And Speed Limits"
+    },
+    {
+     "sitting": 226,
+     "no": "157",
+     "title": "Polluting Industries In Velim Constituency"
+    },
+    {
+     "sitting": 226,
+     "no": "153",
+     "title": "Disposal Of Hazardous Waste In Cuncolim Industrial Estates"
+    },
+    {
+     "sitting": 226,
+     "no": "152",
+     "title": "Wetlands Identified & Notified In Goa"
+    },
+    {
+     "sitting": 226,
+     "no": "149",
+     "title": "Court Premises In Goa"
+    },
+    {
+     "sitting": 226,
+     "no": "148",
+     "title": "Apps Of Pwd"
+    },
+    {
+     "sitting": 226,
+     "no": "147",
+     "title": "Demand And Supply Of Water In Goa"
+    },
+    {
+     "sitting": 226,
+     "no": "146",
+     "title": "Incomplete Projects Of Pwd"
+    },
+    {
+     "sitting": 226,
+     "no": "145",
+     "title": "Jetpatchers"
+    },
+    {
+     "sitting": 226,
+     "no": "144",
+     "title": "Status & Condition Of Government Buildings, Structures, Projects, Heritage Buildings & Sites"
+    },
+    {
+     "sitting": 226,
+     "no": "143",
+     "title": "Sanctioned Technical Staff Strength"
+    },
+    {
+     "sitting": 226,
+     "no": "139",
+     "title": "Gspcb Lab Reports Of Various Rivers,Creeks And Ponds In Benaulim Constituency"
+    },
+    {
+     "sitting": 226,
+     "no": "138",
+     "title": "Sand Erosion Across The Coastal Belt"
+    }
+   ],
+   "claim_id": "CLM-37-laq-addressed",
    "source": "SRC-EAS-LAQ-ALL"
   },
   "40": {
