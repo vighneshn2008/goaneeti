@@ -3124,10 +3124,106 @@
    "category": "Primary official",
    "retrieved": "2026-12-23",
    "published": null,
-   "content_hash": "db165c7881c6f0d2ca1bec6b2ceb242a41574ea0c12898d192c50956cda863da",
+   "content_hash": "ee2079fc9a7289e014e0fc0795e7eb52af6c2011f4fa97cd65212a1bc47f57ff",
    "archive": "archive/eassembly/laq_owner_247.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=247, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=247",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-RFERNANDES": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, St. Cruz, 2022 (portal id 3010; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23T02:52:28Z",
+   "published": "2022-01-27",
+   "content_hash": "c85779cd2d61aae03ea2069dfac495b979bcbddf0453d738325984c0fbec91d7",
+   "archive": "archive/eci_affidavits/rfernandes_2022_a3010.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-RFERNANDES": {
+   "title": "Rudolf Fernandes (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rudolf_Fernandes",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-23T02:51:44Z",
+   "published": null,
+   "content_hash": "8ba72a35e8d7cc285eeb7131cb83c28bb150b9da24699b51b8ed0f3bb4fdcb0e",
+   "archive": "archive/corp/wiki_rfernandes.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Political career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-13": {
+   "title": "eAssembly archive search: questions tabled by Rodolfo Fernandes, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23",
+   "published": null,
+   "content_hash": "a858a4f80c74d8a9dfe1bf5383b1603cbb1d164a2ad69bc10298ad067c5d07ab",
+   "archive": "archive/eassembly/laq_owner_246.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=246, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=246",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-CSILVA": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Velim, 2022 (portal id 2836; uploaded 2022-01-25)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23T02:58:54Z",
+   "published": "2022-01-25",
+   "content_hash": "8b6d2e926df6b879849bdc0487e24407b47fe879897d40158399da2c694b0c3d",
+   "archive": "archive/eci_affidavits/csilva_2022_a2836.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-CSILVA": {
+   "title": "Cruz Silva (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cruz_Silva",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-23T02:58:18Z",
+   "published": null,
+   "content_hash": "9c84e4a701b2e90b1369f7b662bb95ca22da454f52acfe165a5bcde84cd62262",
+   "archive": "archive/corp/wiki_csilva.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-35": {
+   "title": "eAssembly archive search: questions tabled by Cruz Silva, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23",
+   "published": null,
+   "content_hash": "94ddf86394008c08454674c312809590ee134992e13d7c5ed5118bf93d2b10b9",
+   "archive": "archive/eassembly/laq_owner_258.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=258, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=258",
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
@@ -27572,6 +27668,1109 @@
    "alternatives": null,
    "note": "Archive titles only; replies have not been read.",
    "claim_description": "Count of archive question records under OwnerId 247",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "1 pending case is detailed in item 5: FIR 14/2019, Old Goa police station, IPC sections 409 and 420 read with 34, described as illegal transfer of names on government land; charges not framed. (The abstract in Part B shows \"NIL\" for pending cases, which does not match item 5.)",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(ii) FIR No. 14/2019, Old Goa Police Station; Section 409, 420 r/w 34 of IPC; Illegal Transfer of names on Government Land; charges framed: No; Part B item 5: NIL",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: business; spouse: business. Income from business, interest, rent, capital gains and dividends",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self - Business; Spouse - Business; (9A) Business Income, Interest Income, Rent Income, Capital Gains, Dividend Income",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2020-21 Rs 38,62,277; 2019-20 Rs 29,50,169; 2018-19 Rs 30,26,848; 2017-18 Rs 27,34,264; 2016-17 Rs 43,07,633",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self - Mr. Rodolfo Louis Fernandes: 38,62,277; 29,50,169; 30,26,848; 27,34,264; 43,07,633",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "The same figures are listed for the spouse (FY 2020-21 Rs 38,62,277), with a separate PAN",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: 38,62,277 (2020-21); abstract item 7",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 4,91,83,401 (shown identically in the self and spouse columns, so likely jointly held): cash Rs 10,50,000; deposits Rs 3,37,58,952; investments Rs 25,31,401; debtors and advances Rs 56,97,020; vehicles Rs 44,51,528; gold 200 grams Rs 9,31,000",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A Gross Total Value: Self Rs 4,91,83,401",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 4,91,83,401: the same figure appears in the spouse column (apparently joint with the candidate, so not added twice)",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A Gross Total Value: Spouse Rs 4,91,83,401",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Current market value Rs 12,41,47,490: purchase cost Rs 1,67,15,726 and later construction cost Rs 29,55,482; includes a commercial building (market value Rs 1,45,39,988) and residential buildings (market value Rs 2,46,22,988) and agricultural and other land listed in annexures; shown identically in the spouse column",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Total of current market value (i) to (v): Rs 12,41,47,490; abstract B: purchase Rs 1,67,15,726, development Rs 29,55,482",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Rs 12,41,47,490: the same figure appears in the spouse column (apparently joint, so not added twice)",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Total: Spouse Rs 12,41,47,490",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 36,08,091: loans from individuals or entities listed in annexure X (shown identically in the spouse column); no bank loans",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Grand total of liabilities: Self Rs 36,08,091",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Rs 36,08,091: the same figure appears in the spouse column (apparently joint)",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Spouse Rs 36,08,091",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Bank loans declared",
+   "original_value": "None: loans or dues to banks and financial institutions are Nil",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s): NIL",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Loans from individuals and entities (candidate)",
+   "original_value": "Rs 36,08,091 from individuals or entities listed in annexure X (the lenders are private individuals and are not named here)",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(ii) Loan or dues to any other individuals/entity: Annexure X, Rs 36,08,091",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Loans from individuals and entities (spouse)",
+   "original_value": "Rs 36,08,091 as above (shared figure)",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(ii) Spouse: Annexure X, Rs 36,08,091",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Other liabilities",
+   "original_value": "None declared; government dues Nil; no disputed liabilities",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Any other liability: NIL; Government dues: NIL",
+   "page": "4",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Other declared assets",
+   "original_value": "Jewellery: 200 grams of gold valued Rs 9,31,000 (at Rs 4,655 per gram, 15 Jan 2022)",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A (vii) Jewellery, bullion: 200 grams of Gold x Rs. 4655 per gram Rs 9,31,000",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "Personal loans and advances given: Rs 56,97,020 (annexure IV, shown in both columns)",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A (v) Personal loans/advance given: Annexure IV, Rs 56,97,020",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None declared (Not Applicable)",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-27",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B)(a) to (f): Not Applicable",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-RFERNANDES"
+  },
+  {
+   "claim_id": "CLM-13-party-ind12",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Party history: Contested St. Cruz as an independent in 2012, in the seat pr",
+   "original_value": "Contested St. Cruz as an independent in 2012, in the seat previously held by his mother Victoria Fernandes, and lost by 2,336 votes; contested again as an independent in 2017 and lost (Wikipedia)",
+   "sources": [
+    "SRC-WIKI-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2012-03-06",
+   "alternatives": null,
+   "note": "Wikipedia only; the date is a placeholder for sorting.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Party history: Won St. Cruz on an Indian National Congress ticket in the 20",
+   "original_value": "Won St. Cruz on an Indian National Congress ticket in the 2022 election by 2,406 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-party-bjp22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Party history: Joined the BJP in September 2022 with other Congress MLAs (W",
+   "original_value": "Joined the BJP in September 2022 with other Congress MLAs (Wikipedia, citing the Times of India)",
+   "sources": [
+    "SRC-WIKI-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-09-14",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "12th Pass: XIIth, Dhempe College of Arts and Science, Panaji, batch of 1982",
+   "sources": [
+    "SRC-ECI-AFF-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Rodolfo Louis Fernandes (INC): 8841 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Antonio Caetano Fernandes (BJP): 6377 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Amit Palekar (AAAP): 4098 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Ajay Tipu Kholkar (RVLTGONP): 2497 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Victor Benjamin Gonsalves (AITC): 523 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 349 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "2464 votes (8841 minus 6377)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 390,
+   "sources": [
+    "SRC-EAS-LAQ-13"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 246",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-13-rel-mother",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC13",
+   "attribute_name": "Relative: Victoria Fernandes (mother, former holder of the St. Cruz seat)",
+   "original_value": "Wikipedia says the St. Cruz constituency was previously represented by his mother, Victoria Fernandes, and names her as his mother.",
+   "sources": [
+    "SRC-WIKI-RFERNANDES"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-23",
+   "alternatives": null,
+   "note": "Named because she held public office.",
+   "claim_description": "A publicly stated family relationship",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-aff-cases-pending",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Pending criminal cases (affidavit)",
+   "original_value": "None declared (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked. A pending case is an accusation, not a finding.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me; Part B item 5: NIL",
+   "page": "3",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-cases-convicted",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Convictions (affidavit)",
+   "original_value": "None declared (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": "5",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-profession",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Profession and source of income (affidavit)",
+   "original_value": "Candidate: civil engineer and real estate; spouse: real estate. Source of income: real estate business",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9) Self: CIVIL ENGINEER/REAL ESTATE; Spouse: REAL ESTATE; (9A) Self: REAL ESTATE BUSINESS",
+   "page": "20",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-income-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Income shown in tax return (candidate)",
+   "original_value": "FY 2019-20 Rs 9,91,800; 2018-19 Rs 7,33,115; 2017-18 Rs 6,34,548; 2016-17 Rs 6,26,828; 2015-16 Rs 7,00,762",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Self: 991800; 733115; 634548; 626828; 700762",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-income-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Income shown in tax return (spouse)",
+   "original_value": "The same figures are listed for the spouse (FY 2019-20 Rs 9,91,800), with a separate PAN",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(4) Spouse: 991800; 733115; 634548; 626828; 700762",
+   "page": "2",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-movable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Movable assets (candidate)",
+   "original_value": "Rs 92,85,982: cash Rs 40,000 and bank balances, insurance policies, vehicles (a pickup truck, a jeep, scooters, a truck, a car and a JCB machine) and gold (200 grams, Rs 9,41,000)",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A Gross Total value: Self Rs 92,85,982",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-movable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Movable assets (spouse)",
+   "original_value": "Rs 16,25,607: cash Rs 20,000, bank balances, insurance policies and gold (300 grams, Rs 13,50,000)",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A Gross Total value: Spouse Rs 16,25,607",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-immovable-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Immovable assets (candidate)",
+   "original_value": "Current market value Rs 10,17,61,470: purchase cost Rs 4,60,69,800 and development or construction cost Rs 3,96,60,470; non-agricultural land plots at Velim, Sarzora, Ambelim and Carmona, a commercial building at Veroda and residential buildings and flats, all self-acquired (one plot gifted)",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Total of current market value (i) to (v): Self Rs 10,17,61,470/-; abstract B",
+   "page": "18",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-immovable-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Immovable assets (spouse)",
+   "original_value": "Current market value Rs 70,00,000: purchase cost Rs 2,27,400 and development cost Rs 45,00,000; self-acquired",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)B Spouse Rs 70,00,000; abstract B",
+   "page": "23",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-liab-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Liabilities (candidate)",
+   "original_value": "Rs 95,88,514: housing loans from State Bank of India (Rs 37,16,416) and Bank of Baroda (Rs 11,21,477), a Bank of Baroda car loan (Rs 77,553), a Corporation Bank gold loan (Rs 5,73,068) and personal loans from three individuals totalling Rs 41,00,000",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Grand total of liabilities: Self Rs 95,88,514/-; abstract 9(ii) Rs 95,88,514",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-liab-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Liabilities (spouse)",
+   "original_value": "Nil",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Spouse: NIL",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-bank-loan",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Bank loans declared",
+   "original_value": "State Bank of India housing loan Rs 37,16,416; Bank of Baroda housing loan Rs 11,21,477; Bank of Baroda car loan Rs 77,553; Corporation Bank gold loan Rs 5,73,068 (total Rs 54,88,514)",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s)",
+   "page": "18",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-loans-self",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Loans from individuals and entities (candidate)",
+   "original_value": "Personal loans of Rs 3,50,000, Rs 2,50,000 and Rs 35,00,000 (Rs 41,00,000 in all) from three private individuals, who are not named here",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(ii) Loan or dues to any other individuals/entity: Personal Rs 3,50,000; Rs 2,50,000; Rs 35,00,000",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-loans-spouse",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Loans from individuals and entities (spouse)",
+   "original_value": "None (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8)(ii) Spouse: NIL",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-other-liab",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Other liabilities",
+   "original_value": "None declared; no government dues and no liabilities in dispute",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(8) Any other liability: NIL; Part B item 10: NIL",
+   "page": "19",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-other-assets",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Other declared assets",
+   "original_value": "Gold: 200 grams (candidate, Rs 9,41,000) and 300 grams (spouse, Rs 13,50,000); dependants also hold gold",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A (vii) Jewellery, bullion: Self 200 gm Rs 9,41,000; Spouse 300 gm Rs 13,50,000",
+   "page": "12",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-debtors",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Amounts receivable declared",
+   "original_value": "None declared (Nil)",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(7)A (v) Personal loans/advance given: NIL",
+   "page": "11",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-aff-contracts",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Government contracts (affidavit)",
+   "original_value": "None declared (Nil) by the candidate, spouse, dependants, trusts, firms or companies",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-25",
+   "alternatives": null,
+   "note": "Value as at 31 Mar 2021 as declared; not independently checked.",
+   "claim_description": "Declared in the 2022 ECI affidavit",
+   "origin": "ai",
+   "excerpt": "(9B)(a) to (f): NIL",
+   "page": "21",
+   "excerpt_source": "SRC-ECI-AFF-CSILVA"
+  },
+  {
+   "claim_id": "CLM-35-party-aap17",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Party history: Wikipedia's infobox lists him as a member of the Aam Aadmi P",
+   "original_value": "Wikipedia's infobox lists him as a member of the Aam Aadmi Party from 2017",
+   "sources": [
+    "SRC-WIKI-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2017-01-01",
+   "alternatives": null,
+   "note": "Wikipedia only; the date is a placeholder for sorting.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-party-win22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Party history: Won Velim on an Aam Aadmi Party ticket in the 2022 election ",
+   "original_value": "Won Velim on an Aam Aadmi Party ticket in the 2022 election by 169 votes, succeeding Filipe Nery Rodrigues (Wikipedia)",
+   "sources": [
+    "SRC-ECI-DR-XLSX",
+    "SRC-ECI-AFF-CSILVA",
+    "SRC-WIKI-CSILVA"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-party-wp22",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Party history: Named AAP Working President on 24 May 2022 (Wikipedia infobo",
+   "original_value": "Named AAP Working President on 24 May 2022 (Wikipedia infobox)",
+   "sources": [
+    "SRC-WIKI-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-05-24",
+   "alternatives": null,
+   "note": "Wikipedia only.",
+   "claim_description": "A party affiliation or change of party",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-education",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Educational qualification (affidavit)",
+   "original_value": "Graduate Professional: Bachelor of Engineering, Goa Engineering College, Farmagudi (Goa University), 1992",
+   "sources": [
+    "SRC-ECI-AFF-CSILVA"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2022-01-28",
+   "alternatives": null,
+   "note": "Self-declared; not checked against institutions.",
+   "claim_description": "Qualification as declared in the 2022 affidavit",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-cand-1",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Cruz Silva (AAAP): 5390 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-cand-2",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "2022 candidate result",
+   "original_value": "D'Silva Savio (INC): 5221 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-cand-3",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Benjamin Silva (AITC): 4134 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-cand-4",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Dagley Fernandes (RVLTGONP): 3653 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-cand-5",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Filipe Nery Rodrigues (NCP): 3420 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-cand-6",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "2022 candidate result",
+   "original_value": "Savio Rodrigues (BJP): 1331 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-cand-7",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "2022 candidate result",
+   "original_value": "NOTA (NOTA): 241 votes",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": null,
+   "claim_description": "2022 candidate result",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-margin-eci",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Victory margin (2022), computed from ECI votes",
+   "original_value": "169 votes (5390 minus 5221)",
+   "sources": [
+    "SRC-ECI-DR-XLSX"
+   ],
+   "verification_status": "Primary-source verified",
+   "valid_from": "2022-03-10",
+   "alternatives": null,
+   "note": "Computed from the ECI detailed results.",
+   "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-35-laq-tabled",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC35",
+   "attribute_name": "Assembly questions tabled, 8th Assembly (archive titles)",
+   "original_value": 1000,
+   "sources": [
+    "SRC-EAS-LAQ-35"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-22",
+   "alternatives": null,
+   "note": "Archive titles only; replies have not been read.",
+   "claim_description": "Count of archive question records under OwnerId 258",
    "origin": "researcher_pipeline"
   }
  ]

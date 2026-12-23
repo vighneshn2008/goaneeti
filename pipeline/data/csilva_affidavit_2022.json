@@ -1,0 +1,205 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2836; uploaded 2022-01-25). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 35,
+ "ac": "Velim",
+ "candidate": "Cruz Silva",
+ "party": "Aam Aadmi Party",
+ "uploaded": "2022-01-25",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Velim, 2022 (portal id 2836; uploaded 2022-01-25)",
+  "archive": "archive/eci_affidavits/csilva_2022_a2836.pdf",
+  "sha256": "8b6d2e926df6b879849bdc0487e24407b47fe879897d40158399da2c694b0c3d",
+  "pages": 24,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case and no conviction is declared.",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2015-16": 700762,
+   "2016-17": 626828,
+   "2017-18": 634548,
+   "2018-19": 733115,
+   "2019-20": 991800
+  },
+  "spouse": {
+   "2015-16": 700762,
+   "2016-17": 626828,
+   "2017-18": 634548,
+   "2018-19": 733115,
+   "2019-20": 991800
+  }
+ },
+ "totals": {
+  "self_assets": 111047452,
+  "spouse_assets": 8625607,
+  "self_liab": 9588514,
+  "spouse_liab": 0,
+  "movable_self": 9285982,
+  "immovable_self": 101761470
+ },
+ "loan_lenders": {
+  "self": {},
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [],
+ "notes": [
+  "Verified at Margao on 25 Jan 2022 (AAP candidate). Two filings exist for him in the portal (ids 2833 and 2836); the later one (2836) was read from page images because it has no text layer.",
+  "The dependants are three sons and a daughter, who are not named here; their declared movable assets are not added to the candidate totals.",
+  "Address, telephone, e-mail, PAN, vehicle registrations and account numbers are omitted; the spouse and private lenders are not named.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared (Nil)",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me; Part B item 5: NIL",
+   "page": 3
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared (Nil)",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": 5
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: civil engineer and real estate; spouse: real estate. Source of income: real estate business",
+   "excerpt": "(9) Self: CIVIL ENGINEER/REAL ESTATE; Spouse: REAL ESTATE; (9A) Self: REAL ESTATE BUSINESS",
+   "page": 20
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2019-20 Rs 9,91,800; 2018-19 Rs 7,33,115; 2017-18 Rs 6,34,548; 2016-17 Rs 6,26,828; 2015-16 Rs 7,00,762",
+   "excerpt": "(4) Self: 991800; 733115; 634548; 626828; 700762",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "The same figures are listed for the spouse (FY 2019-20 Rs 9,91,800), with a separate PAN",
+   "excerpt": "(4) Spouse: 991800; 733115; 634548; 626828; 700762",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 92,85,982: cash Rs 40,000 and bank balances, insurance policies, vehicles (a pickup truck, a jeep, scooters, a truck, a car and a JCB machine) and gold (200 grams, Rs 9,41,000)",
+   "excerpt": "(7)A Gross Total value: Self Rs 92,85,982",
+   "page": 12
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 16,25,607: cash Rs 20,000, bank balances, insurance policies and gold (300 grams, Rs 13,50,000)",
+   "excerpt": "(7)A Gross Total value: Spouse Rs 16,25,607",
+   "page": 12
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Current market value Rs 10,17,61,470: purchase cost Rs 4,60,69,800 and development or construction cost Rs 3,96,60,470; non-agricultural land plots at Velim, Sarzora, Ambelim and Carmona, a commercial building at Veroda and residential buildings and flats, all self-acquired (one plot gifted)",
+   "excerpt": "(7)B Total of current market value (i) to (v): Self Rs 10,17,61,470/-; abstract B",
+   "page": 18
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Current market value Rs 70,00,000: purchase cost Rs 2,27,400 and development cost Rs 45,00,000; self-acquired",
+   "excerpt": "(7)B Spouse Rs 70,00,000; abstract B",
+   "page": 23
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 95,88,514: housing loans from State Bank of India (Rs 37,16,416) and Bank of Baroda (Rs 11,21,477), a Bank of Baroda car loan (Rs 77,553), a Corporation Bank gold loan (Rs 5,73,068) and personal loans from three individuals totalling Rs 41,00,000",
+   "excerpt": "(8) Grand total of liabilities: Self Rs 95,88,514/-; abstract 9(ii) Rs 95,88,514",
+   "page": 19
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Nil",
+   "excerpt": "(8) Spouse: NIL",
+   "page": 19
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "State Bank of India housing loan Rs 37,16,416; Bank of Baroda housing loan Rs 11,21,477; Bank of Baroda car loan Rs 77,553; Corporation Bank gold loan Rs 5,73,068 (total Rs 54,88,514)",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s)",
+   "page": 18
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from individuals and entities (candidate)",
+   "value": "Personal loans of Rs 3,50,000, Rs 2,50,000 and Rs 35,00,000 (Rs 41,00,000 in all) from three private individuals, who are not named here",
+   "excerpt": "(8)(ii) Loan or dues to any other individuals/entity: Personal Rs 3,50,000; Rs 2,50,000; Rs 35,00,000",
+   "page": 19
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from individuals and entities (spouse)",
+   "value": "None (Nil)",
+   "excerpt": "(8)(ii) Spouse: NIL",
+   "page": 19
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "None declared; no government dues and no liabilities in dispute",
+   "excerpt": "(8) Any other liability: NIL; Part B item 10: NIL",
+   "page": 19
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets",
+   "value": "Gold: 200 grams (candidate, Rs 9,41,000) and 300 grams (spouse, Rs 13,50,000); dependants also hold gold",
+   "excerpt": "(7)A (vii) Jewellery, bullion: Self 200 gm Rs 9,41,000; Spouse 300 gm Rs 13,50,000",
+   "page": 12
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "None declared (Nil)",
+   "excerpt": "(7)A (v) Personal loans/advance given: NIL",
+   "page": 11
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None declared (Nil) by the candidate, spouse, dependants, trusts, firms or companies",
+   "excerpt": "(9B)(a) to (f): NIL",
+   "page": 21
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (pages 18 to 19)",
+ "education": {
+  "category": "Graduate Professional",
+  "detail": "Bachelor of Engineering, Goa Engineering College, Farmagudi (Goa University), 1992",
+  "page": 21
+ }
+}

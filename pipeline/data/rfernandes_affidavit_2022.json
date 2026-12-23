@@ -1,0 +1,207 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 3010; uploaded 2022-01-27). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 13,
+ "ac": "St. Cruz",
+ "candidate": "Rodolfo Louis Fernandes",
+ "party": "Indian National Congress",
+ "uploaded": "2022-01-27",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, St. Cruz, 2022 (portal id 3010; uploaded 2022-01-27)",
+  "archive": "archive/eci_affidavits/rfernandes_2022_a3010.pdf",
+  "sha256": "c85779cd2d61aae03ea2069dfac495b979bcbddf0453d738325984c0fbec91d7",
+  "pages": 16,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 1,
+ "cases_text": "One pending case is declared in item 5: FIR 14/2019 at Old Goa police station under IPC sections 409 and 420 read with 34 (described as illegal transfer of names on government land). The affidavit states charges have not been framed; the Part B abstract lists pending cases as NIL, which does not match item 5. An FIR is an allegation, not a finding.",
+ "case_types": [
+  "Alleged criminal breach of trust and cheating (IPC 409, 420 r/w 34): illegal transfer of names on government land (FIR 2019; charges not framed)"
+ ],
+ "income": {
+  "self": {
+   "2016-17": 4307633,
+   "2017-18": 2734264,
+   "2018-19": 3026848,
+   "2019-20": 2950169,
+   "2020-21": 3862277
+  },
+  "spouse": {
+   "2016-17": 4307633,
+   "2017-18": 2734264,
+   "2018-19": 3026848,
+   "2019-20": 2950169,
+   "2020-21": 3862277
+  }
+ },
+ "totals": {
+  "self_assets": 173330891,
+  "spouse_assets": 0,
+  "self_liab": 3608091,
+  "spouse_liab": 0,
+  "movable_self": 49183401,
+  "immovable_self": 124147490
+ },
+ "loan_lenders": {
+  "self": {},
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [],
+ "notes": [
+  "Sworn on 27 Jan 2022 at Panaji (INC candidate). Two filings exist for him in the portal (ids 1526 and 3010); the later one (3010) was read. The scanned filing was read from the text layer and page images.",
+  "Where the self and spouse columns show identical figures they are treated as joint holdings and counted once under the candidate; the spouse is not named. Annexure details (accounts, properties, lenders) are not itemised here.",
+  "Address, telephone, e-mail, PAN, vehicle registrations and account numbers are omitted.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "1 pending case is detailed in item 5: FIR 14/2019, Old Goa police station, IPC sections 409 and 420 read with 34, described as illegal transfer of names on government land; charges not framed. (The abstract in Part B shows \"NIL\" for pending cases, which does not match item 5.)",
+   "excerpt": "(5)(ii) FIR No. 14/2019, Old Goa Police Station; Section 409, 420 r/w 34 of IPC; Illegal Transfer of names on Government Land; charges framed: No; Part B item 5: NIL",
+   "page": 2
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared (Nil)",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": 2
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: business; spouse: business. Income from business, interest, rent, capital gains and dividends",
+   "excerpt": "(9) Self - Business; Spouse - Business; (9A) Business Income, Interest Income, Rent Income, Capital Gains, Dividend Income",
+   "page": 4
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 38,62,277; 2019-20 Rs 29,50,169; 2018-19 Rs 30,26,848; 2017-18 Rs 27,34,264; 2016-17 Rs 43,07,633",
+   "excerpt": "(4) Self - Mr. Rodolfo Louis Fernandes: 38,62,277; 29,50,169; 30,26,848; 27,34,264; 43,07,633",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "The same figures are listed for the spouse (FY 2020-21 Rs 38,62,277), with a separate PAN",
+   "excerpt": "(4) Spouse: 38,62,277 (2020-21); abstract item 7",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 4,91,83,401 (shown identically in the self and spouse columns, so likely jointly held): cash Rs 10,50,000; deposits Rs 3,37,58,952; investments Rs 25,31,401; debtors and advances Rs 56,97,020; vehicles Rs 44,51,528; gold 200 grams Rs 9,31,000",
+   "excerpt": "(7)A Gross Total Value: Self Rs 4,91,83,401",
+   "page": 3
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 4,91,83,401: the same figure appears in the spouse column (apparently joint with the candidate, so not added twice)",
+   "excerpt": "(7)A Gross Total Value: Spouse Rs 4,91,83,401",
+   "page": 3
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Current market value Rs 12,41,47,490: purchase cost Rs 1,67,15,726 and later construction cost Rs 29,55,482; includes a commercial building (market value Rs 1,45,39,988) and residential buildings (market value Rs 2,46,22,988) and agricultural and other land listed in annexures; shown identically in the spouse column",
+   "excerpt": "(7)B Total of current market value (i) to (v): Rs 12,41,47,490; abstract B: purchase Rs 1,67,15,726, development Rs 29,55,482",
+   "page": 4
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Rs 12,41,47,490: the same figure appears in the spouse column (apparently joint, so not added twice)",
+   "excerpt": "(7)B Total: Spouse Rs 12,41,47,490",
+   "page": 4
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 36,08,091: loans from individuals or entities listed in annexure X (shown identically in the spouse column); no bank loans",
+   "excerpt": "(8) Grand total of liabilities: Self Rs 36,08,091",
+   "page": 4
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Rs 36,08,091: the same figure appears in the spouse column (apparently joint)",
+   "excerpt": "(8) Spouse Rs 36,08,091",
+   "page": 4
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "None: loans or dues to banks and financial institutions are Nil",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s): NIL",
+   "page": 4
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from individuals and entities (candidate)",
+   "value": "Rs 36,08,091 from individuals or entities listed in annexure X (the lenders are private individuals and are not named here)",
+   "excerpt": "(8)(ii) Loan or dues to any other individuals/entity: Annexure X, Rs 36,08,091",
+   "page": 4
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from individuals and entities (spouse)",
+   "value": "Rs 36,08,091 as above (shared figure)",
+   "excerpt": "(8)(ii) Spouse: Annexure X, Rs 36,08,091",
+   "page": 4
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "None declared; government dues Nil; no disputed liabilities",
+   "excerpt": "(8) Any other liability: NIL; Government dues: NIL",
+   "page": 4
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets",
+   "value": "Jewellery: 200 grams of gold valued Rs 9,31,000 (at Rs 4,655 per gram, 15 Jan 2022)",
+   "excerpt": "(7)A (vii) Jewellery, bullion: 200 grams of Gold x Rs. 4655 per gram Rs 9,31,000",
+   "page": 3
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Personal loans and advances given: Rs 56,97,020 (annexure IV, shown in both columns)",
+   "excerpt": "(7)A (v) Personal loans/advance given: Annexure IV, Rs 56,97,020",
+   "page": 3
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None declared (Not Applicable)",
+   "excerpt": "(9B)(a) to (f): Not Applicable",
+   "page": 5
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (page 4, annexure X)",
+ "education": {
+  "category": "12th Pass",
+  "detail": "XIIth, Dhempe College of Arts and Science, Panaji, batch of 1982",
+  "page": 5
+ }
+}

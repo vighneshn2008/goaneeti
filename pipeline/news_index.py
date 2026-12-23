@@ -7,6 +7,8 @@ BANNED = {"taleigao", "ponda"}
 def _nm(n): n = n.split("alias")[-1] if "alias" in n else n; return re.sub(r"^(shri|smt|dr|adv)\.?\s+", "", n.strip(), flags=re.I)
 KEY = {d["ac_no"]: re.escape(d["ac"].lower()) + "|" + re.escape(_nm(d["mla"]).lower()) for d in D if d["ac"].lower() not in BANNED}
 KEY[3] = r"bicholim|chandrakant shetye"; KEY[16] = r"ma[yi]em|premendra shet"; KEY[17] = r"sanquelim|pramod sawant"
+KEY[13] = r"st\.? cruz|santa cruz|rodolfo fernandes|rudolf fernandes|chimbel|merces"
+KEY[35] = r"(?<![a-z])velim|cruz silva"
 OWN = {3: r"bicholim|chandrakant shetye", 16: r"ma[yi]em|premendra shet", 17: r"sanquelim|pramod sawant"}
 items = {}
 def add(t, src, d, link, snip, acs):

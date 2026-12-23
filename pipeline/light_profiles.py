@@ -434,3 +434,27 @@ _t = light_profile(14, "pipeline/data/borkar_affidavit_2022.json", "SRC-ECI-AFF-
     relatives=[], edu=("Higher Secondary School Certificate (vocational, computer technique), Fr. Agnel Higher Secondary School, Goa Board, 2010", "12th Pass", 11), owner=247, who="Viresh Borkar",
     registry="Company-registry check: the affidavit names a private limited company (a Rs 10,000 investment) and a partnership firm, Goa Fresh (trading in fruits and vegetables), in which he is a partner; no director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing.",
     completeness_extra=[["Company registry check", "Not yet researched", "A private company and a partnership firm are named in the affidavit; no search was run in this pass."], ["Relatives", "Researched", "No relative holding public office is listed; the affidavit declares no spouse."]])
+
+
+# ---- St. Cruz (AC 13): Rodolfo Fernandes (Independent 2012, 2017 -> INC 2022 -> BJP Sep 2022) ----
+_t = light_profile(13, "pipeline/data/rfernandes_affidavit_2022.json", "SRC-ECI-AFF-RFERNANDES",
+    dict(id="SRC-WIKI-RFERNANDES", title="Rudolf Fernandes (Wikipedia)", url="https://en.wikipedia.org/wiki/Rudolf_Fernandes", file="corp/wiki_rfernandes.wikitext", locator="Political career"),
+    [("ind12", "2012-03-06", "Independent", "Contested St. Cruz as an independent in 2012, in the seat previously held by his mother Victoria Fernandes, and lost by 2,336 votes; contested again as an independent in 2017 and lost (Wikipedia)", ["SRC-WIKI-RFERNANDES"], "Wikipedia only; the date is a placeholder for sorting.", None),
+     ("win22", "2022-03-10", "INC", "Won St. Cruz on an Indian National Congress ticket in the 2022 election by 2,406 votes", ["SRC-ECI-DR-XLSX", "SRC-ECI-AFF-RFERNANDES"], None, "Primary-source verified"),
+     ("bjp22", "2022-09-14", "BJP", "Joined the BJP in September 2022 with other Congress MLAs (Wikipedia, citing the Times of India)", ["SRC-WIKI-RFERNANDES"], "Wikipedia only.", None)],
+    relatives=[dict(name="Victoria Fernandes", relation="Mother", role="Former holder of the St. Cruz seat (public office), per Wikipedia", claim_id="CLM-13-rel-mother", sources=["SRC-WIKI-RFERNANDES"])],
+    edu=("XIIth, Dhempe College of Arts and Science, Panaji, batch of 1982", "12th Pass", 5), owner=246, who="Rodolfo Fernandes",
+    registry="Company-registry check: the affidavit names no private company or firm; holdings are in annexures (deposits, investments, land and buildings) and lenders are private individuals who are not named here. No director search was run in this pass.",
+    completeness_extra=[["Company registry check", "Not yet researched", "No private company is named in the affidavit; no director search was run in this pass."], ["Relatives", "Researched", "His mother, who previously held the seat, is named from Wikipedia; the spouse is not a public representative and is not named."]])
+claim("CLM-13-rel-mother", 13, "Relative: Victoria Fernandes (mother, former holder of the St. Cruz seat)", "Wikipedia says the St. Cruz constituency was previously represented by his mother, Victoria Fernandes, and names her as his mother.", ["SRC-WIKI-RFERNANDES"], "Single-source reported", "2026-12-23", desc="A publicly stated family relationship", note="Named because she held public office.")
+
+
+# ---- Velim (AC 35): Cruz Silva (AAP) ----
+_t = light_profile(35, "pipeline/data/csilva_affidavit_2022.json", "SRC-ECI-AFF-CSILVA",
+    dict(id="SRC-WIKI-CSILVA", title="Cruz Silva (Wikipedia)", url="https://en.wikipedia.org/wiki/Cruz_Silva", file="corp/wiki_csilva.wikitext", locator="Infobox and career"),
+    [("aap17", "2017-01-01", "AAP", "Wikipedia's infobox lists him as a member of the Aam Aadmi Party from 2017", ["SRC-WIKI-CSILVA"], "Wikipedia only; the date is a placeholder for sorting.", None),
+     ("win22", "2022-03-10", "AAP", "Won Velim on an Aam Aadmi Party ticket in the 2022 election by 169 votes, succeeding Filipe Nery Rodrigues (Wikipedia)", ["SRC-ECI-DR-XLSX", "SRC-ECI-AFF-CSILVA", "SRC-WIKI-CSILVA"], None, "Primary-source verified"),
+     ("wp22", "2022-05-24", "AAP", "Named AAP Working President on 24 May 2022 (Wikipedia infobox)", ["SRC-WIKI-CSILVA"], "Wikipedia only.", None)],
+    relatives=[], edu=("Bachelor of Engineering, Goa Engineering College, Farmagudi (Goa University), 1992", "Graduate Professional", 21), owner=258, who="Cruz Silva",
+    registry="Company-registry check: the affidavit names no private company or firm; the candidate and spouse declare civil engineering and real estate as their occupation, and declared property is itemised in annexures. No director search was run in this pass.",
+    completeness_extra=[["Company registry check", "Not yet researched", "No private company is named in the affidavit; no director search was run in this pass."], ["Relatives", "Researched", "No relative holding public office is listed: the affidavit names the spouse and dependants, who are not named here."]])

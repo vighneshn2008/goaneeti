@@ -4441,10 +4441,106 @@ window.GN_DATA = {
    "category": "Primary official",
    "retrieved": "2026-12-23",
    "published": null,
-   "content_hash": "db165c7881c6f0d2ca1bec6b2ceb242a41574ea0c12898d192c50956cda863da",
+   "content_hash": "ee2079fc9a7289e014e0fc0795e7eb52af6c2011f4fa97cd65212a1bc47f57ff",
    "archive": "archive/eassembly/laq_owner_247.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=247, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=247",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-RFERNANDES": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, St. Cruz, 2022 (portal id 3010; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23T02:52:28Z",
+   "published": "2022-01-27",
+   "content_hash": "c85779cd2d61aae03ea2069dfac495b979bcbddf0453d738325984c0fbec91d7",
+   "archive": "archive/eci_affidavits/rfernandes_2022_a3010.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-RFERNANDES": {
+   "title": "Rudolf Fernandes (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rudolf_Fernandes",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-23T02:51:44Z",
+   "published": null,
+   "content_hash": "8ba72a35e8d7cc285eeb7131cb83c28bb150b9da24699b51b8ed0f3bb4fdcb0e",
+   "archive": "archive/corp/wiki_rfernandes.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Political career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-13": {
+   "title": "eAssembly archive search: questions tabled by Rodolfo Fernandes, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23",
+   "published": null,
+   "content_hash": "a858a4f80c74d8a9dfe1bf5383b1603cbb1d164a2ad69bc10298ad067c5d07ab",
+   "archive": "archive/eassembly/laq_owner_246.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=246, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=246",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-CSILVA": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Velim, 2022 (portal id 2836; uploaded 2022-01-25)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23T02:58:54Z",
+   "published": "2022-01-25",
+   "content_hash": "8b6d2e926df6b879849bdc0487e24407b47fe879897d40158399da2c694b0c3d",
+   "archive": "archive/eci_affidavits/csilva_2022_a2836.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-CSILVA": {
+   "title": "Cruz Silva (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cruz_Silva",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-23T02:58:18Z",
+   "published": null,
+   "content_hash": "9c84e4a701b2e90b1369f7b662bb95ca22da454f52acfe165a5bcde84cd62262",
+   "archive": "archive/corp/wiki_csilva.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-35": {
+   "title": "eAssembly archive search: questions tabled by Cruz Silva, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23",
+   "published": null,
+   "content_hash": "94ddf86394008c08454674c312809590ee134992e13d7c5ed5118bf93d2b10b9",
+   "archive": "archive/eassembly/laq_owner_258.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=258, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=258",
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
    "verified_on": "2026-12-22"
@@ -34509,39 +34605,9 @@ window.GN_DATA = {
     "total": 1000,
     "by_year": {
      "2022": 187,
-     "2023": 334,
-     "228": 18,
-     "229": 15,
-     "231": 8,
-     "232": 14,
-     "233": 16,
-     "234": 14,
-     "235": 18,
-     "236": 16,
-     "237": 17,
-     "238": 17,
-     "239": 16,
-     "240": 16,
-     "241": 11,
-     "242": 19,
-     "243": 16,
-     "244": 18,
-     "245": 20,
-     "246": 12,
-     "247": 19,
-     "248": 16,
-     "249": 18,
-     "250": 16,
-     "251": 14,
-     "252": 17,
-     "253": 17,
-     "255": 18,
-     "256": 16,
-     "257": 19,
-     "258": 17,
-     "259": 8,
-     "263": 2,
-     "272": 1
+     "2023": 367,
+     "2024": 366,
+     "2025": 80
     },
     "topics": {
      "Other": 405,
@@ -34559,79 +34625,79 @@ window.GN_DATA = {
     },
     "recent": [
      {
-      "date": "272",
-      "no": "001C",
-      "title": "Tcp Approval In Neura"
-     },
-     {
-      "date": "263",
-      "no": "128",
-      "title": "Dredging Of Rivers In Goa"
-     },
-     {
-      "date": "263",
-      "no": "127",
-      "title": "River Dredging"
-     },
-     {
-      "date": "259",
+      "date": "2025-06-26",
       "no": "169",
       "title": "Details Of Accidents"
      },
      {
-      "date": "259",
+      "date": "2025-06-26",
       "no": "168",
       "title": "Power Department Budget Utilization"
      },
      {
-      "date": "259",
+      "date": "2025-06-26",
       "no": "167",
       "title": "Increase In Power Tariff"
      },
      {
-      "date": "259",
+      "date": "2025-06-26",
       "no": "166",
       "title": "Details Of Saftey Equipments"
      },
      {
-      "date": "259",
+      "date": "2025-06-26",
       "no": "165",
       "title": "Savings Of Power Department"
      },
      {
-      "date": "259",
+      "date": "2025-06-26",
       "no": "164",
       "title": "Dsss Survey Conducted By The Department"
      },
      {
-      "date": "259",
+      "date": "2025-06-26",
       "no": "163",
       "title": "Atal Asara Yojana"
      },
      {
-      "date": "259",
+      "date": "2025-06-26",
       "no": "162",
       "title": "Summons Issued"
      },
      {
-      "date": "258",
+      "date": "2025-06-25",
+      "no": "128",
+      "title": "Dredging Of Rivers In Goa"
+     },
+     {
+      "date": "2025-06-25",
       "no": "127",
-      "title": "Amendments To The Policy Of Dsss"
+      "title": "River Dredging"
      },
      {
-      "date": "258",
-      "no": "126",
-      "title": "Power Department Budget Utilization"
+      "date": "2025-03-05",
+      "no": "117",
+      "title": "Clearances For Setting Up Jetties"
      },
      {
-      "date": "258",
-      "no": "125",
-      "title": "Properties Of Power Department"
+      "date": "2025-03-05",
+      "no": "116",
+      "title": "Utilization Of It Properties"
      },
      {
-      "date": "258",
-      "no": "124",
-      "title": "Schemes Of New And Renewable Energy"
+      "date": "2025-03-05",
+      "no": "115",
+      "title": "Scholarship Schemes"
+     },
+     {
+      "date": "2025-03-05",
+      "no": "114",
+      "title": "Historical Gopakapattana Port"
+     },
+     {
+      "date": "2025-03-04",
+      "no": "128",
+      "title": "Road Accidents In The State"
      }
     ],
     "claim_id": "CLM-14-laq-tabled",
@@ -34685,6 +34751,988 @@ window.GN_DATA = {
     ]
    ],
    "registry_note": "Company-registry check: the affidavit names a private limited company (a Rs 10,000 investment) and a partnership firm, Goa Fresh (trading in fruits and vegetables), in which he is a partner; no director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing."
+  },
+  "13": {
+   "ac": 13,
+   "candidate": "Rodolfo Louis Fernandes",
+   "source": "SRC-ECI-AFF-RFERNANDES",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "1 pending case is detailed in item 5: FIR 14/2019, Old Goa police station, IPC sections 409 and 420 read with 34, described as illegal transfer of names on government land; charges not framed. (The abstract in Part B shows \"NIL\" for pending cases, which does not match item 5.)",
+     "claim_id": "CLM-13-aff-cases-pending",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-13-aff-cases-convicted",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: business; spouse: business. Income from business, interest, rent, capital gains and dividends",
+     "claim_id": "CLM-13-aff-profession",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 38,62,277; 2019-20 Rs 29,50,169; 2018-19 Rs 30,26,848; 2017-18 Rs 27,34,264; 2016-17 Rs 43,07,633",
+     "claim_id": "CLM-13-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "The same figures are listed for the spouse (FY 2020-21 Rs 38,62,277), with a separate PAN",
+     "claim_id": "CLM-13-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 4,91,83,401 (shown identically in the self and spouse columns, so likely jointly held): cash Rs 10,50,000; deposits Rs 3,37,58,952; investments Rs 25,31,401; debtors and advances Rs 56,97,020; vehicles Rs 44,51,528; gold 200 grams Rs 9,31,000",
+     "claim_id": "CLM-13-aff-movable-self",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 4,91,83,401: the same figure appears in the spouse column (apparently joint with the candidate, so not added twice)",
+     "claim_id": "CLM-13-aff-movable-spouse",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Current market value Rs 12,41,47,490: purchase cost Rs 1,67,15,726 and later construction cost Rs 29,55,482; includes a commercial building (market value Rs 1,45,39,988) and residential buildings (market value Rs 2,46,22,988) and agricultural and other land listed in annexures; shown identically in the spouse column",
+     "claim_id": "CLM-13-aff-immovable-self",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Rs 12,41,47,490: the same figure appears in the spouse column (apparently joint, so not added twice)",
+     "claim_id": "CLM-13-aff-immovable-spouse",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 36,08,091: loans from individuals or entities listed in annexure X (shown identically in the spouse column); no bank loans",
+     "claim_id": "CLM-13-aff-liab-self",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 36,08,091: the same figure appears in the spouse column (apparently joint)",
+     "claim_id": "CLM-13-aff-liab-spouse",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "None: loans or dues to banks and financial institutions are Nil",
+     "claim_id": "CLM-13-aff-bank-loan",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals and entities (candidate)",
+     "value": "Rs 36,08,091 from individuals or entities listed in annexure X (the lenders are private individuals and are not named here)",
+     "claim_id": "CLM-13-aff-loans-self",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals and entities (spouse)",
+     "value": "Rs 36,08,091 as above (shared figure)",
+     "claim_id": "CLM-13-aff-loans-spouse",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None declared; government dues Nil; no disputed liabilities",
+     "claim_id": "CLM-13-aff-other-liab",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets",
+     "value": "Jewellery: 200 grams of gold valued Rs 9,31,000 (at Rs 4,655 per gram, 15 Jan 2022)",
+     "claim_id": "CLM-13-aff-other-assets",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Personal loans and advances given: Rs 56,97,020 (annexure IV, shown in both columns)",
+     "claim_id": "CLM-13-aff-debtors",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None declared (Not Applicable)",
+     "claim_id": "CLM-13-aff-contracts",
+     "page": 5,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 173330891,
+    "spouse_assets": 0,
+    "self_liab": 3608091,
+    "spouse_liab": 0,
+    "movable_self": 49183401,
+    "immovable_self": 124147490
+   },
+   "income": {
+    "self": {
+     "2016-17": 4307633,
+     "2017-18": 2734264,
+     "2018-19": 3026848,
+     "2019-20": 2950169,
+     "2020-21": 3862277
+    },
+    "spouse": {
+     "2016-17": 4307633,
+     "2017-18": 2734264,
+     "2018-19": 3026848,
+     "2019-20": 2950169,
+     "2020-21": 3862277
+    }
+   },
+   "notes": [
+    "Sworn on 27 Jan 2022 at Panaji (INC candidate). Two filings exist for him in the portal (ids 1526 and 3010); the later one (3010) was read. The scanned filing was read from the text layer and page images.",
+    "Where the self and spouse columns show identical figures they are treated as joint holdings and counted once under the candidate; the spouse is not named. Annexure details (accounts, properties, lenders) are not itemised here.",
+    "Address, telephone, e-mail, PAN, vehicle registrations and account numbers are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 1,
+   "cases_text": "One pending case is declared in item 5: FIR 14/2019 at Old Goa police station under IPC sections 409 and 420 read with 34 (described as illegal transfer of names on government land). The affidavit states charges have not been framed; the Part B abstract lists pending cases as NIL, which does not match item 5. An FIR is an allegation, not a finding.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 4, annexure X)",
+   "case_types": [
+    "Alleged criminal breach of trust and cheating (IPC 409, 420 r/w 34): illegal transfer of names on government land (FIR 2019; charges not framed)"
+   ],
+   "extra_entities": [],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2012-03-06",
+      "party": "Independent",
+      "event": "Contested St. Cruz as an independent in 2012, in the seat previously held by his mother Victoria Fernandes, and lost by 2,336 votes; contested again as an independent in 2017 and lost (Wikipedia)",
+      "claim_id": "CLM-13-party-ind12",
+      "sources": [
+       "SRC-WIKI-RFERNANDES"
+      ],
+      "note": "Wikipedia only; the date is a placeholder for sorting."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "INC",
+      "event": "Won St. Cruz on an Indian National Congress ticket in the 2022 election by 2,406 votes",
+      "claim_id": "CLM-13-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-RFERNANDES"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-09-14",
+      "party": "BJP",
+      "event": "Joined the BJP in September 2022 with other Congress MLAs (Wikipedia, citing the Times of India)",
+      "claim_id": "CLM-13-party-bjp22",
+      "sources": [
+       "SRC-WIKI-RFERNANDES"
+      ],
+      "note": "Wikipedia only."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [
+    {
+     "name": "Victoria Fernandes",
+     "relation": "Mother",
+     "role": "Former holder of the St. Cruz seat (public office), per Wikipedia",
+     "claim_id": "CLM-13-rel-mother",
+     "sources": [
+      "SRC-WIKI-RFERNANDES"
+     ]
+    }
+   ],
+   "education": {
+    "category": "12th Pass",
+    "detail": "XIIth, Dhempe College of Arts and Science, Panaji, batch of 1982",
+    "claim_id": "CLM-13-education",
+    "source": "SRC-ECI-AFF-RFERNANDES",
+    "page": 5
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Rodolfo Louis Fernandes",
+      "party": "INC",
+      "votes": 8841,
+      "pct": 38.97,
+      "electors": 29298,
+      "claim_id": "CLM-13-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Antonio Caetano Fernandes",
+      "party": "BJP",
+      "votes": 6377,
+      "pct": 28.11,
+      "electors": 29298,
+      "claim_id": "CLM-13-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Amit Palekar",
+      "party": "AAAP",
+      "votes": 4098,
+      "pct": 18.06,
+      "electors": 29298,
+      "claim_id": "CLM-13-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Ajay Tipu Kholkar",
+      "party": "RVLTGONP",
+      "votes": 2497,
+      "pct": 11.01,
+      "electors": 29298,
+      "claim_id": "CLM-13-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Victor Benjamin Gonsalves",
+      "party": "AITC",
+      "votes": 523,
+      "pct": 2.31,
+      "electors": 29298,
+      "claim_id": "CLM-13-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 349,
+      "pct": 1.54,
+      "electors": 29298,
+      "claim_id": "CLM-13-cand-6"
+     }
+    ],
+    "margin": 2464,
+    "margin_claim": "CLM-13-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 29298
+   },
+   "own_questions": {
+    "total": 390,
+    "by_year": {
+     "2022": 144,
+     "2023": 74,
+     "2024": 78,
+     "2025": 48,
+     "2026": 46
+    },
+    "topics": {
+     "Other": 112,
+     "Jobs & welfare": 57,
+     "Education & skills": 38,
+     "Water & sanitation": 38,
+     "Roads & transport": 37,
+     "Land & housing": 24,
+     "Power & energy": 18,
+     "Mining & environment": 18,
+     "Tourism, sports & culture": 13,
+     "Agriculture & fisheries": 12,
+     "Law, police & courts": 12,
+     "Health": 11
+    },
+    "recent": [
+     {
+      "date": "2026-11-25",
+      "no": "096",
+      "title": "Walking Track To The Service Roads"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "095",
+      "title": "Plots Allotted In St. Cruz Constituency"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "005C",
+      "title": "Delay In Construction Of Culverts"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "005B",
+      "title": "Historic Photos Of Opinion Poll"
+     },
+     {
+      "date": "2026-11-25",
+      "no": "005A",
+      "title": "Solar Panels For Houses In St. Cruz Constituency"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "017C",
+      "title": "Public Water Supply In Chimbel Village"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "017B",
+      "title": "Installation Of Solar Panels Through Subsidy"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "017A",
+      "title": "Underground Cabling For L.T. Power Lines"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "120",
+      "title": "Records Of Opinion Poll And Other Historic Agitations In Goa"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "016C",
+      "title": "Desilting Of Rivulet Near Khare Sankhav"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "016B",
+      "title": "Prolonged Culvert Construction Timeline"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "016A",
+      "title": "Dilapidated Condition Of Sluice Gate Near 4 Pillars Monument"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "151",
+      "title": "Refund Of Money To Villagers"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "150",
+      "title": "Securing Water Storage In Lakes Across Goa"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "149",
+      "title": "Details Of Plots Assigned In S. No. 42/1 Of Village Chimbel"
+     }
+    ],
+    "claim_id": "CLM-13-laq-tabled",
+    "source": "SRC-EAS-LAQ-13"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "No private company is named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "His mother, who previously held the seat, is named from Wikipedia; the spouse is not a public representative and is not named."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names no private company or firm; holdings are in annexures (deposits, investments, land and buildings) and lenders are private individuals who are not named here. No director search was run in this pass."
+  },
+  "35": {
+   "ac": 35,
+   "candidate": "Cruz Silva",
+   "source": "SRC-ECI-AFF-CSILVA",
+   "uploaded": "2022-01-25",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-35-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-35-aff-cases-convicted",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: civil engineer and real estate; spouse: real estate. Source of income: real estate business",
+     "claim_id": "CLM-35-aff-profession",
+     "page": 20,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2019-20 Rs 9,91,800; 2018-19 Rs 7,33,115; 2017-18 Rs 6,34,548; 2016-17 Rs 6,26,828; 2015-16 Rs 7,00,762",
+     "claim_id": "CLM-35-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "The same figures are listed for the spouse (FY 2019-20 Rs 9,91,800), with a separate PAN",
+     "claim_id": "CLM-35-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 92,85,982: cash Rs 40,000 and bank balances, insurance policies, vehicles (a pickup truck, a jeep, scooters, a truck, a car and a JCB machine) and gold (200 grams, Rs 9,41,000)",
+     "claim_id": "CLM-35-aff-movable-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 16,25,607: cash Rs 20,000, bank balances, insurance policies and gold (300 grams, Rs 13,50,000)",
+     "claim_id": "CLM-35-aff-movable-spouse",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Current market value Rs 10,17,61,470: purchase cost Rs 4,60,69,800 and development or construction cost Rs 3,96,60,470; non-agricultural land plots at Velim, Sarzora, Ambelim and Carmona, a commercial building at Veroda and residential buildings and flats, all self-acquired (one plot gifted)",
+     "claim_id": "CLM-35-aff-immovable-self",
+     "page": 18,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Current market value Rs 70,00,000: purchase cost Rs 2,27,400 and development cost Rs 45,00,000; self-acquired",
+     "claim_id": "CLM-35-aff-immovable-spouse",
+     "page": 23,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 95,88,514: housing loans from State Bank of India (Rs 37,16,416) and Bank of Baroda (Rs 11,21,477), a Bank of Baroda car loan (Rs 77,553), a Corporation Bank gold loan (Rs 5,73,068) and personal loans from three individuals totalling Rs 41,00,000",
+     "claim_id": "CLM-35-aff-liab-self",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-35-aff-liab-spouse",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "State Bank of India housing loan Rs 37,16,416; Bank of Baroda housing loan Rs 11,21,477; Bank of Baroda car loan Rs 77,553; Corporation Bank gold loan Rs 5,73,068 (total Rs 54,88,514)",
+     "claim_id": "CLM-35-aff-bank-loan",
+     "page": 18,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals and entities (candidate)",
+     "value": "Personal loans of Rs 3,50,000, Rs 2,50,000 and Rs 35,00,000 (Rs 41,00,000 in all) from three private individuals, who are not named here",
+     "claim_id": "CLM-35-aff-loans-self",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals and entities (spouse)",
+     "value": "None (Nil)",
+     "claim_id": "CLM-35-aff-loans-spouse",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None declared; no government dues and no liabilities in dispute",
+     "claim_id": "CLM-35-aff-other-liab",
+     "page": 19,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets",
+     "value": "Gold: 200 grams (candidate, Rs 9,41,000) and 300 grams (spouse, Rs 13,50,000); dependants also hold gold",
+     "claim_id": "CLM-35-aff-other-assets",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-35-aff-debtors",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None declared (Nil) by the candidate, spouse, dependants, trusts, firms or companies",
+     "claim_id": "CLM-35-aff-contracts",
+     "page": 21,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 111047452,
+    "spouse_assets": 8625607,
+    "self_liab": 9588514,
+    "spouse_liab": 0,
+    "movable_self": 9285982,
+    "immovable_self": 101761470
+   },
+   "income": {
+    "self": {
+     "2015-16": 700762,
+     "2016-17": 626828,
+     "2017-18": 634548,
+     "2018-19": 733115,
+     "2019-20": 991800
+    },
+    "spouse": {
+     "2015-16": 700762,
+     "2016-17": 626828,
+     "2017-18": 634548,
+     "2018-19": 733115,
+     "2019-20": 991800
+    }
+   },
+   "notes": [
+    "Verified at Margao on 25 Jan 2022 (AAP candidate). Two filings exist for him in the portal (ids 2833 and 2836); the later one (2836) was read from page images because it has no text layer.",
+    "The dependants are three sons and a daughter, who are not named here; their declared movable assets are not added to the candidate totals.",
+    "Address, telephone, e-mail, PAN, vehicle registrations and account numbers are omitted; the spouse and private lenders are not named.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (pages 18 to 19)",
+   "case_types": [],
+   "extra_entities": [],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2017-01-01",
+      "party": "AAP",
+      "event": "Wikipedia's infobox lists him as a member of the Aam Aadmi Party from 2017",
+      "claim_id": "CLM-35-party-aap17",
+      "sources": [
+       "SRC-WIKI-CSILVA"
+      ],
+      "note": "Wikipedia only; the date is a placeholder for sorting."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "AAP",
+      "event": "Won Velim on an Aam Aadmi Party ticket in the 2022 election by 169 votes, succeeding Filipe Nery Rodrigues (Wikipedia)",
+      "claim_id": "CLM-35-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-CSILVA",
+       "SRC-WIKI-CSILVA"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-05-24",
+      "party": "AAP",
+      "event": "Named AAP Working President on 24 May 2022 (Wikipedia infobox)",
+      "claim_id": "CLM-35-party-wp22",
+      "sources": [
+       "SRC-WIKI-CSILVA"
+      ],
+      "note": "Wikipedia only."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate Professional",
+    "detail": "Bachelor of Engineering, Goa Engineering College, Farmagudi (Goa University), 1992",
+    "claim_id": "CLM-35-education",
+    "source": "SRC-ECI-AFF-CSILVA",
+    "page": 21
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Cruz Silva",
+      "party": "AAAP",
+      "votes": 5390,
+      "pct": 23.04,
+      "electors": 31534,
+      "claim_id": "CLM-35-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "D'Silva Savio",
+      "party": "INC",
+      "votes": 5221,
+      "pct": 22.32,
+      "electors": 31534,
+      "claim_id": "CLM-35-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Benjamin Silva",
+      "party": "AITC",
+      "votes": 4134,
+      "pct": 17.67,
+      "electors": 31534,
+      "claim_id": "CLM-35-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Dagley Fernandes",
+      "party": "RVLTGONP",
+      "votes": 3653,
+      "pct": 15.62,
+      "electors": 31534,
+      "claim_id": "CLM-35-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Filipe Nery Rodrigues",
+      "party": "NCP",
+      "votes": 3420,
+      "pct": 14.62,
+      "electors": 31534,
+      "claim_id": "CLM-35-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Savio Rodrigues",
+      "party": "BJP",
+      "votes": 1331,
+      "pct": 5.69,
+      "electors": 31534,
+      "claim_id": "CLM-35-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 241,
+      "pct": 1.03,
+      "electors": 31534,
+      "claim_id": "CLM-35-cand-7"
+     }
+    ],
+    "margin": 169,
+    "margin_claim": "CLM-35-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 31534
+   },
+   "own_questions": {
+    "total": 1000,
+    "by_year": {
+     "2022": 189,
+     "2023": 332,
+     "226": 1,
+     "227": 8,
+     "228": 16,
+     "229": 18,
+     "231": 15,
+     "232": 18,
+     "233": 17,
+     "234": 17,
+     "235": 16,
+     "236": 15,
+     "237": 16,
+     "238": 17,
+     "239": 18,
+     "240": 15,
+     "241": 13,
+     "242": 15,
+     "243": 18,
+     "244": 18,
+     "245": 15,
+     "246": 16,
+     "247": 15,
+     "248": 19,
+     "249": 16,
+     "250": 22,
+     "251": 13,
+     "252": 17,
+     "253": 9,
+     "255": 19,
+     "256": 15,
+     "257": 17,
+     "258": 15
+    },
+    "topics": {
+     "Other": 467,
+     "Education & skills": 123,
+     "Jobs & welfare": 62,
+     "Tourism, sports & culture": 61,
+     "Mining & environment": 58,
+     "Land & housing": 58,
+     "Roads & transport": 39,
+     "Water & sanitation": 34,
+     "Agriculture & fisheries": 33,
+     "Health": 27,
+     "Law, police & courts": 21,
+     "Power & energy": 17
+    },
+    "recent": [
+     {
+      "date": "258",
+      "no": "174",
+      "title": "Deposit Refund Scheme"
+     },
+     {
+      "date": "258",
+      "no": "061",
+      "title": "Notified Protected Sites And Safety/Security Provisions"
+     },
+     {
+      "date": "258",
+      "no": "060",
+      "title": "Safety Of Staff On Duty"
+     },
+     {
+      "date": "258",
+      "no": "059",
+      "title": "Three Phase Power Connection To Ehn Dwellings At Mandur, St. Andre"
+     },
+     {
+      "date": "258",
+      "no": "058",
+      "title": "Television/Internet Cables And Hoardings/Banners/Charges"
+     },
+     {
+      "date": "258",
+      "no": "057",
+      "title": "Ferry Services And Staff Strength"
+     },
+     {
+      "date": "258",
+      "no": "056",
+      "title": "Czmp 2019"
+     },
+     {
+      "date": "258",
+      "no": "055",
+      "title": "Minutes Of Meeting Of Various Authorities/Boards"
+     },
+     {
+      "date": "258",
+      "no": "054",
+      "title": "Missing Ml Saligao Vessel"
+     },
+     {
+      "date": "258",
+      "no": "053",
+      "title": "Vacancies And Administrative Setup"
+     },
+     {
+      "date": "258",
+      "no": "052",
+      "title": "Existing Vacant Plots/Houses/Flats"
+     },
+     {
+      "date": "258",
+      "no": "051",
+      "title": "Subletting Of Shacks"
+     },
+     {
+      "date": "258",
+      "no": "050",
+      "title": "Staff Strength"
+     },
+     {
+      "date": "258",
+      "no": "049",
+      "title": "St Fund Utilization"
+     },
+     {
+      "date": "258",
+      "no": "020A",
+      "title": "Shifting Of Premises"
+     }
+    ],
+    "claim_id": "CLM-35-laq-tabled",
+    "source": "SRC-EAS-LAQ-35"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "No private company is named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative holding public office is listed: the affidavit names the spouse and dependants, who are not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names no private company or firm; the candidate and spouse declare civil engineering and real estate as their occupation, and declared property is itemised in annexures. No director search was run in this pass."
   }
  },
  "dept_questions": {
