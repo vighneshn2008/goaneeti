@@ -15,14 +15,14 @@ def _sc(o):
     return o
 w = lambda p, o: p.write_text(json.dumps(_sc(o), ensure_ascii=False, separators=(",", ":")), encoding="utf8")
 def _csv(b):
-    rows = list(csv.reader(io.StringIO(b.decode("utf8-sig"))))
+    rows = list(csv.reader(io.StringIO(b.decode("utf-8-sig"))))
     if rows:
         ix = [i for i, h in enumerate(rows[0]) if "excerpt" in h.lower()]
         for r in rows[1:]:
             for i in ix:
                 if i < len(r): r[i] = scrub(r[i])
     o = io.StringIO(); csv.writer(o).writerows(rows); return o.getvalue().encode("utf8")
-allc = api.claims(limit=1000)
+allc = api.claims(limit=100000)
 w(OUT / "claims.json", allc)
 for c in allc: w(OUT / "claims" / (c["claim_id"] + ".json"), api.claim(c["claim_id"]))
 w(OUT / "qa.json", qa.run(db.connect(), False)); w(OUT / "sources.json", api.sources())
