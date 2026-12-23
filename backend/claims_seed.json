@@ -3337,6 +3337,21 @@
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2012-56": {
+   "title": "MyNeta: Ramesh Tawadkar - affidavit information, Goa 2012",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2012/candidate.php?candidate_id=56",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-23T14:09:20Z",
+   "published": null,
+   "content_hash": "566ea8696da3586731f720c09d380dd2eb6255b074cd3bd5118a6a9c28287bc8",
+   "archive": "archive/myneta/goa2012_cand56.html",
+   "method": "HTTP fetch of the public candidate page (read as text)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. The ECI PDF for 2012 was not retrieved. Same name, party and constituency as the 2022 winner; identity by name and constituency only.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-23"
   }
  },
  "claims": [
@@ -30163,6 +30178,22 @@
    "alternatives": null,
    "note": "Computed from the ECI detailed results.",
    "claim_description": "Victory margin (2022), computed from ECI votes",
+   "origin": "researcher_pipeline"
+  },
+  {
+   "claim_id": "CLM-40-earlier-affidavits",
+   "entity_type": "constituency_mla",
+   "entity_id": "AC40",
+   "attribute_name": "Earlier declared wealth, liabilities and cases (2012) from MyNeta",
+   "original_value": "2012: assets Rs 8,136,255, liabilities Rs 3,166,400, 0 declared case(s)",
+   "sources": [
+    "SRC-MN-2012-56"
+   ],
+   "verification_status": "Single-source reported",
+   "valid_from": "2026-12-23",
+   "alternatives": null,
+   "note": "Secondary source (ADR re-keying of the affidavit); the ECI PDF for 2012 was not retrieved.",
+   "claim_description": "Totals as shown on the MyNeta candidate page for the 2012 election",
    "origin": "researcher_pipeline"
   }
  ]

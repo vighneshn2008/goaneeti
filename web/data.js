@@ -4654,6 +4654,21 @@ window.GN_DATA = {
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-MN-2012-56": {
+   "title": "MyNeta: Ramesh Tawadkar - affidavit information, Goa 2012",
+   "publisher": "Association for Democratic Reforms (ADR) / MyNeta.info",
+   "url": "https://www.myneta.info/goa2012/candidate.php?candidate_id=56",
+   "tier": 3,
+   "category": "Secondary (documented civil-society research)",
+   "retrieved": "2026-12-23T14:09:20Z",
+   "published": null,
+   "content_hash": "566ea8696da3586731f720c09d380dd2eb6255b074cd3bd5118a6a9c28287bc8",
+   "archive": "archive/myneta/goa2012_cand56.html",
+   "method": "HTTP fetch of the public candidate page (read as text)",
+   "reliability": "ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. The ECI PDF for 2012 was not retrieved. Same name, party and constituency as the 2022 winner; identity by name and constituency only.",
+   "reuse": "Cite and link; do not mirror full pages",
+   "verified_on": "2026-12-23"
   }
  },
  "constituencies": [
@@ -21144,6 +21159,29 @@ window.GN_DATA = {
      }
     ]
    },
+   "earlier": [
+    {
+     "year": 2012,
+     "party": "Bharatiya Janata Party",
+     "assets": 8136255,
+     "liabilities": 3166400,
+     "cases": 0,
+     "declared_cases": 0,
+     "case_detail": null,
+     "source": "SRC-MN-2012-56"
+    },
+    {
+     "year": 2022,
+     "party": "Bharatiya Janata Party",
+     "assets": 16478625,
+     "liabilities": 4074196,
+     "cases": 1,
+     "declared_cases": 1,
+     "case_detail": null,
+     "source": "SRC-ECI-AFF-TAWADKAR"
+    }
+   ],
+   "earlier_affidavits_note": "The 2012 figures are from MyNeta (ADR) and the 2022 figures are the candidate and spouse totals from the ECI affidavit; MyNeta also adds dependants, so totals are not strictly like-for-like. A 2017 declaration was not found: he was denied the party ticket that year (Wikipedia) and the 2017 candidate list was not searched.",
    "dept_questions": {
     "total": 173,
     "by_year": {

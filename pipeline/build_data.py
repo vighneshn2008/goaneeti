@@ -1005,7 +1005,7 @@ AFF_ONLY[8]["education"] = aff_education(8, cand_id=61); AFF_ONLY[19]["education
 # Calangute: earlier-election affidavits (MyNeta 2012 and 2017 pages for Michael Lobo; same name and constituency) beside the 2022 MyNeta page
 def _mn_page(fl):
     t = open(ROOT / fl, encoding="utf8", errors="ignore").read(); x = re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>", "", t, flags=re.S)); x = re.sub(r"<[^>]+>", " ", x).replace("&nbsp;", " "); x = re.sub(r"\s+", " ", x)
-    m = re.search(r"Criminal Cases: (\d+) Assets & Liabilities Assets: Rs ([\d,]+).*?Liabilities: Rs ([\d,]+)", x); return int(m.group(1)), int(m.group(2).replace(",", "")), int(m.group(3).replace(",", "")), t
+    m = re.search(r"(?:Criminal Cases: (\d+)|No criminal cases) Assets & Liabilities Assets: Rs ([\d,]+).*?Liabilities: Rs ([\d,]+)", x); return int(m.group(1) or 0), int(m.group(2).replace(",", "")), int(m.group(3).replace(",", "")), t
 _lb = []
 for _y, _cid, _party in ((2012, 64, "Bharatiya Janata Party"), (2017, 29, "Bharatiya Janata Party"), (2022, 61, None)):
     _fl = f"archive/myneta/goa{_y}_cand{_cid}.html"
@@ -1166,6 +1166,15 @@ _by[3]["corporate"]["registry_note"] = "A director search under the name Chandra
 _by[16]["corporate"]["registry_note"] = "A director search under the full name Premendra Vishnu Shet (ZaubaCorp, 22 Dec 2026) returned 0 records; searches under a shorter spelling were not run."
 
 exec(compile(open(ROOT / "pipeline/light_profiles.py", encoding="utf8").read(), "light_profiles.py", "exec"))
+# Canacona: 2012 declaration (MyNeta candidate 56, same name, party and constituency; the page links the 2022 declaration) beside the 2022 ECI affidavit totals (candidate + spouse)
+_nc, _as, _li, _t12 = _mn_page("archive/myneta/goa2012_cand56.html")
+src("SRC-MN-2012-56", title="MyNeta: Ramesh Tawadkar - affidavit information, Goa 2012", publisher="Association for Democratic Reforms (ADR) / MyNeta.info", url=MN_URL[2012] % 56, tier=3, category="Secondary (documented civil-society research)",
+    retrieved=mt(ROOT / "archive/myneta/goa2012_cand56.html"), published=None, content_hash=sha(ROOT / "archive/myneta/goa2012_cand56.html"), archive="archive/myneta/goa2012_cand56.html", method="HTTP fetch of the public candidate page (read as text)",
+    reliability="ADR summary of the candidate's self-declared affidavit, re-keyed by ADR. The ECI PDF for 2012 was not retrieved. Same name, party and constituency as the 2022 winner; identity by name and constituency only.", reuse="Cite and link; do not mirror full pages", verified_on="2026-12-23")
+AFF_ONLY[40]["earlier"] = [dict(year=2012, party="Bharatiya Janata Party", assets=_as, liabilities=_li, cases=_nc, declared_cases=_nc, case_detail=None, source="SRC-MN-2012-56"),
+    dict(year=2022, party="Bharatiya Janata Party", assets=7758817 + 8719808, liabilities=3201496 + 872700, cases=1, declared_cases=1, case_detail=None, source="SRC-ECI-AFF-TAWADKAR")]
+AFF_ONLY[40]["earlier_affidavits_note"] = "The 2012 figures are from MyNeta (ADR) and the 2022 figures are the candidate and spouse totals from the ECI affidavit; MyNeta also adds dependants, so totals are not strictly like-for-like. A 2017 declaration was not found: he was denied the party ticket that year (Wikipedia) and the 2017 candidate list was not searched."
+claim("CLM-40-earlier-affidavits", 40, "Earlier declared wealth, liabilities and cases (2012) from MyNeta", f"2012: assets Rs {_as:,}, liabilities Rs {_li:,}, {_nc} declared case(s)", ["SRC-MN-2012-56"], "Single-source reported", "2026-12-23", desc="Totals as shown on the MyNeta candidate page for the 2012 election", note="Secondary source (ADR re-keying of the affidavit); the ECI PDF for 2012 was not retrieved.")
 json.dump(dict(sources=SOURCES, claims=CLAIMS), open(ROOT / "backend/claims_seed.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
 for _ac_, _dq_ in DEPTQ.items():
     if _ac_ in AFF_ONLY: AFF_ONLY[_ac_].setdefault("dept_questions", _dq_)

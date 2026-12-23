@@ -686,6 +686,18 @@
       ${tile("white", "chart", "What they are about", top.map(([t, n]) => `<div class="b" style="grid-template-columns:200px 1fr"><span>${esc(t)}</span><span><i style="display:block;height:10px;width:${Math.max(3, Math.round((n / mx) * 100))}%;background:#F28C28"></i> <small>${fmt(n)}</small></span></div>`).join(""), "Topic read from title keywords only; 'Other' means no keyword matched.", "")}</div>
       <h3 style="margin:18px 0 8px">Most recent question titles</h3><ul class="plain">${q.recent.map((r) => `<li>${esc(r.title)} <small>· sitting ${r.sitting}, no. ${esc(r.no)}</small></li>`).join("")}</ul>`;
   }
+  const DEPTAC = { 40: 40 };
+  let DD_P = null; const deptDetail = () => (DD_P = DD_P || fetch("laq_dept_detail.json?v=163").then((r) => r.json()).catch(() => ({})));
+  function deptReplies(ac) {
+    const id = "dr" + ac;
+    AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const DD = await deptDetail(); const L = Object.values(DD).filter((e) => e.code === DEPTAC[ac]).sort((a, b) => (b.d || "").localeCompare(a.d || ""));
+      if (!L.length) { box.innerHTML = ""; return; }
+      const withA = L.filter((e) => e.a).length;
+      const row = (e) => `<details class="mrow" data-s="${esc((e.ti + " " + (e.a || "")).toLowerCase())}"><summary><b>${esc(e.ti)}</b> <small>· ${esc(fdate(e.d))}, no. ${esc(e.no)}</small></summary>${e.a ? `<p class="sub" style="margin:6px 0"><i>Reply text as extracted from the Assembly's PDF (first part; it begins with the question and may contain extraction errors):</i></p><p style="margin:0 0 6px">${esc(e.a.slice(0, 900))}${e.a.length > 900 ? "…" : ""}</p>` : `<p class="sub" style="margin:6px 0">${e.sc ? "The reply PDF is a scanned image; its text was not read." : "No reply PDF was available."}</p>`}</details>`;
+      box.innerHTML = `<h3 style="margin:22px 0 8px">Replies to questions put to his departments</h3><p class="sub"><b>${fmt(L.length)}</b> questions, <b>${fmt(withA)}</b> with reply text read from the Assembly's reply PDFs. Excerpts are not summaries and are not checked against the PDFs; open the Assembly page for the original. Annexures (tables) are not reproduced.</p><input class="search" id="${id}q" placeholder="Search questions and replies" style="width:100%;max-width:420px;margin:0 0 10px"><div id="${id}l">${L.map(row).join("")}</div>`;
+      document.getElementById(id + "q").addEventListener("input", (ev) => { const v = ev.target.value.toLowerCase(); document.querySelectorAll("#" + id + "l details").forEach((d) => { d.style.display = !v || d.dataset.s.includes(v) ? "" : "none"; }); }); });
+    return `<div id="${id}"></div>`;
+  }
   function ministryTab(ac) {
     const d = dirBy[ac], pf = d.council && d.council.portfolios_text, q = (D.dept_questions || {})[ac], id = "mn" + ac;
     AFTER.push(async () => { const box = document.getElementById(id); if (!box) return; const ALL = (await issuesTL())[ac] || [], T = ALL.filter((t) => t.kind === "ministry"), SUM = ALL.filter((t) => t.kind === "msum");
@@ -697,7 +709,7 @@
         ${groups.map((g) => `<div class="phist sumcard" style="margin:0 0 16px"><h3 style="margin:0 0 4px">${esc(g.s.topic)}</h3><p style="margin:0 0 10px">${esc(g.s.basis)}</p><div class="two"><div><h4 style="margin:0 0 6px">Work reported</h4>${g.th.map(th).join("") || '<small>None grouped yet.</small>'}</div><div><h4 style="margin:0 0 6px">Opposition reported</h4>${g.op.length ? g.op.map(th).join("") : "<small>None found in the headlines checked.</small>"}</div></div><details style="margin-top:8px"><summary><small>${g.s.items.length} headlines behind the sentence</small></summary><ul class="plain">${[...g.s.items].reverse().map(hl).join("")}</ul></details></div>`).join("")}${loose.map(th).join("")}`; });
     return `<h3 style="margin:0 0 8px">Office and portfolios</h3><table class="t"><tr><th>Office</th><td>${esc(d.office || "")} ${cb("", "Assembly page", [d.source])}</td></tr>${pf ? `<tr><th>Portfolios</th><td>${esc(pf)} ${cb(d.council_claim, "Council of Ministers entry")}</td></tr>` : ""}</table>
       <div id="${id}"><div class="empty">Reading the news index…</div></div>${deptQ(ac)}
-      <div class="hint" style="margin-top:14px">Replies to these questions are not included yet.</div>`;
+      ${DEPTAC[ac] ? deptReplies(ac) : `<div class="hint" style="margin-top:14px">Replies to these questions are not included yet.</div>`}`;
   }
   function ownQ(q) {
     const yr = Object.entries(q.by_year), top = Object.entries(q.topics), mx = Math.max(...top.map((t) => t[1]));
