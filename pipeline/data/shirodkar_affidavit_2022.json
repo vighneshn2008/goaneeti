@@ -1,0 +1,219 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 1176; uploaded 2022-01-31). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 22,
+ "ac": "Shiroda",
+ "candidate": "Subhash A. Shirodkar",
+ "party": "Bharatiya Janata Party",
+ "uploaded": "2022-01-31",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Shiroda, 2022 (portal id 1176; uploaded 2022-01-31)",
+  "archive": "archive/eci_affidavits/shirodkar_2022_a1176.pdf",
+  "sha256": "a1ed8ab17fdb376bddb5bfab53fd88a97a9c30b6f17021263debb335e175b82f",
+  "pages": 14,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case and no conviction is declared: items 5 and 6 read \"Nil\".",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2016-17": 558605,
+   "2017-18": 742421,
+   "2018-19": 1332266,
+   "2019-20": 316420,
+   "2020-21": 70000
+  },
+  "spouse": {
+   "2016-17": 558605,
+   "2017-18": 622421,
+   "2018-19": 1237266,
+   "2019-20": 246420,
+   "2020-21": 0
+  }
+ },
+ "totals": {
+  "self_assets": 40524332,
+  "spouse_assets": 8707093,
+  "self_liab": 12662138,
+  "spouse_liab": 4326361,
+  "movable_self": 39874332,
+  "immovable_self": 650000
+ },
+ "loan_lenders": {
+  "self": {},
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [
+  {
+   "name": "Vedanta Real Estate Developers",
+   "kind": "Partnership firm in which the candidate has invested capital (Rs 3,11,23,464.75); named in the contracts row",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Capital investment Rs 3,11,23,464.75"
+  },
+  {
+   "name": "Shivgram Education Society",
+   "kind": "Education society (the candidate and spouse advanced money to it)",
+   "who": "Self",
+   "key": "debtors",
+   "val": "Rs 46,35,114 (candidate) and Rs 53,82,495 (spouse)"
+  }
+ ],
+ "notes": [
+  "Sworn in January 2022 (BJP candidate); the filing is a scan with no text layer, read from the page images. Two filings by this candidate appear on the portal (ids 1172 and 1176); the later, 1176, was used.",
+  "The home address, telephone, e-mail, PAN, vehicle registrations, bank account and policy numbers, the dependant and the private lender are omitted or unnamed.",
+  "Page numbers are PDF page numbers (the printed numbers run one lower)."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared (Nil)",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me; Part B item 5: Nil",
+   "page": 4
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared (Nil)",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence; Part B item 6: Nil",
+   "page": 4
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: business; spouse: housewife",
+   "excerpt": "(9) Self: Business; Spouse: Housewife; (9A) Self: Business",
+   "page": 11
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 70,000; 2019-20 Rs 3,16,420; 2018-19 Rs 13,32,266; 2017-18 Rs 7,42,421; 2016-17 Rs 5,58,605",
+   "excerpt": "(4) Self: Rs. 70,000.00 (2020-21); Rs. 3,16,420.00 (2019-20); Rs. 13,32,266.00 (2018-19); Rs. 7,42,421.00 (2017-18); Rs. 5,58,605.00 (2016-17)",
+   "page": 3
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "FY 2020-21 nil; 2019-20 Rs 2,46,420; 2018-19 Rs 12,37,266; 2017-18 Rs 6,22,421; 2016-17 Rs 5,58,605",
+   "excerpt": "(4) Spouse: 0 (2020-21); Rs. 2,46,420.00 (2019-20); Rs. 12,37,266.00 (2018-19); Rs. 6,22,421.00 (2017-18); Rs. 5,58,605.00 (2016-17)",
+   "page": 3
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 3,98,74,332.37: bank and co-operative deposits, loan shares of a co-operative bank (Rs 3,00,000) and a mutual fund (Rs 75,000), loans and advances to educational bodies (Shivgram Education Society Rs 46,35,114 and two colleges Rs 10,65,024 and Rs 11,80,000), an Innova car bought in 2011-12 (Rs 12,31,919), gold 50 g (Rs 1,65,150) and a capital investment of Rs 3,11,23,464.75 in the partnership firm Vedanta Developers",
+   "excerpt": "(7)A Gross Total Value: Self Rs. 3,98,74,332.37",
+   "page": 12
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 59,17,092.89: deposits, loan shares of a co-operative bank (Rs 1,25,000), two single-premium insurance policies, an advance to Shivgram Education Society (Rs 53,82,494.97) and gold 100 g (Rs 3,30,300)",
+   "excerpt": "(7)A Gross Total Value: Spouse Rs. 59,17,092.89",
+   "page": 12
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Current market value Rs 6,50,000, all inherited: a share of an inherited residential house in the constituency; nil self-acquired property",
+   "excerpt": "(7)B Immovable Assets: Self Rs. 6,50,000.00; inherited Rs. 6,50,000.00",
+   "page": 12
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Current market value Rs 27,90,000: a flat bought in 1997 (purchase price Rs 4,90,000; market value Rs 23,00,000) and other land",
+   "excerpt": "(7)B Immovable Assets: Spouse Rs. 27,90,000.00; purchase Rs. 4,90,000.00; self-acquired market value Rs. 23,00,000.00",
+   "page": 12
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 1,26,62,137.90: a co-operative bank loan of Rs 86,62,137.90 and an unsecured loan of Rs 40,00,000 from one private individual (not named here)",
+   "excerpt": "(8) Grand total of liabilities: Self Rs. 1,26,62,137.90",
+   "page": 13
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Rs 43,26,360.68: a co-operative bank loan",
+   "excerpt": "(8) Spouse Rs. 43,26,360.68",
+   "page": 13
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "VPK Urban Co-op. Bank: Rs 86,62,137.90 (candidate) and Rs 43,26,360.68 (spouse)",
+   "excerpt": "(8)(i) VPK Urban Co-op. Bank: Rs.86,62,137.90 (Self); Rs.43,26,360.68 (Spouse)",
+   "page": 10
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from individuals (candidate)",
+   "value": "Unsecured loan of Rs 40,00,000 from one private individual (not named here)",
+   "excerpt": "(8) Loan or dues to any other individuals/entity: Unsecured Loan Rs.40,00,000.00",
+   "page": 10
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from individuals (spouse)",
+   "value": "Nil",
+   "excerpt": "(8) Spouse: Nil",
+   "page": 10
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "None; no government dues and none in dispute; no government accommodation was occupied in the last ten years",
+   "excerpt": "(8) Any other liability: Nil; Government dues: Nil",
+   "page": 10
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "Capital investment of Rs 3,11,23,464.75 in the partnership firm Vedanta Developers (named in the affidavit as Vedanta Real Estate Developers); advances to Shivgram Education Society and two colleges it runs",
+   "excerpt": "(7)A(viii) Investment of Capital in Vedanta Developers Rs. 3,11,23,464.75; (v) Shivgram Edn. Sty.",
+   "page": 7
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Loans and advances to Shivgram Education Society (Rs 46,35,114 candidate; Rs 53,82,495 spouse) and two colleges (Rs 10,65,024 and Rs 11,80,000)",
+   "excerpt": "(7)A(v) Personal loans/advance given to any person or entity",
+   "page": 7
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts or companies; the row for partnership firms in which the candidate or spouse are partners names Vedanta Real Estate Developers",
+   "excerpt": "(9B)(a)-(d) NIL; (e) contracts entered into by Partnership Firms in which candidate or spouse or dependants are partners: VEDANTA REAL ESTATE DEVELOPERS; (f) NIL",
+   "page": 11
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (page 10)",
+ "education": {
+  "category": "Others",
+  "detail": "Inter Arts, 1971, Parvatibai Chowgule College, Margao; teaching diploma, Lingraj College, Belgaum",
+  "page": 12
+ }
+}

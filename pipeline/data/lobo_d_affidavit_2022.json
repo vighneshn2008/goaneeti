@@ -1,0 +1,207 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2336; uploaded 2022-01-27). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 6,
+ "ac": "Siolim",
+ "candidate": "Delilah Michael Lobo",
+ "party": "Indian National Congress",
+ "uploaded": "2022-01-27",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Siolim, 2022 (portal id 2336; uploaded 2022-01-27)",
+  "archive": "archive/eci_affidavits/lobo_d_2022_a2336.pdf",
+  "sha256": "8756974359c843c32c599716230d525cec39cd0dc61919f3684a45a3779793a9",
+  "pages": 33,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 2,
+ "cases_text": "Two pending cases are declared: FIRs 21/2022 and 22/2022 of Anjuna police station under IPC sections 188 and 269 (disobedience to an order promulgated by a public servant; negligent act likely to spread infection). The affidavit states charges have not been framed. An FIR is an allegation, not a finding.",
+ "case_types": [
+  "Disobedience to a public servant's order and negligent act likely to spread infection (two FIRs, 2022; charges not framed)"
+ ],
+ "income": {
+  "self": {
+   "2016-17": 27442936,
+   "2017-18": 29537724,
+   "2018-19": 27294549,
+   "2019-20": 22003030,
+   "2020-21": 8942130
+  },
+  "spouse": {
+   "2016-17": 27483236,
+   "2017-18": 29691062,
+   "2018-19": 27644599,
+   "2019-20": 22317970,
+   "2020-21": 9270452
+  }
+ },
+ "totals": {
+  "self_assets": 71648215,
+  "spouse_assets": 843888589,
+  "self_liab": 61705915,
+  "spouse_liab": 225429521,
+  "movable_self": 29745987,
+  "immovable_self": 41902228
+ },
+ "loan_lenders": {
+  "self": {},
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [],
+ "notes": [
+  "Sworn on 27 Jan 2022 at Mapusa (INC candidate); the filing has a text layer with OCR errors and was read from the page images. The detail annexures (A to I) are long tables of accounts, properties and creditors; totals here come from the abstract and the item-7 and item-8 tables, and annexures H and I (loan details) were not in the pages read.",
+  "Spouse figures are large: the spouse (a public representative) declares movable assets of Rs 25.1 crore and immovable assets of Rs 59.2 crore; the figures are as declared and are not verified.",
+  "The home address, telephone, e-mail, PAN, vehicle registrations, bank account and policy numbers and the names of dependants are omitted.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "2 pending: FIRs 21/2022 and 22/2022 of Anjuna police station, under IPC sections 188 and 269 (disobedience to an order promulgated by a public servant; negligent act likely to spread infection dangerous to life); charges not framed",
+   "excerpt": "(5)(ii) FIR 21/2022 and 22/2022, Anjuna Police Station; U/s 188, 269 IPC; charges framed: NO; Part B item 5: 2",
+   "page": 3
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared (Nil)",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": 3
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: business; spouse: business. Source of income: business income (both)",
+   "excerpt": "(9) Self: Business; Spouse: Business; (9A) Self - Business Income; Spouse - Business Income",
+   "page": 8
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 89,42,130; 2019-20 Rs 2,20,03,030; 2018-19 Rs 2,72,94,549; 2017-18 Rs 2,95,37,724; 2016-17 Rs 2,74,42,936 (the abstract gives Rs 95,59,632 for the latest assessment year 2021-22)",
+   "excerpt": "(4) Self: 2020-21 Rs. 89,42,130; 2019-20 Rs. 2,20,03,030; 2018-19 Rs. 2,72,94,549; 2017-18 Rs. 2,95,37,724; 2016-17 Rs. 2,74,42,936",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "FY 2020-21 Rs 92,70,452; 2019-20 Rs 2,23,17,970; 2018-19 Rs 2,76,44,599; 2017-18 Rs 2,96,91,062; 2016-17 Rs 2,74,83,236 (abstract, assessment year 2021-22: Rs 98,87,952)",
+   "excerpt": "(4) Spouse: 2020-21 Rs. 92,70,452; 2019-20 Rs. 2,23,17,970; 2018-19 Rs. 2,76,44,599; 2017-18 Rs. 2,96,91,062; 2016-17 Rs. 2,74,83,236",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 2,97,45,987: cash Rs 4,90,410; deposits, mutual funds, insurance policies, debtors and receivables of Rs 69,39,652, vehicles, jewellery and other assets (details in annexures A to F)",
+   "excerpt": "(7)A Gross Total value: Self Rs. 2,97,45,987/-",
+   "page": 10
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 25,14,71,589: cash Rs 18,15,680; deposits, mutual funds, insurance policies, debtors and receivables of Rs 6,98,79,296, vehicles, jewellery and capital in business concerns (details in annexures). Dependants hold Rs 12,47,482 and Rs 8,77,579",
+   "excerpt": "(7)A Gross Total value: Spouse Rs. 25,14,71,589/-",
+   "page": 10
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Purchase price Rs 2,33,70,405 and development cost Rs 1,28,79,647; current market value Rs 4,19,02,228, all self-acquired: agricultural land, non-agricultural land and two residential properties (details in annexure G)",
+   "excerpt": "(7)B Total of current market value (i) to (v): Self Rs. 4,19,02,228/-",
+   "page": 10
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Purchase price Rs 17,57,73,385 and development cost Rs 13,80,79,929; current market value Rs 59,24,17,000, all self-acquired: many agricultural, non-agricultural and commercial properties and five residential properties (details in annexure G). A dependant holds property valued at Rs 1,14,40,000",
+   "excerpt": "(7)B Total of current market value (i) to (v): Spouse Rs. 59,24,17,000/-",
+   "page": 10
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 6,17,05,915 in total: loans from banks and others and creditors of Rs 4,64,26,425 (abstract loans Rs 1,52,79,490)",
+   "excerpt": "(8) Grand total of liabilities: Self Rs. 6,17,05,915/-; abstract item 9(ii) Rs. 1,52,79,490/-",
+   "page": 10
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Rs 22,54,29,521 in total: loans from banks and others and creditors of Rs 15,60,64,410 (abstract loans Rs 5,81,95,762)",
+   "excerpt": "(8) Grand total of liabilities: Spouse Rs. 22,54,29,521/-; abstract item 9(ii) Rs. 5,81,95,762/-",
+   "page": 10
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "Bank and financial-institution loans are listed in annexure H for the candidate and spouse (amounts in the abstract: Rs 1,52,79,490 and Rs 5,81,95,762 including others)",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s): As per Annexure H",
+   "page": 10
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from individuals and entities (candidate)",
+   "value": "Listed in annexure I (not in the pages read)",
+   "excerpt": "(8) Loan or dues to any other individuals/entity: As per Annexure I",
+   "page": 10
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from individuals and entities (spouse)",
+   "value": "Listed in annexure I (not in the pages read)",
+   "excerpt": "(8) Spouse: As per Annexure I",
+   "page": 10
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "Creditors: Rs 4,64,26,425 (candidate), Rs 15,60,64,410 (spouse) and Rs 16,00,000 (a dependant); no government dues; no government accommodation was occupied in the last ten years",
+   "excerpt": "(8) Any other liability: Creditors; Government dues: NIL",
+   "page": 10
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "Other assets and capital in business concerns of the candidate and spouse are listed in annexure F (not itemised here)",
+   "excerpt": "(7)A(viii) Any other assets such as value of claims/ interest: As per Annexure F",
+   "page": 6
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Debtors and receivables: Rs 69,39,652 (candidate), Rs 6,98,79,296 (spouse) and Rs 5,55,000 (a dependant)",
+   "excerpt": "(7)A(v) Debtors & Receivables: Self Rs. 69,39,652/-; Spouse Rs. 6,98,79,296/-",
+   "page": 6
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "excerpt": "(9B)(a) to (f): NIL",
+   "page": 8
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (page 10, annexures H and I)",
+ "education": {
+  "category": "Graduate",
+  "detail": "H.S.S.C. 1995, Goa Board; T.Y.B.Com. 1998, Goa University (as stated)",
+  "page": 9
+ }
+}

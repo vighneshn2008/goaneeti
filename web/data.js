@@ -4272,6 +4272,86 @@ window.GN_DATA = {
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
    "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-GAUNKER": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Sanvordem, 2022 (portal id 3195; uploaded 2022-01-24)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T17:11:54Z",
+   "published": "2022-01-24",
+   "content_hash": "07fa0a973e11d8f9b90547ea5adcdd7e0303055f37c135f6412af8d43a07fbe9",
+   "archive": "archive/eci_affidavits/gaunker_2022_a3195.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-GAUNKER": {
+   "title": "Ganesh Gaonkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ganesh_Gaonkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T17:11:04Z",
+   "published": null,
+   "content_hash": "bcde1de2f281a06a0d15370c7b6a31cb8b4e921bc508b240c7d146ab0235431f",
+   "archive": "archive/corp/wiki_gaunker.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and lead",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-38": {
+   "title": "eAssembly archive search: questions tabled by Ganesh Gaonkar, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22",
+   "published": null,
+   "content_hash": "94e712bcf3b26fe86d3f37efe9ddac9b73afc4a38367a97ee845e29f0480d97c",
+   "archive": "archive/eassembly/laq_owner_38.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=38, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=38",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-SHIRODKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Shiroda, 2022 (portal id 1176; uploaded 2022-01-31)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-22T17:20:28Z",
+   "published": "2022-01-31",
+   "content_hash": "a1ed8ab17fdb376bddb5bfab53fd88a97a9c30b6f17021263debb335e175b82f",
+   "archive": "archive/eci_affidavits/shirodkar_2022_a1176.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-SHIRODKAR": {
+   "title": "Subhash Shirodkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Subhash_Shirodkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-22T17:19:46Z",
+   "published": null,
+   "content_hash": "75474ac13534574a04a27bcf38d6c8d3a38067d3ce62aee596222d6370b03fb4",
+   "archive": "archive/corp/wiki_shirodkar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
   }
  },
  "constituencies": [
@@ -32442,6 +32522,1007 @@ window.GN_DATA = {
     "claim_id": "CLM-39-laq-addressed",
     "source": "SRC-EAS-LAQ-ALL"
    }
+  },
+  "38": {
+   "ac": 38,
+   "candidate": "Ganesh Chandru Gaonkar",
+   "source": "SRC-ECI-AFF-GAUNKER",
+   "uploaded": "2022-01-24",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared (\"Not applicable\" in the table; item 5: declaration that no criminal case is pending)",
+     "claim_id": "CLM-38-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared",
+     "claim_id": "CLM-38-aff-cases-convicted",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: dealer in iron ore and transport contractor (business); spouse: housewife",
+     "claim_id": "CLM-38-aff-profession",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2019-20 Rs 10,00,250; 2018-19 Rs 7,53,546; 2017-18 Rs 8,90,160; 2016-17 Rs 7,28,424; 2015-16 Rs 7,61,615",
+     "claim_id": "CLM-38-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2019-20 Rs 5,64,480; 2018-19 Rs 2,93,422; 2017-18 Rs 5,89,943; 2016-17 Rs 5,94,886; 2015-16 Rs 6,30,011",
+     "claim_id": "CLM-38-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 3,02,70,623: cash Rs 50,000; deposits in several banks and co-operative societies, fixed deposits, shares and units (including shares of a private hospital company and co-operative societies), insurance policies, loans and advances of Rs 2,06,11,321 given to a business concern, several cars and jewellery of about 225.7 g",
+     "claim_id": "CLM-38-aff-movable-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 60,25,009: deposits, fixed deposits, a car and jewellery. Dependants: Rs 21,35,061, Rs 20,14,381 and Rs 7,59,836 (not named here)",
+     "claim_id": "CLM-38-aff-movable-spouse",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Purchase price Rs 1,73,63,103 and development cost Rs 79,13,721; current market value Rs 11,79,59,050 (self-acquired Rs 10,44,59,050, inherited Rs 1,35,00,000): agricultural land, non-agricultural plots, commercial shops and a residential house, at several places in Goa",
+     "claim_id": "CLM-38-aff-immovable-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Purchase price Rs 1,04,81,800; current market value Rs 3,66,05,000, all self-acquired (a residential house and plots)",
+     "claim_id": "CLM-38-aff-immovable-spouse",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 4,09,24,609 in total: a bank overdraft, bank and non-bank car loans and Rs 3,32,45,521 owed to business creditors",
+     "claim_id": "CLM-38-aff-liab-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 10,69,511: a car loan from a financial services company",
+     "claim_id": "CLM-38-aff-liab-spouse",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "Candidate: Punjab National Bank overdraft Rs 32,46,766 and car loan Rs 5,82,626, and a car loan from a non-bank finance company; spouse: Toyota Financial Services car loan Rs 10,69,511; a dependant: Rs 5,00,000 from a co-operative bank",
+     "claim_id": "CLM-38-aff-bank-loan",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals and business creditors (candidate)",
+     "value": "Business creditors Rs 3,32,45,521 (not named here)",
+     "claim_id": "CLM-38-aff-loans-self",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-38-aff-loans-spouse",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None; no government dues; no government accommodation was occupied in the last ten years",
+     "claim_id": "CLM-38-aff-other-liab",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Loans and advances of Rs 2,06,11,321 given to a business concern (not named here); shares of a private hospital company and co-operative societies",
+     "claim_id": "CLM-38-aff-other-assets",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Rs 2,06,11,321 advanced to a business concern",
+     "claim_id": "CLM-38-aff-debtors",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-38-aff-contracts",
+     "page": 11,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 148229673,
+    "spouse_assets": 42630009,
+    "self_liab": 40924609,
+    "spouse_liab": 1069511,
+    "movable_self": 30270623,
+    "immovable_self": 117959050
+   },
+   "income": {
+    "self": {
+     "2015-16": 761615,
+     "2016-17": 728424,
+     "2017-18": 890160,
+     "2018-19": 753546,
+     "2019-20": 1000250
+    },
+    "spouse": {
+     "2015-16": 630011,
+     "2016-17": 594886,
+     "2017-18": 589943,
+     "2018-19": 293422,
+     "2019-20": 564480
+    }
+   },
+   "notes": [
+    "Sworn on 24 Jan 2022 at Dharbandora (BJP candidate); a phone-camera scan read from the page images, with some figures in the detail tables hard to read; totals are from the abstract (page 12). Two filings by this candidate appear on the portal (ids 1341 and 3195); the later, 3195, was used.",
+    "The home address, telephone, e-mails, PAN, vehicle registrations, bank account and policy numbers, the names of dependants and of private lenders and borrowers are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 10)",
+   "case_types": [],
+   "extra_entities": [],
+   "party_history": {
+    "changed": false,
+    "events": [
+     {
+      "date": "2012-03-06",
+      "party": "BJP",
+      "event": "Member of the Goa Legislative Assembly from Sanvordem, 2012 to 2017 (Wikipedia)",
+      "claim_id": "CLM-38-party-mla12",
+      "sources": [
+       "SRC-WIKI-GAUNKER"
+      ],
+      "note": "Wikipedia only; the date is a placeholder for sorting."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Sanvordem on a Bharatiya Janata Party ticket in the 2022 election by 5,190 votes; named pro-tem Speaker of the new Assembly (headlines of 13 and 14 March 2022)",
+      "claim_id": "CLM-38-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-GAUNKER",
+       "SRC-WIKI-GAUNKER"
+      ],
+      "note": null
+     },
+     {
+      "date": "2025-09-25",
+      "party": "BJP",
+      "event": "Became Speaker of the Goa Legislative Assembly on 25 September 2025, succeeding Ramesh Tawadkar (Wikipedia); headlines of 23 September (nomination) and 1 October 2025 (assumed office)",
+      "claim_id": "CLM-38-party-spk25",
+      "sources": [
+       "SRC-WIKI-GAUNKER"
+      ],
+      "note": "Wikipedia and headlines; the exact order date was not checked against an official notice."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Doctorate",
+    "detail": "Bachelor of Arts, University of Mysore, 1989; Doctor of Philosophy (education), Jeeva Theological Open University, Chennai, 2020",
+    "claim_id": "CLM-38-education",
+    "source": "SRC-ECI-AFF-GAUNKER",
+    "page": 13
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Ganesh Gaonkar",
+      "party": "BJP",
+      "votes": 11877,
+      "pct": 44.77,
+      "electors": 29808,
+      "claim_id": "CLM-38-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Deepak Prabhu Pauskar",
+      "party": "IND",
+      "votes": 6687,
+      "pct": 25.21,
+      "electors": 29808,
+      "claim_id": "CLM-38-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Vinayak Gawas",
+      "party": "MAG",
+      "votes": 3768,
+      "pct": 14.2,
+      "electors": 29808,
+      "claim_id": "CLM-38-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Vipin Naik",
+      "party": "RVLTGONP",
+      "votes": 2135,
+      "pct": 8.05,
+      "electors": 29808,
+      "claim_id": "CLM-38-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Anil Gaonkar",
+      "party": "AAAP",
+      "votes": 846,
+      "pct": 3.19,
+      "electors": 29808,
+      "claim_id": "CLM-38-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Gangaram Lambor",
+      "party": "IND",
+      "votes": 554,
+      "pct": 2.09,
+      "electors": 29808,
+      "claim_id": "CLM-38-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Khemalo Sawant",
+      "party": "INC",
+      "votes": 383,
+      "pct": 1.44,
+      "electors": 29808,
+      "claim_id": "CLM-38-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 280,
+      "pct": 1.06,
+      "electors": 29808,
+      "claim_id": "CLM-38-cand-8"
+     }
+    ],
+    "margin": 5190,
+    "margin_claim": "CLM-38-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 29808
+   },
+   "own_questions": {
+    "total": 114,
+    "by_year": {
+     "2022": 5,
+     "2023": 40,
+     "2024": 44,
+     "2025": 25
+    },
+    "topics": {
+     "Other": 52,
+     "Jobs & welfare": 22,
+     "Mining & environment": 8,
+     "Roads & transport": 7,
+     "Education & skills": 6,
+     "Health": 5,
+     "Agriculture & fisheries": 4,
+     "Land & housing": 4,
+     "Law, police & courts": 3,
+     "Tourism, sports & culture": 2,
+     "Power & energy": 1
+    },
+    "recent": [
+     {
+      "date": "2025-07-08",
+      "no": "001A",
+      "title": "Status Of Formation Of Third District In Goa"
+     },
+     {
+      "date": "2025-07-07",
+      "no": "077",
+      "title": "Vacancies In Personnel Department"
+     },
+     {
+      "date": "2025-07-07",
+      "no": "074",
+      "title": "Rural Medical Dispensary In Village Collem"
+     },
+     {
+      "date": "2025-07-04",
+      "no": "080",
+      "title": "Detail List Of Dsss Scheme And Atal Asra Sanction From Sanvordem Constituency"
+     },
+     {
+      "date": "2025-07-04",
+      "no": "075",
+      "title": "List Of Laadli Laxmi Scheme Sanction From Sanvordem Constituency"
+     },
+     {
+      "date": "2025-07-03",
+      "no": "083",
+      "title": "Atal Asra Yojana Beneficiaries From St Community In Sanvordem Constituency"
+     },
+     {
+      "date": "2025-06-30",
+      "no": "085",
+      "title": "Pwd Works In Sanvordem Constituency"
+     },
+     {
+      "date": "2025-06-30",
+      "no": "084",
+      "title": "Booth  Level Officers In Sanvordem Constituency"
+     },
+     {
+      "date": "2025-06-30",
+      "no": "081",
+      "title": "Status Of Underground Cabling In Sanvordem Constituency"
+     },
+     {
+      "date": "2025-06-30",
+      "no": "081",
+      "title": "Panchayat-Wise Work Proposals In Sanvordem Constituency"
+     },
+     {
+      "date": "2025-06-30",
+      "no": "079",
+      "title": "Krishi Card Holders In Sanvordem Constituency"
+     },
+     {
+      "date": "2025-06-30",
+      "no": "013A",
+      "title": "Frc Cases In The State"
+     },
+     {
+      "date": "2025-06-28",
+      "no": "011A",
+      "title": "Government Schools And Infrastructure Facilities"
+     },
+     {
+      "date": "2025-03-05",
+      "no": "085",
+      "title": "Mobile Tower At  Sanvordem Constituency"
+     },
+     {
+      "date": "2025-03-04",
+      "no": "086",
+      "title": "Projects Taken Up By Rda In Sanvordem Constituency"
+     }
+    ],
+    "claim_id": "CLM-38-laq-tabled",
+    "source": "SRC-EAS-LAQ-38"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "No private company is named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative holding public office is listed: the affidavit names the spouse and dependants, who are not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names no private company or firm; he declares business as a dealer in iron ore and transport contractor. No director search was run on his name in this pass.",
+   "questions_note": "Questions shown are those tabled as a member before he became Speaker in September 2025; the Speaker does not table questions."
+  },
+  "22": {
+   "ac": 22,
+   "candidate": "Subhash A. Shirodkar",
+   "source": "SRC-ECI-AFF-SHIRODKAR",
+   "uploaded": "2022-01-31",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-22-aff-cases-pending",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-22-aff-cases-convicted",
+     "page": 4,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: business; spouse: housewife",
+     "claim_id": "CLM-22-aff-profession",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 70,000; 2019-20 Rs 3,16,420; 2018-19 Rs 13,32,266; 2017-18 Rs 7,42,421; 2016-17 Rs 5,58,605",
+     "claim_id": "CLM-22-aff-income-self",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21 nil; 2019-20 Rs 2,46,420; 2018-19 Rs 12,37,266; 2017-18 Rs 6,22,421; 2016-17 Rs 5,58,605",
+     "claim_id": "CLM-22-aff-income-spouse",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 3,98,74,332.37: bank and co-operative deposits, loan shares of a co-operative bank (Rs 3,00,000) and a mutual fund (Rs 75,000), loans and advances to educational bodies (Shivgram Education Society Rs 46,35,114 and two colleges Rs 10,65,024 and Rs 11,80,000), an Innova car bought in 2011-12 (Rs 12,31,919), gold 50 g (Rs 1,65,150) and a capital investment of Rs 3,11,23,464.75 in the partnership firm Vedanta Developers",
+     "claim_id": "CLM-22-aff-movable-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 59,17,092.89: deposits, loan shares of a co-operative bank (Rs 1,25,000), two single-premium insurance policies, an advance to Shivgram Education Society (Rs 53,82,494.97) and gold 100 g (Rs 3,30,300)",
+     "claim_id": "CLM-22-aff-movable-spouse",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Current market value Rs 6,50,000, all inherited: a share of an inherited residential house in the constituency; nil self-acquired property",
+     "claim_id": "CLM-22-aff-immovable-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Current market value Rs 27,90,000: a flat bought in 1997 (purchase price Rs 4,90,000; market value Rs 23,00,000) and other land",
+     "claim_id": "CLM-22-aff-immovable-spouse",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 1,26,62,137.90: a co-operative bank loan of Rs 86,62,137.90 and an unsecured loan of Rs 40,00,000 from one private individual (not named here)",
+     "claim_id": "CLM-22-aff-liab-self",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 43,26,360.68: a co-operative bank loan",
+     "claim_id": "CLM-22-aff-liab-spouse",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "VPK Urban Co-op. Bank: Rs 86,62,137.90 (candidate) and Rs 43,26,360.68 (spouse)",
+     "claim_id": "CLM-22-aff-bank-loan",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals (candidate)",
+     "value": "Unsecured loan of Rs 40,00,000 from one private individual (not named here)",
+     "claim_id": "CLM-22-aff-loans-self",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals (spouse)",
+     "value": "Nil",
+     "claim_id": "CLM-22-aff-loans-spouse",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None; no government dues and none in dispute; no government accommodation was occupied in the last ten years",
+     "claim_id": "CLM-22-aff-other-liab",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Capital investment of Rs 3,11,23,464.75 in the partnership firm Vedanta Developers (named in the affidavit as Vedanta Real Estate Developers); advances to Shivgram Education Society and two colleges it runs",
+     "claim_id": "CLM-22-aff-other-assets",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Loans and advances to Shivgram Education Society (Rs 46,35,114 candidate; Rs 53,82,495 spouse) and two colleges (Rs 10,65,024 and Rs 11,80,000)",
+     "claim_id": "CLM-22-aff-debtors",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts or companies; the row for partnership firms in which the candidate or spouse are partners names Vedanta Real Estate Developers",
+     "claim_id": "CLM-22-aff-contracts",
+     "page": 11,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 40524332,
+    "spouse_assets": 8707093,
+    "self_liab": 12662138,
+    "spouse_liab": 4326361,
+    "movable_self": 39874332,
+    "immovable_self": 650000
+   },
+   "income": {
+    "self": {
+     "2016-17": 558605,
+     "2017-18": 742421,
+     "2018-19": 1332266,
+     "2019-20": 316420,
+     "2020-21": 70000
+    },
+    "spouse": {
+     "2016-17": 558605,
+     "2017-18": 622421,
+     "2018-19": 1237266,
+     "2019-20": 246420,
+     "2020-21": 0
+    }
+   },
+   "notes": [
+    "Sworn in January 2022 (BJP candidate); the filing is a scan with no text layer, read from the page images. Two filings by this candidate appear on the portal (ids 1172 and 1176); the later, 1176, was used.",
+    "The home address, telephone, e-mail, PAN, vehicle registrations, bank account and policy numbers, the dependant and the private lender are omitted or unnamed.",
+    "Page numbers are PDF page numbers (the printed numbers run one lower)."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared: items 5 and 6 read \"Nil\".",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 10)",
+   "case_types": [],
+   "extra_entities": [
+    {
+     "name": "Vedanta Real Estate Developers",
+     "kind": "Partnership firm in which the candidate has invested capital (Rs 3,11,23,464.75); named in the contracts row",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Capital investment Rs 3,11,23,464.75",
+     "claim_id": "CLM-22-aff-other-assets",
+     "page": 7
+    },
+    {
+     "name": "Shivgram Education Society",
+     "kind": "Education society (the candidate and spouse advanced money to it)",
+     "who": "Self",
+     "key": "debtors",
+     "val": "Rs 46,35,114 (candidate) and Rs 53,82,495 (spouse)",
+     "claim_id": "CLM-22-aff-debtors",
+     "page": 7
+    }
+   ],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "1984-01-01",
+      "party": "INC",
+      "event": "First elected to the Goa, Daman and Diu Legislative Assembly from Shiroda in 1984 as an Indian National Congress candidate; a member for the Congress through to 2018 and Pradesh Congress president 2008 to 2013 (Wikipedia)",
+      "claim_id": "CLM-22-party-inc84",
+      "sources": [
+       "SRC-WIKI-SHIRODKAR"
+      ],
+      "note": "Wikipedia only; the month is not given and January is a placeholder for sorting."
+     },
+     {
+      "date": "2018-10-16",
+      "party": "BJP",
+      "event": "Quit the Indian National Congress on 16 October 2018, resigned as MLA and later joined the BJP (Wikipedia: BJP since 2018)",
+      "claim_id": "CLM-22-party-bjp18",
+      "sources": [
+       "SRC-WIKI-SHIRODKAR"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Shiroda on a Bharatiya Janata Party ticket in the 2022 election by 2,174 votes",
+      "claim_id": "CLM-22-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-SHIRODKAR"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-03-28",
+      "party": "BJP",
+      "event": "Cabinet Minister in the Sawant government; portfolios: Water Resources, Co-operation and Provedoria (news headlines describe him as Water Resources Minister)",
+      "claim_id": "CLM-22-party-min22",
+      "sources": [
+       "SRC-GLA-94"
+      ],
+      "note": "Council of Ministers entry; the sworn-in date was not checked."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Others",
+    "detail": "Inter Arts, 1971, Parvatibai Chowgule College, Margao; teaching diploma, Lingraj College, Belgaum",
+    "claim_id": "CLM-22-education",
+    "source": "SRC-ECI-AFF-SHIRODKAR",
+    "page": 12
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Subhash Shirodkar",
+      "party": "BJP",
+      "votes": 8307,
+      "pct": 33.18,
+      "electors": 29678,
+      "claim_id": "CLM-22-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Mahadev Naik",
+      "party": "AAAP",
+      "votes": 6133,
+      "pct": 24.5,
+      "electors": 29678,
+      "claim_id": "CLM-22-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Shailesh Naik",
+      "party": "RVLTGONP",
+      "votes": 5063,
+      "pct": 20.22,
+      "electors": 29678,
+      "claim_id": "CLM-22-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Sanket Naik Mule",
+      "party": "MAG",
+      "votes": 2397,
+      "pct": 9.57,
+      "electors": 29678,
+      "claim_id": "CLM-22-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Tukaram Borkar",
+      "party": "INC",
+      "votes": 1953,
+      "pct": 7.8,
+      "electors": 29678,
+      "claim_id": "CLM-22-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Subhash Prabhudesai",
+      "party": "NCP",
+      "votes": 576,
+      "pct": 2.3,
+      "electors": 29678,
+      "claim_id": "CLM-22-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 235,
+      "pct": 0.94,
+      "electors": 29678,
+      "claim_id": "CLM-22-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Snehalo Gracias",
+      "party": "IND",
+      "votes": 186,
+      "pct": 0.74,
+      "electors": 29678,
+      "claim_id": "CLM-22-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Mukesh Naik",
+      "party": "SBBGP",
+      "votes": 184,
+      "pct": 0.74,
+      "electors": 29678,
+      "claim_id": "CLM-22-cand-9"
+     }
+    ],
+    "margin": 2174,
+    "margin_claim": "CLM-22-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 29678
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Researched",
+     "No questions are recorded under this member in the 8th Assembly archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "The affidavit names a partnership firm and an education society; no private company is named and no search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative holding public office is listed: the affidavit names the spouse and a dependant, who are not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names the partnership firm Vedanta Real Estate Developers (capital investment Rs 3.11 crore) and the Shivgram Education Society, to which he and his spouse advanced money; no private company is named. No director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing.",
+   "questions_note": "No question is recorded under him as a member: he has been a Cabinet Minister since March 2022, and ministers answer rather than table questions. Questions put to his departments are shown on the Ministry tab.",
+   "dept_questions": {
+    "total": 792,
+    "by_year": {
+     "2022": 119,
+     "2023": 225,
+     "2024": 155,
+     "2025": 188,
+     "2026": 105
+    },
+    "topics": {
+     "Other": 168,
+     "Water Resources Department: staff and works": 155,
+     "Irrigation, canals, dams and tanks": 111,
+     "Co-operation, societies and banks": 104,
+     "Rivers, creeks, nallahs and flood protection": 78,
+     "Mhadei / Mahadayi dispute": 65,
+     "Groundwater and water bodies": 61,
+     "Provedoria, homes and asylums": 50
+    },
+    "recent": [
+     {
+      "sitting": 296,
+      "no": "146",
+      "title": "Madhei River Dispute, Supreme Court Proceedings, Prawah Meetings And The State Government'S Stand"
+     },
+     {
+      "sitting": 296,
+      "no": "138",
+      "title": "Non-Functioning Of Cooperative Societies"
+     },
+     {
+      "sitting": 296,
+      "no": "135",
+      "title": "Water Resources Development Works In St. Andre Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "093",
+      "title": "Financial Assistance Under Provedoria"
+     },
+     {
+      "sitting": 296,
+      "no": "088",
+      "title": "Charawane And Anjunem Dam"
+     },
+     {
+      "sitting": 296,
+      "no": "060",
+      "title": "Developmental Works In Bicholim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "053",
+      "title": "Fees Paid For Lawyers And Legal Expenses For Mhadei Case"
+     },
+     {
+      "sitting": 296,
+      "no": "033",
+      "title": "Total Projects Completed In Cortalim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "032",
+      "title": "Beautification Of Kesarval Springs"
+     },
+     {
+      "sitting": 296,
+      "no": "009",
+      "title": "Majho Flat Scheme"
+     },
+     {
+      "sitting": 296,
+      "no": "003C",
+      "title": "Water Conservation And Protection Of Water Bodies"
+     },
+     {
+      "sitting": 296,
+      "no": "002",
+      "title": "Wrd Works In Curtorim Constituency"
+     },
+     {
+      "sitting": 294,
+      "no": "222",
+      "title": "Mhajo Flat Scheme"
+     },
+     {
+      "sitting": 294,
+      "no": "217",
+      "title": "Reservoirs And Water Resources"
+     },
+     {
+      "sitting": 294,
+      "no": "216",
+      "title": "Groundwater Status And Tillari Canal Functioning"
+     }
+    ],
+    "claim_id": "CLM-22-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   }
  },
  "dept_questions": {
@@ -32745,6 +33826,105 @@ window.GN_DATA = {
     }
    ],
    "claim_id": "CLM-26-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "22": {
+   "total": 792,
+   "by_year": {
+    "2022": 119,
+    "2023": 225,
+    "2024": 155,
+    "2025": 188,
+    "2026": 105
+   },
+   "topics": {
+    "Other": 168,
+    "Water Resources Department: staff and works": 155,
+    "Irrigation, canals, dams and tanks": 111,
+    "Co-operation, societies and banks": 104,
+    "Rivers, creeks, nallahs and flood protection": 78,
+    "Mhadei / Mahadayi dispute": 65,
+    "Groundwater and water bodies": 61,
+    "Provedoria, homes and asylums": 50
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "146",
+     "title": "Madhei River Dispute, Supreme Court Proceedings, Prawah Meetings And The State Government'S Stand"
+    },
+    {
+     "sitting": 296,
+     "no": "138",
+     "title": "Non-Functioning Of Cooperative Societies"
+    },
+    {
+     "sitting": 296,
+     "no": "135",
+     "title": "Water Resources Development Works In St. Andre Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "093",
+     "title": "Financial Assistance Under Provedoria"
+    },
+    {
+     "sitting": 296,
+     "no": "088",
+     "title": "Charawane And Anjunem Dam"
+    },
+    {
+     "sitting": 296,
+     "no": "060",
+     "title": "Developmental Works In Bicholim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "053",
+     "title": "Fees Paid For Lawyers And Legal Expenses For Mhadei Case"
+    },
+    {
+     "sitting": 296,
+     "no": "033",
+     "title": "Total Projects Completed In Cortalim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "032",
+     "title": "Beautification Of Kesarval Springs"
+    },
+    {
+     "sitting": 296,
+     "no": "009",
+     "title": "Majho Flat Scheme"
+    },
+    {
+     "sitting": 296,
+     "no": "003C",
+     "title": "Water Conservation And Protection Of Water Bodies"
+    },
+    {
+     "sitting": 296,
+     "no": "002",
+     "title": "Wrd Works In Curtorim Constituency"
+    },
+    {
+     "sitting": 294,
+     "no": "222",
+     "title": "Mhajo Flat Scheme"
+    },
+    {
+     "sitting": 294,
+     "no": "217",
+     "title": "Reservoirs And Water Resources"
+    },
+    {
+     "sitting": 294,
+     "no": "216",
+     "title": "Groundwater Status And Tillari Canal Functioning"
+    }
+   ],
+   "claim_id": "CLM-22-laq-addressed",
    "source": "SRC-EAS-LAQ-ALL"
   },
   "39": {

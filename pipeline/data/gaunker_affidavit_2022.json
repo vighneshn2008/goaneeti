@@ -1,0 +1,204 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 3195; uploaded 2022-01-24). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 38,
+ "ac": "Sanvordem",
+ "candidate": "Ganesh Chandru Gaonkar",
+ "party": "Bharatiya Janata Party",
+ "uploaded": "2022-01-24",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Sanvordem, 2022 (portal id 3195; uploaded 2022-01-24)",
+  "archive": "archive/eci_affidavits/gaunker_2022_a3195.pdf",
+  "sha256": "07fa0a973e11d8f9b90547ea5adcdd7e0303055f37c135f6412af8d43a07fbe9",
+  "pages": 13,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case and no conviction is declared.",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2015-16": 761615,
+   "2016-17": 728424,
+   "2017-18": 890160,
+   "2018-19": 753546,
+   "2019-20": 1000250
+  },
+  "spouse": {
+   "2015-16": 630011,
+   "2016-17": 594886,
+   "2017-18": 589943,
+   "2018-19": 293422,
+   "2019-20": 564480
+  }
+ },
+ "totals": {
+  "self_assets": 148229673,
+  "spouse_assets": 42630009,
+  "self_liab": 40924609,
+  "spouse_liab": 1069511,
+  "movable_self": 30270623,
+  "immovable_self": 117959050
+ },
+ "loan_lenders": {
+  "self": {},
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [],
+ "notes": [
+  "Sworn on 24 Jan 2022 at Dharbandora (BJP candidate); a phone-camera scan read from the page images, with some figures in the detail tables hard to read; totals are from the abstract (page 12). Two filings by this candidate appear on the portal (ids 1341 and 3195); the later, 3195, was used.",
+  "The home address, telephone, e-mails, PAN, vehicle registrations, bank account and policy numbers, the names of dependants and of private lenders and borrowers are omitted.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared (\"Not applicable\" in the table; item 5: declaration that no criminal case is pending)",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me; Part B item 5: NOT APPLICABLE",
+   "page": 3
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence; Part B item 6: NOT APPLICABLE",
+   "page": 3
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: dealer in iron ore and transport contractor (business); spouse: housewife",
+   "excerpt": "(9) Self: Business: Dealer in Iron Ore & Transport Contractor; Spouse: Housewife; (9A) Self: Business",
+   "page": 11
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2019-20 Rs 10,00,250; 2018-19 Rs 7,53,546; 2017-18 Rs 8,90,160; 2016-17 Rs 7,28,424; 2015-16 Rs 7,61,615",
+   "excerpt": "(4) Self: 2019-20 Rs. 10,00,250/-; 2018-19 Rs. 7,53,546/-; 2017-18 Rs. 8,90,160/-; 2016-17 Rs. 7,28,424/-; 2015-16 Rs. 7,61,615/-",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "FY 2019-20 Rs 5,64,480; 2018-19 Rs 2,93,422; 2017-18 Rs 5,89,943; 2016-17 Rs 5,94,886; 2015-16 Rs 6,30,011",
+   "excerpt": "(4) Spouse: 2019-20 Rs. 5,64,480/-; 2018-19 Rs. 2,93,422/-; 2017-18 Rs. 5,89,943/-; 2016-17 Rs. 5,94,886/-; 2015-16 Rs. 6,30,011/-",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 3,02,70,623: cash Rs 50,000; deposits in several banks and co-operative societies, fixed deposits, shares and units (including shares of a private hospital company and co-operative societies), insurance policies, loans and advances of Rs 2,06,11,321 given to a business concern, several cars and jewellery of about 225.7 g",
+   "excerpt": "(8)A Movable Assets (Total Value): Self Rs. 3,02,70,623/-",
+   "page": 12
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 60,25,009: deposits, fixed deposits, a car and jewellery. Dependants: Rs 21,35,061, Rs 20,14,381 and Rs 7,59,836 (not named here)",
+   "excerpt": "(8)A Movable Assets: Spouse Rs. 60,25,009/-; Dependents Rs. 21,35,061/-, Rs. 20,14,381/-, Rs. 7,59,836/-",
+   "page": 12
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Purchase price Rs 1,73,63,103 and development cost Rs 79,13,721; current market value Rs 11,79,59,050 (self-acquired Rs 10,44,59,050, inherited Rs 1,35,00,000): agricultural land, non-agricultural plots, commercial shops and a residential house, at several places in Goa",
+   "excerpt": "(8)B Immovable: self-acquired market value Rs. 10,44,59,050/-; inherited Rs. 1,35,00,000/-",
+   "page": 12
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Purchase price Rs 1,04,81,800; current market value Rs 3,66,05,000, all self-acquired (a residential house and plots)",
+   "excerpt": "(8)B Immovable: Spouse purchase Rs. 1,04,81,800/-; self-acquired market value Rs. 3,66,05,000/-",
+   "page": 12
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 4,09,24,609 in total: a bank overdraft, bank and non-bank car loans and Rs 3,32,45,521 owed to business creditors",
+   "excerpt": "(9)(ii) Loans from Bank, Financial Institutions and others (Total): Self Rs. 4,09,24,609/-",
+   "page": 12
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Rs 10,69,511: a car loan from a financial services company",
+   "excerpt": "(9)(ii) Spouse Rs. 10,69,511/-",
+   "page": 12
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "Candidate: Punjab National Bank overdraft Rs 32,46,766 and car loan Rs 5,82,626, and a car loan from a non-bank finance company; spouse: Toyota Financial Services car loan Rs 10,69,511; a dependant: Rs 5,00,000 from a co-operative bank",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s)",
+   "page": 10
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from individuals and business creditors (candidate)",
+   "value": "Business creditors Rs 3,32,45,521 (not named here)",
+   "excerpt": "(8) Loan or dues to any other individuals/entity: Business Creditors Rs. 3,32,45,521/-",
+   "page": 10
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from individuals (spouse)",
+   "value": "Nil",
+   "excerpt": "(8) Spouse: NIL",
+   "page": 10
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "None; no government dues; no government accommodation was occupied in the last ten years",
+   "excerpt": "(8) Any other liability: NIL; Government dues: NIL; occupation of government accommodation: NO",
+   "page": 10
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "Loans and advances of Rs 2,06,11,321 given to a business concern (not named here); shares of a private hospital company and co-operative societies",
+   "excerpt": "(8)A(v) Personal loans/advance given: Business Rs. 2,06,11,321/-",
+   "page": 6
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Rs 2,06,11,321 advanced to a business concern",
+   "excerpt": "(8)A(v) Personal loans/advance given to any person or entity: Business Rs. 2,06,11,321/-",
+   "page": 6
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+   "excerpt": "(9B) contracts with appropriate Government: NIL (a) to (f)",
+   "page": 11
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (page 10)",
+ "education": {
+  "category": "Doctorate",
+  "detail": "Bachelor of Arts, University of Mysore, 1989; Doctor of Philosophy (education), Jeeva Theological Open University, Chennai, 2020",
+  "page": 13
+ }
+}
