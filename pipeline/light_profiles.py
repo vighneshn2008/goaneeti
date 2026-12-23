@@ -458,3 +458,28 @@ _t = light_profile(35, "pipeline/data/csilva_affidavit_2022.json", "SRC-ECI-AFF-
     relatives=[], edu=("Bachelor of Engineering, Goa Engineering College, Farmagudi (Goa University), 1992", "Graduate Professional", 21), owner=258, who="Cruz Silva",
     registry="Company-registry check: the affidavit names no private company or firm; the candidate and spouse declare civil engineering and real estate as their occupation, and declared property is itemised in annexures. No director search was run in this pass.",
     completeness_extra=[["Company registry check", "Not yet researched", "No private company is named in the affidavit; no director search was run in this pass."], ["Relatives", "Researched", "No relative holding public office is listed: the affidavit names the spouse and dependants, who are not named here."]])
+
+
+# ---- Vasco Da Gama (AC 25): Krishna (Daji) Salkar (Independent 2017 -> BJP Nov 2021) ----
+_t = light_profile(25, "pipeline/data/ksalkar_affidavit_2022.json", "SRC-ECI-AFF-KSALKAR",
+    dict(id="SRC-WIKI-KSALKAR", title="Daji Salkar (Wikipedia)", url="https://en.wikipedia.org/wiki/Daji_Salkar", file="corp/wiki_salkar.wikitext", locator="Career"),
+    [("mpda", "2017-01-01", "Independent", "Formerly chairman of the Mormugao Port Area (MPDA) authority; contested Vasco Da Gama as an independent in 2017 and lost (Wikipedia)", ["SRC-WIKI-KSALKAR"], "Wikipedia only; the dates within 2017 are not given and 1 January is a placeholder for sorting.", None),
+     ("bjp21", "2021-11-08", "BJP", "Joined the BJP in November 2021 (Wikipedia, citing a Gomantak Times report dated 8 Nov 2021)", ["SRC-WIKI-KSALKAR"], "Wikipedia only.", None),
+     ("win22", "2022-03-10", "BJP", "Won Vasco Da Gama on a Bharatiya Janata Party ticket in the 2022 election by 3,567 votes, succeeding Carlos Almeida (Wikipedia)", ["SRC-ECI-DR-XLSX", "SRC-ECI-AFF-KSALKAR", "SRC-WIKI-KSALKAR"], None, "Primary-source verified")],
+    relatives=[], edu=("Bachelor of Commerce, M.E.S. College of Arts and Commerce, Goa University, 1991", "Graduate", 14), owner=252, who="Krishna Salkar",
+    registry="Company-registry check: the affidavit names no private company or firm; declared assets include rent-yielding shares in inherited buildings. No director search was run in this pass.",
+    completeness_extra=[["Company registry check", "Not yet researched", "No private company is named in the affidavit; no director search was run in this pass."], ["Relatives", "Researched", "No relative holding public office is listed: the affidavit names the spouse (a social worker) and a dependant, who are not named here."]])
+
+
+# ---- Tivim (AC 4): Nilkanth Halarnkar (NCP 2007 -> INC 2017 -> BJP Jul 2019; Cabinet Minister: Fisheries, Animal Husbandry and Veterinary Services, Factories and Boilers) ----
+_t = light_profile(4, "pipeline/data/nhalarnkar_affidavit_2022.json", "SRC-ECI-AFF-NHALARNKAR",
+    dict(id="SRC-WIKI-NHALARNKAR", title="Nilkant Halarnkar (Wikipedia)", url="https://en.wikipedia.org/wiki/Nilkant_Halarnkar", file="corp/wiki_halarnkar.wikitext", locator="Lead and infobox"),
+    [("ncp07", "2007-01-01", "NCP", "First elected to the Goa Legislative Assembly from Tivim in 2007 as a Nationalist Congress Party candidate (Wikipedia)", ["SRC-WIKI-NHALARNKAR"], "Wikipedia only; the month is not given and January is a placeholder for sorting.", None),
+     ("inc17", "2017-03-11", "INC", "Elected from Tivim in 2017 as an Indian National Congress candidate (Wikipedia)", ["SRC-WIKI-NHALARNKAR"], "Wikipedia only; the date is the usual counting day for that election and was not checked here.", None),
+     ("bjp19", "2019-07-01", "BJP", "One of ten Congress MLAs who joined the BJP in July 2019 (Wikipedia, citing Livemint)", ["SRC-WIKI-NHALARNKAR"], "Wikipedia only; the month is given and 1 July is a placeholder for sorting.", None),
+     ("win22", "2022-03-10", "BJP", "Won Tivim on a Bharatiya Janata Party ticket in the 2022 election by 2,051 votes", ["SRC-ECI-DR-XLSX", "SRC-ECI-AFF-NHALARNKAR", "SRC-WIKI-NHALARNKAR"], None, "Primary-source verified"),
+     ("min22", "2022-04-08", "BJP", "Cabinet Minister in the Sawant government; portfolios: Fisheries, Animal Husbandry and Veterinary Services, and Factories and Boilers (Wikipedia gives 9 April 2022 as the start of the portfolios; a news report dated 8 April 2022 says he took the oath that day)", ["SRC-GLA-70", "SRC-WIKI-NHALARNKAR"], "Council of Ministers entry and Wikipedia; the swearing-in date differs by a day between sources.", None)],
+    relatives=[], edu=("Std. XI, Shree Shantadurga Higher Secondary School, Bicholim, 1979", "Others", 14), owner=None, who="Nilkanth Halarnkar",
+    registry="Company-registry check: the affidavit names two business firms, M/s Halarnkar Industries and M/s Pandurang Transport (capital balances and receivables); no private company is named. No director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing.",
+    completeness_extra=[["Company registry check", "Not yet researched", "The affidavit names two business firms; no private company is named and no search was run in this pass."], ["Relatives", "Researched", "No relative holding public office is listed: the affidavit names the spouse and dependants, who are not named here."]])
+_t["questions_note"] = "No question is recorded under him as a member: he has been a Cabinet Minister since April 2022, and ministers answer rather than table questions. Questions put to his departments are shown on the Ministry tab."

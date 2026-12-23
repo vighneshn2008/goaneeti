@@ -4537,12 +4537,92 @@ window.GN_DATA = {
    "category": "Primary official",
    "retrieved": "2026-12-23",
    "published": null,
-   "content_hash": "94ddf86394008c08454674c312809590ee134992e13d7c5ed5118bf93d2b10b9",
+   "content_hash": "65502f67d689237ff008fe55af83f721052024aba329e93f41a16c5924c07953",
    "archive": "archive/eassembly/laq_owner_258.json",
    "method": "Public search API (WS_SearchArchives), OwnerId=258, details fetched politely",
    "locator": "AssemblyId=3, OwnerId=258",
    "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
    "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-KSALKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Vasco Da Gama, 2022 (portal id 3499; uploaded 2022-01-25)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23T03:02:33Z",
+   "published": "2022-01-25",
+   "content_hash": "a0f1624f5e3242808deab64ca37ba0029199e2b27d9afe64748368482c605679",
+   "archive": "archive/eci_affidavits/ksalkar_2022_a3499.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-KSALKAR": {
+   "title": "Daji Salkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Daji_Salkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-23T03:02:02Z",
+   "published": null,
+   "content_hash": "9c053c847eb83e4dc27d91be9c68f737d23c2c029dfb923c2eb9c9619fd3f3d9",
+   "archive": "archive/corp/wiki_salkar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-25": {
+   "title": "eAssembly archive search: questions tabled by Krishna Salkar, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23",
+   "published": null,
+   "content_hash": "cd967b7d6a02ad58723c33f7e8e907f659ce66deb4f935de134f83136b86cc25",
+   "archive": "archive/eassembly/laq_owner_252.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=252, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=252",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-NHALARNKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Tivim, 2022 (portal id 2813; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23T03:14:06Z",
+   "published": "2022-01-27",
+   "content_hash": "2da963b1f52aa7c99b8f7231fe472117480dce08dc900ed995b372102ce8a9c0",
+   "archive": "archive/eci_affidavits/nhalarnkar_2022_a2813.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-NHALARNKAR": {
+   "title": "Nilkant Halarnkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nilkant_Halarnkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-23T03:13:31Z",
+   "published": null,
+   "content_hash": "827c3d161c90319ab9915099d67973b4f2da1d3aec6aa2de3f8695c7e09c299f",
+   "archive": "archive/corp/wiki_halarnkar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Lead and infobox",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
    "verified_on": "2026-12-22"
   }
  },
@@ -20983,6 +21063,100 @@ window.GN_DATA = {
       "cap": 4
      }
     ]
+   },
+   "dept_questions": {
+    "total": 173,
+    "by_year": {
+     "2025": 50,
+     "2026": 123
+    },
+    "topics": {
+     "Sports: infrastructure, stadiums and grants": 55,
+     "Art and culture: Ravindra Bhavans, Kala Academy and grants": 45,
+     "Tribal welfare: Forest Rights Act and tribal sub-plan": 40,
+     "Department: budget, staff and grants": 17,
+     "Other": 14,
+     "Atal Asra Yojana": 2
+    },
+    "recent": [
+     {
+      "sitting": 296,
+      "no": "137",
+      "title": "Development Of Sports Infrastructure In Goa"
+     },
+     {
+      "sitting": 296,
+      "no": "125",
+      "title": "Reservation Of Assembly Seats For Scheduled Tribes"
+     },
+     {
+      "sitting": 296,
+      "no": "090",
+      "title": "Atal Asra Yojana Under Tribal Welfare"
+     },
+     {
+      "sitting": 296,
+      "no": "065",
+      "title": "Developmental Works Undertaken In Bicholim Constituency By Sports Dept."
+     },
+     {
+      "sitting": 296,
+      "no": "024",
+      "title": "Political Reservation For Scheduled Tribes"
+     },
+     {
+      "sitting": 296,
+      "no": "013",
+      "title": "Sports & Youth Affairs Works In Curtorim Constituency"
+     },
+     {
+      "sitting": 296,
+      "no": "011C",
+      "title": "Non-Allotment Of Shops And Other Premises At Sport Complex, Cansaulim"
+     },
+     {
+      "sitting": 296,
+      "no": "011B",
+      "title": "Inauguration Of Kala Bhavan Auditorium At Sancoale"
+     },
+     {
+      "sitting": 296,
+      "no": "010B",
+      "title": "Financial Assistance In The Form Of Grant-In-Aid To Bhajani/ Choir Groups/ Institutions"
+     },
+     {
+      "sitting": 296,
+      "no": "002A",
+      "title": "Sports Complex Faciity In Bicholim Constituency"
+     },
+     {
+      "sitting": 294,
+      "no": "219",
+      "title": "Goan Athletes And Sports Infrastructure"
+     },
+     {
+      "sitting": 294,
+      "no": "218",
+      "title": "Grants For Cultural Programs"
+     },
+     {
+      "sitting": 294,
+      "no": "192",
+      "title": "Cases Pending Before Commission For Scheduled Tribes And Scheduled Castes"
+     },
+     {
+      "sitting": 294,
+      "no": "164",
+      "title": "Kala Academy Renovation And Structural Safety"
+     },
+     {
+      "sitting": 294,
+      "no": "161",
+      "title": "Claims Received Under Scheduled Tribes And Other Traditional Forest Dwellers Act"
+     }
+    ],
+    "claim_id": "CLM-40-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
    }
   },
   "27": {
@@ -35558,38 +35732,9 @@ window.GN_DATA = {
     "total": 1000,
     "by_year": {
      "2022": 189,
-     "2023": 332,
-     "226": 1,
-     "227": 8,
-     "228": 16,
-     "229": 18,
-     "231": 15,
-     "232": 18,
-     "233": 17,
-     "234": 17,
-     "235": 16,
-     "236": 15,
-     "237": 16,
-     "238": 17,
-     "239": 18,
-     "240": 15,
-     "241": 13,
-     "242": 15,
-     "243": 18,
-     "244": 18,
-     "245": 15,
-     "246": 16,
-     "247": 15,
-     "248": 19,
-     "249": 16,
-     "250": 22,
-     "251": 13,
-     "252": 17,
-     "253": 9,
-     "255": 19,
-     "256": 15,
-     "257": 17,
-     "258": 15
+     "2023": 375,
+     "2024": 371,
+     "2025": 65
     },
     "topics": {
      "Other": 467,
@@ -35607,79 +35752,79 @@ window.GN_DATA = {
     },
     "recent": [
      {
-      "date": "258",
-      "no": "174",
-      "title": "Deposit Refund Scheme"
-     },
-     {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "061",
       "title": "Notified Protected Sites And Safety/Security Provisions"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "060",
       "title": "Safety Of Staff On Duty"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "059",
       "title": "Three Phase Power Connection To Ehn Dwellings At Mandur, St. Andre"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "058",
       "title": "Television/Internet Cables And Hoardings/Banners/Charges"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "057",
       "title": "Ferry Services And Staff Strength"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "056",
       "title": "Czmp 2019"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "055",
       "title": "Minutes Of Meeting Of Various Authorities/Boards"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "054",
       "title": "Missing Ml Saligao Vessel"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "053",
       "title": "Vacancies And Administrative Setup"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "052",
       "title": "Existing Vacant Plots/Houses/Flats"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "051",
       "title": "Subletting Of Shacks"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "050",
       "title": "Staff Strength"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "049",
       "title": "St Fund Utilization"
      },
      {
-      "date": "258",
+      "date": "2025-03-05",
       "no": "020A",
       "title": "Shifting Of Premises"
+     },
+     {
+      "date": "2025-03-04",
+      "no": "174",
+      "title": "Deposit Refund Scheme"
      }
     ],
     "claim_id": "CLM-35-laq-tabled",
@@ -35733,6 +35878,1033 @@ window.GN_DATA = {
     ]
    ],
    "registry_note": "Company-registry check: the affidavit names no private company or firm; the candidate and spouse declare civil engineering and real estate as their occupation, and declared property is itemised in annexures. No director search was run in this pass."
+  },
+  "25": {
+   "ac": 25,
+   "candidate": "Krishna Viswambhar (Daji) Salkar",
+   "source": "SRC-ECI-AFF-KSALKAR",
+   "uploaded": "2022-01-25",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "1 pending case is declared: FIR 43/2017, Vasco police station (case 41/IPC/2020, Judicial Magistrate First Class, Vasco), under IPC sections 143, 147, 448, 504, 509, 352, 506 and 353 read with 149. The affidavit describes an alleged unlawful assembly on 24 March 2017 that entered a municipal council chief officer's office, abused and obstructed the officer. Charges have not been framed and no appeal or revision is filed.",
+     "claim_id": "CLM-25-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-25-aff-cases-convicted",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: businessman and landlord; spouse: social worker. Candidate income: rent from a building and interest from banks; spouse: salary or allowances and interest from banks",
+     "claim_id": "CLM-25-aff-profession",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 4,17,380; 2019-20 Rs 3,48,740; 2018-19 Rs 3,85,180; 2017-18 Rs 3,17,810; 2016-17 Rs 4,69,410",
+     "claim_id": "CLM-25-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21 Rs 3,37,780; 2019-20 Rs 2,69,140; 2018-19 Rs 2,95,580; 2017-18 Rs 1,88,210; 2016-17 Rs 3,39,810",
+     "claim_id": "CLM-25-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 1,11,65,954: cash Rs 75,000, fixed deposits and savings accounts, mutual funds, insurance policies, vehicles and jewellery (Rs 3,36,000); the dependant holds Rs 5,42,138",
+     "claim_id": "CLM-25-aff-movable-self",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 34,21,692: cash Rs 60,000, fixed deposits and savings accounts, insurance policies and jewellery (Rs 19,20,000)",
+     "claim_id": "CLM-25-aff-movable-spouse",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Current market value Rs 3,95,00,000, all inherited: a 50% share of a building and shop at Vasco (Rs 1,95,00,000) and a 50% share of a flat of 2,490 sq ft at Vasco (Rs 2,00,00,000). The Part B abstract shows purchase and development costs as Nil",
+     "claim_id": "CLM-25-aff-immovable-self",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Nil declared",
+     "claim_id": "CLM-25-aff-immovable-spouse",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 3,16,500: a loan against an LIC policy",
+     "claim_id": "CLM-25-aff-liab-self",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 4,62,000: a loan from Bank of India",
+     "claim_id": "CLM-25-aff-liab-spouse",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "Candidate: Rs 3,16,500 against an LIC policy; spouse: Rs 4,62,000 from Bank of India",
+     "claim_id": "CLM-25-aff-bank-loan",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals and entities (candidate)",
+     "value": "None declared (Not applicable)",
+     "claim_id": "CLM-25-aff-loans-self",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals and entities (spouse)",
+     "value": "None declared (Not applicable)",
+     "claim_id": "CLM-25-aff-loans-spouse",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None declared; government dues Nil; no liabilities in dispute",
+     "claim_id": "CLM-25-aff-other-liab",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets",
+     "value": "Jewellery: Rs 3,36,000 (candidate), Rs 19,20,000 (spouse) and Rs 2,70,000 (a dependant)",
+     "claim_id": "CLM-25-aff-other-assets",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Nil declared",
+     "claim_id": "CLM-25-aff-debtors",
+     "page": 7,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None declared (Not applicable)",
+     "claim_id": "CLM-25-aff-contracts",
+     "page": 12,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 50665954,
+    "spouse_assets": 3421692,
+    "self_liab": 316500,
+    "spouse_liab": 462000,
+    "movable_self": 11165954,
+    "immovable_self": 39500000
+   },
+   "income": {
+    "self": {
+     "2016-17": 469410,
+     "2017-18": 317810,
+     "2018-19": 385180,
+     "2019-20": 348740,
+     "2020-21": 417380
+    },
+    "spouse": {
+     "2016-17": 339810,
+     "2017-18": 188210,
+     "2018-19": 295580,
+     "2019-20": 269140,
+     "2020-21": 337780
+    }
+   },
+   "notes": [
+    "Verified in January 2022 (BJP candidate). Two filings exist for him in the portal (ids 2563 and 3499); the later one (3499) was read from page images and a noisy text layer.",
+    "The spouse is not named here; the name of the complainant in the case (a municipal officer) is also omitted.",
+    "Address, telephone, e-mail, PAN, policy and account numbers are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 1,
+   "cases_text": "One pending case is declared: FIR 43/2017 at Vasco police station (case 41/IPC/2020, Judicial Magistrate, Vasco) under IPC sections 143, 147, 448, 504, 509, 352, 506 and 353 read with 149, arising from an incident on 24 March 2017 at a municipal council office. The affidavit states charges have not been framed. An FIR is an allegation, not a finding.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 11)",
+   "case_types": [
+    "Unlawful assembly, criminal trespass, abuse and obstruction of a public servant (FIR 2017; charges not framed)"
+   ],
+   "extra_entities": [],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2017-01-01",
+      "party": "Independent",
+      "event": "Formerly chairman of the Mormugao Port Area (MPDA) authority; contested Vasco Da Gama as an independent in 2017 and lost (Wikipedia)",
+      "claim_id": "CLM-25-party-mpda",
+      "sources": [
+       "SRC-WIKI-KSALKAR"
+      ],
+      "note": "Wikipedia only; the dates within 2017 are not given and 1 January is a placeholder for sorting."
+     },
+     {
+      "date": "2021-11-08",
+      "party": "BJP",
+      "event": "Joined the BJP in November 2021 (Wikipedia, citing a Gomantak Times report dated 8 Nov 2021)",
+      "claim_id": "CLM-25-party-bjp21",
+      "sources": [
+       "SRC-WIKI-KSALKAR"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Vasco Da Gama on a Bharatiya Janata Party ticket in the 2022 election by 3,567 votes, succeeding Carlos Almeida (Wikipedia)",
+      "claim_id": "CLM-25-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-KSALKAR",
+       "SRC-WIKI-KSALKAR"
+      ],
+      "note": null
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Graduate",
+    "detail": "Bachelor of Commerce, M.E.S. College of Arts and Commerce, Goa University, 1991",
+    "claim_id": "CLM-25-education",
+    "source": "SRC-ECI-AFF-KSALKAR",
+    "page": 14
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Krishna V. Salkar",
+      "party": "BJP",
+      "votes": 13118,
+      "pct": 51.43,
+      "electors": 35613,
+      "claim_id": "CLM-25-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Jose Luis Carlos Almeida",
+      "party": "INC",
+      "votes": 9461,
+      "pct": 37.09,
+      "electors": 35613,
+      "claim_id": "CLM-25-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Saifula Khan",
+      "party": "AITC",
+      "votes": 860,
+      "pct": 3.37,
+      "electors": 35613,
+      "claim_id": "CLM-25-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Andre Sebastiao Viegas",
+      "party": "RVLTGONP",
+      "votes": 851,
+      "pct": 3.34,
+      "electors": 35613,
+      "claim_id": "CLM-25-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Sunil Loran",
+      "party": "AAAP",
+      "votes": 784,
+      "pct": 3.07,
+      "electors": 35613,
+      "claim_id": "CLM-25-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 244,
+      "pct": 0.96,
+      "electors": 35613,
+      "claim_id": "CLM-25-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Maruti Shirgaonkar",
+      "party": "SHS",
+      "votes": 71,
+      "pct": 0.28,
+      "electors": 35613,
+      "claim_id": "CLM-25-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Chandrashekher Vast",
+      "party": "IND",
+      "votes": 55,
+      "pct": 0.22,
+      "electors": 35613,
+      "claim_id": "CLM-25-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "Andrew D’Cunha",
+      "party": "IND",
+      "votes": 42,
+      "pct": 0.16,
+      "electors": 35613,
+      "claim_id": "CLM-25-cand-9"
+     },
+     {
+      "rank": 10,
+      "name": "Sandeep Bhagwan Shetye",
+      "party": "JMBP",
+      "votes": 20,
+      "pct": 0.08,
+      "electors": 35613,
+      "claim_id": "CLM-25-cand-10"
+     }
+    ],
+    "margin": 3657,
+    "margin_claim": "CLM-25-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 35613
+   },
+   "own_questions": {
+    "total": 318,
+    "by_year": {
+     "2022": 34,
+     "2023": 51,
+     "2024": 123,
+     "2025": 76,
+     "2026": 34
+    },
+    "topics": {
+     "Other": 112,
+     "Education & skills": 29,
+     "Water & sanitation": 28,
+     "Health": 25,
+     "Tourism, sports & culture": 24,
+     "Jobs & welfare": 19,
+     "Power & energy": 17,
+     "Land & housing": 17,
+     "Agriculture & fisheries": 15,
+     "Roads & transport": 13,
+     "Law, police & courts": 11,
+     "Mining & environment": 8
+    },
+    "recent": [
+     {
+      "date": "2026-11-23",
+      "no": "013B",
+      "title": "Establishment Of Stray Dog Shelters To Address The Stray Dog Menace In Goa"
+     },
+     {
+      "date": "2026-11-23",
+      "no": "013A",
+      "title": "Establishment Of Beggar Homes Or Rehabilitation Centres In Goa"
+     },
+     {
+      "date": "2026-08-08",
+      "no": "007C",
+      "title": "Neurodivergent Children In Goa"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "015C",
+      "title": "Landslide-Prone Locations Identified In The Vasco Constituency"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "015B",
+      "title": "Public Access To Tilak Maidan"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "015A",
+      "title": "Deteriorating Condition Of Tilak Maidan, Vasco"
+     },
+     {
+      "date": "2026-08-07",
+      "no": "007B",
+      "title": "Animal Shelter At Shantinagar, Vasco."
+     },
+     {
+      "date": "2026-08-07",
+      "no": "007A",
+      "title": "Potable Drinking Water Released To Mormugao Taluka"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "002C",
+      "title": "Projects Proposed Under The Rs.140 Crore Sanctioned By The Government Of India"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "002B",
+      "title": "Implementation Of The Goa-Idc Exit Support Scheme"
+     },
+     {
+      "date": "2026-08-06",
+      "no": "002A",
+      "title": "Employment Generation Initiatives Undertaken By The Labour And Employment Department"
+     },
+     {
+      "date": "2026-02-17",
+      "no": "072",
+      "title": "Details Of Cctv Cameras Installed Under Government Schemes In Vasco Constituency"
+     },
+     {
+      "date": "2026-02-17",
+      "no": "004C",
+      "title": "Cybercrime Complaints Registered From Vasco Constituency"
+     },
+     {
+      "date": "2026-02-16",
+      "no": "015C",
+      "title": "Government And Government-Aided Schools In Vasco Covered Under The Pm Poshan Scheme"
+     },
+     {
+      "date": "2026-02-16",
+      "no": "015B",
+      "title": "Skill Development Centres/Itis Functioning In The Vasco Constituency"
+     }
+    ],
+    "claim_id": "CLM-25-laq-tabled",
+    "source": "SRC-EAS-LAQ-25"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "No private company is named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative holding public office is listed: the affidavit names the spouse (a social worker) and a dependant, who are not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names no private company or firm; declared assets include rent-yielding shares in inherited buildings. No director search was run in this pass."
+  },
+  "4": {
+   "ac": 4,
+   "candidate": "Nilkanth Ramnath Halarnkar",
+   "source": "SRC-ECI-AFF-NHALARNKAR",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-04-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-04-aff-cases-convicted",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: business, with business as the source of income; spouse: honorary service",
+     "claim_id": "CLM-04-aff-profession",
+     "page": 14,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "Rs 17,77,932; Rs 31,70,072; Rs 42,22,595; Rs 32,74,756; Rs 19,85,563 (the five figures are listed without year labels; the last, Rs 19,85,563, is the FY 2020-21 income in the abstract, so they appear to run from 2016-17 to 2020-21)",
+     "claim_id": "CLM-04-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "Rs 15,62,159; Rs 30,54,911; Rs 40,53,095; Rs 30,88,756; Rs 17,96,763 (the last is the FY 2020-21 income in the abstract)",
+     "claim_id": "CLM-04-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 1,64,25,222: cash Rs 1,20,000; bank deposits; insurance policies; receivables of Rs 16,27,000 from the firm Pandurang Transport and Rs 76,991 from Halarnkar Industries; two cars; gold ornaments of about 120 grams (Rs 5,27,400); capital balances in two firms (Halarnkar Industries Rs 36,61,288 and Pandurang Transport Rs 52,95,490)",
+     "claim_id": "CLM-04-aff-movable-self",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 92,42,914: cash Rs 57,002; bank deposits; insurance policies; a car (Rs 2,81,000) and gold ornaments of about 700 grams (Rs 30,76,500). Dependants hold Rs 12,91,292, Rs 12,90,598 and Rs 14,36,910",
+     "claim_id": "CLM-04-aff-movable-spouse",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Current market value Rs 2,77,16,885, all self-acquired: purchase price Rs 1,88,00,000; non-agricultural land at Colvale, a commercial shed at an industrial estate and a flat at Miramar",
+     "claim_id": "CLM-04-aff-immovable-self",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Current market value Rs 2,47,45,000, all self-acquired: purchase price Rs 2,24,10,000; non-agricultural land at Colvale and a flat at Mapusa",
+     "claim_id": "CLM-04-aff-immovable-spouse",
+     "page": 11,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 69,47,606: a Bank of Baroda car loan of Rs 6,83,819, unsecured loans of Rs 40,37,187 from four private individuals and government loans for housing (Rs 14,82,600) and a vehicle (Rs 7,44,000)",
+     "claim_id": "CLM-04-aff-liab-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 2,78,160: a loan of the firm M/s Pandurang Transport",
+     "claim_id": "CLM-04-aff-liab-spouse",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "Bank of Baroda car loan Rs 6,83,819; government housing loan Rs 14,82,600 and government vehicle loan Rs 7,44,000",
+     "claim_id": "CLM-04-aff-bank-loan",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals and entities (candidate)",
+     "value": "Unsecured loans from four private individuals totalling Rs 40,37,187 (Rs 19,687, Rs 17,500, Rs 20,00,000 and Rs 20,00,000); the lenders are private individuals and are not named here",
+     "claim_id": "CLM-04-aff-loans-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals and entities (spouse)",
+     "value": "None from individuals (Nil)",
+     "claim_id": "CLM-04-aff-loans-spouse",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "Government housing and vehicle loans of Rs 14,82,600 and Rs 7,44,000 (candidate) and a firm loan of Rs 2,78,160 (spouse); no government dues",
+     "claim_id": "CLM-04-aff-other-liab",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Shares or capital in two firms: M/s Halarnkar Industries (capital balance Rs 36,61,288) and M/s Pandurang Transport (Rs 52,95,490), as per audited statements to 31 March 2021",
+     "claim_id": "CLM-04-aff-other-assets",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Rs 16,27,000 from the firm Pandurang Transport, Rs 76,991 from Halarnkar Industries and Rs 20,000 loans and advances (House of Furniture Makers)",
+     "claim_id": "CLM-04-aff-debtors",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None declared (Not applicable)",
+     "claim_id": "CLM-04-aff-contracts",
+     "page": 14,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 44142107,
+    "spouse_assets": 33987914,
+    "self_liab": 6947606,
+    "spouse_liab": 278160,
+    "movable_self": 16425222,
+    "immovable_self": 27716885
+   },
+   "income": {
+    "self": {
+     "2016-17": 1777932,
+     "2017-18": 3170072,
+     "2018-19": 4222595,
+     "2019-20": 3274756,
+     "2020-21": 1985563
+    },
+    "spouse": {
+     "2016-17": 1562159,
+     "2017-18": 3054911,
+     "2018-19": 4053095,
+     "2019-20": 3088756,
+     "2020-21": 1796763
+    }
+   },
+   "notes": [
+    "Filed as the BJP candidate (printout dated January 2022). Two filings exist for him in the portal (ids 2810 and 2813); the later one (2813) was read from page images because it has no text layer. The income table lists five amounts without year labels; they are read as 2016-17 to 2020-21 because the last matches the abstract.",
+    "Gold holdings are declared by weight and value (candidate about 120 grams; spouse about 700 grams). The spouse and dependants are not named; private lenders are not named.",
+    "Address, telephone, e-mail, PAN, vehicle registrations and account details are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 12)",
+   "case_types": [],
+   "extra_entities": [
+    {
+     "name": "M/s Halarnkar Industries",
+     "kind": "Business firm: capital balance of Rs 36,61,288 held by the candidate; Rs 76,991 receivable from it",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Capital balance Rs 36,61,288",
+     "claim_id": "CLM-04-aff-other-assets",
+     "page": 8
+    },
+    {
+     "name": "M/s Pandurang Transport",
+     "kind": "Business firm: capital balance of Rs 52,95,490 held by the candidate; Rs 16,27,000 receivable from it; it carries a Rs 2,78,160 loan shown against the spouse",
+     "who": "Self",
+     "key": "other-assets",
+     "val": "Capital balance Rs 52,95,490",
+     "claim_id": "CLM-04-aff-other-assets",
+     "page": 8
+    }
+   ],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2007-01-01",
+      "party": "NCP",
+      "event": "First elected to the Goa Legislative Assembly from Tivim in 2007 as a Nationalist Congress Party candidate (Wikipedia)",
+      "claim_id": "CLM-04-party-ncp07",
+      "sources": [
+       "SRC-WIKI-NHALARNKAR"
+      ],
+      "note": "Wikipedia only; the month is not given and January is a placeholder for sorting."
+     },
+     {
+      "date": "2017-03-11",
+      "party": "INC",
+      "event": "Elected from Tivim in 2017 as an Indian National Congress candidate (Wikipedia)",
+      "claim_id": "CLM-04-party-inc17",
+      "sources": [
+       "SRC-WIKI-NHALARNKAR"
+      ],
+      "note": "Wikipedia only; the date is the usual counting day for that election and was not checked here."
+     },
+     {
+      "date": "2019-07-01",
+      "party": "BJP",
+      "event": "One of ten Congress MLAs who joined the BJP in July 2019 (Wikipedia, citing Livemint)",
+      "claim_id": "CLM-04-party-bjp19",
+      "sources": [
+       "SRC-WIKI-NHALARNKAR"
+      ],
+      "note": "Wikipedia only; the month is given and 1 July is a placeholder for sorting."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "BJP",
+      "event": "Won Tivim on a Bharatiya Janata Party ticket in the 2022 election by 2,051 votes",
+      "claim_id": "CLM-04-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-NHALARNKAR",
+       "SRC-WIKI-NHALARNKAR"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-04-08",
+      "party": "BJP",
+      "event": "Cabinet Minister in the Sawant government; portfolios: Fisheries, Animal Husbandry and Veterinary Services, and Factories and Boilers (Wikipedia gives 9 April 2022 as the start of the portfolios; a news report dated 8 April 2022 says he took the oath that day)",
+      "claim_id": "CLM-04-party-min22",
+      "sources": [
+       "SRC-GLA-70",
+       "SRC-WIKI-NHALARNKAR"
+      ],
+      "note": "Council of Ministers entry and Wikipedia; the swearing-in date differs by a day between sources."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "Others",
+    "detail": "Std. XI, Shree Shantadurga Higher Secondary School, Bicholim, 1979",
+    "claim_id": "CLM-04-education",
+    "source": "SRC-ECI-AFF-NHALARNKAR",
+    "page": 14
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Nilkanth Ramnath Halarnkar",
+      "party": "BJP",
+      "votes": 9414,
+      "pct": 39.34,
+      "electors": 29132,
+      "claim_id": "CLM-04-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Kavita Kandolkar",
+      "party": "AITC",
+      "votes": 7363,
+      "pct": 30.77,
+      "electors": 29132,
+      "claim_id": "CLM-04-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Tukaram Bharat Parab",
+      "party": "RVLTGONP",
+      "votes": 5051,
+      "pct": 21.11,
+      "electors": 29132,
+      "claim_id": "CLM-04-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Aman Lotlikar",
+      "party": "INC",
+      "votes": 1262,
+      "pct": 5.27,
+      "electors": 29132,
+      "claim_id": "CLM-04-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Udai Salkar",
+      "party": "AAAP",
+      "votes": 421,
+      "pct": 1.76,
+      "electors": 29132,
+      "claim_id": "CLM-04-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 202,
+      "pct": 0.84,
+      "electors": 29132,
+      "claim_id": "CLM-04-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Swapnesh Bhanudas Sherlekar",
+      "party": "GSB",
+      "votes": 143,
+      "pct": 0.6,
+      "electors": 29132,
+      "claim_id": "CLM-04-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Godfrey D' Lima",
+      "party": "NCP",
+      "votes": 73,
+      "pct": 0.31,
+      "electors": 29132,
+      "claim_id": "CLM-04-cand-8"
+     }
+    ],
+    "margin": 2051,
+    "margin_claim": "CLM-04-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 29132
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Researched",
+     "No questions are recorded under this member in the 8th Assembly archive."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "The affidavit names two business firms; no private company is named and no search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative holding public office is listed: the affidavit names the spouse and dependants, who are not named here."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names two business firms, M/s Halarnkar Industries and M/s Pandurang Transport (capital balances and receivables); no private company is named. No director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing.",
+   "questions_note": "No question is recorded under him as a member: he has been a Cabinet Minister since April 2022, and ministers answer rather than table questions. Questions put to his departments are shown on the Ministry tab.",
+   "dept_questions": {
+    "total": 700,
+    "by_year": {
+     "2022": 112,
+     "2023": 118,
+     "2024": 220,
+     "2025": 149,
+     "2026": 101
+    },
+    "topics": {
+     "Other": 197,
+     "Veterinary services, rabies and stray animals": 109,
+     "Animal husbandry: dairy, milk, Kamdhenu and gaushalas": 82,
+     "Fisheries: subsidies and support for fishermen": 80,
+     "Fisheries: enforcement, illegal fishing and marine life": 70,
+     "Factories, boilers and industrial safety": 65,
+     "Fisheries: jetties and infrastructure": 55,
+     "Department: staff, schemes and administration": 42
+    },
+    "recent": [
+     {
+      "sitting": 296,
+      "no": "013B",
+      "title": "Establishment Of Stray Dog Shelters To Address The Stray Dog Menace In Goa"
+     },
+     {
+      "sitting": 295,
+      "no": "187",
+      "title": "Long Term Fisheries Management Plan"
+     },
+     {
+      "sitting": 295,
+      "no": "136",
+      "title": "Stray Dog Menace"
+     },
+     {
+      "sitting": 295,
+      "no": "134",
+      "title": "Cattle Welfare"
+     },
+     {
+      "sitting": 295,
+      "no": "124",
+      "title": "Stray Dog Menace And Measures Taken By The Government"
+     },
+     {
+      "sitting": 295,
+      "no": "113",
+      "title": "Schemes For Youths Under Animal Husbandry Department"
+     },
+     {
+      "sitting": 295,
+      "no": "112",
+      "title": "Animal Rescue Helpline"
+     },
+     {
+      "sitting": 295,
+      "no": "111",
+      "title": "Monitoring Of Factories And Safety Compliance"
+     },
+     {
+      "sitting": 295,
+      "no": "110",
+      "title": "Trading Of Fish In The State"
+     },
+     {
+      "sitting": 295,
+      "no": "097",
+      "title": "Stray Cattle And Gaushala Management"
+     },
+     {
+      "sitting": 295,
+      "no": "096",
+      "title": "Animal Birth Control And Stray Dog Sterilisation"
+     },
+     {
+      "sitting": 295,
+      "no": "077",
+      "title": "Chapora Jetty"
+     },
+     {
+      "sitting": 295,
+      "no": "074",
+      "title": "Fisheries Department Works In Siolim Constituency"
+     },
+     {
+      "sitting": 295,
+      "no": "062",
+      "title": "Contamination Of Fish And Oysters"
+     },
+     {
+      "sitting": 295,
+      "no": "057",
+      "title": "Goa College Of Veterinary And Animal Sciences"
+     }
+    ],
+    "claim_id": "CLM-4-laq-addressed",
+    "source": "SRC-EAS-LAQ-ALL"
+   }
   }
  },
  "dept_questions": {
@@ -36036,6 +37208,199 @@ window.GN_DATA = {
     }
    ],
    "claim_id": "CLM-26-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "40": {
+   "total": 173,
+   "by_year": {
+    "2025": 50,
+    "2026": 123
+   },
+   "topics": {
+    "Sports: infrastructure, stadiums and grants": 55,
+    "Art and culture: Ravindra Bhavans, Kala Academy and grants": 45,
+    "Tribal welfare: Forest Rights Act and tribal sub-plan": 40,
+    "Department: budget, staff and grants": 17,
+    "Other": 14,
+    "Atal Asra Yojana": 2
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "137",
+     "title": "Development Of Sports Infrastructure In Goa"
+    },
+    {
+     "sitting": 296,
+     "no": "125",
+     "title": "Reservation Of Assembly Seats For Scheduled Tribes"
+    },
+    {
+     "sitting": 296,
+     "no": "090",
+     "title": "Atal Asra Yojana Under Tribal Welfare"
+    },
+    {
+     "sitting": 296,
+     "no": "065",
+     "title": "Developmental Works Undertaken In Bicholim Constituency By Sports Dept."
+    },
+    {
+     "sitting": 296,
+     "no": "024",
+     "title": "Political Reservation For Scheduled Tribes"
+    },
+    {
+     "sitting": 296,
+     "no": "013",
+     "title": "Sports & Youth Affairs Works In Curtorim Constituency"
+    },
+    {
+     "sitting": 296,
+     "no": "011C",
+     "title": "Non-Allotment Of Shops And Other Premises At Sport Complex, Cansaulim"
+    },
+    {
+     "sitting": 296,
+     "no": "011B",
+     "title": "Inauguration Of Kala Bhavan Auditorium At Sancoale"
+    },
+    {
+     "sitting": 296,
+     "no": "010B",
+     "title": "Financial Assistance In The Form Of Grant-In-Aid To Bhajani/ Choir Groups/ Institutions"
+    },
+    {
+     "sitting": 296,
+     "no": "002A",
+     "title": "Sports Complex Faciity In Bicholim Constituency"
+    },
+    {
+     "sitting": 294,
+     "no": "219",
+     "title": "Goan Athletes And Sports Infrastructure"
+    },
+    {
+     "sitting": 294,
+     "no": "218",
+     "title": "Grants For Cultural Programs"
+    },
+    {
+     "sitting": 294,
+     "no": "192",
+     "title": "Cases Pending Before Commission For Scheduled Tribes And Scheduled Castes"
+    },
+    {
+     "sitting": 294,
+     "no": "164",
+     "title": "Kala Academy Renovation And Structural Safety"
+    },
+    {
+     "sitting": 294,
+     "no": "161",
+     "title": "Claims Received Under Scheduled Tribes And Other Traditional Forest Dwellers Act"
+    }
+   ],
+   "claim_id": "CLM-40-laq-addressed",
+   "source": "SRC-EAS-LAQ-ALL"
+  },
+  "4": {
+   "total": 700,
+   "by_year": {
+    "2022": 112,
+    "2023": 118,
+    "2024": 220,
+    "2025": 149,
+    "2026": 101
+   },
+   "topics": {
+    "Other": 197,
+    "Veterinary services, rabies and stray animals": 109,
+    "Animal husbandry: dairy, milk, Kamdhenu and gaushalas": 82,
+    "Fisheries: subsidies and support for fishermen": 80,
+    "Fisheries: enforcement, illegal fishing and marine life": 70,
+    "Factories, boilers and industrial safety": 65,
+    "Fisheries: jetties and infrastructure": 55,
+    "Department: staff, schemes and administration": 42
+   },
+   "recent": [
+    {
+     "sitting": 296,
+     "no": "013B",
+     "title": "Establishment Of Stray Dog Shelters To Address The Stray Dog Menace In Goa"
+    },
+    {
+     "sitting": 295,
+     "no": "187",
+     "title": "Long Term Fisheries Management Plan"
+    },
+    {
+     "sitting": 295,
+     "no": "136",
+     "title": "Stray Dog Menace"
+    },
+    {
+     "sitting": 295,
+     "no": "134",
+     "title": "Cattle Welfare"
+    },
+    {
+     "sitting": 295,
+     "no": "124",
+     "title": "Stray Dog Menace And Measures Taken By The Government"
+    },
+    {
+     "sitting": 295,
+     "no": "113",
+     "title": "Schemes For Youths Under Animal Husbandry Department"
+    },
+    {
+     "sitting": 295,
+     "no": "112",
+     "title": "Animal Rescue Helpline"
+    },
+    {
+     "sitting": 295,
+     "no": "111",
+     "title": "Monitoring Of Factories And Safety Compliance"
+    },
+    {
+     "sitting": 295,
+     "no": "110",
+     "title": "Trading Of Fish In The State"
+    },
+    {
+     "sitting": 295,
+     "no": "097",
+     "title": "Stray Cattle And Gaushala Management"
+    },
+    {
+     "sitting": 295,
+     "no": "096",
+     "title": "Animal Birth Control And Stray Dog Sterilisation"
+    },
+    {
+     "sitting": 295,
+     "no": "077",
+     "title": "Chapora Jetty"
+    },
+    {
+     "sitting": 295,
+     "no": "074",
+     "title": "Fisheries Department Works In Siolim Constituency"
+    },
+    {
+     "sitting": 295,
+     "no": "062",
+     "title": "Contamination Of Fish And Oysters"
+    },
+    {
+     "sitting": 295,
+     "no": "057",
+     "title": "Goa College Of Veterinary And Animal Sciences"
+    }
+   ],
+   "claim_id": "CLM-4-laq-addressed",
    "source": "SRC-EAS-LAQ-ALL"
   },
   "22": {

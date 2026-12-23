@@ -1,0 +1,220 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 2813; uploaded 2022-01-27). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 4,
+ "ac": "Tivim",
+ "candidate": "Nilkanth Ramnath Halarnkar",
+ "party": "Bharatiya Janata Party",
+ "uploaded": "2022-01-27",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Tivim, 2022 (portal id 2813; uploaded 2022-01-27)",
+  "archive": "archive/eci_affidavits/nhalarnkar_2022_a2813.pdf",
+  "sha256": "2da963b1f52aa7c99b8f7231fe472117480dce08dc900ed995b372102ce8a9c0",
+  "pages": 17,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case and no conviction is declared.",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2016-17": 1777932,
+   "2017-18": 3170072,
+   "2018-19": 4222595,
+   "2019-20": 3274756,
+   "2020-21": 1985563
+  },
+  "spouse": {
+   "2016-17": 1562159,
+   "2017-18": 3054911,
+   "2018-19": 4053095,
+   "2019-20": 3088756,
+   "2020-21": 1796763
+  }
+ },
+ "totals": {
+  "self_assets": 44142107,
+  "spouse_assets": 33987914,
+  "self_liab": 6947606,
+  "spouse_liab": 278160,
+  "movable_self": 16425222,
+  "immovable_self": 27716885
+ },
+ "loan_lenders": {
+  "self": {},
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [
+  {
+   "name": "M/s Halarnkar Industries",
+   "kind": "Business firm: capital balance of Rs 36,61,288 held by the candidate; Rs 76,991 receivable from it",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Capital balance Rs 36,61,288"
+  },
+  {
+   "name": "M/s Pandurang Transport",
+   "kind": "Business firm: capital balance of Rs 52,95,490 held by the candidate; Rs 16,27,000 receivable from it; it carries a Rs 2,78,160 loan shown against the spouse",
+   "who": "Self",
+   "key": "other-assets",
+   "val": "Capital balance Rs 52,95,490"
+  }
+ ],
+ "notes": [
+  "Filed as the BJP candidate (printout dated January 2022). Two filings exist for him in the portal (ids 2810 and 2813); the later one (2813) was read from page images because it has no text layer. The income table lists five amounts without year labels; they are read as 2016-17 to 2020-21 because the last matches the abstract.",
+  "Gold holdings are declared by weight and value (candidate about 120 grams; spouse about 700 grams). The spouse and dependants are not named; private lenders are not named.",
+  "Address, telephone, e-mail, PAN, vehicle registrations and account details are omitted.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared (Nil)",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me; Part B item 5: NIL",
+   "page": 3
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared (Nil)",
+   "excerpt": "(6)(i) I declare that I have not been convicted for any criminal offence; Part B item 6: NIL",
+   "page": 3
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Candidate: business, with business as the source of income; spouse: honorary service",
+   "excerpt": "(9) Self: BUSINESS; Spouse: HONORARY SERVICE; (9A) Self: BUSINESS; Spouse: NOT APPLICABLE",
+   "page": 14
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "Rs 17,77,932; Rs 31,70,072; Rs 42,22,595; Rs 32,74,756; Rs 19,85,563 (the five figures are listed without year labels; the last, Rs 19,85,563, is the FY 2020-21 income in the abstract, so they appear to run from 2016-17 to 2020-21)",
+   "excerpt": "(4) Self: (i) 17,77,932; (ii) 31,70,072; (iii) 42,22,595; (iv) 32,74,756; (v) 19,85,563; abstract item 7: 19,85,563 for 2020-21",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "Rs 15,62,159; Rs 30,54,911; Rs 40,53,095; Rs 30,88,756; Rs 17,96,763 (the last is the FY 2020-21 income in the abstract)",
+   "excerpt": "(4) Spouse: 15,62,159; 30,54,911; 40,53,095; 30,88,756; 17,96,763",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 1,64,25,222: cash Rs 1,20,000; bank deposits; insurance policies; receivables of Rs 16,27,000 from the firm Pandurang Transport and Rs 76,991 from Halarnkar Industries; two cars; gold ornaments of about 120 grams (Rs 5,27,400); capital balances in two firms (Halarnkar Industries Rs 36,61,288 and Pandurang Transport Rs 52,95,490)",
+   "excerpt": "(7)A (ix) Gross Total value: Self Rs 164,25,222.20",
+   "page": 8
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "Rs 92,42,914: cash Rs 57,002; bank deposits; insurance policies; a car (Rs 2,81,000) and gold ornaments of about 700 grams (Rs 30,76,500). Dependants hold Rs 12,91,292, Rs 12,90,598 and Rs 14,36,910",
+   "excerpt": "(7)A (ix) Gross Total value: Spouse Rs 92,42,914.37",
+   "page": 8
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Current market value Rs 2,77,16,885, all self-acquired: purchase price Rs 1,88,00,000; non-agricultural land at Colvale, a commercial shed at an industrial estate and a flat at Miramar",
+   "excerpt": "(7)B (vi) Total of current market value (i) to (v): Self Rs 277,16,885; abstract I: Rs 1,88,00,000",
+   "page": 11
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "Current market value Rs 2,47,45,000, all self-acquired: purchase price Rs 2,24,10,000; non-agricultural land at Colvale and a flat at Mapusa",
+   "excerpt": "(7)B (vi) Total: Spouse Rs 247,45,000; abstract I: Rs 2,24,10,000",
+   "page": 11
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 69,47,606: a Bank of Baroda car loan of Rs 6,83,819, unsecured loans of Rs 40,37,187 from four private individuals and government loans for housing (Rs 14,82,600) and a vehicle (Rs 7,44,000)",
+   "excerpt": "(8) Grand total of liabilities: Self Rs 69,47,606/-",
+   "page": 12
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "Rs 2,78,160: a loan of the firm M/s Pandurang Transport",
+   "excerpt": "(8) Spouse: M/s Pandurang Transport Loan Rs 278160/-",
+   "page": 12
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "Bank of Baroda car loan Rs 6,83,819; government housing loan Rs 14,82,600 and government vehicle loan Rs 7,44,000",
+   "excerpt": "(8)(i) Bank of Baroda, Car Loan Rs 6,83,819; Any other liability: Govt. Loan Housing Rs 14,82,600; Vehicle Rs 7,44,000",
+   "page": 12
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from individuals and entities (candidate)",
+   "value": "Unsecured loans from four private individuals totalling Rs 40,37,187 (Rs 19,687, Rs 17,500, Rs 20,00,000 and Rs 20,00,000); the lenders are private individuals and are not named here",
+   "excerpt": "(8)(ii) Unsecured Loan: Rs 19,687; Rs 17,500; Rs 20,00,000; Rs 20,00,000",
+   "page": 12
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from individuals and entities (spouse)",
+   "value": "None from individuals (Nil)",
+   "excerpt": "(8)(ii) Spouse: NIL",
+   "page": 12
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "Government housing and vehicle loans of Rs 14,82,600 and Rs 7,44,000 (candidate) and a firm loan of Rs 2,78,160 (spouse); no government dues",
+   "excerpt": "(8) Any other liability",
+   "page": 12
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets (business concerns)",
+   "value": "Shares or capital in two firms: M/s Halarnkar Industries (capital balance Rs 36,61,288) and M/s Pandurang Transport (Rs 52,95,490), as per audited statements to 31 March 2021",
+   "excerpt": "(7)A (viii) Any other assets: Shares in business: M/s Halarnkar Industries Rs 36,61,288; M/s Pandurang Transport Rs 52,95,490",
+   "page": 8
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "Rs 16,27,000 from the firm Pandurang Transport, Rs 76,991 from Halarnkar Industries and Rs 20,000 loans and advances (House of Furniture Makers)",
+   "excerpt": "(7)A (v) Receivables: Pandurang Transport Rs 16,27,000; Halarnkar Industries Rs 76,991; House of Furniture Makers Rs 20,000",
+   "page": 8
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None declared (Not applicable)",
+   "excerpt": "(9B)(a) to (f): NOT APPLICABLE",
+   "page": 14
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (page 12)",
+ "education": {
+  "category": "Others",
+  "detail": "Std. XI, Shree Shantadurga Higher Secondary School, Bicholim, 1979",
+  "page": 14
+ }
+}
