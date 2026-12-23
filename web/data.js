@@ -2984,9 +2984,9 @@ window.GN_DATA = {
    "url": "https://en.wikipedia.org/wiki/Michael_Lobo_(politician)",
    "tier": 3,
    "category": "Reference",
-   "retrieved": "2026-12-22T07:14:06Z",
+   "retrieved": "2026-12-23T02:33:37Z",
    "published": null,
-   "content_hash": "f15557d69ef5aa2b458bae8de220a0f7c275fceca43d48e1fe926b105eb898f0",
+   "content_hash": "a9f3a457cf16791bae56850469c231bb183bfce49a06795afa087677400f04f0",
    "archive": "archive/corp/wiki_lobo.wikitext",
    "method": "MediaWiki raw export",
    "locator": "Infobox and 'Political career' section",
@@ -4351,6 +4351,102 @@ window.GN_DATA = {
    "locator": "Infobox and career",
    "reliability": "Community-edited reference work.",
    "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-LOBOD": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, Siolim, 2022 (portal id 2336; uploaded 2022-01-27)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23T02:24:25Z",
+   "published": "2022-01-27",
+   "content_hash": "8756974359c843c32c599716230d525cec39cd0dc61919f3684a45a3779793a9",
+   "archive": "archive/eci_affidavits/lobo_d_2022_a2336.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-LOBOD": {
+   "title": "Delilah Lobo (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Delilah_Lobo",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-23T02:33:37Z",
+   "published": null,
+   "content_hash": "a9f3a457cf16791bae56850469c231bb183bfce49a06795afa087677400f04f0",
+   "archive": "archive/corp/wiki_lobo.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and political career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-6": {
+   "title": "eAssembly archive search: questions tabled by Delilah Lobo, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23",
+   "published": null,
+   "content_hash": "643771545eb04ce94d224d4ed9e5365e6a35edf84cf289f88451cd26e1f17453",
+   "archive": "archive/eassembly/laq_owner_243.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=243, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=243",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-ECI-AFF-BORKAR": {
+   "title": "ECI Candidate Affidavit portal: Form 26 affidavit, St. Andre, 2022 (portal id 1714; uploaded 2022-01-25)",
+   "publisher": "Election Commission of India",
+   "url": "https://affidavit.eci.gov.in/candidate-affidavit",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23T02:35:18Z",
+   "published": "2022-01-25",
+   "content_hash": "5d82e3fee8a1f38221ae952881d9ab6600d4a19cafd75e68f7180dc1c30d324d",
+   "archive": "archive/eci_affidavits/borkar_2022_a1714.pdf",
+   "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA); figures read from the scanned page images",
+   "locator": "Form 26 (page numbers given per claim)",
+   "reliability": "Candidate's sworn affidavit as uploaded to ECI (scan). Figures were transcribed by an AI model from page images; a person has not yet verified them. Private details (addresses, PAN, contact details, account numbers, minors' names, private individuals' names) are not republished.",
+   "reuse": "Public record",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-WIKI-BORKAR": {
+   "title": "Viresh Borkar (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Viresh_Borkar",
+   "tier": 3,
+   "category": "Reference",
+   "retrieved": "2026-12-23T02:34:41Z",
+   "published": null,
+   "content_hash": "ce072a90d237c2d51fd30a760251c6280f19b0cbf0ad6410ad92b92b281ed5a4",
+   "archive": "archive/corp/wiki_borkar.wikitext",
+   "method": "MediaWiki raw export",
+   "locator": "Infobox and political career",
+   "reliability": "Community-edited reference work.",
+   "reuse": "Cite with link",
+   "verified_on": "2026-12-22"
+  },
+  "SRC-EAS-LAQ-14": {
+   "title": "eAssembly archive search: questions tabled by Viresh Borkar, 8th Assembly",
+   "publisher": "Goa Legislative Assembly (eAssembly public archive)",
+   "url": "https://eassemblygoa.gov.in/#/publicSearchArchives",
+   "tier": 1,
+   "category": "Primary official",
+   "retrieved": "2026-12-23",
+   "published": null,
+   "content_hash": "db165c7881c6f0d2ca1bec6b2ceb242a41574ea0c12898d192c50956cda863da",
+   "archive": "archive/eassembly/laq_owner_247.json",
+   "method": "Public search API (WS_SearchArchives), OwnerId=247, details fetched politely",
+   "locator": "AssemblyId=3, OwnerId=247",
+   "reliability": "Official archive. The OwnerId was matched to the member from the question titles (constituency places named). The year is the application's inward date where the full record was read, otherwise estimated from the sitting.",
+   "reuse": "Public record",
    "verified_on": "2026-12-22"
   }
  },
@@ -33523,6 +33619,1072 @@ window.GN_DATA = {
     "claim_id": "CLM-22-laq-addressed",
     "source": "SRC-EAS-LAQ-ALL"
    }
+  },
+  "6": {
+   "ac": 6,
+   "candidate": "Delilah Michael Lobo",
+   "source": "SRC-ECI-AFF-LOBOD",
+   "uploaded": "2022-01-27",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "2 pending: FIRs 21/2022 and 22/2022 of Anjuna police station, under IPC sections 188 and 269 (disobedience to an order promulgated by a public servant; negligent act likely to spread infection dangerous to life); charges not framed",
+     "claim_id": "CLM-06-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-06-aff-cases-convicted",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Candidate: business; spouse: business. Source of income: business income (both)",
+     "claim_id": "CLM-06-aff-profession",
+     "page": 8,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 89,42,130; 2019-20 Rs 2,20,03,030; 2018-19 Rs 2,72,94,549; 2017-18 Rs 2,95,37,724; 2016-17 Rs 2,74,42,936 (the abstract gives Rs 95,59,632 for the latest assessment year 2021-22)",
+     "claim_id": "CLM-06-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "FY 2020-21 Rs 92,70,452; 2019-20 Rs 2,23,17,970; 2018-19 Rs 2,76,44,599; 2017-18 Rs 2,96,91,062; 2016-17 Rs 2,74,83,236 (abstract, assessment year 2021-22: Rs 98,87,952)",
+     "claim_id": "CLM-06-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 2,97,45,987: cash Rs 4,90,410; deposits, mutual funds, insurance policies, debtors and receivables of Rs 69,39,652, vehicles, jewellery and other assets (details in annexures A to F)",
+     "claim_id": "CLM-06-aff-movable-self",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "Rs 25,14,71,589: cash Rs 18,15,680; deposits, mutual funds, insurance policies, debtors and receivables of Rs 6,98,79,296, vehicles, jewellery and capital in business concerns (details in annexures). Dependants hold Rs 12,47,482 and Rs 8,77,579",
+     "claim_id": "CLM-06-aff-movable-spouse",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Purchase price Rs 2,33,70,405 and development cost Rs 1,28,79,647; current market value Rs 4,19,02,228, all self-acquired: agricultural land, non-agricultural land and two residential properties (details in annexure G)",
+     "claim_id": "CLM-06-aff-immovable-self",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "Purchase price Rs 17,57,73,385 and development cost Rs 13,80,79,929; current market value Rs 59,24,17,000, all self-acquired: many agricultural, non-agricultural and commercial properties and five residential properties (details in annexure G). A dependant holds property valued at Rs 1,14,40,000",
+     "claim_id": "CLM-06-aff-immovable-spouse",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 6,17,05,915 in total: loans from banks and others and creditors of Rs 4,64,26,425 (abstract loans Rs 1,52,79,490)",
+     "claim_id": "CLM-06-aff-liab-self",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "Rs 22,54,29,521 in total: loans from banks and others and creditors of Rs 15,60,64,410 (abstract loans Rs 5,81,95,762)",
+     "claim_id": "CLM-06-aff-liab-spouse",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "Bank and financial-institution loans are listed in annexure H for the candidate and spouse (amounts in the abstract: Rs 1,52,79,490 and Rs 5,81,95,762 including others)",
+     "claim_id": "CLM-06-aff-bank-loan",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals and entities (candidate)",
+     "value": "Listed in annexure I (not in the pages read)",
+     "claim_id": "CLM-06-aff-loans-self",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals and entities (spouse)",
+     "value": "Listed in annexure I (not in the pages read)",
+     "claim_id": "CLM-06-aff-loans-spouse",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "Creditors: Rs 4,64,26,425 (candidate), Rs 15,60,64,410 (spouse) and Rs 16,00,000 (a dependant); no government dues; no government accommodation was occupied in the last ten years",
+     "claim_id": "CLM-06-aff-other-liab",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets (business concerns)",
+     "value": "Other assets and capital in business concerns of the candidate and spouse are listed in annexure F (not itemised here)",
+     "claim_id": "CLM-06-aff-other-assets",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "Debtors and receivables: Rs 69,39,652 (candidate), Rs 6,98,79,296 (spouse) and Rs 5,55,000 (a dependant)",
+     "claim_id": "CLM-06-aff-debtors",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None by the candidate, spouse, dependants, family trusts, firms or companies",
+     "claim_id": "CLM-06-aff-contracts",
+     "page": 8,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 71648215,
+    "spouse_assets": 843888589,
+    "self_liab": 61705915,
+    "spouse_liab": 225429521,
+    "movable_self": 29745987,
+    "immovable_self": 41902228
+   },
+   "income": {
+    "self": {
+     "2016-17": 27442936,
+     "2017-18": 29537724,
+     "2018-19": 27294549,
+     "2019-20": 22003030,
+     "2020-21": 8942130
+    },
+    "spouse": {
+     "2016-17": 27483236,
+     "2017-18": 29691062,
+     "2018-19": 27644599,
+     "2019-20": 22317970,
+     "2020-21": 9270452
+    }
+   },
+   "notes": [
+    "Sworn on 27 Jan 2022 at Mapusa (INC candidate); the filing has a text layer with OCR errors and was read from the page images. The detail annexures (A to I) are long tables of accounts, properties and creditors; totals here come from the abstract and the item-7 and item-8 tables, and annexures H and I (loan details) were not in the pages read.",
+    "Spouse figures are large: the spouse (a public representative) declares movable assets of Rs 25.1 crore and immovable assets of Rs 59.2 crore; the figures are as declared and are not verified.",
+    "The home address, telephone, e-mail, PAN, vehicle registrations, bank account and policy numbers and the names of dependants are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 2,
+   "cases_text": "Two pending cases are declared: FIRs 21/2022 and 22/2022 of Anjuna police station under IPC sections 188 and 269 (disobedience to an order promulgated by a public servant; negligent act likely to spread infection). The affidavit states charges have not been framed. An FIR is an allegation, not a finding.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 10, annexures H and I)",
+   "case_types": [
+    "Disobedience to a public servant's order and negligent act likely to spread infection (two FIRs, 2022; charges not framed)"
+   ],
+   "extra_entities": [],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2022-01-01",
+      "party": "BJP",
+      "event": "Before 2022: a village panchayat member and former sarpanch, and state vice president of the BJP Mahila Morcha (Wikipedia)",
+      "claim_id": "CLM-06-party-bjp_early",
+      "sources": [
+       "SRC-WIKI-LOBOD"
+      ],
+      "note": "Wikipedia only; the exact dates are not given and 1 January 2022 is a placeholder for sorting."
+     },
+     {
+      "date": "2022-01-11",
+      "party": "INC",
+      "event": "Resigned from the BJP Mahila Morcha post on 11 January 2022 and joined the Indian National Congress with her husband; Congress fielded her from Siolim (Wikipedia, citing The Quint)",
+      "claim_id": "CLM-06-party-inc22",
+      "sources": [
+       "SRC-WIKI-LOBOD"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "INC",
+      "event": "Won Siolim on an Indian National Congress ticket in the 2022 election by 1,727 votes",
+      "claim_id": "CLM-06-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-LOBOD",
+       "SRC-WIKI-LOBOD"
+      ],
+      "note": null
+     },
+     {
+      "date": "2022-09-14",
+      "party": "BJP",
+      "event": "Joined the BJP on 14 September 2022 with her husband and six other Congress MLAs (Wikipedia, citing The Indian Express)",
+      "claim_id": "CLM-06-party-bjp22",
+      "sources": [
+       "SRC-WIKI-LOBOD"
+      ],
+      "note": "Wikipedia only."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [
+    {
+     "name": "Michael Lobo",
+     "relation": "Spouse",
+     "role": "MLA, Calangute (public office); the affidavit names the spouse as Michael Vincent Lobo",
+     "claim_id": "CLM-06-rel-spouse",
+     "sources": [
+      "SRC-WIKI-LOBOD",
+      "SRC-ECI-AFF-LOBOD"
+     ]
+    }
+   ],
+   "education": {
+    "category": "Graduate",
+    "detail": "H.S.S.C. 1995 (Goa Board) and T.Y.B.Com. 1998 (Goa University), DM's College, Assagao",
+    "claim_id": "CLM-06-education",
+    "source": "SRC-ECI-AFF-LOBOD",
+    "page": 9
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Delilah Michael Lobo",
+      "party": "INC",
+      "votes": 9699,
+      "pct": 38.89,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Dayanand Rayu Mandrekar",
+      "party": "BJP",
+      "votes": 7972,
+      "pct": 31.96,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Gauresh Mandrekar",
+      "party": "RVLTGONP",
+      "votes": 3188,
+      "pct": 12.78,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Patrick Savio Almeida",
+      "party": "IND",
+      "votes": 1482,
+      "pct": 5.94,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Vishnu Naik",
+      "party": "AAAP",
+      "votes": 893,
+      "pct": 3.58,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Dattaram Pednekar",
+      "party": "IND",
+      "votes": 464,
+      "pct": 1.86,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "Vinod Dattaram Palyekar",
+      "party": "IND",
+      "votes": 409,
+      "pct": 1.64,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Leao F. P. Dias",
+      "party": "AITC",
+      "votes": 219,
+      "pct": 0.88,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-8"
+     },
+     {
+      "rank": 9,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 206,
+      "pct": 0.83,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-9"
+     },
+     {
+      "rank": 10,
+      "name": "Charisma Fernandes",
+      "party": "SHS",
+      "votes": 167,
+      "pct": 0.67,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-10"
+     },
+     {
+      "rank": 11,
+      "name": "Pallavi Pradeep Dabholkar",
+      "party": "IND",
+      "votes": 113,
+      "pct": 0.45,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-11"
+     },
+     {
+      "rank": 12,
+      "name": "Anil Vaman Kerkar",
+      "party": "IND",
+      "votes": 50,
+      "pct": 0.2,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-12"
+     },
+     {
+      "rank": 13,
+      "name": "Diana Fernandes",
+      "party": "SBBGP",
+      "votes": 43,
+      "pct": 0.17,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-13"
+     },
+     {
+      "rank": 14,
+      "name": "Jaganath Gaonkar",
+      "party": "JMBP",
+      "votes": 35,
+      "pct": 0.14,
+      "electors": 29661,
+      "claim_id": "CLM-06-cand-14"
+     }
+    ],
+    "margin": 1727,
+    "margin_claim": "CLM-06-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 29661
+   },
+   "own_questions": {
+    "total": 262,
+    "by_year": {
+     "2022": 80,
+     "2023": 46,
+     "2024": 56,
+     "2025": 49,
+     "2026": 31
+    },
+    "topics": {
+     "Other": 100,
+     "Jobs & welfare": 28,
+     "Water & sanitation": 26,
+     "Tourism, sports & culture": 20,
+     "Education & skills": 18,
+     "Health": 15,
+     "Power & energy": 13,
+     "Mining & environment": 11,
+     "Land & housing": 10,
+     "Roads & transport": 9,
+     "Agriculture & fisheries": 6,
+     "Law, police & courts": 6
+    },
+    "recent": [
+     {
+      "date": "2026-08-07",
+      "no": "089",
+      "title": "Status Of Works By Archaeology Department In Siolim Constituency"
+     },
+     {
+      "date": "2026-08-05",
+      "no": "005C",
+      "title": "33/11 Kv Electricity Substation At Badem, Siolim."
+     },
+     {
+      "date": "2026-08-04",
+      "no": "082",
+      "title": "Status Of Wrd Works In Siolim Constituency"
+     },
+     {
+      "date": "2026-08-04",
+      "no": "077",
+      "title": "Chapora Jetty"
+     },
+     {
+      "date": "2026-08-04",
+      "no": "072",
+      "title": "Tourism Works In Siolim Constituency"
+     },
+     {
+      "date": "2026-08-04",
+      "no": "005A",
+      "title": "Status Of The Ongoing Restoration Work Of Chapora Fort"
+     },
+     {
+      "date": "2026-08-03",
+      "no": "091",
+      "title": "Increase In Far"
+     },
+     {
+      "date": "2026-08-03",
+      "no": "075",
+      "title": "Drinking Water Supply To Siolim Constituency"
+     },
+     {
+      "date": "2026-08-03",
+      "no": "074",
+      "title": "Fisheries Department Works In Siolim Constituency"
+     },
+     {
+      "date": "2026-08-03",
+      "no": "073",
+      "title": "Power Department Works In Siolim Constituency"
+     },
+     {
+      "date": "2026-08-01",
+      "no": "093",
+      "title": "Recruitment Of Staff In Siolim Health Centre"
+     },
+     {
+      "date": "2026-08-01",
+      "no": "092",
+      "title": "Technical Clearance/ Completion Certificate"
+     },
+     {
+      "date": "2026-08-01",
+      "no": "085",
+      "title": "Schemes Under Department Of Art And Culture"
+     },
+     {
+      "date": "2026-08-01",
+      "no": "084",
+      "title": "Grants To Organise Programmes In Siolim Constituency"
+     },
+     {
+      "date": "2026-08-01",
+      "no": "083",
+      "title": "Status Of Sports Department Works In Siolim Constituency"
+     }
+    ],
+    "claim_id": "CLM-06-laq-tabled",
+    "source": "SRC-EAS-LAQ-6"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "No private company is named in the affidavit; no director search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "The spouse (the Calangute MLA) is named from Wikipedia and the affidavit; dependants are not named."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names no private company or firm; both she and her spouse declare business as their profession, with business income, and the detail of their holdings is in annexures. No director search was run in this pass."
+  },
+  "14": {
+   "ac": 14,
+   "candidate": "Viresh Mukesh Borkar",
+   "source": "SRC-ECI-AFF-BORKAR",
+   "uploaded": "2022-01-25",
+   "rows": [
+    {
+     "key": "cases-pending",
+     "label": "Pending criminal cases (affidavit)",
+     "value": "None declared (0)",
+     "claim_id": "CLM-14-aff-cases-pending",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "cases-convicted",
+     "label": "Convictions (affidavit)",
+     "value": "None declared (0)",
+     "claim_id": "CLM-14-aff-cases-convicted",
+     "page": 3,
+     "who": "Candidate"
+    },
+    {
+     "key": "profession",
+     "label": "Profession and source of income (affidavit)",
+     "value": "Business; income from business and profession. The affidavit also lists a partnership firm, Goa Fresh, registered for trading of fruits and vegetables, in the contracts section",
+     "claim_id": "CLM-14-aff-profession",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-self",
+     "label": "Income shown in tax return (candidate)",
+     "value": "FY 2020-21 Rs 2,44,820; FY 2019-20 Rs 2,00,500; nil for 2018-19, 2017-18 and 2016-17",
+     "claim_id": "CLM-14-aff-income-self",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "income-spouse",
+     "label": "Income shown in tax return (spouse)",
+     "value": "No spouse is declared (the affidavit lists only the candidate)",
+     "claim_id": "CLM-14-aff-income-spouse",
+     "page": 2,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-self",
+     "label": "Movable assets (candidate)",
+     "value": "Rs 8,29,157 as stated in the abstract: cash Rs 25,000; savings accounts Rs 1,41,401 and Rs 749; gold Rs 8,258; shares and investments Rs 10,000 (a private limited company) and Rs 47,655 (shares in a co-operative bank); one SUV (2018) valued Rs 5,94,095 (the listed items add up to Rs 8,27,157)",
+     "claim_id": "CLM-14-aff-movable-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "movable-spouse",
+     "label": "Movable assets (spouse)",
+     "value": "No spouse is declared",
+     "claim_id": "CLM-14-aff-movable-spouse",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-self",
+     "label": "Immovable assets (candidate)",
+     "value": "Nil: no agricultural, non-agricultural, commercial or residential property declared",
+     "claim_id": "CLM-14-aff-immovable-self",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "immovable-spouse",
+     "label": "Immovable assets (spouse)",
+     "value": "No spouse is declared",
+     "claim_id": "CLM-14-aff-immovable-spouse",
+     "page": 12,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-self",
+     "label": "Liabilities (candidate)",
+     "value": "Rs 3,96,719: a car loan from IndusInd Bank of Rs 3,11,046 and a personal loan of Rs 85,673 from a co-operative bank",
+     "claim_id": "CLM-14-aff-liab-self",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "liab-spouse",
+     "label": "Liabilities (spouse)",
+     "value": "No spouse is declared",
+     "claim_id": "CLM-14-aff-liab-spouse",
+     "page": 13,
+     "who": "Candidate"
+    },
+    {
+     "key": "bank-loan",
+     "label": "Bank loans declared",
+     "value": "Car loan of Rs 3,11,046 (IndusInd Bank) and a personal loan of Rs 85,673 (Deendayal co-operative bank)",
+     "claim_id": "CLM-14-aff-bank-loan",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-self",
+     "label": "Loans from individuals and entities (candidate)",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-14-aff-loans-self",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "loans-spouse",
+     "label": "Loans from individuals and entities (spouse)",
+     "value": "No spouse is declared",
+     "claim_id": "CLM-14-aff-loans-spouse",
+     "page": 9,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-liab",
+     "label": "Other liabilities",
+     "value": "None declared; no government dues and no liabilities in dispute",
+     "claim_id": "CLM-14-aff-other-liab",
+     "page": 10,
+     "who": "Candidate"
+    },
+    {
+     "key": "other-assets",
+     "label": "Other declared assets",
+     "value": "None declared (no jewellery or other claims)",
+     "claim_id": "CLM-14-aff-other-assets",
+     "page": 6,
+     "who": "Candidate"
+    },
+    {
+     "key": "debtors",
+     "label": "Amounts receivable declared",
+     "value": "None declared (Nil)",
+     "claim_id": "CLM-14-aff-debtors",
+     "page": 5,
+     "who": "Candidate"
+    },
+    {
+     "key": "contracts",
+     "label": "Government contracts (affidavit)",
+     "value": "None declared (Nil) by the candidate; the partnership-firm entry names Goa Fresh (a firm trading in fruits and vegetables) with no contract detail",
+     "claim_id": "CLM-14-aff-contracts",
+     "page": 11,
+     "who": "Candidate"
+    }
+   ],
+   "totals": {
+    "self_assets": 829157,
+    "spouse_assets": 0,
+    "self_liab": 396719,
+    "spouse_liab": 0,
+    "movable_self": 829157,
+    "immovable_self": 0
+   },
+   "income": {
+    "self": {
+     "2018-19": 0,
+     "2019-20": 200500,
+     "2020-21": 244820
+    },
+    "spouse": {}
+   },
+   "notes": [
+    "Filed as the Revolutionary Goans Party candidate; the printout is dated 25 Jan 2022. The text layer has OCR errors and page 12 was checked visually. The abstract gives movable assets of Rs 8,29,157.38 while the listed items add up to Rs 8,27,157.38; both figures are as stated in the filing.",
+    "No spouse is declared (the candidate was 28 years old). Address, telephone, e-mail, PAN, vehicle registration and account details are omitted.",
+    "Page numbers are PDF page numbers."
+   ],
+   "loan_lenders": {
+    "self": {},
+    "spouse": {}
+   },
+   "shares": {},
+   "cases_count": 0,
+   "cases_text": "No pending criminal case and no conviction is declared.",
+   "finance_keys": [
+    "income-self",
+    "income-spouse",
+    "movable-self",
+    "movable-spouse",
+    "immovable-self",
+    "immovable-spouse",
+    "liab-self",
+    "liab-spouse",
+    "bank-loan",
+    "loans-self",
+    "loans-spouse",
+    "other-liab",
+    "other-assets",
+    "debtors"
+   ],
+   "loans_ref": "Item 8 (page 9)",
+   "case_types": [],
+   "extra_entities": [],
+   "party_history": {
+    "changed": true,
+    "events": [
+     {
+      "date": "2017-01-01",
+      "party": "AAP",
+      "event": "Began as a volunteer for the Aam Aadmi Party before the 2017 election and left within a few months; with others he formed the NGO Revolutionary Goans on 3 March 2017 (Wikipedia)",
+      "claim_id": "CLM-14-party-aap17",
+      "sources": [
+       "SRC-WIKI-BORKAR"
+      ],
+      "note": "Wikipedia only; the date is a placeholder for sorting."
+     },
+     {
+      "date": "2021-11-24",
+      "party": "RGP",
+      "event": "Became President of the Revolutionary Goans Party on 24 November 2021 (Wikipedia infobox, citing the party's Election Commission contribution report)",
+      "claim_id": "CLM-14-party-rgp21",
+      "sources": [
+       "SRC-WIKI-BORKAR"
+      ],
+      "note": "Wikipedia only."
+     },
+     {
+      "date": "2022-03-10",
+      "party": "RGP",
+      "event": "Won St. Andre on a Revolutionary Goans Party ticket in the 2022 election by 183 votes, the party's first seat, at age 28",
+      "claim_id": "CLM-14-party-win22",
+      "sources": [
+       "SRC-ECI-DR-XLSX",
+       "SRC-ECI-AFF-BORKAR"
+      ],
+      "note": "The margin is from the Election Commission results; Wikipedia gives 76 votes."
+     }
+    ],
+    "note": "No change of party was found in the sources checked. That is not proof that none happened."
+   },
+   "relatives": [],
+   "education": {
+    "category": "12th Pass",
+    "detail": "Higher Secondary School Certificate (vocational, computer technique), Fr. Agnel Higher Secondary School, Goa Board, 2010",
+    "claim_id": "CLM-14-education",
+    "source": "SRC-ECI-AFF-BORKAR",
+    "page": 11
+   },
+   "result": {
+    "candidates": [
+     {
+      "rank": 1,
+      "name": "Viresh Mukesh Borkar",
+      "party": "RVLTGONP",
+      "votes": 5395,
+      "pct": 33.14,
+      "electors": 21428,
+      "claim_id": "CLM-14-cand-1"
+     },
+     {
+      "rank": 2,
+      "name": "Francisco Silveira",
+      "party": "BJP",
+      "votes": 5319,
+      "pct": 32.67,
+      "electors": 21428,
+      "claim_id": "CLM-14-cand-2"
+     },
+     {
+      "rank": 3,
+      "name": "Anthony Lino Fernandes",
+      "party": "INC",
+      "votes": 2695,
+      "pct": 16.56,
+      "electors": 21428,
+      "claim_id": "CLM-14-cand-3"
+     },
+     {
+      "rank": 4,
+      "name": "Jagdish Umakant Bhobe",
+      "party": "AITC",
+      "votes": 1261,
+      "pct": 7.75,
+      "electors": 21428,
+      "claim_id": "CLM-14-cand-4"
+     },
+     {
+      "rank": 5,
+      "name": "Ramrao Surya Naik Wagh",
+      "party": "AAAP",
+      "votes": 1122,
+      "pct": 6.89,
+      "electors": 21428,
+      "claim_id": "CLM-14-cand-5"
+     },
+     {
+      "rank": 6,
+      "name": "Rama Kankonkar",
+      "party": "IND",
+      "votes": 219,
+      "pct": 1.35,
+      "electors": 21428,
+      "claim_id": "CLM-14-cand-6"
+     },
+     {
+      "rank": 7,
+      "name": "NOTA",
+      "party": "NOTA",
+      "votes": 137,
+      "pct": 0.84,
+      "electors": 21428,
+      "claim_id": "CLM-14-cand-7"
+     },
+     {
+      "rank": 8,
+      "name": "Estevan Elvis D'Souza",
+      "party": "NCP",
+      "votes": 131,
+      "pct": 0.8,
+      "electors": 21428,
+      "claim_id": "CLM-14-cand-8"
+     }
+    ],
+    "margin": 76,
+    "margin_claim": "CLM-14-margin-eci",
+    "source": "SRC-ECI-DR-XLSX",
+    "electors": 21428
+   },
+   "own_questions": {
+    "total": 1000,
+    "by_year": {
+     "2022": 187,
+     "2023": 334,
+     "228": 18,
+     "229": 15,
+     "231": 8,
+     "232": 14,
+     "233": 16,
+     "234": 14,
+     "235": 18,
+     "236": 16,
+     "237": 17,
+     "238": 17,
+     "239": 16,
+     "240": 16,
+     "241": 11,
+     "242": 19,
+     "243": 16,
+     "244": 18,
+     "245": 20,
+     "246": 12,
+     "247": 19,
+     "248": 16,
+     "249": 18,
+     "250": 16,
+     "251": 14,
+     "252": 17,
+     "253": 17,
+     "255": 18,
+     "256": 16,
+     "257": 19,
+     "258": 17,
+     "259": 8,
+     "263": 2,
+     "272": 1
+    },
+    "topics": {
+     "Other": 405,
+     "Jobs & welfare": 83,
+     "Tourism, sports & culture": 82,
+     "Land & housing": 77,
+     "Roads & transport": 64,
+     "Water & sanitation": 59,
+     "Education & skills": 48,
+     "Mining & environment": 42,
+     "Health": 39,
+     "Law, police & courts": 37,
+     "Power & energy": 32,
+     "Agriculture & fisheries": 32
+    },
+    "recent": [
+     {
+      "date": "272",
+      "no": "001C",
+      "title": "Tcp Approval In Neura"
+     },
+     {
+      "date": "263",
+      "no": "128",
+      "title": "Dredging Of Rivers In Goa"
+     },
+     {
+      "date": "263",
+      "no": "127",
+      "title": "River Dredging"
+     },
+     {
+      "date": "259",
+      "no": "169",
+      "title": "Details Of Accidents"
+     },
+     {
+      "date": "259",
+      "no": "168",
+      "title": "Power Department Budget Utilization"
+     },
+     {
+      "date": "259",
+      "no": "167",
+      "title": "Increase In Power Tariff"
+     },
+     {
+      "date": "259",
+      "no": "166",
+      "title": "Details Of Saftey Equipments"
+     },
+     {
+      "date": "259",
+      "no": "165",
+      "title": "Savings Of Power Department"
+     },
+     {
+      "date": "259",
+      "no": "164",
+      "title": "Dsss Survey Conducted By The Department"
+     },
+     {
+      "date": "259",
+      "no": "163",
+      "title": "Atal Asara Yojana"
+     },
+     {
+      "date": "259",
+      "no": "162",
+      "title": "Summons Issued"
+     },
+     {
+      "date": "258",
+      "no": "127",
+      "title": "Amendments To The Policy Of Dsss"
+     },
+     {
+      "date": "258",
+      "no": "126",
+      "title": "Power Department Budget Utilization"
+     },
+     {
+      "date": "258",
+      "no": "125",
+      "title": "Properties Of Power Department"
+     },
+     {
+      "date": "258",
+      "no": "124",
+      "title": "Schemes Of New And Renewable Energy"
+     }
+    ],
+    "claim_id": "CLM-14-laq-tabled",
+    "source": "SRC-EAS-LAQ-14"
+   },
+   "completeness": [
+    [
+     "Election result (ECI)",
+     "Researched",
+     "2022 result and margin from the ECI detailed results."
+    ],
+    [
+     "Affidavit 2022 (assets, income, liabilities, cases)",
+     "Researched",
+     "Read from the affidavit's text layer and scanned pages, page-referenced, not yet checked by a person."
+    ],
+    [
+     "Party history and relatives",
+     "Researched",
+     "From the affidavit, the ECI result and Wikipedia."
+    ],
+    [
+     "News headlines and issues timeline",
+     "Researched",
+     "Headline-level only."
+    ],
+    [
+     "Assembly questions tabled",
+     "Partially researched",
+     "Titles and counts from the archive; replies not read (light tier)."
+    ],
+    [
+     "Projects with sources and map",
+     "Not yet researched",
+     "None documented yet."
+    ],
+    [
+     "Earlier affidavits (2017, 2012)",
+     "Not yet researched",
+     "Not found on the portal in the first pass (light tier)."
+    ],
+    [
+     "Company registry check",
+     "Not yet researched",
+     "A private company and a partnership firm are named in the affidavit; no search was run in this pass."
+    ],
+    [
+     "Relatives",
+     "Researched",
+     "No relative holding public office is listed; the affidavit declares no spouse."
+    ]
+   ],
+   "registry_note": "Company-registry check: the affidavit names a private limited company (a Rs 10,000 investment) and a partnership firm, Goa Fresh (trading in fruits and vegetables), in which he is a partner; no director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing."
   }
  },
  "dept_questions": {

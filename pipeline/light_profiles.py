@@ -409,3 +409,28 @@ _t = light_profile(22, "pipeline/data/shirodkar_affidavit_2022.json", "SRC-ECI-A
     registry="Company-registry check: the affidavit names the partnership firm Vedanta Real Estate Developers (capital investment Rs 3.11 crore) and the Shivgram Education Society, to which he and his spouse advanced money; no private company is named. No director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing.",
     completeness_extra=[["Company registry check", "Not yet researched", "The affidavit names a partnership firm and an education society; no private company is named and no search was run in this pass."], ["Relatives", "Researched", "No relative holding public office is listed: the affidavit names the spouse and a dependant, who are not named here."]])
 _t["questions_note"] = "No question is recorded under him as a member: he has been a Cabinet Minister since March 2022, and ministers answer rather than table questions. Questions put to his departments are shown on the Ministry tab."
+
+
+# ---- Siolim (AC 6): Delilah Lobo (BJP Mahila Morcha -> INC Jan 2022 -> BJP Sep 2022) ----
+_t = light_profile(6, "pipeline/data/lobo_d_affidavit_2022.json", "SRC-ECI-AFF-LOBOD",
+    dict(id="SRC-WIKI-LOBOD", title="Delilah Lobo (Wikipedia)", url="https://en.wikipedia.org/wiki/Delilah_Lobo", file="corp/wiki_lobo.wikitext", locator="Infobox and political career"),
+    [("bjp_early", "2022-01-01", "BJP", "Before 2022: a village panchayat member and former sarpanch, and state vice president of the BJP Mahila Morcha (Wikipedia)", ["SRC-WIKI-LOBOD"], "Wikipedia only; the exact dates are not given and 1 January 2022 is a placeholder for sorting.", None),
+     ("inc22", "2022-01-11", "INC", "Resigned from the BJP Mahila Morcha post on 11 January 2022 and joined the Indian National Congress with her husband; Congress fielded her from Siolim (Wikipedia, citing The Quint)", ["SRC-WIKI-LOBOD"], "Wikipedia only.", None),
+     ("win22", "2022-03-10", "INC", "Won Siolim on an Indian National Congress ticket in the 2022 election by 1,727 votes", ["SRC-ECI-DR-XLSX", "SRC-ECI-AFF-LOBOD", "SRC-WIKI-LOBOD"], None, "Primary-source verified"),
+     ("bjp22", "2022-09-14", "BJP", "Joined the BJP on 14 September 2022 with her husband and six other Congress MLAs (Wikipedia, citing The Indian Express)", ["SRC-WIKI-LOBOD"], "Wikipedia only.", None)],
+    relatives=[dict(name="Michael Lobo", relation="Spouse", role="MLA, Calangute (public office); the affidavit names the spouse as Michael Vincent Lobo", claim_id="CLM-06-rel-spouse", sources=["SRC-WIKI-LOBOD", "SRC-ECI-AFF-LOBOD"])],
+    edu=("H.S.S.C. 1995 (Goa Board) and T.Y.B.Com. 1998 (Goa University), DM's College, Assagao", "Graduate", 9), owner=243, who="Delilah Lobo",
+    registry="Company-registry check: the affidavit names no private company or firm; both she and her spouse declare business as their profession, with business income, and the detail of their holdings is in annexures. No director search was run in this pass.",
+    completeness_extra=[["Company registry check", "Not yet researched", "No private company is named in the affidavit; no director search was run in this pass."], ["Relatives", "Researched", "The spouse (the Calangute MLA) is named from Wikipedia and the affidavit; dependants are not named."]])
+claim("CLM-06-rel-spouse", 6, "Relative: Michael Lobo (spouse, MLA Calangute)", "Wikipedia names Michael Lobo as her husband and the 2022 affidavit lists the spouse and carries his income and assets.", ["SRC-WIKI-LOBOD", "SRC-ECI-AFF-LOBOD"], "Single-source reported", "2026-12-23", desc="A publicly stated family relationship", note="Named because he holds public office.")
+
+
+# ---- St. Andre (AC 14): Viresh Borkar (AAP volunteer 2017 -> Revolutionary Goans Party; RGP's first MLA) ----
+_t = light_profile(14, "pipeline/data/borkar_affidavit_2022.json", "SRC-ECI-AFF-BORKAR",
+    dict(id="SRC-WIKI-BORKAR", title="Viresh Borkar (Wikipedia)", url="https://en.wikipedia.org/wiki/Viresh_Borkar", file="corp/wiki_borkar.wikitext", locator="Infobox and political career"),
+    [("aap17", "2017-01-01", "AAP", "Began as a volunteer for the Aam Aadmi Party before the 2017 election and left within a few months; with others he formed the NGO Revolutionary Goans on 3 March 2017 (Wikipedia)", ["SRC-WIKI-BORKAR"], "Wikipedia only; the date is a placeholder for sorting.", None),
+     ("rgp21", "2021-11-24", "RGP", "Became President of the Revolutionary Goans Party on 24 November 2021 (Wikipedia infobox, citing the party's Election Commission contribution report)", ["SRC-WIKI-BORKAR"], "Wikipedia only.", None),
+     ("win22", "2022-03-10", "RGP", "Won St. Andre on a Revolutionary Goans Party ticket in the 2022 election by 183 votes, the party's first seat, at age 28", ["SRC-ECI-DR-XLSX", "SRC-ECI-AFF-BORKAR"], "The margin is from the Election Commission results; Wikipedia gives 76 votes.", "Primary-source verified")],
+    relatives=[], edu=("Higher Secondary School Certificate (vocational, computer technique), Fr. Agnel Higher Secondary School, Goa Board, 2010", "12th Pass", 11), owner=247, who="Viresh Borkar",
+    registry="Company-registry check: the affidavit names a private limited company (a Rs 10,000 investment) and a partnership firm, Goa Fresh (trading in fruits and vegetables), in which he is a partner; no director search was run in this pass. Being named in an affidavit is not evidence of wrongdoing.",
+    completeness_extra=[["Company registry check", "Not yet researched", "A private company and a partnership firm are named in the affidavit; no search was run in this pass."], ["Relatives", "Researched", "No relative holding public office is listed; the affidavit declares no spouse."]])

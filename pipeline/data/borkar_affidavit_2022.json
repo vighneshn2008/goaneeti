@@ -1,0 +1,196 @@
+{
+ "_about": "Figures read from the scanned page images of the candidate's 2022 Form 26 affidavit (portal id 1714; uploaded 2022-01-25). A person has not yet verified them. Private details (addresses, PAN, phone, e-mail, account and policy numbers, vehicle registrations, dependants' names, the spouse's name) are deliberately left out. Values as at 31 Mar 2021 unless stated.",
+ "ac_no": 14,
+ "ac": "St. Andre",
+ "candidate": "Viresh Mukesh Borkar",
+ "party": "Revolutionary Goans Party",
+ "uploaded": "2022-01-25",
+ "source": {
+  "title": "ECI Candidate Affidavit portal: Form 26 affidavit, St. Andre, 2022 (portal id 1714; uploaded 2022-01-25)",
+  "archive": "archive/eci_affidavits/borkar_2022_a1714.pdf",
+  "sha256": "5d82e3fee8a1f38221ae952881d9ab6600d4a19cafd75e68f7180dc1c30d324d",
+  "pages": 14,
+  "downloaded": "2026-12-22",
+  "method": "Authorised public download from the ECI affidavit portal (no login or CAPTCHA)"
+ },
+ "cases_count": 0,
+ "cases_text": "No pending criminal case and no conviction is declared.",
+ "case_types": [],
+ "income": {
+  "self": {
+   "2018-19": 0,
+   "2019-20": 200500,
+   "2020-21": 244820
+  },
+  "spouse": {}
+ },
+ "totals": {
+  "self_assets": 829157,
+  "spouse_assets": 0,
+  "self_liab": 396719,
+  "spouse_liab": 0,
+  "movable_self": 829157,
+  "immovable_self": 0
+ },
+ "loan_lenders": {
+  "self": {},
+  "spouse": {}
+ },
+ "shares": {},
+ "extra_entities": [],
+ "notes": [
+  "Filed as the Revolutionary Goans Party candidate; the printout is dated 25 Jan 2022. The text layer has OCR errors and page 12 was checked visually. The abstract gives movable assets of Rs 8,29,157.38 while the listed items add up to Rs 8,27,157.38; both figures are as stated in the filing.",
+  "No spouse is declared (the candidate was 28 years old). Address, telephone, e-mail, PAN, vehicle registration and account details are omitted.",
+  "Page numbers are PDF page numbers."
+ ],
+ "rows": [
+  {
+   "key": "cases-pending",
+   "label": "Pending criminal cases (affidavit)",
+   "value": "None declared (0)",
+   "excerpt": "(5)(i) I declare that there is no pending criminal case against me; Part B item 5: 0",
+   "page": 3
+  },
+  {
+   "key": "cases-convicted",
+   "label": "Convictions (affidavit)",
+   "value": "None declared (0)",
+   "excerpt": "(6)(i) I have not been convicted for any criminal offence; Part B item 6: 0",
+   "page": 3
+  },
+  {
+   "key": "profession",
+   "label": "Profession and source of income (affidavit)",
+   "value": "Business; income from business and profession. The affidavit also lists a partnership firm, Goa Fresh, registered for trading of fruits and vegetables, in the contracts section",
+   "excerpt": "(9) Occupation: Business; Source of income: Income from Business and profession; partnership firm Goa Fresh, trading of fruits and vegetables",
+   "page": 10
+  },
+  {
+   "key": "income-self",
+   "label": "Income shown in tax return (candidate)",
+   "value": "FY 2020-21 Rs 2,44,820; FY 2019-20 Rs 2,00,500; nil for 2018-19, 2017-18 and 2016-17",
+   "excerpt": "(4) 244820 (2020-2021); 200500 (2019-2020); Nil (2018-2019); Nil (2017-2018); Nil (2016-2017)",
+   "page": 2
+  },
+  {
+   "key": "income-spouse",
+   "label": "Income shown in tax return (spouse)",
+   "value": "No spouse is declared (the affidavit lists only the candidate)",
+   "excerpt": "(4) and (11): only the candidate is listed",
+   "page": 2
+  },
+  {
+   "key": "movable-self",
+   "label": "Movable assets (candidate)",
+   "value": "Rs 8,29,157 as stated in the abstract: cash Rs 25,000; savings accounts Rs 1,41,401 and Rs 749; gold Rs 8,258; shares and investments Rs 10,000 (a private limited company) and Rs 47,655 (shares in a co-operative bank); one SUV (2018) valued Rs 5,94,095 (the listed items add up to Rs 8,27,157)",
+   "excerpt": "(7)A Total: Viresh M. Borkar (Self) Rs 829157.38; Cash Rs 25000; Mahindra SUV 2018 Rs 594095",
+   "page": 12
+  },
+  {
+   "key": "movable-spouse",
+   "label": "Movable assets (spouse)",
+   "value": "No spouse is declared",
+   "excerpt": "Only the candidate is listed in the abstract",
+   "page": 12
+  },
+  {
+   "key": "immovable-self",
+   "label": "Immovable assets (candidate)",
+   "value": "Nil: no agricultural, non-agricultural, commercial or residential property declared",
+   "excerpt": "(7)B (i) to (v): Nil; abstract: 0.00",
+   "page": 12
+  },
+  {
+   "key": "immovable-spouse",
+   "label": "Immovable assets (spouse)",
+   "value": "No spouse is declared",
+   "excerpt": "Only the candidate is listed in the abstract",
+   "page": 12
+  },
+  {
+   "key": "liab-self",
+   "label": "Liabilities (candidate)",
+   "value": "Rs 3,96,719: a car loan from IndusInd Bank of Rs 3,11,046 and a personal loan of Rs 85,673 from a co-operative bank",
+   "excerpt": "(8)(i) Deendayal personal Rs 85,673; IndusInd Bank car Rs 3,11,046; abstract item 9: 396719",
+   "page": 13
+  },
+  {
+   "key": "liab-spouse",
+   "label": "Liabilities (spouse)",
+   "value": "No spouse is declared",
+   "excerpt": "Only the candidate is listed in the abstract",
+   "page": 13
+  },
+  {
+   "key": "bank-loan",
+   "label": "Bank loans declared",
+   "value": "Car loan of Rs 3,11,046 (IndusInd Bank) and a personal loan of Rs 85,673 (Deendayal co-operative bank)",
+   "excerpt": "(8)(i) Loan or dues to Bank/Financial Institution(s)",
+   "page": 9
+  },
+  {
+   "key": "loans-self",
+   "label": "Loans from individuals and entities (candidate)",
+   "value": "None declared (Nil)",
+   "excerpt": "(8)(ii) Loan or dues to any other individuals/entity: Nil",
+   "page": 9
+  },
+  {
+   "key": "loans-spouse",
+   "label": "Loans from individuals and entities (spouse)",
+   "value": "No spouse is declared",
+   "excerpt": "Only the candidate is listed",
+   "page": 9
+  },
+  {
+   "key": "other-liab",
+   "label": "Other liabilities",
+   "value": "None declared; no government dues and no liabilities in dispute",
+   "excerpt": "(8)(iii) to (v): Nil",
+   "page": 10
+  },
+  {
+   "key": "other-assets",
+   "label": "Other declared assets",
+   "value": "None declared (no jewellery or other claims)",
+   "excerpt": "(7)A (vii) and (viii): Nil",
+   "page": 6
+  },
+  {
+   "key": "debtors",
+   "label": "Amounts receivable declared",
+   "value": "None declared (Nil)",
+   "excerpt": "(7)A (v): Nil",
+   "page": 5
+  },
+  {
+   "key": "contracts",
+   "label": "Government contracts (affidavit)",
+   "value": "None declared (Nil) by the candidate; the partnership-firm entry names Goa Fresh (a firm trading in fruits and vegetables) with no contract detail",
+   "excerpt": "(9)(ii) Nil; (v) Partnership Firm registered for trading of fruits and vegetables: Goa Fresh",
+   "page": 11
+  }
+ ],
+ "finance_keys": [
+  "income-self",
+  "income-spouse",
+  "movable-self",
+  "movable-spouse",
+  "immovable-self",
+  "immovable-spouse",
+  "liab-self",
+  "liab-spouse",
+  "bank-loan",
+  "loans-self",
+  "loans-spouse",
+  "other-liab",
+  "other-assets",
+  "debtors"
+ ],
+ "loans_ref": "Item 8 (page 9)",
+ "education": {
+  "category": "12th Pass",
+  "detail": "Higher Secondary School Certificate (Vocational stream, Computer Technique), Fr. Agnel Higher Secondary School, Goa Board, 2010",
+  "page": 11
+ }
+}
