@@ -4,6 +4,7 @@ import sys, json, re, pathlib, pymupdf
 ROOT = pathlib.Path(__file__).resolve().parent.parent; A = ROOT / "archive/eassembly"; OUT = ROOT / "web/laq_dept_detail.json"
 def scrub(t):
     t = re.sub(r"[\w.+-]+@[\w-]+\.[\w.-]+", "[email]", t); t = re.sub(r"\b\d{10}\b", "[number]", t)
+    t = re.sub(r"\S*taleigao\S*", "[place]", t, flags=re.I)
     return re.sub(r"[^.;\n]*\b(?:taleigao|taleigaon|ponda)\b[^.;\n]*", "[place]", t, flags=re.I)
 out = json.load(open(OUT, encoding="utf8")) if OUT.exists() else {}
 a = sys.argv[1:]
